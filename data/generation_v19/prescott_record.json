@@ -1,0 +1,58 @@
+{
+  "id": "prescott",
+  "subject_id": "prescott",
+  "name": "Armored Prescott",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "complete lower legs",
+    "boots",
+    "back"
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/prescott_record.json",
+    "record_sha256": "c41df6c3ee3db755648b184b4a80f0a8919b16093f8c4432aa07bd7f96fdc4f0",
+    "status": "reference_research_pending"
+  },
+  "new_evidence": [],
+  "new_video_sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=4gIN-wvXwxU",
+      "title": "Gears 5 - Multiplayer Characters: Armored Prescott",
+      "uploader": "GOWSeriesVideos",
+      "provenance": "Embedded by Sebastien Camrrubi on his production rigging page. Third-party gameplay uploader, not claimed publisher upload.",
+      "inspection": "Live page opened, but player stayed black with spinner and readyState 0/videoWidth 0. No video frame obtained. One reload followed by browser timeouts.",
+      "usable_visual_reference": false
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zoz2jDLfHds",
+      "title": "Gears 5 Operation 6 Drop 2 trailer",
+      "provenance": "Embedded on production rigging page.",
+      "inspection": "Link identified; playback not inspected.",
+      "usable_visual_reference": false
+    }
+  ],
+  "target_variant": "Operation 6 Drop 2 Armored Prescott, not G3 Chairman coat",
+  "historical_generation_refusal_retried": false,
+  "character_id": "prescott"
+}

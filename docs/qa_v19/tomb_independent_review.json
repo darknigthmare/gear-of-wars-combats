@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "pass_name": "V19",
+  "review_date": "2026-12-14",
+  "reviewer": "v19_costumes agent; independent of Tomb layer production",
+  "stage_id": "stage_tomb_g5",
+  "status": "accepted_layered_static_reference_with_reservations",
+  "scope": "Lecture indépendante des six PNG natifs Tomb, du master V10, de la capture source Adam Bodden, du composite V19 et de quatre captures runtime existantes. Aucune génération, aucun changement de pixels, aucun changement du catalogue ou des journaux centraux.",
+  "input_files": [
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "bytes": 1063146,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_zero_fraction": 0.748638,
+      "alpha_opaque_fraction": 0.000206,
+      "alpha_bbox": [
+        0,
+        27,
+        1672,
+        941
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "bytes": 207075,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_zero_fraction": 0.959082,
+      "alpha_opaque_fraction": 3.2e-05,
+      "alpha_bbox": [
+        178,
+        100,
+        1656,
+        671
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "bytes": 2213496,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_zero_fraction": 0.419834,
+      "alpha_opaque_fraction": 0.000311,
+      "alpha_bbox": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "bytes": 1174242,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_zero_fraction": 0.635233,
+      "alpha_opaque_fraction": 3e-06,
+      "alpha_bbox": [
+        0,
+        56,
+        1672,
+        941
+      ],
+      "floor_row_alpha_coverage": {
+        "0": 0.0,
+        "500": 0.023923,
+        "600": 0.964713,
+        "602": 0.994617,
+        "603": 1.0,
+        "610": 1.0,
+        "700": 1.0,
+        "800": 1.0,
+        "900": 1.0,
+        "940": 1.0
+      },
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "bytes": 1542703,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "bytes": 115016,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_zero_fraction": 0.986527,
+      "alpha_opaque_fraction": 1.3e-05,
+      "alpha_bbox": [
+        0,
+        70,
+        1672,
+        941
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+      "bytes": 3265074,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+      "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+      "bytes": 691303,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/tomb_composite.png",
+      "sha256": "0a7d759bfd1faadb5a64786c5a493f327269917c052cc27e847e28e2d01b31fc",
+      "bytes": 1726858,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "alpha_zero_fraction": 0.0,
+      "alpha_opaque_fraction": 1.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        675
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/docs/qa_v19/canvas-tomb-duel.png",
+      "sha256": "02ff63206884775ed1e0669538b42e67e337a7fb99613b25a65afa5c2fdfe7e2",
+      "bytes": 1734751,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "alpha_zero_fraction": 0.0,
+      "alpha_opaque_fraction": 1.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        675
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/docs/qa_v19/canvas-tomb-raven.png",
+      "sha256": "e4c289a1645d748b3975ea8531fb1309a364bbd18f00d77804045960eff7342a",
+      "bytes": 1739980,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "alpha_zero_fraction": 0.0,
+      "alpha_opaque_fraction": 1.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        675
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/docs/qa_v19/canvas-tomb-parallax-left.png",
+      "sha256": "5c4935af11de7f75c57bdf38a7db5112ec5eb30639b94fb99bd24b528d494f17",
+      "bytes": 1734481,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "alpha_zero_fraction": 0.0,
+      "alpha_opaque_fraction": 1.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        675
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/docs/qa_v19/canvas-tomb-parallax-right.png",
+      "sha256": "fa73ab09b0fc3c886572a4cc0d7fc7e833abaadb706d33763fe544f0c55706a9",
+      "bytes": 1735470,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "alpha_zero_fraction": 0.0,
+      "alpha_opaque_fraction": 1.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        675
+      ],
+      "visually_inspected_by_independent_reviewer": true
+    }
+  ],
+  "decision": {
+    "usable_for_current_static_layered_prototype": true,
+    "major_visible_join_or_floor_blocker_in_reviewed_views": false,
+    "fidelity_1to1_certified": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "new_generation_requested_by_reviewer": false
+  },
+  "source_comparison": {
+    "source": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+    "master": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+    "preserved_landmarks": [
+      "Colonnade funéraire avec arcades et lumière cyan à gauche.",
+      "Couverture vitrée ou métallique patinée vert-de-gris, grande toile bleue usée sur la partie gauche du toit.",
+      "Croix monumentale en forme de roue dentée, voûte funéraire basse au centre et lierre orangé.",
+      "Portail en fer forgé et grandes arcades à droite, fronton avec aigle, dôme lointain.",
+      "Statues ailées, lions vert-de-gris, arbres nus, pierre humide et ciel verdâtre orageux."
+    ],
+    "remaining_differences": [
+      "La source de jeu montre une cour en perspective oblique avec escaliers, dénivelés et monuments à différentes profondeurs. Le master et les calques en font une scène frontale de combat avec sol continu ; la topologie exacte du jeu n’est donc pas reproduite.",
+      "Les monuments, statues, grilles et détails d’ornement restent des interprétations génératives. La comparaison valide leur présence et leurs grandes masses, pas leurs dimensions ou sculptages exacts.",
+      "Le composite est plus contrasté et le lierre plus orange que dans la capture source verte et brumeuse ; la lumière cyan du passage gauche est renforcée.",
+      "Le découpage est très proche de la composition du master V10, mais le rendu reconstruit présente de petites variations de textures et de contours."
+    ]
+  },
+  "layer_review": [
+    {
+      "layer": "far",
+      "finding": "Ciel opaque continu. Pas de monument, sol ou objet parasite visible. Son remplissage intégral sert de fond aux couches transparentes."
+    },
+    {
+      "layer": "horizon",
+      "finding": "Bande lointaine de ruines et dôme concentrée en haut à droite, cohérente derrière le fronton. Découpe globalement fine ; quelques franges et traces alpha de faible intensité visibles sur fond isolé."
+    },
+    {
+      "layer": "architecture",
+      "finding": "Arcades, toit, arbre central, arbre droit, portail et statues isolés dans la couche. Les grandes ouvertures laissent voir les autres plans ; certaines petites découpes internes et franges nécessiteraient une revue rapprochée pour une certification de production."
+    },
+    {
+      "layer": "mid",
+      "finding": "Monument COG, deux lions, murets et voûte centrale regroupés de manière lisible. Le vide de la voûte laisse voir l’architecture ; aucun double monument ou dédoublement marqué dans le composite."
+    },
+    {
+      "layer": "floor",
+      "finding": "Dallage humide continu sur la largeur, sans obstacle dans la zone de combat. À partir de y608 natif, tous les pixels ont un alpha d’au moins128 jusqu’au bas ; la frange supérieure est une transition antialiasée. Le début du sol recouvre correctement le bas des plans décoratifs dans les captures examinées."
+    },
+    {
+      "layer": "foreground",
+      "finding": "Petites masses de feuilles et pierres confinées aux deux coins inférieurs. La zone centrale des pieds et déplacements reste libre."
+    }
+  ],
+  "alpha_and_joins": {
+    "native_layer_dimensions": [
+      1672,
+      941
+    ],
+    "all_six_layers_share_same_dimensions": true,
+    "far_is_rgb_opaque": true,
+    "other_five_layers_have_real_alpha": true,
+    "composite_dimensions": [
+      1200,
+      675
+    ],
+    "composite_alpha_extrema": [
+      255,
+      255
+    ],
+    "reviewed_runtime_alpha_extrema": [
+      255,
+      255
+    ],
+    "visual_result": "Pas de rectangle de fond opaque parasite, de ligne noire traversante, de trou important ou de coupure évidente du dallage dans le composite, le duel, Raven ou les deux extrêmes de parallaxe fournis.",
+    "limitations": [
+      "Des résidus alpha faibles et des franges verdâtres/orangées sont visibles dans certains PNG isolés sur fond noir, surtout végétation et bordures de pierre. Ils ne constituent pas un raccord bloquant à l’échelle runtime examinée.",
+      "Le fond far opaque garantit un composite opaque, mais ne prouve pas à lui seul la qualité des masques ; cette conclusion s’appuie aussi sur la lecture visuelle des couches et des captures.",
+      "Les petites répétitions de texture du dallage et les variations d’ornement n’ont pas été certifiées pixel par pixel."
+    ],
+    "floor_first_row_fully_alpha_ge128_through_bottom": 608,
+    "floor_alpha_min_from_continuous_row": 132
+  },
+  "runtime_review": {
+    "duel": "Deux combattants entièrement lisibles, pieds posés sur le dallage continu. Le muret reste derrière eux et le premier plan ne coupe pas leurs jambes. L’espace central de combat et la consigne sont lisibles.",
+    "raven": "Raven au-dessus du sol, cercle de moteur et repère orange de zone lisibles. Le grand aéronef masque temporairement le fronton et une partie du décor, comportement attendu de cette capture ; aucune rupture du sol sous sa zone.",
+    "parallax_left_and_right": "Les deux captures existantes gardent une couverture visuelle continue aux bords et un sol praticable. Aucun décrochage marqué entre monument, architecture et dallage aux positions extrêmes observées.",
+    "inspection_limit": "Images statiques fournies seulement : pas de nouvelle session interactive, pas de validation de toutes les trajectoires, vitesses, écrans ou états de combat."
+  },
+  "generation_calls_by_this_review": 0,
+  "files_modified_by_this_review": [
+    "scratch QA report, source metadata and temporary report-writing script only"
+  ],
+  "original_scratch_report_sha256": "590e9c8cc0da8004bec8c132a26c3abc42946ffaa5770894c6fa00f0367cf08f"
+}

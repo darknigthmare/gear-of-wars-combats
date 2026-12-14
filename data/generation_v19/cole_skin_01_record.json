@@ -1,0 +1,361 @@
+{
+  "id": "cole_skin_01",
+  "subject_id": "cole_skin_01",
+  "name": "Augustus Cole — Kilo Squad Judgment",
+  "category": "costume",
+  "source_game": "Gears of War: Judgment (2013) — Xbox 360",
+  "variant": "Gears of War: Judgment (2013) — Xbox 360",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+    "Visage et petits détails limités par résolution et lumière sombre.",
+    "Le visage, les microdétails de cuir et la géométrie des petites attaches sont des approximations génératives à vérifier ; aucune correspondance exacte 1:1 certifiée.",
+    "Vue frontale trois-quarts à droite seulement ; aucun dos généré ni angle opposé contrôlé.",
+    "Correction de cadrage native retenue : silhouette alpha≥128 de y174 à y1404, marges haut11,3% et bas8,6%. Les petits détails de surface peuvent varier par rapport au premier PNG.",
+    "Alpha réel avec73,5% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), quelques résidus de faible alpha hors silhouette. Le RGB de fond conservé sous alpha0 ne constitue pas un fond opaque."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v18/cole_skin_01_record.json",
+    "record_sha256": "2c92b48729db078bd533011de60356395d62200225c59d5049657f573307f022",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "Poursuite V19 explicitement demandée ; reprise bornée du prompt original complet et des mêmes octets de référence après contrôle du contenu et réinspection visuelle.",
+    "Les refus précédents sont conservés dans leurs journaux. Ils ne sont pas comptés comme de nouveaux appels V19.",
+    "Aucune reformulation destinée à éviter un refus et aucun changement d’édition.",
+    "Une sortie présente est un candidat statique à contrôler ; elle ne certifie pas la fidélité exacte, une animation ou un combattant jouable.",
+    "PNG natifs copiés et vérifiés byte-for-byte, sans retouche, recomposition, détourage ou rééchantillonnage par script."
+  ],
+  "character_id": "cole",
+  "costume_id": "cole_skin_01",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "reference_availability": "complete_primary_plus_promotional_reference_reinspected",
+  "sources": [
+    {
+      "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+      "source_type": "first_party_ui_artist_original_game_capture",
+      "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+      "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1400,
+        784
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_0.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+      "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+      "source_type": "secondary_original_promotional_render_rehosted",
+      "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+      "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1280,
+        1024
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_1.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+    "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+    "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+    "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg"
+  ],
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "cole_skin_01_v19_1",
+      "kind": "bounded_resumption_of_unchanged_source_supported_request",
+      "prompt": "Use case: stylized-concept.\nAsset: ONE static transparent full-body costume reference for Augustus Cole — Kilo Squad Judgment, costume id cole_skin_01.\nTarget edition: original Gears of War: Judgment (2013), young athletic Cole, not the Gears 5 Kilo Squad recreation. Reference 1 is the original Judgment character-selection screen published by its UI artist Rick Nath for People Can Fly / Epic; the standing figure on the RIGHT is Cole. Reference 2 is a full-body promotional Cole Judgment render published in March 2013, used for the larger silhouette and boots. Ignore every menu, thumbnail, title, flag and background.\nOutput exactly ONE full character. Preserve young Cole's short close-cut black hair, clean-shaven broad face, medium-dark skin, tall heavily muscular but athletic proportions. Match the original Judgment costume: sleeveless blue-gray steel cuirass with two large dark circular breast discs encircled by metal rings, narrow vertical center panel, small blue-white luminous blocks along the shoulder straps, thick ribbed waist undersuit, wide utility belt with large octagonal/circular center buckle, asymmetric strapped upper-arm guards, layered brown-gray forearm guards with metal patches, dark padded fingerless gloves, pale gray paneled trousers with dark thigh panels and holster/straps, rounded knee plates flowing into tall armored blue-gray shin guards and broad reinforced boots. Keep the relatively new uniform and visible material blocks of the reference. No cap, no gray beard, no Gears 3 or Gears 5 chest emblem replacement.\nPose: still neutral standing front three-quarter facing screen RIGHT, nose and toes toward right; both hands empty and relaxed down at sides. No rifle, no action, no animation.\nComposition: one whole figure from hair to boot soles; scale to 75% image height and leave 10% empty transparent margin around all sides. Do not crop feet or hair.\nRealistic original-game character proportions and materials, neutral readable studio light, actual transparent alpha. No environment, floor plane, smoke, halo, gradient, shadow cloud, watermark, UI or added text.",
+      "prompt_sha256": "c97367e29a90b3f0ef31f5408ea7429a3d450984b2124cd423686587b0e5d3be",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+          "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+          "source_type": "first_party_ui_artist_original_game_capture",
+          "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+          "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1400,
+            784
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+          "repository_path": "production/reference_inputs/v19/cole_skin_01_0.jpg",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+          "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+          "source_type": "secondary_original_promotional_render_rehosted",
+          "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+          "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1280,
+            1024
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+          "repository_path": "production/reference_inputs/v19/cole_skin_01_1.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg"
+      ],
+      "same_prompt_as_record": "data/generation_v16/cole_skin_01_record.json",
+      "same_reference_bytes_as_original_request": true,
+      "safety_evasion_rephrasing": false,
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-5cc64edd-b68a-46da-aa26-bb711d330125.png",
+      "native_output_sha256": "9fe4435b795300136622246833a50f8a07c4679c32051f43eaf0f85fdd127e20",
+      "repository_output": "rejected_candidates/costumes_v19/cole_skin_01_initial_padding.png",
+      "blocking_error": null,
+      "native_tool_output_hint": "Generated images are saved to /workspace/scratch/75cc2432ca95/generated_images as /workspace/scratch/75cc2432ca95/generated_images/exec-5cc64edd-b68a-46da-aa26-bb711d330125.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "call_id": "cole_skin_01_v19_2",
+      "kind": "native_padding_revision",
+      "prompt": "Use case: precise-object-edit.\nEDIT ONLY THE CANVAS PADDING OF THE SUPPLIED EXISTING COLE JUDGMENT SPRITE.\nKeep the same one complete character exactly as in the supplied image: same face and expression, short black hair, skin, body proportions, right-facing standing pose, relaxed empty hands, every finger, steel chest discs and shoulder lights, upper-arm and forearm guards, fingerless gloves, belt and buckle, pouches, pale trousers, thigh plates and straps, knees, shin guards, both boots and every buckle and sole. Preserve every existing anatomical left/right placement. Do not rotate or mirror the figure, do not redesign details, and do not replace the identity or costume.\nThe sole change is to ZOOM OUT and EXPAND THE EMPTY TRANSPARENT CANVAS surrounding this unchanged figure. Scale the entire existing figure down uniformly so it occupies approximately 80 percent of the final image height, centered vertically with 10 percent of the entire canvas completely empty above the highest hair and 10 percent completely empty below the lowest boot sole. These two equal, generous empty bands are essential. Maintain roomy side margins. Keep the same portrait canvas format. The full hair, all fingers, both complete boots and their soles must remain fully visible and far from all edges.\nOutput exactly the same one right-facing man at a smaller scale on TRUE TRANSPARENT ALPHA. Preserve the character with a nearly opaque interior and clean antialiased edge; surroundings must be fully transparent, including the space between the legs and outside the arms. Remove any remaining faint translucent spill outside the figure. No new background, gradient, halo, floor, ground shadow, smoke, border, letters, logos, extra person or alternate view. No new pose, rotation, mirroring or design changes.",
+      "prompt_sha256": "54f48ae0e5b37eb5c7d6ffa93fce0d47342ab4dad9d6603f2cda3103ad2d5da2",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-5cc64edd-b68a-46da-aa26-bb711d330125.png",
+          "sha256": "9fe4435b795300136622246833a50f8a07c4679c32051f43eaf0f85fdd127e20",
+          "repository_path": "rejected_candidates/costumes_v19/cole_skin_01_initial_padding.png",
+          "source_type": "previous_native_generated_candidate_for_padding_correction",
+          "scope": "Cole initial V19, correction native du cadrage seulement ; pose, identité et côtés anatomiques à préserver.",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG"
+        }
+      ],
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/generated_images/exec-5cc64edd-b68a-46da-aa26-bb711d330125.png"
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-25b13b11-25ef-4697-8d12-c86071c26e7b.png",
+      "native_output_sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "repository_output": "assets/costumes_v19/cole_skin_01.png",
+      "blocking_error": null,
+      "native_tool_output_hint": "Generated images are saved to /workspace/scratch/75cc2432ca95/generated_images as /workspace/scratch/75cc2432ca95/generated_images/exec-25b13b11-25ef-4697-8d12-c86071c26e7b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/costumes_v19/cole_skin_01.png",
+  "quality_state": "manual_validation_required",
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "reviewer": "v19_costumes production agent",
+    "independent_review_required": true,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "full_body_visible": true,
+    "both_boot_soles_visible": true,
+    "transparent_alpha_present": true,
+    "visual_observations": [
+      "Un seul Cole, jeune visage sans barbe, cheveux courts noirs et proportions musclées ; tête, mains et deux bottes intégralement visibles.",
+      "Cuirasse Judgment à deux disques pectoraux noirs, petits éclairages bleus, pantalon clair, grandes genouillères et jambières bleutées présents.",
+      "Vue générale vers la droite, mains vides ; pas de texte, menu, arme ni décor dans le canal alpha.",
+      "Révision retenue pour le cadrage : pose, gros éléments et placement gauche/droite du PNG initial conservés visuellement, sans miroir visible."
+    ],
+    "native_byte_copy_verified": true,
+    "remaining_checks": [
+      "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+      "Visage et petits détails limités par résolution et lumière sombre.",
+      "Le visage, les microdétails de cuir et la géométrie des petites attaches sont des approximations génératives à vérifier ; aucune correspondance exacte 1:1 certifiée.",
+      "Vue frontale trois-quarts à droite seulement ; aucun dos généré ni angle opposé contrôlé.",
+      "Correction de cadrage native retenue : silhouette alpha≥128 de y174 à y1404, marges haut11,3% et bas8,6%. Les petits détails de surface peuvent varier par rapport au premier PNG.",
+      "Alpha réel avec73,5% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), quelques résidus de faible alpha hors silhouette. Le RGB de fond conservé sous alpha0 ne constitue pas un fond opaque."
+    ],
+    "independent_review_repository": "docs/qa_v19/costumes_independent_review.json",
+    "independent_review_sha256": "fd55f12085a22a881909ac4e2c6caa9ebf6d3fe186539fafc9988a1ffb9d32d3",
+    "independent_verdict": "accept_static_candidate"
+  },
+  "reference_inputs": [
+    {
+      "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+      "source_type": "first_party_ui_artist_original_game_capture",
+      "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+      "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1400,
+        784
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_0.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+      "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+      "source_type": "secondary_original_promotional_render_rehosted",
+      "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+      "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1280,
+        1024
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_1.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg"
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset: ONE static transparent full-body costume reference for Augustus Cole — Kilo Squad Judgment, costume id cole_skin_01.\nTarget edition: original Gears of War: Judgment (2013), young athletic Cole, not the Gears 5 Kilo Squad recreation. Reference 1 is the original Judgment character-selection screen published by its UI artist Rick Nath for People Can Fly / Epic; the standing figure on the RIGHT is Cole. Reference 2 is a full-body promotional Cole Judgment render published in March 2013, used for the larger silhouette and boots. Ignore every menu, thumbnail, title, flag and background.\nOutput exactly ONE full character. Preserve young Cole's short close-cut black hair, clean-shaven broad face, medium-dark skin, tall heavily muscular but athletic proportions. Match the original Judgment costume: sleeveless blue-gray steel cuirass with two large dark circular breast discs encircled by metal rings, narrow vertical center panel, small blue-white luminous blocks along the shoulder straps, thick ribbed waist undersuit, wide utility belt with large octagonal/circular center buckle, asymmetric strapped upper-arm guards, layered brown-gray forearm guards with metal patches, dark padded fingerless gloves, pale gray paneled trousers with dark thigh panels and holster/straps, rounded knee plates flowing into tall armored blue-gray shin guards and broad reinforced boots. Keep the relatively new uniform and visible material blocks of the reference. No cap, no gray beard, no Gears 3 or Gears 5 chest emblem replacement.\nPose: still neutral standing front three-quarter facing screen RIGHT, nose and toes toward right; both hands empty and relaxed down at sides. No rifle, no action, no animation.\nComposition: one whole figure from hair to boot soles; scale to 75% image height and leave 10% empty transparent margin around all sides. Do not crop feet or hair.\nRealistic original-game character proportions and materials, neutral readable studio light, actual transparent alpha. No environment, floor plane, smoke, halo, gradient, shadow cloud, watermark, UI or added text.",
+  "prompt_sha256": "c97367e29a90b3f0ef31f5408ea7429a3d450984b2124cd423686587b0e5d3be",
+  "transparent_background_requested": true,
+  "historical_last_generation_attempt": {
+    "record": "data/generation_v16/cole_skin_01_record.json",
+    "record_sha256": "6ee6889c5bceb6b7c18af35f6d0b3baad872b366cda697a55e90477fec0838ed",
+    "status": "blocked_generator_refusal",
+    "generation_attempt_count": 1,
+    "refused_steps": [
+      {
+        "status": "refused",
+        "blocking_error": {
+          "code": "moderation_blocked",
+          "stage": "output",
+          "categories": [
+            "other"
+          ],
+          "request_id": "99d6a3ac-9320-4890-85d2-c2c5d7660e3a",
+          "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 99d6a3ac-9320-4890-85d2-c2c5d7660e3a.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+        }
+      }
+    ]
+  },
+  "blocking_error": null,
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-25b13b11-25ef-4697-8d12-c86071c26e7b.png",
+  "sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 1765691,
+  "image_metadata": {
+    "sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+    "size_bytes": 1765691,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.734746,
+      "near_opaque_fraction_alpha_ge_240": 0.251322,
+      "subject_bbox_alpha_ge_128": [
+        247,
+        174,
+        795,
+        1404
+      ],
+      "subject_margins_ltrb_px": [
+        247,
+        174,
+        229,
+        132
+      ],
+      "nonzero_bbox": [
+        153,
+        171,
+        920,
+        1462
+      ],
+      "border_nonzero_pixels": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "alpha_samples": {
+        "160,700": 0,
+        "512,20": 0,
+        "512,70": 0,
+        "512,1000": 0,
+        "512,1250": 0,
+        "512,1480": 0,
+        "512,1535": 0,
+        "900,700": 0
+      }
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/costumes_v19/cole_skin_01_initial_padding.png",
+      "sha256": "9fe4435b795300136622246833a50f8a07c4679c32051f43eaf0f85fdd127e20",
+      "call_id": "cole_skin_01_v19_1",
+      "reason": "Cadrage initial trop serré : marges alpha≥128 haut4,8% et bas2,9%. PNG natif intégral conservé, remplacé par correction de padding sans script."
+    }
+  ]
+}

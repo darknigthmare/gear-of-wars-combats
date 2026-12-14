@@ -51,5 +51,5 @@ if(standalone){
 }
 await fs.writeFile(path.join(dir,outputName),html);
 const layerRoles=['far','horizon','architecture','mid','floor','foreground'];
-const stages=Object.fromEntries(['stage_gridlock_gow4','stage_regency_g5','stage_nexus_g5','stage_vasgar_airport'].map(id=>[id,{embeddedLayers:layerRoles.filter(role=>assets[id+'_'+role]).length,masterEmbedded:!!assets[id+'_master']}]));
+const stages=Object.fromEntries(['stage_gridlock_gow4','stage_regency_g5','stage_nexus_g5','stage_vasgar_airport','stage_river_g5','stage_tomb_g5'].map(id=>[id,{embeddedLayers:layerRoles.filter(role=>assets[id+'_'+role]).length,masterEmbedded:!!assets[id+'_master']}]));
 console.log(JSON.stringify({file:path.join(dir,outputName),offlineBundle:!standalone,scriptFiles,embeddedAssets:Object.keys(assets),stages,missingAssets,bytes:Buffer.byteLength(html),sha256:sha256(html)}));

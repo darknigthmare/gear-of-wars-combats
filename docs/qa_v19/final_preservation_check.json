@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-14",
+  "reviewer": "v19_costumes independent preservation check",
+  "repository": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "baseline_manifest": "/workspace/scratch/75cc2432ca95/references_v19/baseline_v18.json",
+  "baseline_manifest_sha256": "4ecd64476faf8ffc685d89f1b0378a1c925866bad35ded9c715d178a74525494",
+  "status": "passed",
+  "read_only_repository_check": true,
+  "methods": [
+    {
+      "method": "SHA-256 of raw file bytes, streamed in 1 MiB chunks",
+      "scope": "All 274 baseline PNG files; 14 selected V19 PNG assets; 2 archived V19 PNGs; journal and manifest identities"
+    },
+    {
+      "command": "git ls-tree -r -z cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5 -- prototype/engine.js docs/qa_v16 docs/qa_v17 docs/qa_v18",
+      "method": "Read committed protected-file inventory and exact Git blob IDs"
+    },
+    {
+      "command": "git hash-object --no-filters -- <path>",
+      "method": "Compare each current protected file to its baseline Git blob; no -w and no repository object writes"
+    },
+    {
+      "method": "Read V19 JSON journals and enumerate asset/archive directories",
+      "scope": "Check selected and archived path/SHA pairs and detect unrecorded or missing PNGs"
+    }
+  ],
+  "counts": {
+    "baseline_png_expected": 274,
+    "baseline_png_listed": 274,
+    "baseline_png_matched": 274,
+    "protected_engine_files": 1,
+    "qa_files_committed": 37,
+    "qa_files_matched": 37,
+    "v19_costume_assets": 2,
+    "v19_stage_layer_assets": 12,
+    "v19_active_assets_matched": 14,
+    "v19_archives_expected": 2,
+    "v19_archives_found": 2,
+    "v19_archives_matched": 2
+  },
+  "baseline_png_differences": [],
+  "engine": {
+    "path": "prototype/engine.js",
+    "expected_git_blob": "495195141423470526b1a42f70d64da0bb78b505",
+    "actual_git_blob": "495195141423470526b1a42f70d64da0bb78b505",
+    "status": "match",
+    "baseline_sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+    "actual_sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+    "matches_baseline_sha256": true
+  },
+  "historical_qa": {
+    "docs/qa_v16": {
+      "committed_files": 5,
+      "matched": 5,
+      "differences": [],
+      "extra_current_files": []
+    },
+    "docs/qa_v17": {
+      "committed_files": 16,
+      "matched": 16,
+      "differences": [],
+      "extra_current_files": []
+    },
+    "docs/qa_v18": {
+      "committed_files": 16,
+      "matched": 16,
+      "differences": [],
+      "extra_current_files": []
+    }
+  },
+  "v19_active_assets": [
+    {
+      "path": "assets/costumes_v19/cole_skin_01.png",
+      "expected_sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "actual_sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "status": "match",
+      "journal": "data/generation_v19/cole_skin_01_record.json",
+      "subject_id": "cole_skin_01",
+      "journal_sha256": "f657ea73c361382588e1ebab8ac6fd9db1429d7fc6b8242ce5ad6755d8693a3a"
+    },
+    {
+      "path": "assets/costumes_v19/dom_skin_03.png",
+      "expected_sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "actual_sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "status": "match",
+      "journal": "data/generation_v19/dom_skin_03_record.json",
+      "subject_id": "dom_skin_03",
+      "journal_sha256": "ddd84bc9cbf17babbd2d6cabd4bac7e0d906478a3fb406543bb50072537d5cba"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+      "expected_sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "actual_sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_architecture_record.json",
+      "subject_id": "stage_river_g5_architecture",
+      "journal_sha256": "a730cc90baca6a1132450033ee2f2e6b0145958c1a504cb2f04d7ec57acaa9c9"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/far.png",
+      "expected_sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "actual_sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_far_record.json",
+      "subject_id": "stage_river_g5_far",
+      "journal_sha256": "9b3190995b52a16c3c62ea89e31726b8c8aaefbff69689d3baea0160657d0eec"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+      "expected_sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "actual_sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_floor_record.json",
+      "subject_id": "stage_river_g5_floor",
+      "journal_sha256": "a441390ff5b70109a3924e7c6d95b6c993c47b9c7cc575f18cc05e82bd2703b7"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+      "expected_sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "actual_sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_foreground_record.json",
+      "subject_id": "stage_river_g5_foreground",
+      "journal_sha256": "3b5f759e60bb33a82bcac669ead43d5678ae849d9ecbd3c9e50e21530e2f655d"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+      "expected_sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "actual_sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_horizon_record.json",
+      "subject_id": "stage_river_g5_horizon",
+      "journal_sha256": "d2583a48a9455c8e11b415fd3bdfbc998236a1057815f80339340ddfdaca7f54"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+      "expected_sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "actual_sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "status": "match",
+      "journal": "data/generation_v19/stage_river_g5_mid_record.json",
+      "subject_id": "stage_river_g5_mid",
+      "journal_sha256": "6f4e8a7a1e1823ad4e5f803bd2a490b53805714e6920a54b5cad807c1d4d6b10"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "expected_sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "actual_sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_architecture_record.json",
+      "subject_id": "stage_tomb_g5_architecture",
+      "journal_sha256": "324071552ec47b2e6e3243cc072f05ee4c8a2ecc9262bce2c116ae95995cf56e"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "expected_sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "actual_sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_far_record.json",
+      "subject_id": "stage_tomb_g5_far",
+      "journal_sha256": "f3edc1098425a632c139ab8e4b7e377a9481918eb74e949f5521245149c79184"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "expected_sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "actual_sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_floor_record.json",
+      "subject_id": "stage_tomb_g5_floor",
+      "journal_sha256": "6ee7f5e741d4399d047be97d6fad1c2654b21ecf11b214dafa755ef0ef007e24"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "expected_sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "actual_sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_foreground_record.json",
+      "subject_id": "stage_tomb_g5_foreground",
+      "journal_sha256": "8b71acf4e715cb3c828d62db721d6f95795f7500eecc25b4d50723446bcab27a"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "expected_sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "actual_sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_horizon_record.json",
+      "subject_id": "stage_tomb_g5_horizon",
+      "journal_sha256": "817111cf1b092db9e783d693984f234828447677afe5f1954c60d1b838d811fb"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "expected_sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "actual_sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_mid_record.json",
+      "subject_id": "stage_tomb_g5_mid",
+      "journal_sha256": "bde8449d3775f9e960d44cf14833ac2e7d706f6efe1d373c3fae1b96fd2966c2"
+    }
+  ],
+  "v19_archives": [
+    {
+      "path": "rejected_candidates/costumes_v19/cole_skin_01_initial_padding.png",
+      "expected_sha256": "9fe4435b795300136622246833a50f8a07c4679c32051f43eaf0f85fdd127e20",
+      "actual_sha256": "9fe4435b795300136622246833a50f8a07c4679c32051f43eaf0f85fdd127e20",
+      "status": "match",
+      "journal": "data/generation_v19/cole_skin_01_record.json"
+    },
+    {
+      "path": "rejected_candidates/v19/tomb_floor_before_extension.png",
+      "expected_sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+      "actual_sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+      "status": "match",
+      "journal": "data/generation_v19/stage_tomb_g5_floor_record.json"
+    }
+  ],
+  "differences": [],
+  "new_image_tests_or_generation": 0,
+  "large_files_copied": 0,
+  "only_written_file": "/workspace/scratch/75cc2432ca95/references_v19/final_preservation_check.json"
+}

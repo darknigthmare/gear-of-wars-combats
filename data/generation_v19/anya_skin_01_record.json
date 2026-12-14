@@ -1,0 +1,52 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/anya_skin_01_record.json",
+    "record_sha256": "82c2deffe61f8fd8c947cd31e00a7ce424f02a4cc89b508bf7330fd08dde00f4",
+    "status": "reference_research_pending"
+  },
+  "research_leads": [
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://open.video/%40jasonsvideogamessource-com/v/gears-of-war-2-1-2-desperation-anya-a-lead-on-jane-doe-dom-hospital-tai-introduction-cutscene-2",
+      "result": "Piste de vidéo trouvée en recherche seulement, sans ouverture ni frame inspectée. Ne confirme pas les chaussures ou jambes.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_visual_evidence": [],
+  "historical_references_reinspected_in_v19": false,
+  "character_id": "anya",
+  "costume_id": "anya_skin_01"
+}

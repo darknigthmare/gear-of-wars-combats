@@ -1,0 +1,213 @@
+{
+  "id": "gary_carmine",
+  "subject_id": "gary_carmine",
+  "name": "Gary Carmine",
+  "category": "character",
+  "source_game": "Gears of War 4",
+  "variant": "Gears of War 4",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "both fully visible boots with readable detail",
+    "complete unobstructed knees/legs",
+    "clean full back design"
+  ],
+  "sources": [
+    {
+      "file_name": "gary_g4_wiki_lancer.jpg",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/e/e0/GaryCarmine.jpg/revision/latest?cb=20161124230334",
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_wiki_lancer.jpg",
+      "dimensions": [
+        916,
+        1070
+      ],
+      "mode": "RGB",
+      "bytes": 182170,
+      "sha256": "fc531083ad871009fa41b0705950a370639959238b458fbabdef2864008e90aa",
+      "source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+      "source_author": "Game render by The Coalition, reproduced by Gears of War Wiki; upload author unverified",
+      "source_type": "secondary_wiki_in_game_render",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Front three-quarter torso and upper thighs with Lancer; November 2016 image timestamp",
+      "visible_parts": [
+        "ushanka and blue goggles",
+        "skull face covering",
+        "open blue vest",
+        "tattoo on anatomical right upper arm",
+        "arm band on anatomical left",
+        "gloves and upper trousers"
+      ],
+      "missing_or_insufficient_parts": [
+        "knees",
+        "lower legs and feet",
+        "back",
+        "waist partly occluded by Lancer"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/gary_g4_wiki_lancer.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_teaser_2p2s.png",
+      "file_name": "gary_g4_teaser_2p2s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 2.2,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "0ccc6f527206cef7a9b04bfc00b07a03838ad4a9aab8f2ae8c05352061710188",
+      "bytes": 849724,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Gary at a distance during Gears 4 teaser gameplay, 2.2s",
+      "visible_parts": [
+        "whole silhouette at small scale",
+        "some leg and shoe contours"
+      ],
+      "missing_or_insufficient_parts": [
+        "leg occlusion by foreground Swarm character",
+        "boot detail too small/dark",
+        "waist hidden by weapon"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_2p2s.png",
+      "preserved_native_reference": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_teaser_3s.png",
+      "file_name": "gary_g4_teaser_3s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 3,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "6256ac6ee8789131e8d90b96697054a3bb22abf3570a9d17f0565ff14d3b999c",
+      "bytes": 976179,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Front action view at 3.0s, Gary held by Swarm opponent",
+      "visible_parts": [
+        "head and vest",
+        "one straight lower leg and boot",
+        "part of trousers"
+      ],
+      "missing_or_insufficient_parts": [
+        "other leg occluded",
+        "foot detail softened by motion/compression",
+        "clean back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_3s.png",
+      "preserved_native_reference": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_teaser_7s.png",
+      "file_name": "gary_g4_teaser_7s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 7,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "d85e0c8a62cf3b4bb8c6feaff9bb663f00026d457e3de415eeab233988035bb4",
+      "bytes": 1117046,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Oblique side/back vest view at 7.0s during confrontation with DeeBee",
+      "visible_parts": [
+        "ushanka volume",
+        "oblique upper vest with white lettering",
+        "shoulder strap",
+        "bare arm"
+      ],
+      "missing_or_insufficient_parts": [
+        "lower body",
+        "feet",
+        "complete rear vest view",
+        "legible full lettering"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_7s.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/gary_carmine_record.json",
+    "record_sha256": "7fe00f42e467f8eb849f1afb12c572f272cbf49ac4921d32596c52f4195773e3",
+    "status": "reference_research_pending"
+  },
+  "new_evidence": [
+    "Sharper anatomical-right arm tattoo and Lancer render.",
+    "Actual G4 boot on one visible leg in teaser at 3s; useful partial evidence, insufficient counterpart and fine detail.",
+    "Oblique upper vest/strap/white lettering view at 7s; lettering is not transcribed from this frame."
+  ],
+  "new_video_sources": [
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "url": "https://attachments-cdn-s.coub.com/coub_storage/coub/simple/cw_file/180f8d54ca3/4a01c6f165213c71131be/muted_mp4_big_size_1484759174_muted_big.mp4",
+      "source_page": "https://coub.com/view/orrzi",
+      "bytes": 4255273,
+      "sha256": "dcee2d94904653f7841dada0690ba0f9de8f3278200e8d36ed7f37704726952d",
+      "source_author": "Dr.Junkenstein",
+      "source_published_date": "2017-01-18",
+      "original_source_link_on_page": "http://www.youtube.com/watch?v=--sokrpDrlY",
+      "duration_seconds": 8.2,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "fps": 25,
+      "has_audio": false,
+      "video_tool_source_ref": "sediment://file_000000000140821091c75f2b40e0b377",
+      "inspection": "Entire 8.2 second silent native excerpt sampled at 1fps, targeted 2.2-3.1s at 4fps. Viewed all nine overview frames plus close window. Only one boot resolves in the close frame; no complete, unobstructed body."
+    }
+  ],
+  "target_variant": "Base 2016 Tenth Anniversary Gear Pack / Outsider appearance",
+  "historical_generation_refusal_retried": false,
+  "character_id": "gary_carmine"
+}

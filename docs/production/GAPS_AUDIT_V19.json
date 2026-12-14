@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "pass": "V19",
+  "date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "totals": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 21,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 57,
+    "catalog_characters_missing": 4,
+    "character_png_files": 66,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 73,
+    "costumes_without_explicit_reference": 12,
+    "costume_png_files": 36,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 72,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 36,
+    "stages_with_six_layer_candidates": 6,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 210,
+    "unique_active_png_sha256": 210,
+    "archived_png_files": 36,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "catalog_entries": 223,
+  "entries_without_reference": 23,
+  "missing": {
+    "characters": [],
+    "production_characters": [
+      "prescott",
+      "lucas_reyes",
+      "gary_carmine",
+      "jermad"
+    ],
+    "costumes": [
+      "baird_skin_02",
+      "anya_skin_01",
+      "kait_skin_03",
+      "raam_skin_02",
+      "myrrah_skin_02",
+      "theron_skin_01",
+      "theron_skin_02",
+      "gabe_skin_02",
+      "deebee_skin_02",
+      "grenadier_skin_02",
+      "anthony_black_steel_g5",
+      "fahz_hivebuster_g5"
+    ],
+    "bosses": [
+      "boss_hydra_skorge",
+      "boss_wakaatu",
+      "boss_scion_g4",
+      "boss_sire_g5"
+    ],
+    "stages": [],
+    "projectiles": [
+      "projectile_torque_bow_bolt_g3",
+      "projectile_incendiary_grenade_g4",
+      "projectile_boomshot_shell_g4"
+    ]
+  },
+  "stage_compositions_complete": 6,
+  "stages_without_six_layer_composition": [
+    "stage_sovereigns",
+    "stage_fenix_estate",
+    "stage_tyro_pillar",
+    "stage_hollow",
+    "stage_hollow_lake",
+    "stage_stromson",
+    "stage_jacinto",
+    "stage_anvil_gate",
+    "stage_sovereign_deck",
+    "stage_azura_tower",
+    "stage_halvo_plaza",
+    "stage_tactics_depot",
+    "stage_tactics_lab",
+    "stage_settlement5",
+    "stage_swarm_hive",
+    "stage_tollen_dam",
+    "stage_new_hope",
+    "stage_kadar_lab",
+    "stage_new_ephyra",
+    "stage_galangi_beach",
+    "stage_galangi_volcano",
+    "stage_training_hangar",
+    "stage_training_range",
+    "stage_ritual_g5",
+    "stage_village_g5",
+    "stage_dawn_g5",
+    "stage_clocktower_g5",
+    "stage_ilima_raams_shadow"
+  ],
+  "new_active_pngs": 14,
+  "new_archived_pngs": 2,
+  "actual_generation_calls": 19,
+  "returned_images": 18,
+  "retained_native_pngs": 16,
+  "generated_outputs_not_persisted": 2,
+  "new_refused_subjects": [
+    "kait_skin_03"
+  ],
+  "current_journal_count": 23,
+  "research_only_journals": 8,
+  "warnings": [],
+  "canonical_fidelity_validated": false,
+  "complete_animation_sets": 0,
+  "assets": [
+    {
+      "path": "assets/costumes_v19/cole_skin_01.png",
+      "sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "subject_id": "cole_skin_01",
+      "purpose": "costume_reference_fullbody"
+    },
+    {
+      "path": "assets/costumes_v19/dom_skin_03.png",
+      "sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "subject_id": "dom_skin_03",
+      "purpose": "costume_reference_fullbody"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+      "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/far.png",
+      "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+      "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+      "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+      "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+      "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "subject_id": "stage_river_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "subject_id": "stage_tomb_g5",
+      "purpose": "stage_layer"
+    }
+  ],
+  "notes": [
+    "Les 34 masters attribués ne certifient pas la fidélité1:1.",
+    "Aucun nouveau combattant jouable ; costumes fixes et nouvelles scènes raccordés."
+  ]
+}

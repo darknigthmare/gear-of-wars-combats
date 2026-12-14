@@ -1,0 +1,393 @@
+{
+  "id": "dom_skin_03",
+  "subject_id": "dom_skin_03",
+  "name": "Dominic Santiago — Campagne Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2 (2008) — Xbox 360",
+  "variant": "Gears of War 2 (2008) — Xbox 360",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+    "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+    "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+    "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee.",
+    "Candidat généré uniquement à partir de ces sources : le petit aperçu ne permet pas de confirmer tous les rivets, coutures, textures, attaches, détails faciaux ou mains à la résolution de sortie.",
+    "Un angle trois-quarts avant droite seulement ; aucun dos généré ni animation contrôlée.",
+    "Marges alpha≥128 haut6,8% et bas7,0%, inférieures à la demande de10% ; cheveux, doigts et deux semelles restent visibles et ne sont pas coupés.",
+    "Alpha réel avec67,3% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), traces de faible alpha hors silhouette et quelques pixels de bord. Aucun nettoyage par script effectué."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v18/dom_skin_03_record.json",
+    "record_sha256": "29f41f254bb713a1875332289fe159ea02460c445dbd67456cddea97512969e4",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "Poursuite V19 explicitement demandée ; reprise bornée du prompt original complet et des mêmes octets de référence après contrôle du contenu et réinspection visuelle.",
+    "Les refus précédents sont conservés dans leurs journaux. Ils ne sont pas comptés comme de nouveaux appels V19.",
+    "Aucune reformulation destinée à éviter un refus et aucun changement d’édition.",
+    "Une sortie présente est un candidat statique à contrôler ; elle ne certifie pas la fidélité exacte, une animation ou un combattant jouable.",
+    "PNG natifs copiés et vérifiés byte-for-byte, sans retouche, recomposition, détourage ou rééchantillonnage par script."
+  ],
+  "character_id": "dom",
+  "costume_id": "dom_skin_03",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "reference_availability": "complete_original_model_preview_reinspected_low_resolution",
+  "sources": [
+    {
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+      "source_type": "secondary_original_extracted_game_model_preview",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+      "scope": "Aperçu du modèle extrait original Xbox360 Gears of War2 : vues avant/arrière complètes, chaque figure environ275px de haut.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+      "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        750,
+        650
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/dom_g2_preview.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    },
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "source_type": "secondary_press_actual_game_comparison",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+      "scope": "Capture réelle Gears of War2 : Dom à droite, visage et haut de la cuirasse en contexte du jeu.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+      "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        768,
+        432
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/dom_skin_03_partial_v16.jpg",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    },
+    {
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+      "source_type": "secondary_player_capture_of_original_final_game",
+      "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+      "source_timestamp_seconds": 138,
+      "scope": "Capture de la cinématique introductive Gears of War2 à138s : haut de Dom et interaction avec Anya, arme occultant une partie du torse.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+      "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        640,
+        360
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/anya_dom_g2_intro_t138.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    }
+  ],
+  "source_urls": [
+    "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+    "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+    "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+    "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+    "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+    "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8"
+  ],
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "dom_skin_03_v19_1",
+      "kind": "bounded_resumption_of_unchanged_source_supported_request",
+      "prompt": "Create exactly ONE independent full-body static character sprite for costume review: Dominic Santiago in his ordinary COG campaign armour from the ORIGINAL Gears of War 2 Xbox 360 game (2008), asset dom_skin_03. Reference 1 is the extracted original game model in complete FRONT and BACK views, and is the authority for the full-body proportions, belt, short hip armour, trouser legs, knee armour and both boots. In reference 2 DOM is the dark-haired bearded man on the RIGHT; exclude the larger bandana-wearing Marcus on the LEFT. In reference 3 DOM is the dark-haired bearded armoured man on the LEFT beside Anya; exclude Anya. Reproduce the original broad, stocky muscular Gears 2 proportions, short black hair, short dark beard/goatee and rugged compact face. Preserve the worn grey metal COG cuirass with small blue upper lights and central cog insignia, the small shoulder plates above exposed muscular upper arms, long dark striated forearm gauntlets, broad heavy belt, overlapping short protective hip panels, light grey-beige trousers, large grey knee plates with concentric arch patterns, and rugged worn ochre-brown boots with thick soles. Use the complete model preview for the legs and footwear. Retain the original back plates and horizontal straps where visible. The exact original Gears 2 costume is requested; keep its original materials, silhouette and panel layout. Empty relaxed hands separated from the torso; no rifle or extra accessories. Render a single standing figure in a restrained three-quarter view facing screen RIGHT, with the original game's realistic material language and neutral readable studio lighting. A real transparent alpha background, no scenery or ground plane, no cast shadow outside the character. Full head, fingertips and both entire soles must be visible. Leave at least 10 percent clear transparent canvas above the hair and below the soles and generous side margins. No text, labels, frame, collage, duplicates or extra views. This is a source-based review candidate; do not stylize or invent decorative armour details to fill small unresolved details in the references.",
+      "prompt_sha256": "c331555c5241a0e0e3b4d0fa9b82121924f8d906fc2c2df8488d546b7373dbe4",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+          "source_type": "secondary_original_extracted_game_model_preview",
+          "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+          "scope": "Aperçu du modèle extrait original Xbox360 Gears of War2 : vues avant/arrière complètes, chaque figure environ275px de haut.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+          "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            750,
+            650
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/dom_g2_preview.png",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        },
+        {
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "source_type": "secondary_press_actual_game_comparison",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+          "scope": "Capture réelle Gears of War2 : Dom à droite, visage et haut de la cuirasse en contexte du jeu.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+          "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            768,
+            432
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v17/dom_skin_03_partial_v16.jpg",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        },
+        {
+          "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+          "source_type": "secondary_player_capture_of_original_final_game",
+          "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+          "source_timestamp_seconds": 138,
+          "scope": "Capture de la cinématique introductive Gears of War2 à138s : haut de Dom et interaction avec Anya, arme occultant une partie du torse.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+          "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            640,
+            360
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/anya_dom_g2_intro_t138.png",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        }
+      ],
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png"
+      ],
+      "same_prompt_as_record": "data/generation_v17/dom_skin_03_record.json",
+      "same_reference_bytes_as_original_request": true,
+      "safety_evasion_rephrasing": false,
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-324b9510-c237-4801-a184-d5f589f11357.png",
+      "native_output_sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "repository_output": "assets/costumes_v19/dom_skin_03.png",
+      "blocking_error": null,
+      "native_tool_output_hint": "Generated images are saved to /workspace/scratch/75cc2432ca95/generated_images as /workspace/scratch/75cc2432ca95/generated_images/exec-324b9510-c237-4801-a184-d5f589f11357.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/costumes_v19/dom_skin_03.png",
+  "quality_state": "manual_validation_required",
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "reviewer": "v19_costumes production agent",
+    "independent_review_required": true,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "full_body_visible": true,
+    "both_boot_soles_visible": true,
+    "transparent_alpha_present": true,
+    "visual_observations": [
+      "Un seul Dom adulte aux cheveux courts noirs, barbe courte et carrure large, en cuirasse grise usée avec symbole COG central et petits points bleus.",
+      "Bras supérieurs exposés, longs gantelets foncés, ceinture lourde et panneaux courts de hanche, pantalon gris-beige, genouillères concentriques et bottes ocre conformes aux grandes masses du modèle source.",
+      "Tête, deux mains vides, jambes et deux semelles entièrement visibles ; pose statique orientée vers la droite.",
+      "Les grandes masses du costume Gears2 sont présentes ; la petite résolution des sources ne permet pas de valider la reconstruction fine."
+    ],
+    "native_byte_copy_verified": true,
+    "remaining_checks": [
+      "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+      "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+      "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+      "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee.",
+      "Candidat généré uniquement à partir de ces sources : le petit aperçu ne permet pas de confirmer tous les rivets, coutures, textures, attaches, détails faciaux ou mains à la résolution de sortie.",
+      "Un angle trois-quarts avant droite seulement ; aucun dos généré ni animation contrôlée.",
+      "Marges alpha≥128 haut6,8% et bas7,0%, inférieures à la demande de10% ; cheveux, doigts et deux semelles restent visibles et ne sont pas coupés.",
+      "Alpha réel avec67,3% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), traces de faible alpha hors silhouette et quelques pixels de bord. Aucun nettoyage par script effectué."
+    ],
+    "independent_review_repository": "docs/qa_v19/costumes_independent_review.json",
+    "independent_review_sha256": "fd55f12085a22a881909ac4e2c6caa9ebf6d3fe186539fafc9988a1ffb9d32d3",
+    "independent_verdict": "accept_static_candidate"
+  },
+  "reference_inputs": [
+    {
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+      "source_type": "secondary_original_extracted_game_model_preview",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+      "scope": "Aperçu du modèle extrait original Xbox360 Gears of War2 : vues avant/arrière complètes, chaque figure environ275px de haut.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+      "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        750,
+        650
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/dom_g2_preview.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    },
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "source_type": "secondary_press_actual_game_comparison",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+      "scope": "Capture réelle Gears of War2 : Dom à droite, visage et haut de la cuirasse en contexte du jeu.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+      "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        768,
+        432
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/dom_skin_03_partial_v16.jpg",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    },
+    {
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+      "source_type": "secondary_player_capture_of_original_final_game",
+      "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+      "source_timestamp_seconds": 138,
+      "scope": "Capture de la cinématique introductive Gears of War2 à138s : haut de Dom et interaction avec Anya, arme occultant une partie du torse.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+      "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        640,
+        360
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/anya_dom_g2_intro_t138.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+    }
+  ],
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+    "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png"
+  ],
+  "prompt": "Create exactly ONE independent full-body static character sprite for costume review: Dominic Santiago in his ordinary COG campaign armour from the ORIGINAL Gears of War 2 Xbox 360 game (2008), asset dom_skin_03. Reference 1 is the extracted original game model in complete FRONT and BACK views, and is the authority for the full-body proportions, belt, short hip armour, trouser legs, knee armour and both boots. In reference 2 DOM is the dark-haired bearded man on the RIGHT; exclude the larger bandana-wearing Marcus on the LEFT. In reference 3 DOM is the dark-haired bearded armoured man on the LEFT beside Anya; exclude Anya. Reproduce the original broad, stocky muscular Gears 2 proportions, short black hair, short dark beard/goatee and rugged compact face. Preserve the worn grey metal COG cuirass with small blue upper lights and central cog insignia, the small shoulder plates above exposed muscular upper arms, long dark striated forearm gauntlets, broad heavy belt, overlapping short protective hip panels, light grey-beige trousers, large grey knee plates with concentric arch patterns, and rugged worn ochre-brown boots with thick soles. Use the complete model preview for the legs and footwear. Retain the original back plates and horizontal straps where visible. The exact original Gears 2 costume is requested; keep its original materials, silhouette and panel layout. Empty relaxed hands separated from the torso; no rifle or extra accessories. Render a single standing figure in a restrained three-quarter view facing screen RIGHT, with the original game's realistic material language and neutral readable studio lighting. A real transparent alpha background, no scenery or ground plane, no cast shadow outside the character. Full head, fingertips and both entire soles must be visible. Leave at least 10 percent clear transparent canvas above the hair and below the soles and generous side margins. No text, labels, frame, collage, duplicates or extra views. This is a source-based review candidate; do not stylize or invent decorative armour details to fill small unresolved details in the references.",
+  "prompt_sha256": "c331555c5241a0e0e3b4d0fa9b82121924f8d906fc2c2df8488d546b7373dbe4",
+  "transparent_background_requested": true,
+  "historical_last_generation_attempt": {
+    "record": "data/generation_v17/dom_skin_03_record.json",
+    "record_sha256": "c2b90727c1d6389e048bb2483727507a8148f98fd4357585ec492d7e0b51b947",
+    "status": "blocked_generator_refusal",
+    "generation_attempt_count": 1,
+    "refused_steps": [
+      {
+        "status": "refused",
+        "blocking_error": {
+          "code": "moderation_blocked",
+          "stage": "output",
+          "request_id": "5a904b92-e594-4721-89a4-4022390e75c8",
+          "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 5a904b92-e594-4721-89a4-4022390e75c8.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+        }
+      }
+    ]
+  },
+  "blocking_error": null,
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-324b9510-c237-4801-a184-d5f589f11357.png",
+  "sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 1801618,
+  "image_metadata": {
+    "sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+    "size_bytes": 1801618,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.673086,
+      "near_opaque_fraction_alpha_ge_240": 0.305364,
+      "subject_bbox_alpha_ge_128": [
+        196,
+        105,
+        827,
+        1429
+      ],
+      "subject_margins_ltrb_px": [
+        196,
+        105,
+        197,
+        107
+      ],
+      "nonzero_bbox": [
+        0,
+        21,
+        1000,
+        1536
+      ],
+      "border_nonzero_pixels": {
+        "top": 0,
+        "bottom": 1,
+        "left": 8,
+        "right": 0
+      },
+      "alpha_samples": {
+        "160,700": 0,
+        "512,20": 0,
+        "512,70": 0,
+        "512,1000": 0,
+        "512,1250": 0,
+        "512,1480": 0,
+        "512,1535": 0,
+        "900,700": 0
+      }
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": []
+}

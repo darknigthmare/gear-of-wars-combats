@@ -2,7 +2,38 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V18 — Mina, Sam, Nexus et Vasgar
+## État courant — passe V19 — Cole, Dom, River et Tomb
+
+**14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour River et Tomb. **2 révisions archivées**, **1 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 73 | 85 | 12 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**210 PNG actifs uniques**, **36 archives**, **223 entrées de catalogue** et **23 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Cole en tenue de la Kilo Squad dans Judgment et Dom en tenue de campagne dans Gears of War 2 complètent la galerie de costumes. River de Gears 5 Operation 5 et Tomb de Gears 5 Operation 6 disposent chacun de six calques indépendants, intégrés au sélecteur du prototype. Les images principales précédentes sont conservées.
+
+**6 arènes sur 34** disposent des six calques candidats ; **28 arènes** restent à séparer. Le prototype propose **7 stages** et **47 images embarquées**, tout en conservant ses trois rencontres. Les costumes sont des références fixes ; aucun nouveau combattant jouable n’est ajouté.
+
+Les contrôles Canvas portent sur 13 captures et 13 groupes de vérification ; les 17 tests du moteur et du prototype passent. Les 33 images embarquées en V18 et le moteur sont identiques. Cette QA ne valide pas l’ouverture réelle du HTML dans un navigateur ni le rendu CSS responsive. [Rapports applicatifs](docs/qa_v19/runtime_visual_review.json).
+
+La fidélité 1:1 reste à valider. Les sources de Dom limitent le contrôle des détails du visage ; Cole a reçu une correction de cadrage ; les décors adaptent la perspective à une bande de combat. Kait Désert n’a pas de PNG après le refus de son unique appel V19. Deux sorties de Tomb non sauvegardées sont exclues des livrables et remplacées par de nouvelles sorties complètes vérifiées.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [reconstruction du monofichier](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html).
+- [Bible V19](livrables/Gears_of_War_Combats_Bible_v19.md).
+- [Listing V19](docs/production/LISTING_V19.md) et [manquants](docs/production/REPRISE_V19.md).
+- [Sources et décisions](docs/production/REFERENCE_REVIEW_V19.md).
+- [Audit](docs/production/GAPS_AUDIT_V19.json), [revue visuelle](docs/production/VISUAL_QA_V19.json) et [validation](docs/production/VALIDATION_V19.json).
+
+Les compteurs mesurent les fichiers et références attribuées, sans certification canonique ni décompte de combattants jouables.
+
+## Historique — passe V18 — Mina, Sam, Nexus et Vasgar
 
 **15 nouveaux PNG actifs** : 1 référence de personnage, 1 costume, 1 master de décor et **12 calques indépendants**. **9 versions archivées**, **1 refus de génération**.
 

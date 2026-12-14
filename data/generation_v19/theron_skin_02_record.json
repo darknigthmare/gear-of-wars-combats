@@ -1,0 +1,69 @@
+{
+  "id": "theron_skin_02",
+  "subject_id": "theron_skin_02",
+  "name": "Garde Theron — Garde Theron Gears Tactics",
+  "category": "costume",
+  "source_game": "Gears Tactics",
+  "variant": "Gears Tactics",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+    "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+    "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos."
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/theron_skin_02_record.json",
+    "record_sha256": "fac6ee5d29c89fef426eab7e10b3be485cc6bf17587f742d1c4be03064ed39c5",
+    "status": "reference_research_pending"
+  },
+  "research_leads": [
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-nz/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "result": "Page primaire Tactics du22avril2020 retrouvée ; le même rendu partiel était déjà conservé enV16. Pas de nouvelle vue complète des pieds.",
+      "image_visually_inspected_in_v19": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+      "candidate_timestamp_seconds": [
+        170,
+        184
+      ],
+      "result": "Vidéo déjà citée comme pisteV17. Essai navigateur V19 : lecteur noir readyState0/videoWidth0, rechargement sans frame observée. Aucune capture produite.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://simonharvey.artstation.com/projects/VdANe8",
+      "result": "Crédit primaire de cinématiques Tactics retrouvé ; images non récupérées (requête locale403), aucune nouvelle vue inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_visual_evidence": [],
+  "historical_references_reinspected_in_v19": false,
+  "character_id": "theron",
+  "costume_id": "theron_skin_02"
+}
