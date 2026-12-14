@@ -1,0 +1,61 @@
+{
+  "id": "ritual_v21_exec_transport_1",
+  "observed_at_utc": "2026-12-14T15:34:59.103309+00:00",
+  "status": "execution_and_tool_dispatch_indeterminate",
+  "intended_requests": [
+    {
+      "call_id": "ritual_horizon_1",
+      "role": "horizon",
+      "prompt": "Use case: stylized-concept. Asset type: one native raster layer for a 2D fighting-game stage. Subject: RITUAL courtyard, specifically GEARS 5. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object locations, scale, silhouettes, lighting and 16:9 canvas. Image 2 is the final-game courtyard screenshot from lead level artist Boyd McKenzie: use it as the authority for the place, bark, stone carvings, idol colors and yellow-olive atmosphere, but do not switch to its elevated oblique camera or include its portfolio footer. Produce only the single requested layer in a full landscape 16:9 canvas matching Image 1; never crop, zoom, recenter, mirror, arrange a sheet or enlarge an isolated object. Detailed grounded raster game art with weathered carved mossy stone, gnarled dark red-streaked bark, tarnished green/red/gold temple ornament and humid backlit yellow jungle haze. No people, creatures, weapons, loot, UI, text, logo, credit, frame or watermark. The winged beaked idol is a fixed stone-and-metal monument, not a living creature. No new major structure or invented decorative motif. Preserve only the specified role; all excluded objects belong to separate layers. LAYER HORIZON: distant temple architecture only, on genuine transparency. Preserve the stepped central temple towers and the partially visible rear-left temple building at their exact positions behind the large tree in Image 1, plus the small rear-right shrine and its orange flame behind the idol. Preserve all tiny distant temple flames and their local warm glows visible in the master; keep them attached to their own distant shrine structures. Include the distant low terrace fragments belonging to these temples. Exclude all sky and distant jungle, the giant foreground tree/roots/limbs, the winged beaked idol with its whole pedestal, the close central waist-high cover walls and small posts, the front paved floor, and close ferns. All openings and all excluded areas must be truly transparent. Do not shift the temple towers or enlarge their visible silhouettes. Do not add a flat colored fog rectangle.",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+        "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg"
+      ]
+    },
+    {
+      "call_id": "ritual_architecture_1",
+      "role": "architecture",
+      "prompt": "Use case: stylized-concept. Asset type: one native raster layer for a 2D fighting-game stage. Subject: RITUAL courtyard, specifically GEARS 5. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object locations, scale, silhouettes, lighting and 16:9 canvas. Image 2 is the final-game courtyard screenshot from lead level artist Boyd McKenzie: use it as the authority for the place, bark, stone carvings, idol colors and yellow-olive atmosphere, but do not switch to its elevated oblique camera or include its portfolio footer. Produce only the single requested layer in a full landscape 16:9 canvas matching Image 1; never crop, zoom, recenter, mirror, arrange a sheet or enlarge an isolated object. Detailed grounded raster game art with weathered carved mossy stone, gnarled dark red-streaked bark, tarnished green/red/gold temple ornament and humid backlit yellow jungle haze. No people, creatures, weapons, loot, UI, text, logo, credit, frame or watermark. The winged beaked idol is a fixed stone-and-metal monument, not a living creature. No new major structure or invented decorative motif. Preserve only the specified role; all excluded objects belong to separate layers. LAYER ARCHITECTURE: retain only the two dominant framing structures at their exact master coordinates. At left retain the massive gnarled tree with the same red-streaked trunk, sweeping overhead limb, exposed roots and attached hanging vines, together with the carved supporting stone/root arches and the small warm torch glow inside the left root arch. At right retain the complete fixed winged beaked ceremonial idol, all its curved wing/crown tips, green-red-gold reliefs, hanging red strips, the full carved rectangular pedestal and its attached stone base. Keep the entire tree and idol at the same scale and baseline as Image 1, including natural clipping at the same canvas borders. Exclude the central distant temple towers, rear-right shrine/flame, sky/jungle, close central small columns and waist-high cover walls, all continuous paving/earth floor, and detached close ferns or corner plants. All gaps between branches, beneath roots, around wing tips and between the two structures must be genuinely transparent. Do not recenter the idol and do not duplicate any small distant shrine.",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+        "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg"
+      ]
+    },
+    {
+      "call_id": "ritual_floor_2_extend_apron",
+      "role": "floor",
+      "intent": "targeted_native_edit",
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target: the existing transparent Ritual Gears 5 floor layer. Images 2 and 3 are supporting registration/material references only. The current layer is defective because its paving occupies only the bottom 16 percent. CHANGE ONLY THIS: extend the same paving UPWARD into the transparent region until the ground covers the ENTIRE LOWER 38 PERCENT of the full 16:9 canvas, from 62 percent of the image height to the bottom, across the entire width. This is additional painted ground above the current edge, NOT a vertical shift, NOT zooming or stretching the old narrow band. Keep the existing bottom paving in the same positions and scale. Continue the same weathered mossy flagstone shapes, shallow cracks, muted red stains and yellow-green lighting smoothly upward. At every x position the region from 64 percent height through 100 percent height must be solid opaque ground; especially the physical fighter line at 80.74 percent height must be solid. The upper 61 percent stays genuinely transparent, with a narrow natural top-edge transition near 62 percent. Do not retain an empty horizontal gap at the old top edge. Do not add any tree, root, statue, plinth, temple, wall, fern, fire, interface or label from the supporting references. Preserve the full canvas, camera and the bottommost paving without recentering. One floor layer only, true transparent alpha above the newly extended apron.",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/generated_images/exec-12ef1d82-a02d-425f-bcd7-4ea45cd3d96d.png",
+        "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+        "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg"
+      ]
+    }
+  ],
+  "first_error": "gRPC code-mode execution outcome failed: Unknown error; h2 protocol error: error reading a body from connection; BrokenPipe, stream closed because of a broken pipe",
+  "recovery_notice": "The exec runtime was replaced. Stored values and running cells were lost. Prior external tool operations may have completed; inspect their results before retrying.",
+  "confirmed_imagegen_tool_results": 0,
+  "new_native_outputs_observed": 0,
+  "observed_existing_outputs": [
+    "exec-12ef1d82-a02d-425f-bcd7-4ea45cd3d96d.png",
+    "exec-72ec7eaa-ac04-4234-9f38-6c94160b23eb.png"
+  ],
+  "note": "La cellule rompue contenait trois intentions de requête sans réponse ni identifiant de requête reçu. Leur exécution et leur dispatch restent indéterminés. Des inspections des PNG natifs et des stores après remplacement du runtime n’ont trouvé aucune sortie Ritual attribuable à ces intentions. Les reprises individuelles ci-dessous ont renvoyé des PNG confirmés ; les trois intentions initiales ne sont comptées ni comme succès, ni comme refus, ni comme sorties perdues confirmées.",
+  "last_native_inventory_check_utc": "2026-12-14T15:43:51.600835+00:00",
+  "new_corresponding_native_outputs_observed": 0,
+  "confirmed_independent_calls_since_incident": [
+    "ritual_mid_1",
+    "ritual_foreground_1"
+  ],
+  "final_review_at_utc": "2026-12-14T16:03:19.801302+00:00",
+  "corresponding_unidentified_native_outputs_observed": 0,
+  "confirmed_exact_repeats": [
+    "ritual_horizon_1_confirmed_resume",
+    "ritual_architecture_1_confirmed_resume",
+    "ritual_floor_2_extend_apron_confirmed_resume"
+  ]
+}

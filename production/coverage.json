@@ -2,19 +2,19 @@
   "schema_version": "1.4",
   "project": "Gears of War Combats",
   "snapshot_date": "2026-12-14",
-  "report_path": "docs/production/CONSOLIDATION_2026-12-14_V20.md",
-  "report_suffix": "V20",
+  "report_path": "docs/production/CONSOLIDATION_2026-12-14_V21.md",
+  "report_suffix": "V21",
   "generator": "src/consolidate_inventory.py",
   "totals": {
     "roster_characters": 36,
     "characters_with_reference": 36,
     "characters_missing": 0,
     "production_character_entries": 25,
-    "production_characters_with_reference": 21,
+    "production_characters_with_reference": 22,
     "character_catalog_entries": 61,
-    "catalog_characters_with_reference": 57,
-    "catalog_characters_missing": 4,
-    "character_png_files": 66,
+    "catalog_characters_with_reference": 58,
+    "catalog_characters_missing": 3,
+    "character_png_files": 67,
     "costume_catalog_entries": 85,
     "costumes_with_reference": 75,
     "costumes_without_explicit_reference": 10,
@@ -26,18 +26,18 @@
     "boss_png_files": 30,
     "stage_catalog_entries": 34,
     "stages_with_reference": 34,
-    "stage_png_files": 84,
+    "stage_png_files": 96,
     "stage_master_png_files": 36,
-    "stage_layer_png_files": 48,
-    "stages_with_six_layer_candidates": 8,
+    "stage_layer_png_files": 60,
+    "stages_with_six_layer_candidates": 10,
     "projectile_catalog_entries": 9,
     "projectiles_with_reference": 6,
     "projectiles_missing": 3,
     "projectile_png_files": 6,
     "additional_reference_groups": 1,
-    "active_png_files": 224,
-    "unique_active_png_sha256": 224,
-    "archived_png_files": 42,
+    "active_png_files": 237,
+    "unique_active_png_sha256": 237,
+    "archived_png_files": 47,
     "canonical_fidelity_validated": 0,
     "completed_animation_sets": 0
   },
@@ -390,6 +390,31 @@
     "data/generation_v20/stage_village_g5_foreground_record.json": "9a7d4eac8309f9ce16239872ccae490396dc71ea9f37544621b480a14bf51411",
     "data/generation_v20/stage_village_g5_horizon_record.json": "a0425419aa6bad1f18aeb1e725c10704e34f0720d072a5063506de13f30a01b5",
     "data/generation_v20/stage_village_g5_mid_record.json": "a97e4e0b233b7897feccb53744680e62eb5476cc1219c5a66d5d0ec81438d4cb",
+    "data/generation_v21/anthony_black_steel_g5_record.json": "07b1e202f6c472a02f20eccc5dd6b723b5cadf38f479c281e3a1d10b8418e07b",
+    "data/generation_v21/anya_skin_01_record.json": "75b5830afe1d28a21d94a1f5d401a776eed8ac7de4abe5e4ed4ba706fa570bbd",
+    "data/generation_v21/baird_skin_02_record.json": "6d7b60f644e62e6f4ef8dafb0159de97719fe6591c632e3572ded2ce91969dd2",
+    "data/generation_v21/fahz_hivebuster_g5_record.json": "0639cdc0e79c0f362d5823672d4c8346d65e0eb8c73c385b3f4a00cadbce5ceb",
+    "data/generation_v21/gabe_skin_02_record.json": "d6f94db4f2e1201340540e29b1ff79b145a9a5ba1cbefb8c8996602af4493fa4",
+    "data/generation_v21/gary_carmine_record.json": "4fa1daa35e22e7e262745ed0c23c67e8e1a470f1d60bb84d3132f565adc85b38",
+    "data/generation_v21/grenadier_skin_02_record.json": "7f2a8f19d693949636963945b466180f4a58823ab0ac1613f751246823a0f551",
+    "data/generation_v21/jermad_record.json": "f73c4e12bbb465fd9fb6320942c3f7e34151cc56a507415514b537f881c60280",
+    "data/generation_v21/kait_skin_03_record.json": "9a91798512e9045bbb4cdcf780503a02964d2c223ea85647f081ad1bf84cdcb1",
+    "data/generation_v21/prescott_record.json": "1c362a26fffe642a3f849be70050877c9622aeae1a6f8ed9614af68d6f36ae96",
+    "data/generation_v21/raam_skin_02_record.json": "0d2d5fd8d2527a955ffde2a3652273386c6687717f6be413b635c7ad4a567f55",
+    "data/generation_v21/stage_clocktower_g5_architecture_record.json": "b27fff90373594717827582958692b07f9cc51e4d277e0e1fc4c0f2535904c0c",
+    "data/generation_v21/stage_clocktower_g5_far_record.json": "d75fba8fc0d7e56d97ee0e53e8a5137c3d9ac4e09da28177b06b071f8ca5e514",
+    "data/generation_v21/stage_clocktower_g5_floor_record.json": "9dc18694867886d4b1c19dcf80fc1da10132681eebba7668788e47f5562a01bc",
+    "data/generation_v21/stage_clocktower_g5_foreground_record.json": "2a6e28b9e3618f945df4f19130d649c70165f3bf13c4d8526b322dc6c39b30ec",
+    "data/generation_v21/stage_clocktower_g5_horizon_record.json": "7ffdaaa28b6214b0c89811e0e7581f4470f4f43b20534957bb9d59d84d15fe8c",
+    "data/generation_v21/stage_clocktower_g5_mid_record.json": "1df6ddfa4c4bc6181ab5c6dec10c43bb12d3b48a1f8bc75d5c5e068236c5763b",
+    "data/generation_v21/stage_ritual_g5_architecture_record.json": "6f364b1a5596dea62edd452433a7d5aba8be55d87682f2d59f6da90beb973da5",
+    "data/generation_v21/stage_ritual_g5_far_record.json": "843b18a0d9fe0c0929d84ed756c830220766896230fdf0bff82c6aa0c5ae282e",
+    "data/generation_v21/stage_ritual_g5_floor_record.json": "2d0909f86c0ad4c942cfcd3cadf25f4a57b22780230ea81f4f831e0f74c78c1e",
+    "data/generation_v21/stage_ritual_g5_foreground_record.json": "b55ede9b2430734ceb368c426357184ec4a7fb1bbe4cf093696170602e42c5e2",
+    "data/generation_v21/stage_ritual_g5_horizon_record.json": "be3557831b19c2c63652ff7aa02921482ca1b8ae1e27bfb7e4f54081a6c569be",
+    "data/generation_v21/stage_ritual_g5_mid_record.json": "811b4db57fced5388003892104490a776d6403b6ef2b887b2bdc2b1962d3c656",
+    "data/generation_v21/theron_skin_01_record.json": "988175dc3bc221805bed5bef760adc1a702fb8eb31fa6894fdac989e44780989",
+    "data/generation_v21/theron_skin_02_record.json": "42a7df98485482dede814c816316a86519174b41c70aa2525887151970cb5df6",
     "data/generation_v3/prompts_bosses.json": "d57acce711b95ea13e657ba926f808a89de8ce2e295baad177e7e040e3652ecb",
     "data/generation_v4/recovery_kestrel_2026-11-20.json": "2b5e959dc39e4c880dbdb9be3c4a46d15a86804a8d058d70e2a443b277e8df44",
     "data/generation_v4/result_anya.json": "7a13215ceb010789ab18bc9e67a6e5e9acf917f030cab25787bc26570824e0b7",
@@ -2251,12 +2276,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/prescott_record.json",
-        "generation": 20,
+        "record": "data/generation_v21/prescott_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "character",
         "has_file": false,
-        "record_sha256": "55815eb7548b48d6a4758a0397fe6fe12cb1e3fec3a53b3a4e6e43c67770ede9",
+        "record_sha256": "1c362a26fffe642a3f849be70050877c9622aeae1a6f8ed9614af68d6f36ae96",
         "pass_date": "2026-12-14"
       },
       "scope_note": "Extension du catalogue de production ; aucun combattant jouable ajouté automatiquement."
@@ -2835,12 +2860,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/gary_carmine_record.json",
-        "generation": 20,
+        "record": "data/generation_v21/gary_carmine_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "character",
         "has_file": false,
-        "record_sha256": "8d46dd360d762a5a46c90d73459a1be41dc003991c8b64bf4eccf2e4e6f69b8d",
+        "record_sha256": "4fa1daa35e22e7e262745ed0c23c67e8e1a470f1d60bb84d3132f565adc85b38",
         "pass_date": "2026-12-14"
       },
       "scope_note": "Extension du catalogue de production ; aucun combattant jouable ajouté automatiquement."
@@ -2866,24 +2891,26 @@
       ],
       "catalog_scope": "production_extension",
       "implementation_status": "Identité du catalogue de production ; aucun combattant jouable ajouté par cette fiche.",
-      "has_visual_reference": false,
-      "visual_status": "missing",
-      "selected_asset_id": null,
-      "selected_path": null,
-      "selected_source_variant": null,
-      "selected_variant_relation": null,
-      "asset_ids": [],
-      "target_version_candidate_available": false,
-      "target_version_candidate_path": null,
+      "has_visual_reference": true,
+      "visual_status": "reference_available",
+      "selected_asset_id": "assets_characters_v21_jermad_png",
+      "selected_path": "assets/characters_v21/jermad.png",
+      "selected_source_variant": "Gears 5",
+      "selected_variant_relation": "target_version_candidate",
+      "asset_ids": [
+        "assets_characters_v21_jermad_png"
+      ],
+      "target_version_candidate_available": true,
+      "target_version_candidate_path": "assets/characters_v21/jermad.png",
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/jermad_record.json",
-        "generation": 20,
-        "status": "reference_research_pending",
+        "record": "data/generation_v21/jermad_record.json",
+        "generation": 21,
+        "status": "generated_reference_pending_validation",
         "category": "character",
-        "has_file": false,
-        "record_sha256": "37c6d574066303b3619c408f4107981a1135ac01a6555c20a1dca520ecb60584",
+        "has_file": true,
+        "record_sha256": "f73c4e12bbb465fd9fb6320942c3f7e34151cc56a507415514b537f881c60280",
         "pass_date": "2026-12-14"
       },
       "scope_note": "Extension du catalogue de production ; aucun combattant jouable ajouté automatiquement."
@@ -3291,12 +3318,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v19/baird_skin_02_record.json",
-        "generation": 19,
+        "record": "data/generation_v21/baird_skin_02_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "815e467956d3494c65a472646c8b0cb0cc4f44bc3bdac85c26af3068068590c5",
+        "record_sha256": "6d7b60f644e62e6f4ef8dafb0159de97719fe6591c632e3572ded2ce91969dd2",
         "pass_date": "2026-12-14"
       }
     },
@@ -3569,12 +3596,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/anya_skin_01_record.json",
-        "generation": 20,
+        "record": "data/generation_v21/anya_skin_01_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "992c96780d6b865609a0c02d69f5c1d437e33307abaa2b20135ff6867c244375",
+        "record_sha256": "75b5830afe1d28a21d94a1f5d401a776eed8ac7de4abe5e4ed4ba706fa570bbd",
         "pass_date": "2026-12-14"
       }
     },
@@ -3719,12 +3746,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v19/kait_skin_03_record.json",
-        "generation": 19,
+        "record": "data/generation_v21/kait_skin_03_record.json",
+        "generation": 21,
         "status": "blocked_generator_refusal",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "a76eea7f958232cfcc2d739441fa13c539fbe5284a8a27a6fd530771f2bdbdcf",
+        "record_sha256": "9a91798512e9045bbb4cdcf780503a02964d2c223ea85647f081ad1bf84cdcb1",
         "pass_date": "2026-12-14"
       }
     },
@@ -3793,12 +3820,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v18/raam_skin_02_record.json",
-        "generation": 18,
+        "record": "data/generation_v21/raam_skin_02_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "c024efecadc9773c9389e68c08d67762fd71a1084a9094797c55bccb43d60b6b",
+        "record_sha256": "0d2d5fd8d2527a955ffde2a3652273386c6687717f6be413b635c7ad4a567f55",
         "pass_date": "2026-12-14"
       }
     },
@@ -4137,12 +4164,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v19/theron_skin_01_record.json",
-        "generation": 19,
+        "record": "data/generation_v21/theron_skin_01_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "5b17a57cab5c45242cb94df9adaf7bd09806afd8b7f3bd8a09cf96df9c2d4bf1",
+        "record_sha256": "988175dc3bc221805bed5bef760adc1a702fb8eb31fa6894fdac989e44780989",
         "pass_date": "2026-12-14"
       }
     },
@@ -4177,12 +4204,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v19/theron_skin_02_record.json",
-        "generation": 19,
+        "record": "data/generation_v21/theron_skin_02_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "3682fe4b4fa2d2167b429a162d2f1605241e16959da3272fcb5ee9d2cf4e8c0c",
+        "record_sha256": "42a7df98485482dede814c816316a86519174b41c70aa2525887151970cb5df6",
         "pass_date": "2026-12-14"
       }
     },
@@ -5003,12 +5030,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v19/gabe_skin_02_record.json",
-        "generation": 19,
+        "record": "data/generation_v21/gabe_skin_02_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "85ec075d2b1e9408c92bfe27241c4d29f4099eedc0e6c1ad2467e70e7da51c64",
+        "record_sha256": "d6f94db4f2e1201340540e29b1ff79b145a9a5ba1cbefb8c8996602af4493fa4",
         "pass_date": "2026-12-14"
       }
     },
@@ -5759,12 +5786,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v18/grenadier_skin_02_record.json",
-        "generation": 18,
+        "record": "data/generation_v21/grenadier_skin_02_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "6de9c393c034224a6f7ea91fe7e426f16b15c0458be2d9df31fec88129be924f",
+        "record_sha256": "7f2a8f19d693949636963945b466180f4a58823ab0ac1613f751246823a0f551",
         "pass_date": "2026-12-14"
       }
     },
@@ -5945,12 +5972,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/anthony_black_steel_g5_record.json",
-        "generation": 20,
+        "record": "data/generation_v21/anthony_black_steel_g5_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "55936b96f37ea21e13fc4eac0833db0341df1ea93bf1488b54695c9c9a981d57",
+        "record_sha256": "07b1e202f6c472a02f20eccc5dd6b723b5cadf38f479c281e3a1d10b8418e07b",
         "pass_date": "2026-12-14"
       }
     },
@@ -6104,12 +6131,12 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v20/fahz_hivebuster_g5_record.json",
-        "generation": 20,
+        "record": "data/generation_v21/fahz_hivebuster_g5_record.json",
+        "generation": 21,
         "status": "reference_research_pending",
         "category": "costume",
         "has_file": false,
-        "record_sha256": "ae8cece28fd59b977568622aa88acc4fce8c31e55c996b11f9a72fc09b70c185",
+        "record_sha256": "0639cdc0e79c0f362d5823672d4c8346d65e0eb8c73c385b3f4a00cadbce5ceb",
         "pass_date": "2026-12-14"
       }
     },
@@ -8890,6 +8917,12 @@
       "selected_source_variant": "Gears 5 — Ritual, cour adaptée au combat latéral",
       "selected_variant_relation": "target_version_candidate",
       "asset_ids": [
+        "assets_stage_layers_v21_stage_ritual_g5_architecture_png",
+        "assets_stage_layers_v21_stage_ritual_g5_far_png",
+        "assets_stage_layers_v21_stage_ritual_g5_floor_png",
+        "assets_stage_layers_v21_stage_ritual_g5_foreground_png",
+        "assets_stage_layers_v21_stage_ritual_g5_horizon_png",
+        "assets_stage_layers_v21_stage_ritual_g5_mid_png",
         "assets_stages_v10_ritual_gears5_courtyard_master_png"
       ],
       "target_version_candidate_available": true,
@@ -8897,18 +8930,49 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v10/stage_ritual_g5_record.json",
-        "generation": 10,
+        "record": "data/generation_v21/stage_ritual_g5_mid_record.json",
+        "generation": 21,
         "status": "generated_reference_pending_validation",
         "category": "stage",
         "has_file": true,
-        "record_sha256": "be95e2f783b308d28ae7c1e44f91d6444f4ed454454c3cdbaabc98a6b35ae326",
-        "pass_date": "2026-11-25"
+        "record_sha256": "811b4db57fced5388003892104490a776d6403b6ef2b887b2bdc2b1962d3c656",
+        "pass_date": "2026-12-14"
       },
-      "parallax_composition_id": null,
-      "parallax_layers": [],
-      "parallax_layer_count": 0,
-      "parallax_status": "separate_layers_not_validated"
+      "parallax_composition_id": "stage_ritual_g5_v21",
+      "parallax_layers": [
+        {
+          "role": "far",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_far_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/far.png"
+        },
+        {
+          "role": "horizon",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_horizon_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/horizon.png"
+        },
+        {
+          "role": "architecture",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_architecture_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/architecture.png"
+        },
+        {
+          "role": "mid",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_mid_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/mid.png"
+        },
+        {
+          "role": "floor",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_floor_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/floor.png"
+        },
+        {
+          "role": "foreground",
+          "asset_id": "assets_stage_layers_v21_stage_ritual_g5_foreground_png",
+          "path": "assets/stage_layers_v21/stage_ritual_g5/foreground.png"
+        }
+      ],
+      "parallax_layer_count": 6,
+      "parallax_status": "separate_layers_complete_candidate"
     },
     {
       "id": "stage_tomb_g5",
@@ -9274,6 +9338,12 @@
       "selected_source_variant": "Gears 5 — Clocktower, terrasse nocturne adaptée au combat latéral",
       "selected_variant_relation": "target_version_candidate",
       "asset_ids": [
+        "assets_stage_layers_v21_stage_clocktower_g5_architecture_png",
+        "assets_stage_layers_v21_stage_clocktower_g5_far_png",
+        "assets_stage_layers_v21_stage_clocktower_g5_floor_png",
+        "assets_stage_layers_v21_stage_clocktower_g5_foreground_png",
+        "assets_stage_layers_v21_stage_clocktower_g5_horizon_png",
+        "assets_stage_layers_v21_stage_clocktower_g5_mid_png",
         "assets_stages_v9_clocktower_gears5_master_png"
       ],
       "target_version_candidate_available": true,
@@ -9281,18 +9351,49 @@
       "canonical_fidelity_validated": false,
       "animation_status": "not_produced",
       "last_generation_attempt": {
-        "record": "data/generation_v9/stage_clocktower_g5_record.json",
-        "generation": 9,
+        "record": "data/generation_v21/stage_clocktower_g5_mid_record.json",
+        "generation": 21,
         "status": "generated_reference_pending_validation",
         "category": "stage",
         "has_file": true,
-        "record_sha256": "5bee061001fdc7f10bd7f390a5660569d55f69f1822fbd34f6473cb8e46873db",
-        "pass_date": "2026-11-25"
+        "record_sha256": "1df6ddfa4c4bc6181ab5c6dec10c43bb12d3b48a1f8bc75d5c5e068236c5763b",
+        "pass_date": "2026-12-14"
       },
-      "parallax_composition_id": null,
-      "parallax_layers": [],
-      "parallax_layer_count": 0,
-      "parallax_status": "separate_layers_not_validated"
+      "parallax_composition_id": "stage_clocktower_g5_v21",
+      "parallax_layers": [
+        {
+          "role": "far",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_far_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/far.png"
+        },
+        {
+          "role": "horizon",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_horizon_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png"
+        },
+        {
+          "role": "architecture",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_architecture_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png"
+        },
+        {
+          "role": "mid",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_mid_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/mid.png"
+        },
+        {
+          "role": "floor",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_floor_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/floor.png"
+        },
+        {
+          "role": "foreground",
+          "asset_id": "assets_stage_layers_v21_stage_clocktower_g5_foreground_png",
+          "path": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png"
+        }
+      ],
+      "parallax_layer_count": 6,
+      "parallax_status": "separate_layers_complete_candidate"
     },
     {
       "id": "stage_nexus_g5",
@@ -9960,8 +10061,7 @@
     "production_characters": [
       "prescott",
       "lucas_reyes",
-      "gary_carmine",
-      "jermad"
+      "gary_carmine"
     ],
     "costumes": [
       "baird_skin_02",

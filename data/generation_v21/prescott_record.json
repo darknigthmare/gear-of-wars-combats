@@ -1,0 +1,176 @@
+{
+  "category": "character",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v21.json",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "historical_generation_refusal_retried": false,
+  "id": "prescott",
+  "subject_id": "prescott",
+  "character_id": "prescott",
+  "name": "Armored Prescott",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "target_variant": "Operation 6 Drop 2 Armored Prescott, not G3 Chairman coat",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "sources": [
+    {
+      "file_name": "gow5db_prescott-portrait.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/gow5db_prescott-portrait.jpg",
+      "bytes": 75690,
+      "sha256": "586ece03bff45b2d9b36225c671d06a5168668d58b75f227ea135587d66e0b73",
+      "dimensions": [
+        576,
+        367
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "repository_path": "production/reference_inputs/v21/gow5db_prescott-portrait.jpg",
+      "preserved_native_reference": true,
+      "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/prescott-portrait.jpg",
+      "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_author": "GearsOfWarDatabases; community screenshot of the Gears5 game menu",
+      "source_type": "secondary_game_menu_screenshot",
+      "view": "Head and shoulders crop",
+      "complete_body_including_feet": false,
+      "evidence_new_this_pass": true,
+      "target_subject": "prescott",
+      "qualification": "New game screenshot; no missing feet resolved",
+      "corroboration": "Compared to primary production/publisher image for exact costume identity; original source screenshot is not present in the current repository tree.",
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    },
+    {
+      "file_name": "gow5db_prescott.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/gow5db_prescott.jpg",
+      "bytes": 218380,
+      "sha256": "a919df733752444880374459f1854b7eae6c39e5e0a5301a79445afa955084aa",
+      "dimensions": [
+        633,
+        972
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "repository_path": "production/reference_inputs/v21/gow5db_prescott.jpg",
+      "preserved_native_reference": true,
+      "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/prescott.jpg",
+      "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_author": "GearsOfWarDatabases; community screenshot of the Gears5 game menu",
+      "source_type": "secondary_game_menu_screenshot",
+      "view": "Head through knees/upper shins; footwear cropped",
+      "complete_body_including_feet": false,
+      "evidence_new_this_pass": true,
+      "target_subject": "prescott",
+      "qualification": "New game screenshot; no missing feet resolved",
+      "corroboration": "Compared to primary production/publisher image for exact costume identity; original source screenshot is not present in the current repository tree.",
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    }
+  ],
+  "reference_limitations": [
+    "Complete lower legs and both boots remain outside inspected images.",
+    "The GoW5DB body crop ends at upper shins; its portrait is the same view at a different crop.",
+    "Back is unseen but would not alone block a source-matched frontal static pose."
+  ],
+  "new_evidence": [
+    "New native actual-game menu screenshot confirms face, rolled sleeves, chest armor, belt, brown front cloth and knee/upper-shin plates.",
+    "The official reveal and production-rigger still were visually reinspected to corroborate the exact G5 variant."
+  ],
+  "previous_attempt": {
+    "pass": "V20",
+    "record_path": "data/generation_v20/prescott_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "notes": [
+    "No generation call: complete inspected footwear required to avoid inventing costume details.",
+    "No requirement for an unseen back is imposed on the planned frontal static reference.",
+    "Native downloaded bytes are unchanged; source provenance and edition limits remain explicit."
+  ],
+  "research_leads_v21": [
+    {
+      "url": "https://www.artstation.com/projects/q9ydPz.json",
+      "result": "HTTP403 from ordinary urllib; no alternate API bypass attempted."
+    },
+    {
+      "url": "https://api.github.com/repos/GearsOfWarDatabases/GoW5DB/commits?path=images/characters/prescott.jpg&per_page=10",
+      "result": "One public commit87629e942803070873551232da1d902fcc8a2564, Release to public; no earlier original found."
+    }
+  ],
+  "prior_source_reinspections": [
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_artist_rigging.jpg",
+      "file_name": "prescott_g5_artist_rigging.jpg",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "source_type": "primary_production_rigging_showcase",
+      "retrieval_date": "2026-12-14",
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "bytes": 406471,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "1920x1080 gameplay-like render, profile head and torso with Longshot; lower legs outside frame",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": true,
+      "url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "visually_reinspected_in_pass": "V21",
+      "visual_reference_used": false,
+      "repository_path": "production/reference_inputs/v21/prescott_g5_artist_rigging.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": true,
+      "repository_snapshot_created_in_pass": "V21"
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_official_reveal.jpg",
+      "file_name": "prescott_g5_official_reveal.jpg",
+      "image_url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg",
+      "source_type": "primary_publisher_reveal",
+      "retrieval_date": "2026-12-14",
+      "sha256": "92f72bc9d3b93e5d5ff6a3ae34318c106bbfe775d33cd5392db718ed451b8b51",
+      "bytes": 67193,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "1024x576 version of same composition as the artist rigging still; not a new angle",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg",
+      "visually_reinspected_in_pass": "V21",
+      "visual_reference_used": false,
+      "repository_path": "production/reference_inputs/v21/prescott_g5_official_reveal.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": true,
+      "repository_snapshot_created_in_pass": "V21"
+    }
+  ]
+}

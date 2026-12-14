@@ -1,0 +1,84 @@
+{
+  "id": "fahz_hivebuster_g5",
+  "subject_id": "fahz_hivebuster_g5",
+  "name": "Fahz Chutani — Hivebuster Fahz",
+  "category": "costume",
+  "character_id": "fahz",
+  "costume_id": "fahz_hivebuster_g5",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 — Operation 6",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v21.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v20/fahz_hivebuster_g5_record.json",
+    "record_sha256": "ae8cece28fd59b977568622aa88acc4fce8c31e55c996b11f9a72fc09b70c185",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+    "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+    "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+    "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération.",
+    "V21 : Gears5DB répertorie Fahz standard uniquement. Le portfolio de sa prothèse ne prouve pas les pantalons/chaussures de la variante Hivebuster."
+  ],
+  "sources": [],
+  "research_leads": [
+    {
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_repository": "https://github.com/GearsOfWarDatabases/GoW5DB",
+      "source_type": "community_menu_capture_catalogue_metadata_only",
+      "repository_tree_sha": "0696153412b3f4a07937ec1891e904144ca72442",
+      "tree_truncated": false,
+      "page_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_characters.html",
+      "page_sha256": "29ad3548f0c78b4c56bb2a672e2ff8118d4c16160a17d546ae8232b534d8f2d0",
+      "tree_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+      "tree_file_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "Catalogue communautaire non affilié. Arbre et README de images/characters inspectés : crops de captures 1920×1080 ; corps recadré à 0.31,0,0.64,0.90. Seulement Anthony Armored et Fahz standard, Gabe absent ; aucune image exacte des trois variantes cherchées. Aucun dossier original 1920×1080 identifié dans l’arbre courant. Historique Git non inspecté."
+    },
+    {
+      "page_url": "https://jdgmntday.artstation.com/projects/2xzwlg",
+      "source_type": "first_party_artist_portfolio_metadata",
+      "result": "Recherche retrouve la prothèse Fahz conçue par Ben Day et texturée par Kenneth Doyle. Cette page ne confirme pas le costume Hivebuster ; aucune nouvelle image de variante inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V21 sans appel de génération pour cette entrée. Les refus et recherches historiques restent dans leurs journaux.",
+    "Une pose frontale n’exige pas un dos vérifié ; ici le blocage concerne les surfaces indispensables visibles au cadre retenu ou l’édition exacte, et non le seul manque d’un dos."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+      "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+      "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+      "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération.",
+      "V21 : Gears5DB répertorie Fahz standard uniquement. Le portfolio de sa prothèse ne prouve pas les pantalons/chaussures de la variante Hivebuster."
+    ]
+  }
+}

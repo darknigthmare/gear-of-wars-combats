@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-14",
+  "pass": "V21",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "historical_png_bytes_unchanged",
+      "result": "passed",
+      "files": 345
+    },
+    {
+      "check": "historical_qa_bytes_unchanged",
+      "result": "passed",
+      "files": 78,
+      "versions": [
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20"
+      ]
+    },
+    {
+      "check": "all_registered_png_hashes",
+      "result": "passed",
+      "active": 237,
+      "archived": 47
+    },
+    {
+      "check": "inventory_counts_consistent",
+      "result": "passed"
+    },
+    {
+      "check": "fidelity_and_animation_status_not_promoted",
+      "result": "passed"
+    },
+    {
+      "check": "generation_provenance_and_native_bytes",
+      "result": "passed",
+      "journals": 25,
+      "confirmed_calls": 19,
+      "active_outputs": 13,
+      "archived_outputs": 5,
+      "refused_subjects": [
+        "kait_skin_03"
+      ],
+      "missing_scratch_references_with_preserved_bytes": []
+    },
+    {
+      "check": "confirmed_outcomes_separated_from_indeterminate_intentions",
+      "result": "passed",
+      "confirmed_statuses": {
+        "generated": 18,
+        "refused": 1
+      },
+      "retained_native_pngs": 18,
+      "confirmed_lost_outputs": 0,
+      "indeterminate_intentions": 3
+    },
+    {
+      "check": "new_asset_audit_matches_journals",
+      "result": "passed"
+    },
+    {
+      "check": "external_reference_snapshots_preserved",
+      "result": "passed",
+      "new_snapshots": 32,
+      "reused_snapshots": 2,
+      "new_snapshots_used_for_generation": 6
+    },
+    {
+      "check": "two_compositions_match_native_layers",
+      "result": "passed",
+      "native_layers": 12
+    },
+    {
+      "check": "gallery_embedded_inventory_matches",
+      "result": "passed"
+    },
+    {
+      "check": "legacy_inventory_asset_paths_match",
+      "result": "passed"
+    },
+    {
+      "command": "node --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "node --check prototype/app.js",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s tests -v",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 35
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/validate_data.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "design_data_cross_references",
+      "result": "passed",
+      "acceptance_scenarios_executed": false
+    },
+    {
+      "check": "existing_engine_tests_evidence_matches_current_sources",
+      "result": "passed",
+      "tests": 17,
+      "rerun_for_this_validation": false
+    },
+    {
+      "check": "canvas_report_matches_current_sources",
+      "result": "passed"
+    },
+    {
+      "check": "canvas_images_and_captures_match",
+      "result": "passed",
+      "images": 75,
+      "captures": 22,
+      "check_groups": 17
+    },
+    {
+      "check": "visual_evidence_hashes_current",
+      "result": "passed",
+      "reports": 14,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "check": "native_bundle_build_and_dependency_hashes",
+      "result": "passed",
+      "html_bytes": 65033,
+      "native_images": 75,
+      "required_asset_tree": true
+    },
+    {
+      "check": "only_verified_derived_script_deletions",
+      "result": "passed",
+      "deleted_files": 17,
+      "removed_bytes": 110422832,
+      "native_png_deleted": false
+    },
+    {
+      "check": "standalone_reconstruction_verified_and_temporary_cleanup_explicit",
+      "result": "passed",
+      "verified_bytes": 136298941,
+      "sha256": "a6b3b6f333d67ce2fdd49abf62a6839183eee571e0f8a7d18cfbf1a6482867c7",
+      "local_delivery": false
+    },
+    {
+      "check": "old_runtime_scope_preserved",
+      "result": "passed",
+      "prior_stages": 9,
+      "prior_native_images": 61
+    },
+    {
+      "command": "git diff --check --no-renames -- Galerie_Personnages.html README.md data/assets_manifest.json production/asset_manifest.json production/asset_registry.json production/coverage.json prototype/Gears_Combats_Prototype.html prototype/README.md prototype/app.js prototype/asset-map.json prototype/build.mjs prototype/index.html src/build_bible_markdown.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/build_bible_markdown.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "bible_source_hashes",
+      "result": "passed",
+      "chapters": 14,
+      "documented_requirements": 68,
+      "documented_acceptance_cases": 40,
+      "acceptance_cases_executed": false
+    },
+    {
+      "check": "bible_local_links",
+      "result": "passed",
+      "missing": []
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 22,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 58,
+    "catalog_characters_missing": 3,
+    "character_png_files": 67,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 75,
+    "costumes_without_explicit_reference": 10,
+    "costume_png_files": 38,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 96,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 60,
+    "stages_with_six_layer_candidates": 10,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 237,
+    "unique_active_png_sha256": 237,
+    "archived_png_files": 47,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "artifacts": {
+    "production/coverage.json": "46c58106f2367b42b763740ee723391b099647249733d2c47b2c4a5d85ee5f9c",
+    "production/asset_manifest.json": "fc3d195a35971d21dbbb08f04401f562332417821daee153426e0fd7ea138ab2",
+    "production/reference_inputs/v21/manifest.json": "ac3ee486c3ce7ff459afdc67e68abe7460564a9cc3b4e0b51a3e587f543314f3",
+    "Galerie_Personnages.html": "3e88384849d8ce0c7acd6c42d4d1450bc17f6e0f4d5ed6068dc35ba314f6ceb7",
+    "prototype/app.js": "f4a8e5659e26462b76197320185ac800822a59871869e6e3e89c6780ebd9e5ff",
+    "prototype/Gears_Combats_Prototype.html": "21eeedb620fa2432a9529077478f93220fda553ee0a2a9b72c768dac3cded57a",
+    "docs/production/VISUAL_QA_V21.json": "b8f33eff07b1485cedc23a9b80e18da813c954878b751b0bd0fa10feb9044e77",
+    "docs/production/GAPS_AUDIT_V21.json": "348fd5c5234fcf66f62bbdd6148361b567200c6aac07a2bb6da88e0ebb93fbb2",
+    "livrables/Gears_of_War_Combats_Bible_v21.md": "5ca19a8d032d8c4b5c60cd6b0a3fc8a59926d4a8ea2fdc05a40a2f089b125eec",
+    "src/consolidate_inventory.py": "e229ecfff08840ea09fc109e1cdc91569823d1f192ddc2da288853f15fec97d4",
+    "src/build_bible_markdown.py": "7f9ab9f191d5cded23507036491c74a14282944a08852e7b7aebdd2dc71e83d2"
+  },
+  "limitations": [
+    "Jermad is a complete static reference supported partly by a secondary model-port preview; fine geometry, materials and unseen surfaces are not certified.",
+    "Ritual retains residual scale and fern/relief differences; Clocktower retains a dome shared by two layers and interpreted central architecture.",
+    "The new floor-before-horizon render order fixes visible background occlusion without changing production PNG pixels.",
+    "The physical floor is an adaptation for the prototype, not a reconstruction of original collision topology.",
+    "The current standard bundle requires its native assets hierarchy. The standalone was verified temporarily, then removed; reconstruction is documented.",
+    "Three intended Ritual requests from the interrupted cell have indeterminate execution, separate from 19 confirmed results.",
+    "Native Canvas and VM evidence does not establish a real browser, CSS, touch, physical controller or browser-memory validation.",
+    "Twenty catalog entries and twenty-four six-layer stage packs remain incomplete.",
+    "No merge or game deployment is attested by local validation."
+  ]
+}

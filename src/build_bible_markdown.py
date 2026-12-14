@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V20"
+VERSION = "V21"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -28,6 +28,7 @@ CHAPTERS = [
     ("Mina, Sam et nouveaux decors separes V18", "docs/production/REFERENCE_REVIEW_V18.md"),
     ("Cole, Dom, River et Tomb V19", "docs/production/REFERENCE_REVIEW_V19.md"),
     ("Myrrah, DeeBee, Village et Dawn V20", "docs/production/REFERENCE_REVIEW_V20.md"),
+    ("Jermad, Ritual et Clocktower V21", "docs/production/REFERENCE_REVIEW_V21.md"),
 ]
 
 
@@ -267,6 +268,7 @@ def build() -> dict:
             "- [Mina, Sam et nouveaux décors séparés V18](#mina-sam-et-nouveaux-decors-separes-v18)",
             "- [Cole, Dom, River et Tomb V19](#cole-dom-river-et-tomb-v19)",
             "- [Myrrah, DeeBee, Village et Dawn V20](#myrrah-deebee-village-et-dawn-v20)",
+            "- [Jermad, Ritual et Clocktower V21](#jermad-ritual-et-clocktower-v21)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -283,7 +285,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V20.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V21.md":
+            note = "Passe V21 : Jermad en pied documenté, Ritual et Clocktower en six calques, corrections natives et recherches costumes tracées."
+        elif relative == "docs/production/REFERENCE_REVIEW_V20.md":
             note = "Passe V20 : costumes Myrrah et DeeBee Gears 5, Village et Dawn en six calques, corrections natives documentées et limites des références restantes."
         elif relative == "docs/production/REFERENCE_REVIEW_V19.md":
             note = "Passe V19 : costumes Cole Judgment et Dom Gears2, River et Tomb en six calques, preuves supplémentaires des personnages manquants et limites de fidélité conservées."
@@ -334,6 +338,8 @@ def build() -> dict:
             "Tomb Gears 5 stage with six separate layers",
             "Village Gears 5 stage with six separate layers",
             "Dawn Gears 5 stage with six separate layers",
+            "Ritual Gears 5 stage with six separate layers",
+            "Clocktower Gears 5 stage with six separate layers",
             "Stage selection and reduced-motion preference",
         ],
         "new_combat_mechanics_claimed": False,

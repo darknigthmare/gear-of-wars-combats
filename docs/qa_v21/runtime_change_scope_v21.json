@@ -1,0 +1,26 @@
+{
+  "pass": "V21",
+  "date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "baseline_html_sha256": "83413cc1c0ae0c61611675cf8ef9ad0980ab5255525e503465dea852e1d87590",
+  "baseline_render_report": "docs/qa_v20/render-report-v20.json",
+  "baseline_compiled_app_sha256": "b5e97f80d71ce76413da59b3ea402ff506c36c503225aea5492c3f0a65f9f1c4",
+  "normalized_v21_compiled_app_sha256": "b5e97f80d71ce76413da59b3ea402ff506c36c503225aea5492c3f0a65f9f1c4",
+  "normalized_app_matches_v20_exactly": true,
+  "normalization_scope": [
+    "Remove only the Ritual and Clocktower definitions",
+    "Use the unchanged default backgroundLayerOrder for preexisting scenes",
+    "Use unchanged default foreground opacity0.12 for preexisting scenes",
+    "Replace the asset-path declaration using the same build transformation as V20"
+  ],
+  "normalized_index_sha256": "b3111bd93ee986db8c15dce01a44e9adef6631cac14fa6db0b81b95a74001740",
+  "normalized_index_matches_v20_exactly": true,
+  "index_change_scope": "Only2newstage selector options",
+  "previous_asset_paths_identical_in_order": 61,
+  "new_asset_paths": 14,
+  "engine_sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+  "engine_unchanged": true,
+  "real_browser_test": false,
+  "native_png_pixels_changed": false,
+  "result": "pass"
+}

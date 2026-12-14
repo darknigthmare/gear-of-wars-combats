@@ -2,7 +2,40 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V20 — Myrrah, DeeBee, Dawn et Village
+## État courant — passe V21 — Jermad, Ritual et Clocktower
+
+**13 nouveaux PNG actifs** : **Jermad en pied** et **12 calques indépendants** pour Ritual et Clocktower. **5 révisions archivées**, **1 refus confirmé**, **3 intentions d’appel au statut indéterminé** séparées des appels confirmés.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 58 | 61 | 3 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**237 PNG actifs uniques**, **47 archives**, **223 entrées de catalogue** et **20 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Jermad complète la galerie avec une pose en pied. Ritual et Clocktower disposent chacun de six calques séparés intégrés au sélecteur. Les corrections de Ritual restaurent le cadrage, le sol, l’arbre droit et les proportions du groupe central ; les PNG remplacés restent archivés.
+
+**10 arènes sur 34** possèdent les six calques candidats ; **24 ensembles** restent à produire.
+
+Le prototype propose **11 stages**, utilise **75 PNG natifs** et conserve ses **3 rencontres**. Les 61 images précédentes et le moteur sont identiques à V20. Les 14 images nouvellement référencées sont les 12 calques et les 2 masters antérieurs ; Jermad reste une référence statique de la galerie. Les **17 tests** passent ; la QA Canvas couvre **17 groupes et 22 captures**.
+
+Le paquet standard comprend `prototype/Gears_Combats_Prototype.html` (**65,033 octets**) et la hiérarchie native `assets/` utilisée par ses 75 images. Les **17 anciens scripts de données dérivés** ont été vérifiés puis retirés (**110,422,832 octets**), sans supprimer de PNG. `node prototype/build.mjs --standalone` reconstruit un HTML autonome de **136,298,941 octets**. Sa comparaison exacte a été effectuée dans un fichier temporaire, retiré après succès ; le monofichier n’est pas livré localement dans cette passe. SHA256 vérifié : `a6b3b6f333d67ce2fdd49abf62a6839183eee571e0f8a7d18cfbf1a6482867c7`.
+
+Les écarts de sources, proportions, matériaux, alpha et petits détails restent explicités. La fidélité 1:1 demeure l’objectif ; aucune certification canonique, animation complète ou nouveau combattant jouable n’est ajoutée.
+
+**19 appels confirmés = 10 Ritual + 6 Clocktower + 2 Jermad + 1 Kait Désert**. Les **18 PNG retournés** sont tous conservés, soit **13 actifs et 5 archives**. L’unique refus V21 concerne Kait Désert ; aucune image ni reformulation après ce refus. Les trois intentions Ritual d’une cellule rompue restent séparées : aucune réponse outil ni aucun identifiant de requête ne permet de confirmer leur exécution.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V21](livrables/Gears_of_War_Combats_Bible_v21.md).
+- [Listing](docs/production/LISTING_V21.md), [manquants](docs/production/REPRISE_V21.md) et [revue des références](docs/production/REFERENCE_REVIEW_V21.md).
+- [Audit](docs/production/GAPS_AUDIT_V21.json), [QA visuelle](docs/production/VISUAL_QA_V21.json) et [validation](docs/production/VALIDATION_V21.json).
+
+Les résultats Canvas ne remplacent pas une validation du navigateur, du tactile ou d’une manette physique. Les compteurs mesurent la présence de références et de fichiers, pas le nombre de combattants jouables.
+
+## Historique — passe V20 — Myrrah, DeeBee, Dawn et Village
 
 **14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour Dawn et Village. **6 révisions archivées**, **1 refus de génération**, **aucune sortie perdue**.
 

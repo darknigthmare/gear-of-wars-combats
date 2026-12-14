@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "pass": "V21",
+  "date": "2026-12-14",
+  "subject_id": "stage_clocktower_g5",
+  "source_game": "Gears 5 — Operation 5",
+  "sources": [
+    {
+      "role": "primary_final_game_background_with_map_overlay",
+      "page_url": "https://mt145.artstation.com/projects/KrJDg4",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/033/497/495/large/mike-tam-g5-clocktower-overhex-map.jpg?1609783890",
+      "artist": "Mike Tam — UI artist",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_mike_tam_overlay.jpg",
+      "sha256": "55d32431c19da0e7a34413e7b42f7ae54ea01f13a4992e497b301a92bf117a94",
+      "bytes": 499541,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visually_inspected": true,
+      "limitations": [
+        "Minimap overlay masks central architecture; no geometry inferred from the diagram."
+      ],
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "repository_path": "production/reference_inputs/v21/clocktower_mike_tam_overlay.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "role": "secondary_hosted_ingame_loading_image_alternate_camera",
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/maps/",
+      "image_url": "https://gearsofwardatabases.github.io/GoW5DB/images/maps/clocktower.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_g5_database_loading.jpg",
+      "sha256": "d18aaca7bfd36310a49b987b8952dfa3f6673283a4ccfdbdc16dbab49cbb420c",
+      "bytes": 162327,
+      "dimensions": [
+        1400,
+        558
+      ],
+      "visually_inspected": true,
+      "limitations": [
+        "Community database, not an official publisher website.",
+        "Alternate camera corroborates tower forms and trim but not the occluded central frontal arch or floor.",
+        "The visible moon and red growth belong to this alternate viewpoint and are not introduced into the master framing."
+      ],
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "repository_path": "production/reference_inputs/v21/clocktower_g5_database_loading.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "registration_master": {
+    "path": "assets/stages_v9/clocktower_gears5_master.png",
+    "sha256": "b97db88ba5866082ba8f6eb187bb07cb210b9bc3eb18f3b6290fb59b4d00a332",
+    "source_edition_verified": true
+  },
+  "edition_context_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+  "status": "six_layer_candidate_reviewed",
+  "actual_generation_calls": 6,
+  "active_pngs": 6,
+  "archived_pngs": 0,
+  "refusals": 0,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "source_pixels_modified": false,
+  "layers": [
+    {
+      "layer_id": "stage_clocktower_g5_far",
+      "layer_role": "far",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/far.png",
+      "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1671,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_clocktower_g5_horizon",
+      "layer_role": "horizon",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+      "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+      "z": 2,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_clocktower_g5_architecture",
+      "layer_role": "architecture",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+      "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_clocktower_g5_mid",
+      "layer_role": "mid",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/mid.png",
+      "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 940
+    },
+    {
+      "layer_id": "stage_clocktower_g5_floor",
+      "layer_role": "floor",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/floor.png",
+      "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+      "z": 1,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1671,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_clocktower_g5_foreground",
+      "layer_role": "foreground",
+      "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png",
+      "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "composition_review": {
+    "method": "Canvas render of unchanged native PNGs",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_y": 545,
+    "vertical_parallax": false,
+    "layers": [
+      {
+        "role": "far",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/far.png",
+        "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "floor",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/floor.png",
+        "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "horizon",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+        "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "architecture",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+        "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "mid",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/mid.png",
+        "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+        "dimensions": [
+          1672,
+          940
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "foreground",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png",
+        "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      }
+    ],
+    "coverage_excludes_far_and_foreground": {
+      "420": {
+        "alpha_min": 0,
+        "pixels_below128": 131,
+        "pixels_below240": 138
+      },
+      "430": {
+        "alpha_min": 1,
+        "pixels_below128": 86,
+        "pixels_below240": 91
+      },
+      "440": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "450": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "480": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "500": {
+        "alpha_min": 253,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "520": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "530": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "545": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "600": {
+        "alpha_min": 250,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "674": {
+        "alpha_min": 248,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      }
+    },
+    "output": {
+      "file": "clocktower_composite_floor_before_horizon.png",
+      "sha256": "72d89242238b388e0b1227ab945852aeb415ffc80c4003bbf7fbad2bcc236e14"
+    },
+    "native_pixels_modified": false,
+    "canonical_fidelity_validated": false
+  },
+  "initial_composition_review": {
+    "method": "Canvas render of unchanged native PNGs",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_y": 545,
+    "vertical_parallax": false,
+    "layers": [
+      {
+        "role": "far",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/far.png",
+        "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "horizon",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+        "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "floor",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/floor.png",
+        "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "architecture",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+        "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "mid",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/mid.png",
+        "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+        "dimensions": [
+          1672,
+          940
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "foreground",
+        "file": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png",
+        "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      }
+    ],
+    "coverage_excludes_far_and_foreground": {
+      "420": {
+        "alpha_min": 0,
+        "pixels_below128": 131,
+        "pixels_below240": 138
+      },
+      "430": {
+        "alpha_min": 1,
+        "pixels_below128": 86,
+        "pixels_below240": 91
+      },
+      "440": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "450": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "480": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "500": {
+        "alpha_min": 253,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "520": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "530": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "545": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "600": {
+        "alpha_min": 250,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "674": {
+        "alpha_min": 248,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      }
+    },
+    "output": {
+      "file": "clocktower_composite.png",
+      "sha256": "2a026df79032e6eceb06e5d8f300ea21dfd224523faa89f0280b09d2150d203b"
+    },
+    "native_pixels_modified": false,
+    "canonical_fidelity_validated": false
+  },
+  "review_observations": [
+    "Les six sorties sont conservées dans leur forme native, avec des dimensions proches de 16:9.",
+    "La ville est à nouveau visible en dessinant le sol avant l’horizon. L’ordre ne change que pour ce nouveau décor.",
+    "Les contours gris ou bleus du rendu brut ne forment pas de grand halo opaque dans le composite respectant l’alpha."
+  ],
+  "limits": [
+    "Le master V9 est déjà une adaptation frontale. La capture de Mike Tam masque son centre avec un plan blanc ; aucune géométrie du portail n’est déduite de ce plan.",
+    "La seconde source est une image de chargement du jeu hébergée par une base communautaire. Sa caméra différente confirme les formes hautes de la tour, pas toute la place frontale.",
+    "La lune visible et les excroissances rouges de la seconde caméra ne sont pas introduites dans le cadrage du master.",
+    "Les surfaces cachées derrière les objets et le pavage étendu vers le haut sont reconstruits pour le combat latéral ; la topologie originale n’est pas reproduite à 1:1.",
+    "Le dôme gauche reste présent sur les couches horizon et architecture. La superposition est cohérente au repos mais un fin dédoublement reste à surveiller en parallaxe.",
+    "Feuillage plus jaune et éclairé, ciel plus contrasté, gravures de pierre et détails des statues réinterprétés par rapport au master.",
+    "Le sol atteint une couverture continue mesurée dès y440 aux lignes contrôlées ; y545 est couvert sur toute sa largeur. Le début demandé y430 n’est pas atteint partout.",
+    "Quelques faibles résidus alpha subsistent sur les contours ; les PNG natifs n’ont subi ni détourage, ni recadrage, ni recoloration par script.",
+    "Aucune certification de fidélité canonique 1:1, d’animation ou de disponibilité finale en production."
+  ],
+  "runtime_review": "docs/qa_v21/runtime_visual_review.json",
+  "independent_review": "docs/qa_v21/stages_independent_review.json"
+}
