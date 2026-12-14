@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "historical_png_bytes_unchanged",
+      "result": "passed",
+      "files": 188
+    },
+    {
+      "check": "all_registered_png_hashes",
+      "result": "passed",
+      "active": 181,
+      "archived": 25
+    },
+    {
+      "check": "inventory_counts_consistent",
+      "result": "passed"
+    },
+    {
+      "check": "fidelity_and_animation_status_not_promoted",
+      "result": "passed"
+    },
+    {
+      "check": "generation_provenance_and_native_bytes",
+      "result": "passed",
+      "journals": 31,
+      "calls": 21,
+      "active_outputs": 13,
+      "archived_outputs": 5,
+      "refused_subjects": [
+        "lucas_reyes",
+        "dom_skin_03",
+        "myrrah_skin_02"
+      ],
+      "scripted_pixel_edits": false
+    },
+    {
+      "check": "native_reference_inputs_preserved",
+      "result": "passed",
+      "reference_images": 12,
+      "counted_as_generated_assets": false
+    },
+    {
+      "check": "gallery_embedded_inventory_matches",
+      "result": "passed"
+    },
+    {
+      "command": "node --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "node --check prototype/app.js",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -m unittest discover -s tests -v",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 34
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 src/validate_data.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "design_data_cross_references",
+      "result": "passed",
+      "acceptance_scenarios_executed": false
+    },
+    {
+      "command": "node prototype/tests.cjs",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 17,
+      "summary": "aite finit à 44 f et renforce exactement deux tirs de 10 % arrondis\nPASS Toutes les bornes de recharge respectent les fenêtres inclusives\nPASS La recharge sans confirmation se termine à 72 f\nPASS Un appui trop tôt provoque un enrayage terminé sans second appui\nPASS La garde attend 45 f, puis récupère 15 points par seconde\nPASS Une rupture immobilise 45 f puis restaure 60 points de garde\nPASS La faiblesse du boss modifie les dégâts, puis déclenche ses trois phases\nPASS Le coup léger touche à portée et ne touche pas hors portée\nPASS La salve du véhicule montre trois zones en phase trois\nPASS La pause et les écrans de résultat stoppent le temps\nPASS Les trois rencontres restent finies et bornées sous 20 000 pas simulés\nPASS Le hasard des particules ne change pas la simulation de combat\nPASS Les deux boss affichent leurs images, leurs volumes de secours et les signaux de faiblesse\nPASS Les stages chargent six plans atomiquement, gardent le sol fixe et préservent le combat\n17 tests passed.\n"
+    },
+    {
+      "check": "canvas_report_matches_current_sources",
+      "result": "passed",
+      "report": "docs/qa_v17/render-report-v17.json"
+    },
+    {
+      "check": "canvas_19_native_images",
+      "result": "passed",
+      "images": 19,
+      "captures": 13
+    },
+    {
+      "command": "node prototype/qa-v17-bundle.cjs",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "offline_bundle_build_report_matches_current_files",
+      "result": "passed",
+      "images": 19,
+      "html_bytes": 57254,
+      "report": "docs/qa_v17/build-report-v17.json"
+    },
+    {
+      "check": "offline_data_scripts_fit_transport",
+      "result": "passed",
+      "scripts": 6,
+      "largest_bytes": 8165046
+    },
+    {
+      "check": "standalone_unchanged_and_reconstructible",
+      "result": "passed",
+      "bytes": 37316098
+    },
+    {
+      "check": "combat_engine_unchanged",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 src/build_bible_markdown.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "bible_source_hashes",
+      "result": "passed",
+      "inputs": 17,
+      "chapters": 10
+    },
+    {
+      "check": "bible_local_links",
+      "result": "passed",
+      "missing": []
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 20,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 56,
+    "catalog_characters_missing": 5,
+    "character_png_files": 65,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 70,
+    "costumes_without_explicit_reference": 15,
+    "costume_png_files": 33,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 47,
+    "stage_master_png_files": 35,
+    "stage_layer_png_files": 12,
+    "stages_with_six_layer_candidates": 2,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 181,
+    "unique_active_png_sha256": 181,
+    "archived_png_files": 25,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "limitations": [
+    "No 1:1 fidelity certification or completed animation set",
+    "Static generated candidates; Mags is not a new playable fighter",
+    "Myrrah G5, Dom Gears2 and Lucas generation refused, no PNG",
+    "All 15 missing costumes remain without attributed PNG",
+    "32 of 34 catalog stages still lack a complete separated six-role candidate pack",
+    "Canvas QA completed; new HTML/CSS browser UI and physical gamepad not revalidated",
+    "Forty extension acceptance scenarios documented but not executed"
+  ],
+  "artifacts": {
+    "production/coverage.json": "425f340b1abb7cf50fd07fa9b57f53b2999080977036a5e6ad9b043d71f40532",
+    "production/asset_manifest.json": "bb1cb86e78a63e3f3f7933a08948258d0aedca3408742ff3d5cfee3989c60e53",
+    "Galerie_Personnages.html": "de0235a3087db873afa465d651f5feccaa1adb0963daa0953477d7200e30d862",
+    "prototype/app.js": "17f2f5f92f5af317f06f697ccc75830a18d28901bca5e64fb82c01263677bcc4",
+    "prototype/Gears_Combats_Prototype.html": "35ae31de53d34863a1c3bed123be8f74eed030394574bd9b3938c45e85db5a1e",
+    "docs/production/VISUAL_QA_V17.json": "51f9227195e10488f87d2b38b9512ab2520e240cee157cc7ac55026cf1e541d2",
+    "docs/production/GAPS_AUDIT_V17.json": "c2e2e538978a6821ee9208937488da8175384cc42f86481168245f5cf81ad7e0",
+    "livrables/Gears_of_War_Combats_Bible_v17.md": "d7a0834ddcb1c875af2ee16b614ffa0d236f830076cd4144ac0794351eb6b46e",
+    "src/consolidate_inventory.py": "77e1404cfca6f319ce308fbad57a7e5ac15de05e599972f7114f33cbf3d23845",
+    "src/build_bible_markdown.py": "1461630e30bc26a7b4619c8c9ac6ec6b3e2f0ef6ca12a682211e35ba99dccd63"
+  }
+}

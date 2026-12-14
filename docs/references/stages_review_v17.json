@@ -1,0 +1,2851 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "project": "Gears of War Combats",
+  "repository": "darknigthmare/gear-of-wars-combats",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "scope": "Read-only stage inventory/source audit; no generation and no repository edits during this audit",
+  "summary": {
+    "catalog_stages": 34,
+    "base_stage_specs": 24,
+    "extension_stages_without_detailed_layer_schema": 10,
+    "catalog_masters_present": 34,
+    "extra_ephyra_master": 1,
+    "all_stage_pngs": 35,
+    "formally_specified_layer_paths": 144,
+    "formal_layer_files_present": 0,
+    "formal_layer_files_missing": 144,
+    "additional_roles_to_specify_for_10_extensions": 60,
+    "target_layer_files_for_34_six_layer_stages": 204,
+    "complete_six_layer_packs": 0,
+    "confirmed_wrong_game_masters_from_documentary_audit": 0,
+    "canonical_fidelity_certifications": 0,
+    "primary_images_downloaded_and_visually_inspected": 14,
+    "mercy_in_catalog": false
+  },
+  "source_access": {
+    "executor_direct_download": "HTTP 403 on ArtStation/Prima; attempts preserved in stages/downloads.json",
+    "recovery": "Public portfolio loaded normally in cloud browser. Native downloadMedia on visible image links retrieved source bytes; no sign-in, CAPTCHA, permission change or network workaround.",
+    "reference_files_are_unmodified": true,
+    "historical_v16_stage_inputs_reused": false,
+    "historical_v6_v8_journals_reused": true
+  },
+  "stage_audit": [
+    {
+      "subject_id": "stage_sovereigns",
+      "name": "House of Sovereigns",
+      "target_game": "Gears of War 2006",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_sovereigns/far.png",
+        "assets/stages/stage_sovereigns/horizon.png",
+        "assets/stages/stage_sovereigns/architecture.png",
+        "assets/stages/stage_sovereigns/mid.png",
+        "assets/stages/stage_sovereigns/floor.png",
+        "assets/stages/stage_sovereigns/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/house_of_sovereigns_gow2006_master.png",
+        "sha256": "2fd0ca1397e49cecb048e3368ed193d4b15e688141ebff9af9d4581b7f550dbe",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_sovereigns_record.json",
+          "source_game": "Gears of War (2006)",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://polycount.com/discussion/157596/splash-damage-art-team-gears-of-war-ultimate-edition-art-dump",
+              "image_url": "https://i.imgur.com/MM896Rq.jpg",
+              "source_type": "production_artist_original_game_comparison",
+              "artist": "Angelo Dal Pra / Splash Damage art team",
+              "scope": "Vue explicitement libellée House of Sovereigns Before dans la comparaison artiste. Référence du jeu original, distincte de la vue After Ultimate Edition.",
+              "visual_reference_used": true
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les ornements des chapiteaux, les ouvertures et la fontaine à plusieurs captures du jeu 2006.",
+            "Contrôler l’échelle du sol avec les sprites et les limites de cadrage avant utilisation jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "La page source porte Ultimate Edition, mais le journal cite explicitement la capture Before du jeu 2006 : ne pas classer à tort comme mauvais opus. Une vue unique ne verrouille pas les ornements."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_fenix_estate",
+      "name": "Haldane Hall et domaine Fenix",
+      "target_game": "Gears of War 2006",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_fenix_estate/far.png",
+        "assets/stages/stage_fenix_estate/horizon.png",
+        "assets/stages/stage_fenix_estate/architecture.png",
+        "assets/stages/stage_fenix_estate/mid.png",
+        "assets/stages/stage_fenix_estate/floor.png",
+        "assets/stages/stage_fenix_estate/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/fenix_estate_gow2006_garden_master.png",
+        "sha256": "0c3929dc3e3ab1b178561bc7c7a1bf1407f14f1fd2d8a47f1604471398c3557b",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_fenix_estate_record.json",
+          "source_game": "Gears of War 2006",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://ptgmedia.pearsoncmg.com/imprint_downloads/brady/promotions/Gears3/9780744013610.pdf",
+              "source_type": "official_licensed_strategy_guide",
+              "publisher": "BradyGames / Pearson",
+              "scope": "Guide officiel Gears of War : deux captures du jardin d’accès au domaine dans Imaginary Place, page PDF 107, extraites sans retouche. Le document est celui du jeu original malgré le dossier Gears3 du téléchargement.",
+              "reference_pages": [
+                107
+              ],
+              "visual_reference_used": true
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-eguide/campaign-walkthrough/act-4-the-long-road-home",
+              "source_type": "official_licensed_strategy_guide",
+              "publisher": "Prima Games",
+              "scope": "La section Imaginary Place identifie le jardin à sculptures, les escaliers et la cour menant au domaine Fenix ; confirmation textuelle de la portion représentée.",
+              "visual_reference_used": false
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les proportions de l’escalier, du monument et la silhouette de toiture aux captures haute résolution du jeu original.",
+            "Valider le sol et l’échelle des personnages en situation ; aucune géométrie de collision n’est incluse dans le PNG."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Le master couvre le jardin et les marches ; façade complète du manoir non documentée dans ce cadrage."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_tyro_pillar",
+      "name": "Tyro Pillar",
+      "target_game": "Gears of War 2006",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_tyro_pillar/far.png",
+        "assets/stages/stage_tyro_pillar/horizon.png",
+        "assets/stages/stage_tyro_pillar/architecture.png",
+        "assets/stages/stage_tyro_pillar/mid.png",
+        "assets/stages/stage_tyro_pillar/floor.png",
+        "assets/stages/stage_tyro_pillar/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/tyro_pillar_gow2006_master.png",
+        "sha256": "1b0d48862713aba94b49e9e3c08a0d3e45d25bd7cc49c77d7241f0ea59cfe672",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_tyro_pillar_record.json",
+          "source_game": "Gears of War 2006",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://ptgmedia.pearsoncmg.com/imprint_downloads/brady/promotions/Gears3/9780744013610.pdf",
+              "source_type": "official_licensed_strategy_guide",
+              "publisher": "BradyGames / Pearson",
+              "scope": "Guide officiel Gears of War : captures originales de la séquence du train, pages PDF 119 et 121, extraites sans retouche. Le chemin de téléchargement contient Gears3 mais le document illustre le jeu original 2006.",
+              "visual_reference_used": true,
+              "reference_pages": [
+                119,
+                121
+              ]
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les dimensions de la citerne, les fixations et le garde-corps à une capture de jeu rapprochée avant validation canonique.",
+            "Vérifier la hauteur du plancher et l’échelle des combattants dans l’arène."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Pont de fret documenté ; locomotive complète et géométrie exacte du train non couvertes."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_hollow",
+      "name": "Les profondeurs",
+      "target_game": "Gears of War 2",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_hollow/far.png",
+        "assets/stages/stage_hollow/horizon.png",
+        "assets/stages/stage_hollow/architecture.png",
+        "assets/stages/stage_hollow/mid.png",
+        "assets/stages/stage_hollow/floor.png",
+        "assets/stages/stage_hollow/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stage_hollow.png",
+        "sha256": "3b3c83e38bdf15c32ee58c269b8aa55e8e7eea5072cb344229fd92f21a5f03c0",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [],
+      "audit_notes": [
+        "Master initial sans URL de référence dans le manifeste : preuve visuelle primaire à établir avant fidélité stricte."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_hollow_lake",
+      "name": "Lac des profondeurs",
+      "target_game": "Gears of War 2",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_hollow_lake/far.png",
+        "assets/stages/stage_hollow_lake/horizon.png",
+        "assets/stages/stage_hollow_lake/architecture.png",
+        "assets/stages/stage_hollow_lake/mid.png",
+        "assets/stages/stage_hollow_lake/floor.png",
+        "assets/stages/stage_hollow_lake/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/hollow_lake_gears2_boat_master.png",
+        "sha256": "d0c105fd3caa9dd404e15e2531408c3f10979030930d475beceadf49c464108e",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_hollow_lake_record.json",
+          "source_game": "Gears of War 2 — Displacement / Brackish Waters",
+          "catalog_target_game": "Gears of War 2",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-iii-gathering-storm/chapter-5-displacement",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A3C5E23.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture finale de Displacement, arche rocheuse et passage lacustre des Hollows; soldats et caisses occultantes exclus.",
+              "visual_reference_used": true,
+              "reference_sha256": "0584d6051e9e8143f679e31530fee7aedb34b506ae11f2c66f86144998e4a5c0"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-iii-gathering-storm/chapter-5-displacement",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A3C5E22.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture finale de Displacement, pont et bordages métalliques des bateaux locustes; référence du support de combat.",
+              "visual_reference_used": true,
+              "reference_sha256": "ed91305f469b7c79446abfb97ab6cd4685e1636899765083897b99e239fa13a3"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-iii-gathering-storm/chapter-6-brackish-waters",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A3C6E11.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Brackish Waters, lac, piliers lointains et brume derrière le Léviathan; créature exclue du décor.",
+              "visual_reference_used": true,
+              "reference_sha256": "ef2e29e286727b44fcaa6b0f4660f38e8230b245a7a10b7818ff70b48f304e93"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Fixer le moment précis de la séquence lacustre pour comparer la disposition des piliers et le plafond de la caverne.",
+            "Vérifier la largeur du pont de bateau et l’échelle des combattants avant intégration."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Support livré : pont du bateau locuste ; la fiche décrit un pont stable générique. Deux chapitres sont combinés, moment à verrouiller."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_stromson",
+      "name": "Forêt de Stromson",
+      "target_game": "Gears of War 2",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_stromson/far.png",
+        "assets/stages/stage_stromson/horizon.png",
+        "assets/stages/stage_stromson/architecture.png",
+        "assets/stages/stage_stromson/mid.png",
+        "assets/stages/stage_stromson/floor.png",
+        "assets/stages/stage_stromson/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/stromson_forest_gears2_master.png",
+        "sha256": "f0e5db2fc4fe9b422d1f018a6849a90c24ef518f16e70af7805a8e19e54da41b",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_stromson_record.json",
+          "source_game": "Gears of War 2 — Rolling Thunder",
+          "catalog_target_game": "Gears of War 2",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-1-tip-of-the-spear/chapter-3-rolling-thunder",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/032-091_act_01-02-web-resources/image/A1C3E06.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Gears of War 2 du derrick D28 Marilyn immobilisé dans la végétation de Stromson; référence de silhouette et de matériaux du véhicule de décor.",
+              "visual_reference_used": true,
+              "reference_sha256": "71c5018bb63b61acba8ad6873692045afd3e95965eab26eaa85ba68ed4d07614"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-1-tip-of-the-spear/chapter-3-rolling-thunder",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/032-091_act_01-02-web-resources/image/A1C3E07.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Gears of War 2 des soutènements de béton, roches et végétation du bord de route.",
+              "visual_reference_used": true,
+              "reference_sha256": "b8b59a687e67d00770920bd90e1cda83b6d84c55838fbfcabec0dc688ac6d17c"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-1-tip-of-the-spear/chapter-3-rolling-thunder",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/032-091_act_01-02-web-resources/image/A1C3E03.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Gears of War 2 de la forêt et des montagnes; les personnages et créatures au premier plan sont exclus.",
+              "visual_reference_used": true,
+              "reference_sha256": "6cf745a3c59e7b137441e3d9e5e61aa66337c67e2c4a036d2dc90027d35b5233"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer le derrick D28 et le profil du talus avec des captures HD du jeu original.",
+            "Valider l’échelle du véhicule de décor et la largeur du plan de combat."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Route avec derrick de Rolling Thunder ; proportions fines du véhicule extrapolées de captures limitées."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_jacinto",
+      "name": "Jacinto au bord de la chute",
+      "target_game": "Gears of War 2",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_jacinto/far.png",
+        "assets/stages/stage_jacinto/horizon.png",
+        "assets/stages/stage_jacinto/architecture.png",
+        "assets/stages/stage_jacinto/mid.png",
+        "assets/stages/stage_jacinto/floor.png",
+        "assets/stages/stage_jacinto/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+        "sha256": "0e92959dcf4623e39b706198e2f0d4b9d2f4a05eed7ef888cbe448d0dab25c98",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_jacinto_record.json",
+          "source_game": "Gears of War 2 — Tenuous Footing",
+          "catalog_target_game": "Gears of War 2",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture d’ouverture de Tenuous Footing dans Gears of War 2 : gouffre urbain enfumé, terrasses, bâtiments et structure de grue à droite.",
+              "visual_reference_used": true,
+              "reference_sha256": "136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer silhouettes et ornements des façades avec des captures HD de Tenuous Footing.",
+            "Vérifier l’échelle de la plateforme de combat face au gouffre et à la grue."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Une capture du gouffre/collapse seulement ; panorama urbain et profondeurs cachées recomposés."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_anvil_gate",
+      "name": "Anvil Gate",
+      "target_game": "Gears of War 3",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_anvil_gate/far.png",
+        "assets/stages/stage_anvil_gate/horizon.png",
+        "assets/stages/stage_anvil_gate/architecture.png",
+        "assets/stages/stage_anvil_gate/mid.png",
+        "assets/stages/stage_anvil_gate/floor.png",
+        "assets/stages/stage_anvil_gate/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/anvil_gate_gears3_master.png",
+        "sha256": "2de63569563bfc261baf61774c03ce150bff3060dd3625eaf3a50440b3885399",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_anvil_gate_record.json",
+          "source_game": "Gears of War 3",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-3/chapter-1-unbreakable",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/06-WALK-act01-act03-web-resources/image/011_Act3.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "publisher": "Prima Games",
+              "scope": "Capture de la cour intérieure : porte 02, murs métalliques, passerelles et abris en bois. Référence visuelle principale.",
+              "visual_reference_used": true
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-3/chapter-1-unbreakable",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/06-WALK-act01-act03-web-resources/image/002_Act3.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "publisher": "Prima Games",
+              "scope": "Capture des escaliers et piliers de la forteresse, utilisée comme référence secondaire de matériaux et de construction.",
+              "visual_reference_used": true
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer l’état de la porte et les emblèmes aux vues de la cour choisie dans Gears of War 3.",
+            "Contrôler l’échelle, la lisibilité des combattants et l’emplacement du sol en situation."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Cour de la porte 02 uniquement ; ne couvre pas toute la forteresse ni tous les angles de la rencontre."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_sovereign_deck",
+      "name": "Pont du Sovereign",
+      "target_game": "Gears of War 3",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_sovereign_deck/far.png",
+        "assets/stages/stage_sovereign_deck/horizon.png",
+        "assets/stages/stage_sovereign_deck/architecture.png",
+        "assets/stages/stage_sovereign_deck/mid.png",
+        "assets/stages/stage_sovereign_deck/floor.png",
+        "assets/stages/stage_sovereign_deck/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/sovereign_deck_gears3_master.png",
+        "sha256": "49d7c80ac132b7eab1f3dcac72d45c4327e52f96a8cc7f113dcd703566dc2ab1",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_sovereign_deck_record.json",
+          "source_game": "Gears of War 3 — Anchored / Abandon Ship",
+          "catalog_target_game": "Gears of War 3",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-1/chapter-1-anchored",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/06-WALK-act01-act03-web-resources/image/012_Act1.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Anchored du pont jardiné et de la superstructure du Sovereign, Gears of War 3.",
+              "visual_reference_used": true,
+              "reference_sha256": "776dec01bb81931229aae2c749a311c644dc29a004cf217159e38ad1a7727a48"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-1/chapter-1-anchored",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/06-WALK-act01-act03-web-resources/image/013_Act1.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture rapprochée Anchored des potagers, passerelles, grilles, conteneurs et bouées du pont.",
+              "visual_reference_used": true,
+              "reference_sha256": "263a9192f465eda9860d15248e6d2ef4f0c39270ed8064af9052ee99484ea982"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-1/chapter-2-abandon-ship",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/06-WALK-act01-act03-web-resources/image/020_Act1.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture Abandon Ship des grandes canalisations jaunes et équipements du pont; personnages et incendies exclus.",
+              "visual_reference_used": true,
+              "reference_sha256": "0077ac05ffedc92f4fcacba55ca9477e5e028c16a79464e055b647bbbfeba85a"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer la silhouette supérieure du poste de commandement, les bras de grue et les tuyaux à une capture panoramique du pont.",
+            "Vérifier l’échelle du potager par rapport au plan de combat avant intégration."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Pont extérieur jardiné ; la coque complète et les autres états du navire ne sont pas représentés."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_azura_tower",
+      "name": "Azura et la tour",
+      "target_game": "Gears of War 3",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_azura_tower/far.png",
+        "assets/stages/stage_azura_tower/horizon.png",
+        "assets/stages/stage_azura_tower/architecture.png",
+        "assets/stages/stage_azura_tower/mid.png",
+        "assets/stages/stage_azura_tower/floor.png",
+        "assets/stages/stage_azura_tower/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/azura_tower_gears3_terrace_master.png",
+        "sha256": "1cb67c0e1d6bcf1e2cccfdd3f9dafc3b949d78d764cb2f838f04d94a53844970",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_azura_tower_record.json",
+          "source_game": "Gears of War 3 — Threshold",
+          "catalog_target_game": "Gears of War 3",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-5/chapter-4-threshold",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/07-WALK-act04-act05-web-resources/image/055_Act5.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture finale de Threshold montrant la façade de Pinnacle Tower depuis l’hôtel, au-delà des fontaines.",
+              "visual_reference_used": true,
+              "reference_sha256": "3edd6f277e695371c6b3f88a3be29566989ebad53382a689f16c51ea55c25e4b"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-5/chapter-4-threshold",
+              "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-war-3-eguide/07-WALK-act04-act05-web-resources/image/057_Act5.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture finale du chemin de marbre devant l’entrée de la tour; colonnes rosées, arches, balustrades, fontaines et détails architecturaux.",
+              "visual_reference_used": true,
+              "reference_sha256": "dfa9e3ef2e33bcee15942dce6aad56aea8aea7f421ba51ee1c93ef4674d21fff"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-war-3-eguide/campaign-walkthrough/act-5/chapter-4-threshold",
+              "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-3-eguide/07-WALK-act04-act05-web-resources/image/056_Act5.jpg",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Capture finale des fontaines et jardinières sur la terrasse extérieure de la tour; soldats, tirs et interface exclus.",
+              "visual_reference_used": true,
+              "reference_sha256": "353f13d23d457dfb35bd992748ede2c927b61cd5572dde09acc79b113f0395bd"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer l’entrée, les statues en niches et les fontaines au parcours exact devant Pinnacle Tower.",
+            "Valider l’échelle du plan de combat et l’heure d’éclairage retenue avant intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Terrasse et fontaines de Threshold : sommet entier de Pinnacle Tower et océan absents des références retenues, pourtant requis par le schéma initial. Ne pas substituer cette terrasse au sommet du combat final."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_halvo_plaza",
+      "name": "Place de Halvo Bay",
+      "target_game": "Gears of War Judgment",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_halvo_plaza/far.png",
+        "assets/stages/stage_halvo_plaza/horizon.png",
+        "assets/stages/stage_halvo_plaza/architecture.png",
+        "assets/stages/stage_halvo_plaza/mid.png",
+        "assets/stages/stage_halvo_plaza/floor.png",
+        "assets/stages/stage_halvo_plaza/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/halvo_plaza_judgment_courthouse_night_master.png",
+        "sha256": "836444c4e0dbc80dcd66e9e809a1c13c0912cd826f32d9ab58887ec8abb63bb2",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_halvo_plaza_record.json",
+          "source_game": "Gears of War: Judgment",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "title": "Gears of War Judgment — Plaza for the Tyran Dead",
+              "url": "https://www.gamepressure.com/gearsofwarjudgment/plaza-for-the-tyran-dead/z14bfe",
+              "source_type": "secondary_gameplay_screenshot",
+              "image_url": "https://www.gamepressure.com/gearsofwarjudgment/gfx/word/598695140.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/halvo_guide_1.jpg",
+              "visual_reference_used": true,
+              "description": "Capture de la place et du tribunal pendant le combat contre Karn ; architecturalement utile malgré le personnage, les obstacles et le HUD.",
+              "reference_sha256": "6101dd94009d95fb6b4f12dad9fd55edf7f8d15b13884d47053ca1a48db124da"
+            },
+            {
+              "title": "Gears of War Judgment — Plaza for the Tyran Dead, façade de proximité",
+              "url": "https://www.gamepressure.com/gearsofwarjudgment/plaza-for-the-tyran-dead/z14bfe",
+              "source_type": "secondary_gameplay_screenshot",
+              "image_url": "https://www.gamepressure.com/gearsofwarjudgment/gfx/word/598695171.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/halvo_guide_3.jpg",
+              "visual_reference_used": true,
+              "description": "Capture du même combat nocturne ; corniche, fenêtres et pierre de la façade, partiellement occultées par le boss.",
+              "reference_sha256": "80d74fc7826427c19d628257c2721fa9108720d0cf842119566b349517360493"
+            },
+            {
+              "title": "Gears of War Judgment Walkthrough — The Courthouse",
+              "url": "https://primagames.com/news/gears-war-judgment-walkthrough-part-2-2",
+              "source_type": "licensed_game_guide",
+              "visual_reference_used": false,
+              "description": "Identification du chapitre Plaza for the Tyran Dead et du combat final de Karn."
+            }
+          ],
+          "qa_remaining_checks": [
+            "La géométrie de la place, les proportions et la caméra sont recomposées pour un décor latéral ; le plan exact du niveau n’est pas validé.",
+            "Références secondaires de faible résolution et partiellement occultées : détails fins de sculpture, symboles et textures restent à confronter à des captures directes haute résolution.",
+            "Conserver comme candidat jusqu’à validation humaine de l’édition Judgment ; aucune certification de fidélité 1:1."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Références finales secondaires, petites et occultées ; éclairage nocturne diffère de la direction diurne initiale, sans erreur d’opus constatée."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_tactics_depot",
+      "name": "Cour de ravitaillement",
+      "target_game": "Gears Tactics",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_tactics_depot/far.png",
+        "assets/stages/stage_tactics_depot/horizon.png",
+        "assets/stages/stage_tactics_depot/architecture.png",
+        "assets/stages/stage_tactics_depot/mid.png",
+        "assets/stages/stage_tactics_depot/floor.png",
+        "assets/stages/stage_tactics_depot/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/tactics_depot_cog_industrial_courtyard_master.png",
+        "sha256": "5218cd6ddb22b4511bc42b1ac1b4c9cc55b215c48e4e9147af4148ac9e3f9ae3",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_tactics_depot_record.json",
+          "source_game": "Gears Tactics",
+          "catalog_target_game": "Gears Tactics",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://polygonsatwork.com/projects/8l9LbE",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/110/313/large/akash-dholakia-gears-tactics-act1b-01.jpg?1587913534",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Akash Dholakia : environnement final COG Industrial de Gears Tactics, entrée d’entrepôt au toit semi-circulaire, maçonnerie et ornements industriels.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/tactics_industrial_0.jpg",
+              "reference_sha256": "b96cbd216bfd7651659251a5adf0fa2591d34db79fc0343afd906952fb1fb8cc"
+            },
+            {
+              "page_url": "https://polygonsatwork.com/projects/8l9LbE",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/110/309/large/akash-dholakia-gears-tactics-act1b-05.jpg?1587913525",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Akash Dholakia : intérieur industriel final, caisses vertes, garde-corps, béton peint, passerelles et texture de manutention ; source de vocabulaire visuel uniquement.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/tactics_industrial_2.jpg",
+              "reference_sha256": "2a064a44c8d2964a16ab47a95ff29d48b77e0f805be13aa8873ab0bbae7d6206"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Contrôler l’échelle des entrées et des accessoires avec les combattants.",
+            "Valider la lisibilité des pieds sur les marques jaunes et l’état de ruine souhaité pour cette création."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Composition originale de cour logistique inspirée du biome COG Industrial ; pas un dépôt canonique nommé."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_tactics_lab",
+      "name": "Laboratoire d’Ukkon",
+      "target_game": "Gears Tactics",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_tactics_lab/far.png",
+        "assets/stages/stage_tactics_lab/horizon.png",
+        "assets/stages/stage_tactics_lab/architecture.png",
+        "assets/stages/stage_tactics_lab/mid.png",
+        "assets/stages/stage_tactics_lab/floor.png",
+        "assets/stages/stage_tactics_lab/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/stage_tactics_lab.png",
+        "sha256": "a6a25b7e57c0b4eb5407903f94c49ef3c1f8a0e0acf2b55e72a379fc3892d1f0",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_tactics_lab_record.json",
+          "source_game": "Gears Tactics — concept de production Acte 3",
+          "catalog_target_game": "Gears Tactics",
+          "variant_relation": "concept_art_candidate",
+          "sources": [
+            {
+              "page_url": "https://maltelangheim.com/gears-tactics-world-design/",
+              "image_url": "https://images.squarespace-cdn.com/content/v1/55c76692e4b0ec8d22d4cdbe/1789236017333-IW8JOGQOL1DUEKQ21I1Z/Act3Finale_ArenaFeedback.jpg",
+              "source_type": "primary_production_concept_art",
+              "artist": "Malte Langheim — concept et direction artistique",
+              "scope": "Act3Finale_ArenaFeedback : vue d’ensemble de la plateforme et du puits industriel, trois grandes conduites raccordées à la paroi. Concept de production, pas une capture certifiée du niveau final.",
+              "visual_reference_used": true,
+              "reference_sha256": "322bcb53c4cb0448dd4a33e5825ccfa34b4c844a84ea314882ac2a6675b4e176"
+            },
+            {
+              "page_url": "https://maltelangheim.com/gears-tactics-world-design/",
+              "image_url": "https://images.squarespace-cdn.com/content/v1/55c76692e4b0ec8d22d4cdbe/1789236017464-MEGLJGTZU0LO8RX80R1S/Act3Finale_BossMomentConcept.jpg",
+              "source_type": "primary_production_concept_art_context_only",
+              "artist": "Malte Langheim",
+              "scope": "Concept de confrontation servant uniquement à confirmer le contexte de la finale; non fourni au générateur et boss non intégré dans le décor.",
+              "visual_reference_used": false,
+              "reference_sha256": "03bee458c07b25efe31c9c1d88b960a032c6d12c15842dd2a223c31d92ec0631"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer ce concept à une vue du laboratoire dans le jeu final avant validation de l’édition.",
+            "Contrôler les fixtures, l’implantation des conduites et l’échelle de la plateforme dans le moteur."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Concept primaire Act3 Finale, non capture finale du jeu ; correspondance au laboratoire final restant à confirmer."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_settlement5",
+      "name": "Settlement 5",
+      "target_game": "Gears of War 4",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_settlement5/far.png",
+        "assets/stages/stage_settlement5/horizon.png",
+        "assets/stages/stage_settlement5/architecture.png",
+        "assets/stages/stage_settlement5/mid.png",
+        "assets/stages/stage_settlement5/floor.png",
+        "assets/stages/stage_settlement5/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/settlement5_gears4_security_gate_master.png",
+        "sha256": "eb98a87dde4f186cb2ab31853aa334b88cbf251dbdd6ab086e18ef93bca1e109",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_settlement5_record.json",
+          "source_game": "Gears of War 4",
+          "catalog_target_game": "Gears of War 4",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://mediumrare.artstation.com/projects/gJ31YE",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/019/243/667/large/aryan-hanbeck-raid-screenshot-4.jpg?1562702139",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Aryan Hanbeck : rue du niveau Raid de Gears 4, tour centrale, façades modulaires, portail et arbres d’automne.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/raid_final_1.jpg",
+              "reference_sha256": "26a21ddf6698dfc70d954e45c5201cdad09aed6e7a0f62fbed3345332238a7f1"
+            },
+            {
+              "page_url": "https://mediumrare.artstation.com/projects/gJ31YE",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/019/243/649/large/aryan-hanbeck-raid-screenshot-21.jpg?1562657999",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Aryan Hanbeck : portail de Settlement 5 en cours de construction, poutres apparentes, grue jaune, voies encastrées et matériaux de chantier.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/raid_final_2.jpg",
+              "reference_sha256": "defaaeb3449b058900c4b180e714cbca912c0131aaa7e9e93d7175f6aa937f2b"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Contrôler proportions de la tour, portail et emblèmes sur captures du parcours Settlement 5.",
+            "Valider rails à fleur du sol et échelle des combattants sur la bande basse."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Deux angles finaux de Raid fusionnés ; tour, portail et grue rapprochés, géométrie exacte non attestée."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_swarm_hive",
+      "name": "Ruche de l’Essaim",
+      "target_game": "Gears of War 4",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_swarm_hive/far.png",
+        "assets/stages/stage_swarm_hive/horizon.png",
+        "assets/stages/stage_swarm_hive/architecture.png",
+        "assets/stages/stage_swarm_hive/mid.png",
+        "assets/stages/stage_swarm_hive/floor.png",
+        "assets/stages/stage_swarm_hive/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/swarm_hive_gears4_infested_chamber_master.png",
+        "sha256": "89831ec30c08374180e6191ce7ec68624b67390c52a04cb59d85f76e7935ab82",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_swarm_hive_record.json",
+          "source_game": "Gears of War 4",
+          "catalog_target_game": "Gears of War 4",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://ccrumpler.artstation.com/projects/zW3l6",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/003/782/337/large/clinton-crumpler-highresscreenshot00044-copy.jpg?1477435078",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Clinton Crumpler : salle voûtée envahie par l’Essaim, piliers décorés, cocons translucides et cordons organiques finaux de Gears 4.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/swarm_environment_4.jpg",
+              "reference_sha256": "f5230d3b34477f7cd3aa9b2d1610aeb63ac051638927f95ca541f3574cbcd548"
+            },
+            {
+              "page_url": "https://ccrumpler.artstation.com/projects/zW3l6",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/003/782/341/large/clinton-crumpler-ingame-01-copy.jpg?1477435082",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Clinton Crumpler : gros plan des cocons, vrilles et matières humides de l’Essaim en jeu; source de détails matériels, sans prétendre reproduire cette grotte exacte.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/swarm_environment_0.jpg",
+              "reference_sha256": "01bc83c1f34b73dfece7e45e18af84a74e68dba426213f2d84f8493d16b237e5"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les formes des cocons et les motifs de peau aux modèles finaux.",
+            "Valider le contraste du décor sombre et que les nervures plates ne gênent pas la bande de combat."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Type de chambre infestée et matériaux finaux, pas une salle canonique nommée ; nombre de voûtes/cocons recomposé."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_tollen_dam",
+      "name": "Tollen Dam",
+      "target_game": "Gears of War 4",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_tollen_dam/far.png",
+        "assets/stages/stage_tollen_dam/horizon.png",
+        "assets/stages/stage_tollen_dam/architecture.png",
+        "assets/stages/stage_tollen_dam/mid.png",
+        "assets/stages/stage_tollen_dam/floor.png",
+        "assets/stages/stage_tollen_dam/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/tollen_dam_gears4_entrance_master.png",
+        "sha256": "968a28bca88f54fd531866d4da2ebec1598bef0dd791e634b36e2fb13829e24f",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_tollen_dam_record.json",
+          "source_game": "Gears of War 4",
+          "catalog_target_game": "Gears of War 4",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://mediumrare.artstation.com/projects/YaoWw6",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/019/243/135/large/aryan-hanbeck-dam-new-2.jpg?1562655930",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Aryan Hanbeck : vue finale de la cour d’entrée de Tollen Dam, façade du barrage et grands visages sculptés, bâtiments de service et canalisations.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/tollen_final_2.jpg",
+              "reference_sha256": "1a019ccdd15fea4addff3cfab17a37fb0335909260c84432bffb96f385594870"
+            },
+            {
+              "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/campaign/act-4/chapter-4-powerless",
+              "source_type": "official_licensed_strategy_guide",
+              "scope": "Identification narrative et contexte du barrage dans le chapitre Powerless; aucune image de cette page n’a été passée à la génération.",
+              "visual_reference_used": false
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer rapports de hauteur et nombre de travées à la cour d’entrée en jeu.",
+            "Valider contraste nocturne et échelle du sol avec les sprites des combattants."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Master de la cour d’entrée du barrage ; ne couvre pas le cœur infesté ni tous les volumes de la rencontre Hive Beast."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_new_hope",
+      "name": "New Hope",
+      "target_game": "Gears 5",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_new_hope/far.png",
+        "assets/stages/stage_new_hope/horizon.png",
+        "assets/stages/stage_new_hope/architecture.png",
+        "assets/stages/stage_new_hope/mid.png",
+        "assets/stages/stage_new_hope/floor.png",
+        "assets/stages/stage_new_hope/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/new_hope_gears5_corridor_master.png",
+        "sha256": "97ad89f2f84fcd212262c3248e0070832bc2d584ad7b25f9cce7e613a3b83fa8",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_new_hope_record.json",
+          "source_game": "Gears 5 — Acte II, Forest for the Trees",
+          "catalog_target_game": "Gears 5",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://kezo.artstation.com/projects/GXWKR1",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/533/587/large/keswick-allen-gow5-act2-hope-08a.jpg?1568147539",
+              "source_type": "production_artist_portfolio",
+              "artist": "Keswick Allen — lead level artist; level art Michael Marraffa, Mark Sayson et William Busby",
+              "scope": "Capture finale du couloir de New Hope dans Forest for the Trees, Gears 5 Acte II; tuyaux, contreforts métalliques et brèche enneigée.",
+              "visual_reference_used": true,
+              "reference_sha256": "6b39725121dc324bf09bf61561f52c7c2cb73a7b4e9a9da3d22ce1c0f4170d3f"
+            },
+            {
+              "page_url": "https://kezo.artstation.com/projects/GXWKR1",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/532/721/large/keswick-allen-gow5-act2-hope-02a.jpg?1568145592",
+              "source_type": "production_artist_portfolio",
+              "artist": "Keswick Allen — lead level artist",
+              "scope": "Deuxième capture finale du couloir de New Hope Gears 5, utilisée pour le carrelage, les encadrements et les panneaux muraux.",
+              "visual_reference_used": true,
+              "reference_sha256": "38ca7ff2fbcd8da37da14aee039be628de1f3cd8e4370791b42ec2049837bc1e"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les travées et l’emplacement des ouvertures avec des captures supplémentaires de New Hope Gears 5.",
+            "Valider la portion de couloir et l’échelle de combat avant intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Couloir gelé précis ; distribution des travées et brèche recomposées, heure nocturne non attestée."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_kadar_lab",
+      "name": "Laboratoire sous le mont Kadar",
+      "target_game": "Gears 5",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_kadar_lab/far.png",
+        "assets/stages/stage_kadar_lab/horizon.png",
+        "assets/stages/stage_kadar_lab/architecture.png",
+        "assets/stages/stage_kadar_lab/mid.png",
+        "assets/stages/stage_kadar_lab/floor.png",
+        "assets/stages/stage_kadar_lab/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/kadar_lab_gears5_containment_chamber_master.png",
+        "sha256": "2547f4f32e06fb5346c7da87bf2ff0fd814182ecc4c8fe39adeca9138587bd80",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_kadar_lab_record.json",
+          "source_game": "Gears 5",
+          "catalog_target_game": "Gears 5",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://mediumrare.artstation.com/projects/4bxJqY",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/992/223/large/aryan-hanbeck-kadar5.jpg?1569955804",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "Aryan Hanbeck, art director : capture finale Gears 5 Mt Kadar montrant la chambre à cuve sphérique dans la caverne gelée. La correspondance exacte avec toute l’arène de la Matriarch n’est pas attestée par cette vue unique.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/kadar_final_4.jpg",
+              "reference_sha256": "dc2c3fcba09063c2b717414e0e51252bda5ca21316f9ada0fcd9d70073d40fcc"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer la portion représentée au parcours exact et à l’arène de la Matriarch.",
+            "Valider le nombre des cuves, la structure du socle et l’échelle du plan de combat."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Chambre de confinement à cuve sphérique ; ne prouve pas une restitution complète de l’arène de la Matriarche."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_vasgar_airport",
+      "name": "Aéroport de Vasgar",
+      "target_game": "Gears 5",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_vasgar_airport/far.png",
+        "assets/stages/stage_vasgar_airport/horizon.png",
+        "assets/stages/stage_vasgar_airport/architecture.png",
+        "assets/stages/stage_vasgar_airport/mid.png",
+        "assets/stages/stage_vasgar_airport/floor.png",
+        "assets/stages/stage_vasgar_airport/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/vasgar_airport_gears5_terminal_master.png",
+        "sha256": "e5c3bfc05740ca554587fab0c09a9bff503584b2deaf72efe665629b47212bab",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_vasgar_airport_record.json",
+          "source_game": "Gears 5",
+          "catalog_target_game": "Gears 5",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://willtparker.com/projects/d8QvdK",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/893/large/william-taylor-parker-mp-vasgar-1.jpg?1600881263",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "William Taylor-Parker : vue plongeante finale de la zone de contrôle, portiques de sécurité, kiosques et matériaux du terminal de Vasgar.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/vasgar_0.jpg",
+              "reference_sha256": "5b4a0b535e87c18b83ea1e60ff1a52f7d3cc89f4e3da12780f50b79f80a72c91"
+            },
+            {
+              "page_url": "https://willtparker.com/projects/d8QvdK",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/943/large/william-taylor-parker-mp-vasgar-4.jpg?1600881321",
+              "source_type": "primary_artist_final_game_environment",
+              "scope": "William Taylor-Parker : terminal ruiné, mosaïques dorées, emblème ailé, plafond éventré et sable rouge; vue principale pour le cadrage.",
+              "visual_reference_used": true,
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/vasgar_3.jpg",
+              "reference_sha256": "4e3460540bb030be87d4a31858af64cdf84c566763eb3d51a9a56b84620af1a7"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer la disposition du terminal au parcours multijoueur Vasgar.",
+            "Contrôler l’échelle des portiques et la hauteur de sol avec les combattants avant intégration."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Terminal de la carte multijoueur Vasgar ; ne pas le présenter comme reproduction de tout l’aéroport de campagne."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_new_ephyra",
+      "name": "Rempart de New Ephyra",
+      "target_game": "Gears 5",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_new_ephyra/far.png",
+        "assets/stages/stage_new_ephyra/horizon.png",
+        "assets/stages/stage_new_ephyra/architecture.png",
+        "assets/stages/stage_new_ephyra/mid.png",
+        "assets/stages/stage_new_ephyra/floor.png",
+        "assets/stages/stage_new_ephyra/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/new_ephyra_gears5_final_battlement_master.png",
+        "sha256": "40eb80e7d052335d56782953f9251e28257c389cb03d23273794b34a0c6818ed",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_new_ephyra_record.json",
+          "source_game": "Gears 5 — Act IV Chapter 2: The Fall",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "title": "Gears 5: Act 4 Chapter 2 — The Fall, rempart pendant le combat final",
+              "url": "https://www.gamepressure.com/gears-5/chapter-2-the-fall/zdcb53",
+              "source_type": "secondary_gameplay_screenshot",
+              "image_url": "https://www.gamepressure.com/gears-5/gfx/word/172497796.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/ephyra_final_guide_13.jpg",
+              "visual_reference_used": true,
+              "description": "Vue du plateau de combat final : plaques de sol, défenses basses, grue et ruines extérieures, partiellement cachées par le Kraken.",
+              "reference_sha256": "fc161632e6ae426de00557c37b46b892121ceb91e3eb27fe7c5d4e425bcddd5b"
+            },
+            {
+              "title": "Gears 5: Act 4 Chapter 2 — The Fall, canon du rempart",
+              "url": "https://www.gamepressure.com/gears-5/chapter-2-the-fall/zdcb53",
+              "source_type": "secondary_gameplay_screenshot",
+              "image_url": "https://www.gamepressure.com/gears-5/gfx/word/172497781.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/ephyra_final_guide_12.jpg",
+              "visual_reference_used": true,
+              "description": "Capture finale à proximité du canon électromagnétique bleu ; précise sa silhouette, les surfaces du rempart et les bâtiments ruinés visibles autour du Kraken.",
+              "reference_sha256": "6e969c8fa5279c0b7985e567c1bb2539a7404dd8084e7c21d9a265a0445bc750"
+            },
+            {
+              "title": "Gears 5 boss fight guide — Final Kraken battle",
+              "url": "https://www.shacknews.com/article/113841/gears-5-boss-fight-guide",
+              "source_type": "secondary_game_guide",
+              "visual_reference_used": false,
+              "description": "Confirme le combat au sommet de la muraille et l’usage du canon ; source de contexte, non preuve des détails d’architecture."
+            },
+            {
+              "title": "Cesar Rizo — Gears5 Ephyra wall",
+              "url": "https://rizo.artstation.com/projects/PmZ95B",
+              "source_type": "primary_production_concept",
+              "visual_reference_used": false,
+              "description": "Concept primaire de façade étudié puis écarté du prompt : le décor demandé est le chemin supérieur du rempart, documenté par les captures finales."
+            }
+          ],
+          "qa_remaining_checks": [
+            "Le Kraken masque une grande partie du panorama dans les captures : la ville centrale est recomposée à partir des silhouettes visibles, sans validation 1:1.",
+            "Caméra et largeur du plateau adaptées au combat latéral ; position exacte des caisses, défenses et canon, proportions et détails fins restent à vérifier.",
+            "Sources visuelles finales secondaires de 720 pixels de large ; une comparaison avec capture directe haute résolution est nécessaire avant certification."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Sources finales secondaires en 720 px, ville largement occultée par le Kraken ; panorama reconstruit."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_galangi_beach",
+      "name": "Plage de Galangi",
+      "target_game": "Gears 5 Hivebusters",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_galangi_beach/far.png",
+        "assets/stages/stage_galangi_beach/horizon.png",
+        "assets/stages/stage_galangi_beach/architecture.png",
+        "assets/stages/stage_galangi_beach/mid.png",
+        "assets/stages/stage_galangi_beach/floor.png",
+        "assets/stages/stage_galangi_beach/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/stage_galangi_beach.png",
+        "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_galangi_beach_record.json",
+          "source_game": "Gears 5 — Hivebusters",
+          "catalog_target_game": "Gears 5 — Hivebusters",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://bruno.artstation.com/projects/L3BZev",
+              "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+              "video_url": "https://cdn.artstation.com/p/video_sources/000/228/020/montage-helicopter.mp4",
+              "source_type": "production_artist_portfolio",
+              "artist": "Bruno Afonseca — cinématiques et VFX",
+              "scope": "Affiche native du montage de cinématiques d’hélicoptère : plage, rochers côtiers, palmiers, feux et écume. Source visuelle de la plage; vidéo non reproduite et aucune animation livrée.",
+              "visual_reference_used": true,
+              "reference_sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer l’implantation et l’éclairage avec plusieurs vues finales de la plage.",
+            "Vérifier l’échelle et le contraste des combattants devant le sable et la jungle."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Une affiche de montage cinématique, pas plusieurs vues finales de la plage ; implantation et lumière adaptées."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_galangi_volcano",
+      "name": "Intérieur volcanique de Galangi",
+      "target_game": "Gears 5 Hivebusters",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_galangi_volcano/far.png",
+        "assets/stages/stage_galangi_volcano/horizon.png",
+        "assets/stages/stage_galangi_volcano/architecture.png",
+        "assets/stages/stage_galangi_volcano/mid.png",
+        "assets/stages/stage_galangi_volcano/floor.png",
+        "assets/stages/stage_galangi_volcano/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/stage_galangi_volcano.png",
+        "sha256": "b43cb01e8300a7e50f420847de1957b66cf9d1b25cb10d4a099d67df3829a341",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_galangi_volcano_record.json",
+          "source_game": "Gears 5 — Hivebusters",
+          "catalog_target_game": "Gears 5 — Hivebusters",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://magazine.artstation.com/2020/12/the-coalition-gears-5-hivebusters-art-blast/",
+              "image_url": "https://cdn.artstation.com/magazine/uploads/2020/12/stef-velzeboer-lava2-wide.jpg",
+              "source_type": "production_artist_portfolio",
+              "artist": "Stef Velzeboer — The Coalition",
+              "scope": "Vue publiée dans l’Art Blast de production : grotte, coulées de lave et racines suspendues. Référence principale.",
+              "visual_reference_used": true,
+              "reference_sha256": "8d139a2ad54f60019e8609ad0ca052989248410650c348e554be72c2b8f08c93"
+            },
+            {
+              "page_url": "https://dakkon.artstation.com/projects/3dr0OD",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/033/190/703/4k/boyd-mckenzie-1-volcano.jpg?1608699401",
+              "source_type": "production_artist_portfolio",
+              "artist": "Boyd McKenzie — The Coalition",
+              "scope": "Path – Volcano, vue de niveau final. Référence secondaire pour la matière volcanique et le contexte Galangi; architecture extérieure non transposée.",
+              "visual_reference_used": true,
+              "reference_sha256": "9d929e1f231dd0837c6689bd773be60af595d1b09ac2ca2bfa75ba9f95c8cb79"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer la forme précise des parois et des racines aux vues finales du niveau.",
+            "Vérifier l’échelle des personnages et la lisibilité devant la lave dans le moteur."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Grotte documentée, mais feuillage vert latéral emprunté à une référence extérieure : mélange de sous-zones à contrôler."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_training_hangar",
+      "name": "Hangar de simulation CGU",
+      "target_game": "Création pour Gears of War Combats",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_training_hangar/far.png",
+        "assets/stages/stage_training_hangar/horizon.png",
+        "assets/stages/stage_training_hangar/architecture.png",
+        "assets/stages/stage_training_hangar/mid.png",
+        "assets/stages/stage_training_hangar/floor.png",
+        "assets/stages/stage_training_hangar/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/stage_training_hangar.png",
+        "sha256": "cfc3681e40b19b396bb9262c8067d9d96120fb99fefc189b472c208e6b1736de",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_training_hangar_record.json",
+          "source_game": "Création pour Gears of War Combats",
+          "catalog_target_game": "Création pour Gears of War Combats",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://dvids.artstation.com/projects/4b2eRW",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/439/159/medium/julius-peters-gears-5-traininggrounds-013.jpg?1567768155",
+              "source_type": "production_artist_portfolio_style_only",
+              "artist": "Julius Peters — The Coalition",
+              "scope": "Matériaux COG modernes, parois modulaires et consoles de Training Grounds. Le hangar proposé n’est pas une carte officielle.",
+              "visual_reference_used": true,
+              "reference_sha256": "fde81f18c1ad0e432db30c03922f003a0ba2be3f687e36c1808c3b34d6215002"
+            },
+            {
+              "page_url": "https://dvids.artstation.com/projects/4b2eRW",
+              "image_url": "https://cdna.artstation.com/p/assets/images/images/020/439/166/medium/julius-peters-gears-5-traininggrounds-006.jpg?1567768169",
+              "source_type": "production_artist_portfolio_style_only",
+              "artist": "Julius Peters — The Coalition",
+              "scope": "Vocabulaire des structures d’essai et du métal peint; implantation d’origine non reproduite.",
+              "visual_reference_used": true,
+              "reference_sha256": "027f17befdf1bac55b9adc99e3eb863326c4e2c5f02441e879993a5c614d3fb2"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Vérifier l’échelle et la lisibilité de l’arène avec les combattants."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Création du projet ; Training Grounds est une référence de matériaux uniquement, aucune fidélité à un lieu canonique revendiquée."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_training_range",
+      "name": "Terrain de simulation CGU",
+      "target_game": "Création pour Gears of War Combats",
+      "catalog_path": "data/stages.json",
+      "formal_layer_schema_present": true,
+      "formal_layer_count": 6,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [
+        "assets/stages/stage_training_range/far.png",
+        "assets/stages/stage_training_range/horizon.png",
+        "assets/stages/stage_training_range/architecture.png",
+        "assets/stages/stage_training_range/mid.png",
+        "assets/stages/stage_training_range/floor.png",
+        "assets/stages/stage_training_range/foreground.png"
+      ],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/stage_training_range.png",
+        "sha256": "f228c3da7ab5e012b4ac1359fa0dac23e0c333398e83c638904d6b23731a3217",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_training_range_record.json",
+          "source_game": "Création pour Gears of War Combats",
+          "catalog_target_game": "Création pour Gears of War Combats",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://dvids.artstation.com/projects/4b2eRW",
+              "image_url": "https://cdna.artstation.com/p/assets/images/images/020/439/166/medium/julius-peters-gears-5-traininggrounds-006.jpg?1567768169",
+              "source_type": "production_artist_portfolio_style_only",
+              "artist": "Julius Peters — The Coalition",
+              "scope": "Vocabulaire COG des structures d’exercice et du métal peint. Ne prouve pas l’existence de cette piste; composition entièrement originale pour le projet.",
+              "visual_reference_used": true,
+              "reference_sha256": "027f17befdf1bac55b9adc99e3eb863326c4e2c5f02441e879993a5c614d3fb2"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Vérifier l’échelle de la piste et la lisibilité des combattants dans le moteur."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Création du projet ; piste et implantation originales, à évaluer en lisibilité et cohérence de style."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_gridlock_gow4",
+      "name": "Gridlock",
+      "target_game": "Gears of War 4",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v6/gridlock_gow4_master.png",
+        "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": true
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v6/gridlock_record.json",
+          "source_game": "Gears of War 4",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://macer.artstation.com/projects/3n1Rv",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+              "scope": "Capture de production de la map Gears 4 publiée par son artiste Matthew Macer ; clocher, hôtel, pavillon, rue et matériaux."
+            },
+            {
+              "page_url": "https://macer.artstation.com/projects/3n1Rv",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/583/large/matthew-macer-gridlock-hotel-building.jpg?1505691225",
+              "scope": "Vue complémentaire de l’hôtel et de la tour ; conserver version Gears 4."
+            },
+            {
+              "page_url": "https://macer.artstation.com/projects/3n1Rv",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/577/large/matthew-macer-gridlock-sniper-tower-2.jpg?1505691205",
+              "scope": "Bâtiment du sniper et matériaux de la façade ; référence de lieu et non carte orthographique."
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les proportions des façades et l’implantation des voitures avec la map finale Gears 4.",
+            "Produire séparément ciel, silhouettes lointaines, architecture, véhicules, plan de combat et premier plan.",
+            "Ce PNG aplati ne constitue pas des calques de parallaxe ni une reproduction géométrique 1:1 de la map."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Version Gears 4 confirmée par artiste de production ; master frontal adapté, positions de véhicules et proportions non métriques."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_ritual_g5",
+      "name": "Ritual",
+      "target_game": "Gears 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+        "sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_ritual_g5_record.json",
+          "source_game": "Gears 5",
+          "catalog_target_game": "Gears 5",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://dakkon.artstation.com/projects/kD55Jn",
+              "image_url": "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213",
+              "source_type": "production_artist_portfolio",
+              "artist": "Boyd McKenzie — lead level artist",
+              "scope": "Capture finale de la cour de Ritual dans Gears 5, publiée par le lead level artist de la carte.",
+              "visual_reference_used": true,
+              "reference_sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les motifs du monument et la largeur du piédestal aux captures finales sous plusieurs angles.",
+            "Valider l’échelle des combattants et la hauteur de la bande de sol avant intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Le catalogue V6 parle de concepts ; le journal V10 utilise désormais une capture finale de Boyd McKenzie. Détails du monument et racines encore non validés."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_tomb_g5",
+      "name": "Tomb",
+      "target_game": "Gears 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+        "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v10/stage_tomb_g5_record.json",
+          "source_game": "Gears 5 — Operation 6",
+          "catalog_target_game": "Gears 5",
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+              "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+              "source_type": "production_artist_portfolio",
+              "artist": "Adam Bodden — level artist",
+              "scope": "Capture finale en mode spectateur multijoueur de Tomb, Gears 5 Operation 6, publiée par un artiste responsable de la carte.",
+              "visual_reference_used": true,
+              "reference_sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les reliefs et l’implantation des monuments avec plusieurs vues finales de Tomb.",
+            "Contrôler l’échelle du plan de combat avant intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Capture finale Gears 5 Operation 6 ; ne pas confondre avec Tomb of the Unknown de Gears 1. Une vue ne verrouille pas les sculptures."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_village_g5",
+      "name": "Village",
+      "target_game": "Gears 5 — Operation 8 Drop 2",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v7/village_gears5_master.png",
+        "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v7/village_record.json",
+          "source_game": "Gears 5 — Operation 8 Drop 2",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+              "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg",
+              "scope": "Capture officielle de l’intérieur de la map Village, Gears 5 Operation 8 ; seule référence fournie au générateur."
+            },
+            {
+              "page_url": "https://tiedie.artstation.com/projects/QrbnJ4",
+              "scope": "Présentation de production de Dylan Abernethy confirmant sa contribution à Village ; contexte documentaire, non utilisée comme image d’entrée."
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les sculptures, le nombre de lanternes et les rapports de dimensions avec plusieurs vues du niveau final.",
+            "Produire séparément arrière-plan, colonnes, autel, sol et premier plan ; le PNG est un master aplati.",
+            "Établir l’échelle des combattants et les limites du plan de combat dans la scène jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Master de l’intérieur cérémoniel ; le quai et les huttes décrits au catalogue ne sont pas couverts par ce cadrage."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_dawn_g5",
+      "name": "Dawn",
+      "target_game": "Gears 5 — Operation 8 Drop 2",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v7/dawn_gears5_master.png",
+        "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v7/dawn_record.json",
+          "source_game": "Gears 5 — Operation 8 Drop 2",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+              "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+              "scope": "Capture officielle de Dawn dans Gears 5 Operation 8 ; seule référence fournie au générateur, sans réemploi d’une capture de Gears 4."
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les dimensions, implantations et détails des cabanes, machines et voies ferrées avec plusieurs vues de la map finale.",
+            "Séparer ciel, falaises, machines, cabanes, accessoires et sol en calques ; le master seul ne fournit aucune parallaxe.",
+            "Définir l’échelle des combattants et les limites de la scène ; topologie originale non reproduite à l’identique."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Capture officielle Gears 5 Operation 8 unique ; ne pas remplacer par Dawn Gears 4. Machines/cabanes recomposées."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_river_g5",
+      "name": "River",
+      "target_game": "Gears 5 — Operation 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/river_gears5_tavern_master.png",
+        "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_river_g5_record.json",
+          "source_game": "Gears 5 — Operation 5",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+              "source_type": "official_publisher_announcement",
+              "scope": "Annonce officielle de la carte River dans Operation 5; confirmation d’édition, sans image fournie au générateur.",
+              "visual_reference_used": false
+            },
+            {
+              "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+              "source_type": "production_artist_portfolio",
+              "artist": "Julius Peters",
+              "scope": "Capture de l’intérieur de taverne de River, publiée par un artiste de la carte; référence visuelle directe.",
+              "visual_reference_used": true
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer les arches, les moulures, la charpente et les silhouettes visibles par les ouvertures aux captures de River Gears 5.",
+            "Vérifier le plancher et l’échelle des combattants en situation avant activation dans une arène."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Intérieur de taverne uniquement ; géométrie globale du niveau et extérieurs non couverts."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_clocktower_g5",
+      "name": "Clocktower",
+      "target_game": "Gears 5 — Operation 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v9/clocktower_gears5_master.png",
+        "sha256": "b97db88ba5866082ba8f6eb187bb07cb210b9bc3eb18f3b6290fb59b4d00a332",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v9/stage_clocktower_g5_record.json",
+          "source_game": "Gears 5 — Operation 5",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+              "source_type": "official_publisher_announcement",
+              "scope": "Annonce officielle de Clocktower dans Operation 5; contexte de version.",
+              "visual_reference_used": false
+            },
+            {
+              "page_url": "https://mt145.artstation.com/projects/KrJDg4",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/033/497/495/large/mike-tam-g5-clocktower-overhex-map.jpg?1609783890",
+              "source_type": "production_artist_portfolio",
+              "artist": "Mike Tam — UI Artist",
+              "scope": "Capture du niveau Gears 5 sous une surimpression de plan UI. Seul l’environnement visible derrière le plan sert de référence; la partie occultée ne constitue pas une preuve de géométrie.",
+              "visual_reference_used": true
+            }
+          ],
+          "qa_remaining_checks": [
+            "Obtenir des captures sans surimpression pour contrôler l’arc central, les sculptures et les distances.",
+            "Vérifier cadran, nombre de colonnes, ornements et lumière à la version Gears 5, distincte de Gears 1/3/4.",
+            "Contrôler l’échelle du plan de combat avant intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Version Gears 5 documentée via vue tactique avec interface ; ce n’est pas Gridlock. Proportions architecturales restent à contrôler."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_nexus_g5",
+      "name": "Nexus",
+      "target_game": "Gears 5 — Operation 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v8/nexus_gears5_master.png",
+        "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v8/nexus_record.json",
+          "source_game": "Gears 5 — Operation 5",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+              "source_type": "official_publisher_announcement",
+              "scope": "Annonce officielle confirmant Nexus dans Operation 5, forteresse locuste sous le mont Kadar avec rivières d’Imulsion ; contexte documentaire, pas une image d’entrée.",
+              "visual_reference_used": false
+            },
+            {
+              "page_url": "https://abodden.artstation.com/projects/xJekrm",
+              "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+              "source_type": "production_artist_portfolio",
+              "artist": "Adam Bodden — level art",
+              "scope": "Capture de production du niveau Nexus ; l’auteur indique son travail de terrain, set dressing et finition. Vue principale de la galerie humide, capsule bleue à droite et lueurs d’Imulsion à gauche.",
+              "visual_reference_used": true,
+              "reference_sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb"
+            },
+            {
+              "page_url": "https://abodden.artstation.com/projects/xJekrm",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+              "source_type": "production_artist_portfolio",
+              "artist": "Adam Bodden — level art",
+              "scope": "Angle complémentaire de la capsule et des banquettes minérales ; image fournie au générateur pour contrôler matériaux, éclairage et volumes.",
+              "visual_reference_used": true,
+              "reference_sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Contrôler les détails de la capsule, le réseau des racines, les motifs locustes et les rapports d’échelle avec des captures supplémentaires du niveau final.",
+            "Séparer l’arrière-plan architectural, les lueurs, les piliers, les minéraux, la capsule et le sol en calques de parallaxe.",
+            "Vérifier la lisibilité des combattants sur les zones sombres et définir l’échelle de la scène jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Galerie précise documentée par deux captures finales, pas la totalité de Nexus ; capsule et racines à comparer."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_regency_g5",
+      "name": "Regency",
+      "target_game": "Gears 5 — Operation 5",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v8/regency_gears5_master.png",
+        "sha256": "5933e0e5a4e9d679b8a8bdad935fbda5165f699fbce59fbac0108dc6fe354fb6",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": true
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v8/regency_record.json",
+          "source_game": "Gears 5 — Operation 5",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+              "source_type": "official_publisher_announcement",
+              "scope": "Annonce officielle confirmant Regency dans Operation 5 et sa situation au-dessus des nuages ; contexte documentaire, pas une image d’entrée.",
+              "visual_reference_used": false
+            },
+            {
+              "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771",
+              "source_type": "production_artist_portfolio",
+              "artist": "Derek Patterson — éclairage",
+              "scope": "Capture de production complète de la terrasse, publiée par l’artiste ayant réalisé son éclairage. Référence principale pour la composition, l’aigle, la statue, la fontaine, le jardin et les nuages.",
+              "visual_reference_used": true,
+              "reference_sha256": "6a8e83c97b853f3488aa70e1a6c18abf6ec08053dde79ba1a30f2d8a97e6029e"
+            },
+            {
+              "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+              "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/081/large/derek-patterson-regency-002.jpg?1606150851",
+              "source_type": "production_artist_portfolio",
+              "artist": "Derek Patterson — éclairage",
+              "scope": "Deuxième capture du même niveau, façade et jardin. Référence complémentaire de matériaux et de couleurs ; sa façade n’est pas transposée dans la terrasse du premier angle.",
+              "visual_reference_used": true,
+              "reference_sha256": "6cf600611bdbed0f95c06a7bed64c082f9fe34f84e7e37829875cbe416db7cd1"
+            }
+          ],
+          "qa_remaining_checks": [
+            "Comparer plusieurs vues du niveau final pour les proportions de l’aigle, les motifs de la fontaine, les emblèmes et les dispositions exactes des jardinières.",
+            "Séparer ciel/nuages, monuments, végétation, sol et premier plan en véritables calques de parallaxe.",
+            "Établir l’échelle des combattants, les limites de l’arène et l’intégration jouable."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Terrasse de l’aigle documentée ; ne pas insérer la façade opposée du palais dans le même cadrage. Ornamental exact non certifié."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    },
+    {
+      "subject_id": "stage_ilima_raams_shadow",
+      "name": "Ilima — évacuation de Zeta",
+      "target_game": "Gears of War 3 — RAAM's Shadow",
+      "catalog_path": "data/production_catalog_v6.json",
+      "formal_layer_schema_present": false,
+      "formal_layer_count": 0,
+      "existing_formal_layer_files": [],
+      "missing_formal_layer_files": [],
+      "six_layer_pack_complete": false,
+      "master": {
+        "path": "assets/stages_v11/ilima_raams_shadow_evacuation_square_master.png",
+        "sha256": "80ede270bffeb12fd27d0ce94ca54da56eaf9d0aab135590b69cedd48db6c362",
+        "width": 1672,
+        "height": 941,
+        "mode": "RGB",
+        "has_transparency": false,
+        "technical_inspection": "decoded_and_hash_verified",
+        "visual_inspection_v17": false
+      },
+      "reference_records": [
+        {
+          "record": "data/generation_v11/stage_ilima_raams_shadow_record.json",
+          "source_game": "Gears of War 3 — RAAM's Shadow",
+          "catalog_target_game": null,
+          "variant_relation": "target_version_candidate",
+          "sources": [
+            {
+              "title": "Gears of War 3: RAAM’s Shadow DLC Review",
+              "url": "https://www.capsulecomputers.com.au/2011/12/gears-of-war-3-raams-shadow-dlc-review/",
+              "source_type": "secondary_gameplay_screenshot",
+              "image_url": "https://www.capsulecomputers.com.au/wp-content/uploads/2011/12/raams-shadow-review-01.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/ilima_capsule_0.jpg",
+              "visual_reference_used": true,
+              "description": "Capture du DLC dans une place d’Ilima : bâtiments classiques clairs, auvents orange, dôme et deux colonnes ; vue de jeu partiellement occultée par Barrick et le combat.",
+              "reference_sha256": "a67f68237168d3477b3aac40b7314c3885d3335bcef65eb1ee2d51854e46eca0"
+            },
+            {
+              "title": "RAAM’s Shadow — galerie de 30 captures avant sortie",
+              "url": "https://doope.jp/2011/1120772.html",
+              "source_type": "contemporary_press_gameplay_screenshot",
+              "image_url": "https://doope.jp/media/11q4/img4163_26.jpg",
+              "reference_local_path": "/workspace/scratch/207fbd1207b7/research_stages_v11/ilima_doope_20.jpg",
+              "visual_reference_used": true,
+              "description": "Seconde capture de la même place du DLC, avec vue élargie sur la façade, le dôme, les colonnes et l’atmosphère ; publication tierce de captures du jeu, pas un portfolio primaire.",
+              "reference_sha256": "72d82009a71db050fc4c67596d5b373ac58eb9de2c6ff75f9a4b03eaa8ed6c05"
+            },
+            {
+              "title": "Gears of War 3 RAAM’s Shadow — annonce relayée",
+              "url": "https://jeuvideo.afjv.com/news/4181_gears_of_war_3_raam_s_shadow.htm",
+              "source_type": "publisher_announcement_mirror",
+              "visual_reference_used": false,
+              "description": "Identification du DLC et de l’évacuation d’Ilima par Zeta."
+            }
+          ],
+          "qa_remaining_checks": [
+            "Sources visuelles secondaires en 600 pixels de large : les détails de moulures et textures sont reconstruits, pas certifiés 1:1.",
+            "La caméra et la géométrie de la place ont été adaptées au combat latéral, avec suppression des trous et du combat ; plan canonique exact à comparer.",
+            "Vérifier l’échelle du dôme, des colonnes, des murets et des ouvertures sur des captures directes haute résolution avant validation."
+          ]
+        }
+      ],
+      "audit_notes": [
+        "Sources visuelles secondaires de 600 px ; ville du DLC avant engloutissement, ne pas mélanger avec Ilima Gears 2."
+      ],
+      "common_missing_work": [
+        "Six calques indépendants et registration",
+        "Contrôle des régions occultées après séparation",
+        "Échelle/sol et cadrage du moteur",
+        "QA aux extrêmes de parallaxe et mouvement réduit"
+      ],
+      "fidelity_1to1_certified": false
+    }
+  ],
+  "additional_ephyra": {
+    "path": "assets/stage_ephyra.png",
+    "subject_id": "stage_ephyra",
+    "category": "stage",
+    "name": "Ephyra",
+    "source_variant": "Gears of War 2006",
+    "purpose": "stage_master",
+    "origin_batch": "initial_2026-11-19",
+    "metadata_records": [
+      "production/history/initial_2026-11-19/assets_manifest.json"
+    ],
+    "source_urls": [],
+    "qa_notes": [
+      "Master de composition inspiré, lieu exact et architecture à confronter au jeu"
+    ],
+    "quality_state": "candidate",
+    "variant_relation": "target_version_candidate",
+    "selection_priority": 10,
+    "asset_id": "assets_stage_ephyra_png",
+    "sha256": "3e5dc9544ded1a605efbcbbb0bed1125001aa0b8d5ca2cae49033ba24deb6ff3",
+    "size_bytes": 2929191,
+    "width": 1897,
+    "height": 829,
+    "mode": "RGB",
+    "format": "PNG",
+    "alpha": null,
+    "has_transparency": false,
+    "technical_status": "image_decoded_and_alpha_measured",
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "animation_status": "not_produced",
+    "selection_status": "selected_reference",
+    "prototype_integration": "static_reference"
+  },
+  "priority_stage_plans": [
+    {
+      "priority": 1,
+      "subject_id": "stage_gridlock_gow4",
+      "source_game": "Gears of War 4",
+      "scene_scope": "Place horloge/Coastal Hotel de Gridlock",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "registration_master": {
+        "path": "assets/stages_v6/gridlock_gow4_master.png",
+        "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      "primary_reference_ids": [
+        "gridlock_belltower",
+        "gridlock_hotel",
+        "gridlock_sniper"
+      ],
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_anchor_normalized_y": 0.8074074074074075,
+      "layer_plan": [
+        {
+          "layer_role": "far",
+          "layer_id": "stage_gridlock_gow4_far",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0.014,
+          "alpha": false,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/far.png",
+          "content": "Ciel bleu-gris et nuages seuls, opaque sur tout le cadre ; aucune architecture ni véhicule.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "horizon",
+          "layer_id": "stage_gridlock_gow4_horizon",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0.052,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+          "content": "Silhouettes urbaines lointaines désaturées derrière les repères principaux, alpha ailleurs. Ne pas introduire la mer du contrechamp dans cette vue.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "architecture",
+          "layer_id": "stage_gridlock_gow4_architecture",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0.126,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/architecture.png",
+          "content": "Tour horloge ajourée, hôtel incurvé et enseignes, pavillon à cloche, bâtiment sniper/statue et façade de gare ; lierre attaché aux structures. Conserver leur alignement du master, sans sky ni sol baked.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "mid",
+          "layer_id": "stage_gridlock_gow4_mid",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0.227,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/mid.png",
+          "content": "Voitures corrodées, caisses, murets et détails proches uniquement derrière la bande jouable ; alpha ailleurs. Pas de bâtiment principal dupliqué.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "floor",
+          "layer_id": "stage_gridlock_gow4_floor",
+          "z": 2,
+          "parallax_x": 1,
+          "parallax_y": 1,
+          "alpha": true,
+          "collision": true,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+          "content": "Chaussée plate continue à partir de y545, asphalte fissuré, joints et reflets modérés. Aucun véhicule, caisse, marche ni couverture verticale.",
+          "draw_phase": "background_before_fighters",
+          "floor_apron_top_y": 480,
+          "floor_physical_anchor_y": 545,
+          "production_followup": "Raccord V17 corrigé par nouvelle génération : tablier étendu vers y480, dessiné derrière architecture et mid. Aucun pixel retouché par script ; sol physique inchangé à y545."
+        },
+        {
+          "layer_role": "foreground",
+          "layer_id": "stage_gridlock_gow4_foreground",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0.392,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_gridlock_gow4/foreground.png",
+          "content": "Briques et herbes très basses aux deux coins, centre transparent ; pas de voiture au premier plan devant les pieds.",
+          "draw_phase": "after_fighters_before_hud"
+        }
+      ],
+      "complete_primary_scene_views_available": true,
+      "orthographic_or_hidden_geometry_proof": false,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "priority": 2,
+      "subject_id": "stage_regency_g5",
+      "source_game": "Gears 5 — Operation 5",
+      "scene_scope": "Terrasse extérieure de l’aigle de Regency",
+      "composition_id": "stage_regency_g5_v17",
+      "registration_master": {
+        "path": "assets/stages_v8/regency_gears5_master.png",
+        "sha256": "5933e0e5a4e9d679b8a8bdad935fbda5165f699fbce59fbac0108dc6fe354fb6",
+        "size": [
+          1672,
+          941
+        ]
+      },
+      "primary_reference_ids": [
+        "regency_001",
+        "regency_003",
+        "regency_004"
+      ],
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_anchor_normalized_y": 0.8074074074074075,
+      "layer_plan": [
+        {
+          "layer_role": "far",
+          "layer_id": "stage_regency_g5_far",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0.014,
+          "alpha": false,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_regency_g5/far.png",
+          "content": "Ciel bleu et cirrus hauts seuls, opaque ; aucun monument ni mer de nuages basse.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "horizon",
+          "layer_id": "stage_regency_g5_horizon",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0.052,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_regency_g5/horizon.png",
+          "content": "Mer de nuages blanche et petite tour lointaine visibles dans le master ; alpha au-dessus/ailleurs, pas de balustrade locale.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "architecture",
+          "layer_id": "stage_regency_g5_architecture",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0.126,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_regency_g5/architecture.png",
+          "content": "Aigle doré avec halo en rouage et socle, statue drapée à gauche, fontaine en coupe à droite, balustrade et mâts bleus. Ne pas ajouter la façade opposée du palais.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "mid",
+          "layer_id": "stage_regency_g5_mid",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0.227,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_regency_g5/mid.png",
+          "content": "Jardinières ivoire/or, haies, fleurs blanches/mauves, vases et marches en retrait ; tous les obstacles restent derrière y545.",
+          "draw_phase": "background_before_fighters"
+        },
+        {
+          "layer_role": "floor",
+          "layer_id": "stage_regency_g5_floor",
+          "z": 2,
+          "parallax_x": 1,
+          "parallax_y": 1,
+          "alpha": true,
+          "collision": true,
+          "file": "assets/stage_layers_v17/stage_regency_g5/floor.png",
+          "content": "Dalles planes beige/ivoire continues à partir de y545, joints et incrustations or, fine limite bleue arrière, aucun bac ou vase sur la bande.",
+          "draw_phase": "background_before_fighters",
+          "floor_apron_top_y": 480,
+          "floor_physical_anchor_y": 545,
+          "production_followup": "Raccord V17 corrigé par nouvelle génération : tablier étendu vers y480, dessiné derrière architecture et mid. Aucun pixel retouché par script ; sol physique inchangé à y545."
+        },
+        {
+          "layer_role": "foreground",
+          "layer_id": "stage_regency_g5_foreground",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0.392,
+          "alpha": true,
+          "collision": false,
+          "file": "assets/stage_layers_v17/stage_regency_g5/foreground.png",
+          "content": "Lèvres de jardinière/fleurs limitées aux coins inférieurs ; centre transparent, pas de monument devant les combattants.",
+          "draw_phase": "after_fighters_before_hud"
+        }
+      ],
+      "complete_primary_scene_views_available": true,
+      "orthographic_or_hidden_geometry_proof": false,
+      "fidelity_1to1_certified": false
+    }
+  ],
+  "primary_references": [
+    {
+      "id": "gridlock_belltower",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+      "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+      "bytes": 931193,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Vue principale : tour horloge structurelle ouverte, hôtel incurvé aux enseignes COASTAL HOTEL/HOTEL, clocher indépendant et gare derrière, voitures rouillées et chaussée fissurée. Bande de crédits en bas à exclure des productions.",
+      "bytes_modified": false
+    },
+    {
+      "id": "gridlock_overgrown_road",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_overgrown_road.jpg",
+      "sha256": "b75999c8f36310c1c5486f80de65cd119ed98874e77b9731b8cda2a365d3c635",
+      "bytes": 1052513,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/007/372/544/large/matthew-macer-gridlock-overgrown-spawn.jpg?1505690985",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Approche végétalisée, hôtel de dos, pickup usé, briques et feuillage jaune-vert ; détails secondaires de matière uniquement.",
+      "bytes_modified": false
+    },
+    {
+      "id": "gridlock_belltower_alt",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower_alt.jpg",
+      "sha256": "432147b842d7c06462a4773eb266586670ff99e60342ef8074c8db1877ade373",
+      "bytes": 1012935,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/007/372/580/large/matthew-macer-gridlock-belltower.jpg?1505691210",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Angle opposé confirmant le pavillon de cloche séparé, quai de station et ruines ; utile pour contours masqués, ne pas fusionner deux perspectives.",
+      "bytes_modified": false
+    },
+    {
+      "id": "gridlock_destroyed_road",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_destroyed_road.jpg",
+      "sha256": "4bf99965ba5c46bbaf4b6fdd243f2ee36b4d122f3388311442aece5075e7c60d",
+      "bytes": 898616,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/007/372/582/large/matthew-macer-gridlock-destroyed-spawn.jpg?1505691220",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Approche détruite, berline rouillée, chaussée brisée, mer et voilier au loin ; ne pas importer le bateau/rampe dans la place principale.",
+      "bytes_modified": false
+    },
+    {
+      "id": "gridlock_hotel",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_hotel.jpg",
+      "sha256": "8d1eee35159043c388929ddec8a6cf20fdfd9b8baef4bdfb8358d242a954a5fc",
+      "bytes": 848674,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/583/large/matthew-macer-gridlock-hotel-building.jpg?1505691225",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Façade et enseignes de l’hôtel, liens spatiaux avec la tour horloge, pierre/brique et lierre, voitures et passage piéton. Référence de détails sans changer le cadrage du master.",
+      "bytes_modified": false
+    },
+    {
+      "id": "gridlock_sniper",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_sniper.jpg",
+      "sha256": "7530e85e33b8bd6b346de28eb0d3e09835564cbe97b42a67ac099ddd1c8de377",
+      "bytes": 802307,
+      "width": 1920,
+      "height": 1224,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/577/large/matthew-macer-gridlock-sniper-tower-2.jpg?1505691205",
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Bâtiment de brique à toiture cuivre vert et statue de soldat sur le toit ; escaliers/arcades, mer visible à droite. Pas une cathédrale nouvelle.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_002",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_002.jpg",
+      "sha256": "6cf600611bdbed0f95c06a7bed64c082f9fe34f84e7e37829875cbe416db7cd1",
+      "bytes": 505835,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/081/large/derek-patterson-regency-002.jpg?1606150851",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Façade opposée du palais avec dômes et drapeaux. Matériaux/détails du même niveau seulement ; exclure cette façade du panorama de terrasse.",
+      "bytes_modified": false,
+      "historical_hash_matches": true
+    },
+    {
+      "id": "regency_001",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_001.jpg",
+      "sha256": "6a8e83c97b853f3488aa70e1a6c18abf6ec08053dde79ba1a30f2d8a97e6029e",
+      "bytes": 560758,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Terrasse principale : aigle or au halo denté, statue drapée vue arrière à gauche, fontaine en coupe, nuages, jardinières blanches et fleurs mauves, tapis bleus. Source principale de composition.",
+      "bytes_modified": false,
+      "historical_hash_matches": true
+    },
+    {
+      "id": "regency_003",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_003.jpg",
+      "sha256": "0b0d48f3dc577bc61cc57cb681dbf302138e909d0c09f3cac5a48a4a4555bb90",
+      "bytes": 485256,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/093/large/derek-patterson-regency-003.jpg?1606150863",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Autre terrasse extérieure avec aigle, fontaine, nuages et grands drapeaux. Confirme langage visuel, sans imposer sa topologie au master.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_004",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_004.jpg",
+      "sha256": "1775c655bd785644d595f15984af1d0fc06634f1b71ba4fa00d9890475c34fe8",
+      "bytes": 509402,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/334/108/large/derek-patterson-regency-004.jpg?1606150877",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Arche de jardin, treillis fleuris et jardinières : détails de matériaux. Autre sous-zone à ne pas insérer entière.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_006",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_006.jpg",
+      "sha256": "13a8a7492985b87bc0bf9187d7fba92d16076161a1c3b3fdaf0d6d23143389f1",
+      "bytes": 501300,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/334/126/large/derek-patterson-regency-006.jpg?1606150908",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Intérieur monumental à drapeaux et bustes ; contexte uniquement, exclu des références de génération extérieure.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_007",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_007.jpg",
+      "sha256": "fd75673bd1ea6ac5246a7ce0a9247e265f5171f288baa97a815d5c8f1267c8a5",
+      "bytes": 548012,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/334/134/large/derek-patterson-regency-007.jpg?1606150923",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Intérieur avec statue blanche et braseros ; contexte uniquement, pas de statues/blasons à importer dans le stage.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_005",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_005.jpg",
+      "sha256": "f99df87d97c07996970105ef7686573f39d9baab0f36ebe1cc5558d16ae1598a",
+      "bytes": 560379,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/117/large/derek-patterson-regency-005.jpg?1606150894",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Intérieur ouvert sur la terrasse ; seule la vue vers l’aigle confirme le contexte. Meubles, colonnes et plafonds exclus du stage retenu.",
+      "bytes_modified": false
+    },
+    {
+      "id": "regency_008",
+      "path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_008.jpg",
+      "sha256": "24a70ecd0ad18f11791d5ad05b1eab70b59603ddb7e2b3bf3a07d380dc6815c1",
+      "bytes": 502780,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "format": "JPEG",
+      "status": "downloaded_unmodified",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/334/069/large/derek-patterson-regency-008.jpg?1606150834",
+      "page_url": "https://partypat.artstation.com/projects/bKm1xa",
+      "source_type": "production_artist_final_game_screenshot",
+      "retrieval_method": "public_portfolio_visible_link_downloadMedia",
+      "visually_inspected_v17": true,
+      "inspection_observations": "Intérieur au mobilier, vitrines et inscriptions ; contexte uniquement, ne remplace aucun calque de terrasse.",
+      "bytes_modified": false
+    }
+  ],
+  "azura_decision": {
+    "rank": "deferred",
+    "reason": "Existing Threshold terrace source set supports facade/fountains only. Ocean and full tower required by the original schema have no retained image proof; less suitable than Gridlock/Regency for the first complete layered production.",
+    "existing_record": "data/generation_v10/stage_azura_tower_record.json"
+  },
+  "mercy_decision": {
+    "rank": "outside_current_catalog",
+    "reason": "No Mercy stage id or master in the 34-stage inventory. Do not silently add an unrelated 35th catalog stage."
+  },
+  "production_invariants": [
+    "Six independent full-frame PNGs per composition; no repeated flattened master, no strips masquerading as depth layers.",
+    "All images share logical 1200x675 registration and camera; no tight cropping around isolated objects. Source pixel dimensions may vary only if normalized alignment and aspect remain coherent.",
+    "Floor line fixed at y545 (80.7407407% height); clear playable band y545–675. Architecture, steps, cars and planters remain behind this band.",
+    "far fully opaque; horizon/architecture/mid/floor/foreground use real transparent alpha for non-content regions.",
+    "No script retouching or raster resizing. Preserve every generated/source image byte; size normalization only in Canvas rendering.",
+    "No source credit strip, portfolio border, HUD, active characters or weapons baked into any layer. Existing statues remain environmental monuments.",
+    "Hidden background fills revealed by separation are explicit composition adaptations and must be inspected; not certified unseen canon.",
+    "Foreground appears after fighters and before HUD, remains at the edges/bottom and uses opacity <=0.12 in tournament presentation.",
+    "No vertical parallax in playable prototype; floor, collision, actor positions and weakness indicators stay on original engine coordinates.",
+    "Modest horizontal parallax and reduced-motion mode; inspect both extremes for gaps, doubled geometry and occlusion.",
+    "Coherent pack is used only when all six roles decode and pass QA; otherwise use the corresponding existing static master atomically.",
+    "Do not alter archived masters or count stage_layer records as additional stage masters.",
+    "Production QA follow-up: floor apron may extend upward to y480, drawn behind architecture/mid; physical ground remains y545. This closes the independently observed sky gaps under props without editing raster bytes."
+  ],
+  "prototype_integration_plan": {
+    "owned_paths": [
+      "prototype/*",
+      "docs/qa_v17/"
+    ],
+    "selection": [
+      "Ephyra — existing reference",
+      "Gridlock — Gears of War 4",
+      "Regency — Gears 5"
+    ],
+    "required_behavior": [
+      "Stage selection independent of the three combat modes",
+      "Six layers composed at shared transform and floor y545",
+      "Foreground rendered after actors without masking HUD/telegraphs",
+      "Atomic fallback to selected stage master when any layer missing",
+      "Reduced motion freezes decorative offsets; gameplay unchanged",
+      "Build embeds actual available stage masters and layer images; no invented asset success"
+    ],
+    "focused_validation": [
+      "One renderer regression covering complete pack, missing role and stage switch without game-state changes",
+      "Floor anchor and foreground draw order",
+      "Native Canvas captures of both stages at central and extreme offsets once generated layers pass QA",
+      "Existing 16 prototype tests retained"
+    ],
+    "implementation_status": "implemented_and_native_canvas_validated",
+    "render_order": [
+      "far",
+      "horizon",
+      "floor",
+      "architecture",
+      "mid",
+      "actors",
+      "foreground",
+      "effects",
+      "HUD"
+    ],
+    "focused_test_result": "17 prototype tests pass: 16 retained plus one focused stage renderer regression",
+    "final_qa_report": "docs/qa_v17/render-report-v17.json",
+    "final_build_report": "docs/qa_v17/build-report-v17.json",
+    "final_loaded_assets": 19,
+    "final_captures": 13
+  }
+}

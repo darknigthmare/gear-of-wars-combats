@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V16"
+VERSION = "V17"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -24,6 +24,7 @@ CHAPTERS = [
     ("Personnages et creatures complementaires V14", "docs/production/CAST_AND_CREATURES_V14.md"),
     ("Reprise des references et revue des editions V15", "docs/production/REFERENCE_REVIEW_V15.md"),
     ("References fixes et integration visuelle V16", "docs/production/REFERENCE_REVIEW_V16.md"),
+    ("Personnages, costumes et decors en calques V17", "docs/production/REFERENCE_REVIEW_V17.md"),
 ]
 
 
@@ -122,6 +123,14 @@ def current_catalog(coverage: dict) -> str:
                 status += " · " + relation
             rows.append([f"`{item['id']}`", item["name"], edition, reference, status])
         sections += ["### " + title, table(["Identifiant", "Sujet", "Édition de la référence ou cible", "Fichier", "État"], rows)]
+        if title == "Stages":
+            layer_rows = [[item["name"], item.get("parallax_layer_count", 0),
+                           " · ".join(f"[{layer['role']}]({relative_link(ROOT / layer['path'])})"
+                                      for layer in item.get("parallax_layers", [])),
+                           item.get("parallax_status", "separate_layers_not_validated")]
+                          for item in entries if item.get("parallax_layer_count")]
+            if layer_rows:
+                sections.append(table(["Composition en calques", "Rôles présents / 6", "Fichiers indépendants", "État"], layer_rows))
     sections += [
         "### Donnees detaillees de conception",
         "Les fiches complètes sont conservées dans les données : [roster](../data/roster.json), [179 actions proposées](../data/movesets.json), [routes arcade](../data/arcade_routes.json), [campagne](../data/campaign.json), [boss](../data/bosses.json), [arènes](../data/stages.json) et [plan d'animation](../data/animation_plan.json). Les catalogues de production V6, V7 et V9 étendent ce périmètre sans modifier automatiquement ces fiches jouables.",
@@ -147,7 +156,28 @@ def requirements_section(matrix: dict) -> str:
 
 
 def verify_current_records(coverage: dict) -> None:
-    """Reject a stale same-day inventory, including records without images."""
+    """Reject stale journals independently of the last attempt shown per subject."""
+    schema = re.fullmatch(r"(\d+)(?:\.(\d+))?", str(coverage.get("schema_version", "0")))
+    requires_record_index = bool(schema and tuple(int(part or 0) for part in schema.groups()) >= (1, 4))
+    if "generation_records" in coverage or requires_record_index:
+        expected = coverage.get("generation_records")
+        if not isinstance(expected, dict):
+            raise ValueError(f"Coverage is stale: generation_records index is required; rerun src/consolidate_inventory.py --report-suffix {VERSION}")
+        current_paths = {
+            path.relative_to(ROOT).as_posix(): path
+            for directory in sorted((ROOT / "data").glob("generation_v*"))
+            if re.fullmatch(r"generation_v[1-9]\d*", directory.name)
+            for path in sorted(directory.glob("*.json"))
+        }
+        added = sorted(current_paths.keys() - expected.keys())
+        removed = sorted(expected.keys() - current_paths.keys())
+        if added or removed:
+            raise ValueError(f"Coverage is stale: generation record set changed (added: {added}; removed: {removed}); rerun src/consolidate_inventory.py --report-suffix {VERSION}")
+        for relative, path in current_paths.items():
+            if expected[relative] != hashlib.sha256(path.read_bytes()).hexdigest():
+                raise ValueError(f"Coverage is stale for generation record {relative}: rerun src/consolidate_inventory.py --report-suffix {VERSION}")
+    # Pre-1.4 archives retain their original per-subject verification. The display
+    # field and its current-pass asset checks also remain unchanged for new builds.
     current = {}
     aliases = read_json("production/asset_registry.json").get("character_id_aliases", {})
     for path in sorted((ROOT / f"data/generation_{VERSION.lower()}").glob("*.json")):
@@ -230,6 +260,7 @@ def build() -> dict:
             "- [Personnages et créatures complémentaires V14](#personnages-et-creatures-complementaires-v14)",
             "- [Reprise des références et revue des éditions V15](#reprise-des-references-et-revue-des-editions-v15)",
             "- [Références fixes et intégration visuelle V16](#references-fixes-et-integration-visuelle-v16)",
+            "- [Personnages, costumes et décors en calques V17](#personnages-costumes-et-decors-en-calques-v17)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -238,6 +269,7 @@ def build() -> dict:
         "## Etat courant",
         table(["Catégorie", "Avec référence", "Catalogue", "Sans référence"], rows),
         f"**{totals['active_png_files']} PNG actifs uniques** ; **{totals['archived_png_files']} révisions archivées** hors total actif. **{totals['canonical_fidelity_validated']} fidélités 1:1 certifiées** et **{totals['completed_animation_sets']} jeux d'animations complets**. Les catégories mesurent la présence d'au moins une référence, y compris partielle ou d'une autre édition ; elles ne mesurent pas la conformité finale. Ephyra reste un décor complémentaire, en dehors des 34 fiches de stages.",
+        f"Les décors comprennent **{totals['stage_master_png_files']} masters** et **{totals['stage_layer_png_files']} calques indépendants**. **{totals['stages_with_six_layer_candidates']} arènes** disposent des six rôles dans une composition candidate. Ces fichiers ne remplacent pas le master sélectionné et ne certifient pas une reproduction géométrique 1:1.",
         f"La provenance et les réserves figurent dans la [couverture courante](../production/coverage.json), le [manifeste des images](../production/asset_manifest.json), la [galerie](../Galerie_Personnages.html), le [listing {VERSION}](../docs/production/LISTING_{VERSION}.md) et la [reprise {VERSION}](../docs/production/REPRISE_{VERSION}.md). Les PDF, DOCX et classeurs V1 restent des livrables historiques ; cette bible {VERSION} est l'édition Markdown consolidée.",
         "### Trois sources originales conservees",
         table(["Document", "Octets", "SHA-256"], [
@@ -245,7 +277,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V16.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V17.md":
+            note = "Passe V17 : nouvelles identités documentées, costumes sur références complémentaires et premières compositions en six calques séparés."
+        elif relative == "docs/production/REFERENCE_REVIEW_V16.md":
             note = "Passe V16 : références statiques, sources et réserves, raccordement des illustrations existantes de deux boss au prototype."
         elif relative == "docs/production/REFERENCE_REVIEW_V15.md":
             note = "Revue V15 des nouvelles tentatives, de leurs limites et des identités de costumes ; images fixes seulement."
@@ -278,7 +312,12 @@ def build() -> dict:
         "sha256": hashlib.sha256(OUTPUT.read_bytes()).hexdigest(),
         "source_chapters_included": len(CHAPTERS) + 2, "requirements_included": 68, "acceptance_cases_included": 40,
         "runtime_implementation_claimed": False, "historical_binaries_rebuilt": False,
-        "runtime_visual_integration": ["Berserker illustration and toggle", "King Raven illustration and weakpoint overlay"],
+        "runtime_visual_integration": [
+            "Berserker illustration and toggle", "King Raven illustration and weakpoint overlay",
+            "Gridlock Gears of War 4 stage with six separate layers",
+            "Regency Gears 5 stage with six separate layers",
+            "Stage selection and reduced-motion preference",
+        ],
         "new_combat_mechanics_claimed": False,
         "inputs": [{"path": relative, "sha256": hashlib.sha256((ROOT / relative).read_bytes()).hexdigest()} for relative in inputs],
     }

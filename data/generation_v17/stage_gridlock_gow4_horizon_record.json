@@ -1,0 +1,1791 @@
+{
+  "id": "stage_gridlock_gow4_horizon",
+  "subject_id": "stage_gridlock_gow4",
+  "name": "Gridlock — horizon",
+  "category": "stage",
+  "source_game": "Gears of War 4",
+  "variant": "Gears of War 4 — calque horizon",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+    "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v6/gridlock_record.json",
+    "record_sha256": "1b77f0e1f034012976976f1cbbec06b8ad6729bc464016aee715b6519eb10ab4",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "layer_id": "stage_gridlock_gow4_horizon",
+  "layer_role": "horizon",
+  "composition_id": "stage_gridlock_gow4_v17",
+  "z": 1,
+  "parallax_x": 0.15,
+  "parallax_y": 0.052,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+  "source_review": "docs/references/stages_review_v17.json",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "gridlock_horizon",
+      "prompt": "Produce exactly ONE independent full-screen parallax layer for the Gridlock Gears of War 4 2D fighting stage. The first supplied image is the approved composition registration master; the other is a primary production screenshot by Matthew Macer for visual details. Maintain the first image's complete landscape 16:9 canvas, camera, scale and object positions. Do not zoom, center, tightly crop, or rearrange the layer's isolated content. Think of a 1200 by 675 canvas: the fighting foot baseline is y545 (80.74 percent down). Keep the existing detailed painted game-art rendering, colors and ruined Gridlock identity. No figures, weapons, HUD, credits, captions, source branding bands or extra panels. Output only the requested layer, not a finished composite. LAYER HORIZON ONLY: isolate and faithfully reconstruct only the very distant small desaturated urban silhouettes visible behind the foreground landmarks: faint city blocks, far roofs, and distant grey structures. Their upper edges begin about 38 to 50 percent down the original canvas and their bases extend to about 77 percent down. Preserve their original distant scale and registration; extend hidden lower silhouettes consistently. Absolutely exclude the near clock tower, Coastal Hotel, bell pavilion, sniper building, statue, station's near facade, vines, cars, crates, roads and all near props. Do not include any blue sky or cloudy opaque background. Transparent sky, gaps, and all space below 80 percent canvas height. True transparent full-screen layer with faint distant structures only.",
+      "prompt_sha256": "95580b4f70157040f49eb58485981e0d3232504540636702a470d260678a9a40",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v6/gridlock_gow4_master.png",
+          "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "repository_path": "assets/stages_v6/gridlock_gow4_master.png",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://macer.artstation.com/projects/3n1Rv",
+          "source_type": "production_artist_final_game_screenshot",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+          "scope": "Read-only stage inventory/source audit; no generation and no repository edits during this audit",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+          "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1224
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v17/gridlock_belltower.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-019f7900-9953-42ad-ad57-7d7d25d86243.png",
+      "native_output_sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+      "blocking_error": null
+    },
+    {
+      "call_id": "gridlock_horizon_refinement",
+      "prompt": "Correct ONLY this Gridlock distant-horizon parallax layer. Keep its full 1672 by 941 landscape canvas registration and true transparent background; do not tightly crop. Remove the two large distinctive buildings at the right: the stepped station tower and the domed station building. Those near station landmarks already exist on a separate architecture layer and must NOT be duplicated here. Replace their entire upper silhouettes with only small faint distant roof blocks of the same low scale as the left city silhouettes. The entire horizon skyline must stay between 40 and 67 percent of canvas height, with no tower or roof rising above 40 percent. Keep the low urban silhouettes soft, cool grey, desaturated and atmospheric as seen behind the main buildings in the second source image. Keep the lower fade around 66 to 68 percent canvas height; all space above the skyline and below 70 percent height is fully transparent. No named main landmark, no clock, no hotel, no bell, no statue, no station facade, no ground, no blue opaque sky. This is a corrective edit of a distant city layer only; preserve the complete wide scene canvas, not a finished composite.",
+      "prompt_sha256": "29b4ecea1a50cf64d144fe55348c4dac94ab9d9ad7ae46db957f38f944c50361",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-019f7900-9953-42ad-ad57-7d7d25d86243.png",
+          "sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://macer.artstation.com/projects/3n1Rv",
+          "source_type": "production_artist_final_game_screenshot",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+          "scope": "Read-only stage inventory/source audit; no generation and no repository edits during this audit",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+          "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1224
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v17/gridlock_belltower.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-2a388e4e-d6ba-44da-8072-fe92edfb43a7.png",
+      "native_output_sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Produce exactly ONE independent full-screen parallax layer for the Gridlock Gears of War 4 2D fighting stage. The first supplied image is the approved composition registration master; the other is a primary production screenshot by Matthew Macer for visual details. Maintain the first image's complete landscape 16:9 canvas, camera, scale and object positions. Do not zoom, center, tightly crop, or rearrange the layer's isolated content. Think of a 1200 by 675 canvas: the fighting foot baseline is y545 (80.74 percent down). Keep the existing detailed painted game-art rendering, colors and ruined Gridlock identity. No figures, weapons, HUD, credits, captions, source branding bands or extra panels. Output only the requested layer, not a finished composite. LAYER HORIZON ONLY: isolate and faithfully reconstruct only the very distant small desaturated urban silhouettes visible behind the foreground landmarks: faint city blocks, far roofs, and distant grey structures. Their upper edges begin about 38 to 50 percent down the original canvas and their bases extend to about 77 percent down. Preserve their original distant scale and registration; extend hidden lower silhouettes consistently. Absolutely exclude the near clock tower, Coastal Hotel, bell pavilion, sniper building, statue, station's near facade, vines, cars, crates, roads and all near props. Do not include any blue sky or cloudy opaque background. Transparent sky, gaps, and all space below 80 percent canvas height. True transparent full-screen layer with faint distant structures only.",
+  "prompt_sha256": "95580b4f70157040f49eb58485981e0d3232504540636702a470d260678a9a40",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v6/gridlock_gow4_master.png",
+      "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "repository_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+      "scope": "Read-only stage inventory/source audit; no generation and no repository edits during this audit",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+      "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1224
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/gridlock_belltower.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v6/gridlock_gow4_master.png",
+      "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "repository_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://macer.artstation.com/projects/3n1Rv",
+      "source_type": "production_artist_final_game_screenshot",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584",
+      "scope": "Read-only stage inventory/source audit; no generation and no repository edits during this audit",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+      "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1224
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/gridlock_belltower.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://macer.artstation.com/projects/3n1Rv",
+    "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-2a388e4e-d6ba-44da-8072-fe92edfb43a7.png",
+  "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+  "width": 1672,
+  "height": 941,
+  "byte_size": 488836,
+  "image_metadata": {
+    "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+    "size_bytes": 488836,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.804758,
+      "near_opaque_fraction_alpha_ge_240": 0.122643,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        444,
+        1672,
+        623
+      ],
+      "subject_margins_ltrb_px": [
+        0,
+        444,
+        0,
+        318
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": "1.0",
+      "pass": "V17",
+      "review_date": "2026-12-14",
+      "reviewer": "references_creatures",
+      "status": "completed_static_layer_composition_accepted_as_candidate",
+      "canonical_1to1_validated": false,
+      "scope": "Independent review of12 active final layer assets, with distinct historical QA for initial horizon/floors and fresh corrected-output checks. Diagnostic Canvas rendering only; no source PNG or repository file edits.",
+      "render_method": {
+        "engine": "@napi-rs/canvas native Canvas2D",
+        "canvas_dimensions": [
+          1200,
+          675
+        ],
+        "initial_order": [
+          "far",
+          "horizon",
+          "architecture",
+          "mid",
+          "floor",
+          "foreground"
+        ],
+        "placement": "Every complete source image drawn into0,0,1200,675 with its native alpha; no auto-cropping, masking, repainting or alpha-keying.",
+        "diagnostic_line_y": 545,
+        "current_horizon_recheck_order": [
+          "far",
+          "horizon",
+          "architecture",
+          "mid",
+          "floor",
+          "foreground"
+        ],
+        "note": "Final order and both regenerated floor hashes were freshly rendered and inspected. Initial findings are preserved as history, not attributed to replacement images.",
+        "initial_source_dimensions": [
+          1672,
+          941
+        ],
+        "final_source_dimensions_note": "Both corrected floor images are1671x941; other layers are1672x941. Every full image was normalized to the same1200x675 destination. No requirement or assumption of identical source width.",
+        "agreed_final_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "actors",
+          "foreground"
+        ],
+        "final_order_tested": true,
+        "final_static_render_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "foreground"
+        ],
+        "actors_in_this_image_review": false
+      },
+      "initial_assets": [
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-017799a9-63eb-4da7-8403-83a0cc2c9b90.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "7f4a51b8560922411384bf27143dc08e84ba48142d203ee6b381e30640522788",
+          "bytes": 1797069,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "alpha_note": "Opaque RGB far background by design; not a transparency failure.",
+          "id": "gridlock_far",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/far.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-019f7900-9953-42ad-ad57-7d7d25d86243.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+          "bytes": 735439,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.723256,
+          "alpha128_fraction": 0.203309,
+          "alpha128_bbox": [
+            0,
+            141,
+            1672,
+            593
+          ],
+          "id": "gridlock_horizon",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-3530b813-69cd-48b0-b046-bf4de0fa5784.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "478bdaab13d12cd660ae2e8576a96a3d96425c4a3b34ba9675e2276cc7bfa216",
+          "bytes": 2332782,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.426306,
+          "alpha128_fraction": 0.521032,
+          "alpha128_bbox": [
+            0,
+            15,
+            1672,
+            740
+          ],
+          "id": "gridlock_architecture",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/architecture.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-1c756c3d-3ef3-4c4e-ae8a-51ad477eab46.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "6dd348149f6fbcd042eacb255b2c73cf7736430dfd353102d6bcf33fbab6e7f0",
+          "bytes": 352563,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.921305,
+          "alpha128_fraction": 0.062462,
+          "alpha128_bbox": [
+            11,
+            592,
+            1672,
+            763
+          ],
+          "id": "gridlock_mid",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/mid.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-85ec2902-9b44-4cc4-9c61-0f89e755c8a7.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "65eb1398d235a07d049fe0801d404550d144e11d8e45ae588067dccaab5d10b5",
+          "bytes": 777046,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.791311,
+          "alpha128_fraction": 0.202756,
+          "alpha128_bbox": [
+            0,
+            750,
+            1672,
+            941
+          ],
+          "id": "gridlock_floor",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0f85c41e-f847-448c-8e4b-44dfe87b9823.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "afd5bb3d426add8dc105afdc8a937118e1f938422f9d58be3ea16c022887d4db",
+          "bytes": 125581,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.983801,
+          "alpha128_fraction": 0.010143,
+          "alpha128_bbox": [
+            0,
+            830,
+            1672,
+            941
+          ],
+          "id": "gridlock_foreground",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/foreground.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-527e9d83-b43a-4841-99a0-d134d540d22d.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "70964b14163e36c3b4701cdf114c6190ad0d91301b40782a181c28781f575e70",
+          "bytes": 1492729,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "alpha_note": "Opaque RGB far background by design; not a transparency failure.",
+          "id": "regency_far",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/far.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-984bd9b7-e68d-4c3d-ab69-7ec4fd458f99.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "ceff4d0ed51c38b2b3cf94d5f1d4fa4d7bb8cdff340adff04497d1b4798fc24b",
+          "bytes": 620617,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.758633,
+          "alpha128_fraction": 0.173735,
+          "alpha128_bbox": [
+            0,
+            316,
+            1672,
+            585
+          ],
+          "id": "regency_horizon",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/horizon.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-1c225c8d-5343-4e24-a5fa-45bf52978223.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "cce797a8a379d48fc3295ef1845244f80d46baf9b5d4387de5742da327d80206",
+          "bytes": 1153330,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.698207,
+          "alpha128_fraction": 0.238975,
+          "alpha128_bbox": [
+            0,
+            149,
+            1648,
+            693
+          ],
+          "id": "regency_architecture",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/architecture.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-5a3eafc5-a816-4eca-8b74-12d3d5943c87.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "3cabea2ce309729fe797ea414fe420b5f3ae1654d0fbe986d6cb2a40e21f3444",
+          "bytes": 754856,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.81806,
+          "alpha128_fraction": 0.163575,
+          "alpha128_bbox": [
+            0,
+            360,
+            1672,
+            717
+          ],
+          "id": "regency_mid",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/mid.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-ecfd6325-707c-4a54-bb68-2a983ef8b5f3.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "2408dfcb6ef672561e95fc5483494e56705f184a16795423aa5ae85d76067e59",
+          "bytes": 798142,
+          "alpha_extrema": [
+            0,
+            254
+          ],
+          "alpha_zero_fraction": 0.755763,
+          "alpha128_fraction": 0.234921,
+          "alpha128_bbox": [
+            0,
+            719,
+            1672,
+            941
+          ],
+          "id": "regency_floor",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/floor.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7da52c0b-224b-4e74-ad24-ed36be7cbfcf.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "e2ffac0c42427455fa147d6ae4ff64ba429c8f9870e42661f06067f6cb823b5a",
+          "bytes": 133933,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.980116,
+          "alpha128_fraction": 0.01823,
+          "alpha128_bbox": [
+            0,
+            821,
+            1672,
+            941
+          ],
+          "id": "regency_foreground",
+          "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/foreground.png",
+          "visual_inspection": "Native Canvas isolated checkerboard layer sheet plus1200x675 composite"
+        }
+      ],
+      "corrected_gridlock_horizon": {
+        "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-2a388e4e-d6ba-44da-8072-fe92edfb43a7.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGBA",
+        "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+        "bytes": 488836,
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "alpha_zero_fraction": 0.804758,
+        "alpha128_fraction": 0.142995,
+        "alpha128_bbox": [
+          0,
+          444,
+          1672,
+          623
+        ],
+        "id": "gridlock_horizon_corrected",
+        "asset_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+        "visual_inspection": "Raw RGBA image and fresh native Canvas full composite inspected",
+        "replaces_sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94"
+      },
+      "source_images_reviewed": [
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/gridlock_belltower.jpg",
+          "dimensions": [
+            1920,
+            1224
+          ],
+          "mode": "RGB",
+          "sha256": "de0d83c72de264460e0e477f0c4dc6255b9355f29bcb865232b4c000c9e7a66f",
+          "bytes": 931193,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1920,
+            1224
+          ],
+          "alpha_note": "Opaque RGB far background by design; not a transparency failure.",
+          "source_page": "https://macer.artstation.com/projects/3n1Rv",
+          "source_type": "Primary production-artist final-game screenshot",
+          "visually_inspected": true
+        },
+        {
+          "native_path": "/workspace/scratch/75cc2432ca95/references_v17/stages/regency_001.jpg",
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "mode": "RGB",
+          "sha256": "6a8e83c97b853f3488aa70e1a6c18abf6ec08053dde79ba1a30f2d8a97e6029e",
+          "bytes": 560758,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1920,
+            1013
+          ],
+          "alpha_note": "Opaque RGB far background by design; not a transparency failure.",
+          "source_page": "https://partypat.artstation.com/projects/bKm1xa",
+          "source_type": "Primary production-artist final-game screenshot",
+          "visually_inspected": true
+        }
+      ],
+      "support_metrics": [
+        {
+          "stage": "stage_gridlock_gow4",
+          "method": "Native Canvas source-over at1200x675, draw each full native image into same bounds; support excludes far and horizon",
+          "support_alpha128_rows": {
+            "490": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "495": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "500": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "505": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "510": {
+              "uncovered_pixels": 30,
+              "uncovered_intervals_x": [
+                [
+                  289,
+                  318
+                ]
+              ]
+            },
+            "515": {
+              "uncovered_pixels": 340,
+              "uncovered_intervals_x": [
+                [
+                  292,
+                  463
+                ],
+                [
+                  513,
+                  546
+                ],
+                [
+                  858,
+                  868
+                ],
+                [
+                  891,
+                  1013
+                ]
+              ]
+            },
+            "520": {
+              "uncovered_pixels": 554,
+              "uncovered_intervals_x": [
+                [
+                  292,
+                  553
+                ],
+                [
+                  608,
+                  615
+                ],
+                [
+                  725,
+                  1003
+                ]
+              ]
+            },
+            "525": {
+              "uncovered_pixels": 751,
+              "uncovered_intervals_x": [
+                [
+                  236,
+                  273
+                ],
+                [
+                  291,
+                  1003
+                ]
+              ]
+            },
+            "530": {
+              "uncovered_pixels": 1062,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  58
+                ],
+                [
+                  60,
+                  1034
+                ],
+                [
+                  1073,
+                  1100
+                ]
+              ]
+            },
+            "535": {
+              "uncovered_pixels": 1088,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  1050
+                ],
+                [
+                  1073,
+                  1109
+                ]
+              ]
+            },
+            "540": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "545": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "550": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "600": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            }
+          },
+          "floor_coverage_at_y545_pixels": 1200,
+          "canvas_width": 1200
+        },
+        {
+          "stage": "stage_regency_g5",
+          "method": "Native Canvas source-over at1200x675, draw each full native image into same bounds; support excludes far and horizon",
+          "support_alpha128_rows": {
+            "490": {
+              "uncovered_pixels": 20,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  11
+                ],
+                [
+                  1192,
+                  1199
+                ]
+              ]
+            },
+            "495": {
+              "uncovered_pixels": 406,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  242,
+                  400
+                ],
+                [
+                  473,
+                  494
+                ],
+                [
+                  537,
+                  631
+                ],
+                [
+                  776,
+                  886
+                ],
+                [
+                  1192,
+                  1199
+                ]
+              ]
+            },
+            "500": {
+              "uncovered_pixels": 638,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  240,
+                  399
+                ],
+                [
+                  474,
+                  493
+                ],
+                [
+                  539,
+                  982
+                ]
+              ]
+            },
+            "505": {
+              "uncovered_pixels": 773,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  233,
+                  991
+                ]
+              ]
+            },
+            "510": {
+              "uncovered_pixels": 785,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  227,
+                  998
+                ]
+              ]
+            },
+            "515": {
+              "uncovered_pixels": 1200,
+              "uncovered_intervals_x": [
+                [
+                  0,
+                  1199
+                ]
+              ]
+            },
+            "520": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "525": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "530": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "535": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "540": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "545": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "550": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "600": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            }
+          },
+          "floor_coverage_at_y545_pixels": 1200,
+          "canvas_width": 1200
+        }
+      ],
+      "alpha_findings": {
+        "separate_layers": true,
+        "opaque_far_layers": 2,
+        "native_rgba_overlay_layers": 10,
+        "all_overlay_alpha_ranges_include_zero": true,
+        "checkerboard_baked_in": false,
+        "transparent_RGB_note": "Black RGB under alpha0 is not a black background. Checkerboard shown in inspection sheets was created by the Canvas diagnostic only.",
+        "foreground_note": "Sparse foreground elements sit near lower corners, below the y545 combat support row; no major central obstruction in the static compositions.",
+        "fine_fringe_note": "Corrected Gridlock horizon has thin cyan/blue edge contamination visible against the raw viewer’s black transparency background. It blends acceptably with the current blue far layer in the composed frame; performance on different backdrops/parallax exposure is not certified."
+      },
+      "stage_findings": [
+        {
+          "stage_id": "stage_gridlock_gow4",
+          "source_game": "Gears of War4",
+          "status": "static_candidate_accepted_after_floor_bridge_correction",
+          "observed_landmarks": [
+            "Ruined clock tower and oxidized roof",
+            "Rounded Coastal Hotel with vertical HOTEL sign",
+            "Brick bell pavilion and visible bell",
+            "Station facade with curved rib-like supports",
+            "Left upper soldier statue, ivy and corroded cars"
+          ],
+          "composition": "The stage is readable as a front-facing2D adaptation of the inspected Gears4 screenshot. Warmer/brighter palette, simplified facade proportions, changed camera and redistributed cars/cover prevent exact map-layout claims. The foreground paving texture is also a reconstruction, not the source screenshot’s precise broken street surface.",
+          "initial_horizon_issue": {
+            "severity": "major_duplicate_landmark",
+            "status": "resolved_in_corrected_horizon_only",
+            "observation": "Initial horizon contained the large station towers also present in architecture; independent parallax could expose double landmarks. Initial horizon rejected and archived by root.",
+            "initial_sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+            "corrected_sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+            "fresh_check": "Both high station tower silhouettes have disappeared from the new horizon. Low distant skyline remains; architecture landmarks remain single in fresh composite."
+          },
+          "ground_bridge_issue": {
+            "severity": "major_visible_gap",
+            "status": "resolved_in_final_floor_revision",
+            "observation": "Far-sky blue is visible beneath vehicle/building bases before the paving starts. Opaque far makes the final image fully opaque, but it does not supply ground material.",
+            "approximate_y_range": [
+              510,
+              538
+            ],
+            "evidence_rows": {
+              "y525_uncovered_by_non_sky_layers": 751,
+              "y530_uncovered_by_non_sky_layers": 1062,
+              "y535_uncovered_by_non_sky_layers": 1088,
+              "canvas_width": 1200
+            },
+            "combat_floor_row_y545_covered_pixels": 1200,
+            "meaning": "Collision/support row is covered; the visual bridge behind it is missing. Do not equate complete image alpha with material continuity.",
+            "initial_status": "observed_on_initial_floor",
+            "selected_floor_sha256": "b8eb845babfb36370399f1816b21d00af8401fd2ab77ad1e20f6abd24d0e1ada",
+            "initial_metrics_preserved": true
+          },
+          "fine_limitations": [
+            "Clock face, hotel lettering and facade damages are approximated; no1:1 validation.",
+            "Static alignment checked only at zero camera offset.",
+            "Hidden ground/architecture exposed by horizontal motion remains unverified."
+          ],
+          "inspection_artifacts": [
+            "stage_qa/gridlock_initial_layers_sheet.png",
+            "stage_qa/gridlock_initial_groundguide.png",
+            "stage_qa/gridlock_current_composite.png",
+            "stage_qa/gridlock_current_groundguide.png",
+            "stage_qa/gridlock_final_composite.png",
+            "stage_qa/gridlock_final_groundguide.png",
+            "stage_qa/floor_final_sheet.png"
+          ]
+        },
+        {
+          "stage_id": "stage_regency_g5",
+          "source_game": "Gears5 — Operation5",
+          "status": "static_candidate_accepted_after_floor_bridge_correction",
+          "observed_landmarks": [
+            "Gold eagle and cog halo on tall white column",
+            "Smaller gold robed statue",
+            "Gold bowl fountain",
+            "White/gold planters with conical greenery and white/lilac flowers",
+            "Blue banners and carpet edges",
+            "Cloud sea and distant thin tower"
+          ],
+          "composition": "Main identity and white/gold/blue garden palette retained. Source001 is an oblique terrace screenshot; candidate symmetrizes and spreads ornaments into a frontal fighting stage. Fountain figures, eagle details, banner emblems, planter counts and placements are redrawn. It is not exact map geometry.",
+          "ground_bridge_issue": {
+            "severity": "major_visible_gap",
+            "status": "resolved_in_final_floor_revision",
+            "observation": "Plain blue far background remains visible below central steps/planters, before the actual blue carpet/paving strip starts. The blank blue band could superficially resemble fabric, but native layer coverage shows it is sky support, not carpet material.",
+            "approximate_y_range": [
+              495,
+              516
+            ],
+            "evidence_rows": {
+              "y500_uncovered_by_non_sky_layers": 638,
+              "y505_uncovered_by_non_sky_layers": 773,
+              "y510_uncovered_by_non_sky_layers": 785,
+              "y515_uncovered_by_non_sky_layers": 1200,
+              "canvas_width": 1200
+            },
+            "combat_floor_row_y545_covered_pixels": 1200,
+            "initial_status": "observed_on_initial_floor",
+            "selected_floor_sha256": "843518aa0cc089a8e6f0ab523a0c7603394a205d7d0476f5194fc7bd5749ea5a",
+            "initial_metrics_preserved": true
+          },
+          "duplicates_and_edges": "No obvious duplicated eagle, statue or fountain in static composition. Plant overlap reads coherently. Fine semi-transparent vegetation edges exist, without a large opaque rectangle or baked checkerboard.",
+          "fine_limitations": [
+            "Blue/gold banner marks are not verified as exact COG emblems.",
+            "Fountain ornaments and gold highlights are stylized; no fine canonical certification.",
+            "Parallax extremes and actor overlap were not tested in this image review."
+          ],
+          "inspection_artifacts": [
+            "stage_qa/regency_initial_layers_sheet.png",
+            "stage_qa/regency_initial_groundguide.png",
+            "stage_qa/regency_current_composite.png",
+            "stage_qa/regency_final_composite.png",
+            "stage_qa/regency_final_groundguide.png",
+            "stage_qa/floor_final_sheet.png"
+          ]
+        }
+      ],
+      "images_modified": false,
+      "repository_files_modified": false,
+      "final_assets": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/far.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "7f4a51b8560922411384bf27143dc08e84ba48142d203ee6b381e30640522788",
+          "bytes": 1797069,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "id": "gridlock_far",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-017799a9-63eb-4da7-8403-83a0cc2c9b90.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+          "bytes": 488836,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.804758,
+          "alpha128_fraction": 0.142995,
+          "alpha128_bbox": [
+            0,
+            444,
+            1672,
+            623
+          ],
+          "id": "gridlock_horizon",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-2a388e4e-d6ba-44da-8072-fe92edfb43a7.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/architecture.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "478bdaab13d12cd660ae2e8576a96a3d96425c4a3b34ba9675e2276cc7bfa216",
+          "bytes": 2332782,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.426306,
+          "alpha128_fraction": 0.521032,
+          "alpha128_bbox": [
+            0,
+            15,
+            1672,
+            740
+          ],
+          "id": "gridlock_architecture",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-3530b813-69cd-48b0-b046-bf4de0fa5784.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/mid.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "6dd348149f6fbcd042eacb255b2c73cf7736430dfd353102d6bcf33fbab6e7f0",
+          "bytes": 352563,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.921305,
+          "alpha128_fraction": 0.062462,
+          "alpha128_bbox": [
+            11,
+            592,
+            1672,
+            763
+          ],
+          "id": "gridlock_mid",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-1c756c3d-3ef3-4c4e-ae8a-51ad477eab46.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "b8eb845babfb36370399f1816b21d00af8401fd2ab77ad1e20f6abd24d0e1ada",
+          "bytes": 971618,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.723476,
+          "alpha128_fraction": 0.271533,
+          "alpha128_bbox": [
+            0,
+            685,
+            1671,
+            941
+          ],
+          "id": "gridlock_floor",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d9d00bba-a33a-41dd-b396-f97b6551c672.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/foreground.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "afd5bb3d426add8dc105afdc8a937118e1f938422f9d58be3ea16c022887d4db",
+          "bytes": 125581,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.983801,
+          "alpha128_fraction": 0.010143,
+          "alpha128_bbox": [
+            0,
+            830,
+            1672,
+            941
+          ],
+          "id": "gridlock_foreground",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0f85c41e-f847-448c-8e4b-44dfe87b9823.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/far.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "70964b14163e36c3b4701cdf114c6190ad0d91301b40782a181c28781f575e70",
+          "bytes": 1492729,
+          "alpha_extrema": null,
+          "alpha_zero_fraction": 0,
+          "alpha128_fraction": 1,
+          "alpha128_bbox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "id": "regency_far",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-527e9d83-b43a-4841-99a0-d134d540d22d.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/horizon.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "ceff4d0ed51c38b2b3cf94d5f1d4fa4d7bb8cdff340adff04497d1b4798fc24b",
+          "bytes": 620617,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.758633,
+          "alpha128_fraction": 0.173735,
+          "alpha128_bbox": [
+            0,
+            316,
+            1672,
+            585
+          ],
+          "id": "regency_horizon",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-984bd9b7-e68d-4c3d-ab69-7ec4fd458f99.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/architecture.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "cce797a8a379d48fc3295ef1845244f80d46baf9b5d4387de5742da327d80206",
+          "bytes": 1153330,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.698207,
+          "alpha128_fraction": 0.238975,
+          "alpha128_bbox": [
+            0,
+            149,
+            1648,
+            693
+          ],
+          "id": "regency_architecture",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-1c225c8d-5343-4e24-a5fa-45bf52978223.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/mid.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "3cabea2ce309729fe797ea414fe420b5f3ae1654d0fbe986d6cb2a40e21f3444",
+          "bytes": 754856,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.81806,
+          "alpha128_fraction": 0.163575,
+          "alpha128_bbox": [
+            0,
+            360,
+            1672,
+            717
+          ],
+          "id": "regency_mid",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-5a3eafc5-a816-4eca-8b74-12d3d5943c87.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/floor.png",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "843518aa0cc089a8e6f0ab523a0c7603394a205d7d0476f5194fc7bd5749ea5a",
+          "bytes": 943659,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.694727,
+          "alpha128_fraction": 0.29543,
+          "alpha128_bbox": [
+            0,
+            663,
+            1671,
+            941
+          ],
+          "id": "regency_floor",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0f5b1ecf-272f-4348-a736-1b45f24bf5b0.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/foreground.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "e2ffac0c42427455fa147d6ae4ff64ba429c8f9870e42661f06067f6cb823b5a",
+          "bytes": 133933,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_fraction": 0.980116,
+          "alpha128_fraction": 0.01823,
+          "alpha128_bbox": [
+            0,
+            821,
+            1672,
+            941
+          ],
+          "id": "regency_foreground",
+          "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7da52c0b-224b-4e74-ad24-ed36be7cbfcf.png",
+          "byte_identical_to_native_output": true,
+          "visually_inspected": true,
+          "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+        }
+      ],
+      "final_asset_count": 12,
+      "final_support_metrics": [
+        {
+          "stage": "stage_gridlock_gow4",
+          "method": "Native Canvas source-over at1200x675",
+          "order": [
+            "far",
+            "horizon",
+            "floor",
+            "architecture",
+            "mid",
+            "foreground"
+          ],
+          "support_alpha128_rows": {
+            "470": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "475": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "480": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "485": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "490": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "495": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "500": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "505": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "510": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "515": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "520": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "525": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "530": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "535": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "540": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "545": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "550": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "600": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            }
+          },
+          "floor_rows": {
+            "480": {
+              "alpha128_pixels": 0,
+              "min_alpha": 0
+            },
+            "490": {
+              "alpha128_pixels": 0,
+              "min_alpha": 2
+            },
+            "500": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 251
+            },
+            "510": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "515": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "525": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "535": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "545": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            }
+          },
+          "canvas_width": 1200
+        },
+        {
+          "stage": "stage_regency_g5",
+          "method": "Native Canvas source-over at1200x675",
+          "order": [
+            "far",
+            "horizon",
+            "floor",
+            "architecture",
+            "mid",
+            "foreground"
+          ],
+          "support_alpha128_rows": {
+            "470": {
+              "uncovered_pixels": 6,
+              "uncovered_intervals_x": [
+                [
+                  1194,
+                  1199
+                ]
+              ]
+            },
+            "475": {
+              "uncovered_pixels": 8,
+              "uncovered_intervals_x": [
+                [
+                  1192,
+                  1199
+                ]
+              ]
+            },
+            "480": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "485": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "490": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "495": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "500": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "505": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "510": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "515": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "520": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "525": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "530": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "535": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "540": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "545": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "550": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            },
+            "600": {
+              "uncovered_pixels": 0,
+              "uncovered_intervals_x": []
+            }
+          },
+          "floor_rows": {
+            "480": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 251
+            },
+            "490": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "500": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "510": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "515": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            },
+            "525": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 253
+            },
+            "535": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 253
+            },
+            "545": {
+              "alpha128_pixels": 1200,
+              "min_alpha": 252
+            }
+          },
+          "canvas_width": 1200
+        }
+      ],
+      "final_floor_revisions": [
+        {
+          "stage_id": "stage_gridlock_gow4",
+          "initial_floor_sha256": "65eb1398d235a07d049fe0801d404550d144e11d8e45ae588067dccaab5d10b5",
+          "selected_floor": {
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+            "dimensions": [
+              1671,
+              941
+            ],
+            "mode": "RGBA",
+            "sha256": "b8eb845babfb36370399f1816b21d00af8401fd2ab77ad1e20f6abd24d0e1ada",
+            "bytes": 971618,
+            "alpha_extrema": [
+              0,
+              255
+            ],
+            "alpha_zero_fraction": 0.723476,
+            "alpha128_fraction": 0.271533,
+            "alpha128_bbox": [
+              0,
+              685,
+              1671,
+              941
+            ],
+            "id": "gridlock_floor",
+            "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d9d00bba-a33a-41dd-b396-f97b6551c672.png",
+            "byte_identical_to_native_output": true,
+            "visually_inspected": true,
+            "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+          },
+          "new_order": [
+            "far",
+            "horizon",
+            "floor",
+            "architecture",
+            "mid",
+            "foreground"
+          ],
+          "fresh_visual_check": true,
+          "previous_material_gaps_resolved": true,
+          "combat_y545_supported_pixels": 1200,
+          "canvas_width": 1200,
+          "props_occluded_by_floor": false,
+          "new_duplicate_props_observed": false,
+          "observations": [
+            "Ground material now continues beneath building/vehicle or planter/step bases.",
+            "Floor apron is behind architecture and mid props, preserving their lower silhouettes.",
+            "No blue-sky band remains in the previous gap at inspected rows.",
+            "No major hard material seam visible in fresh composite; lower pavement remains coherent."
+          ],
+          "inspection_artifacts": [
+            "stage_qa/gridlock_final_composite.png",
+            "stage_qa/gridlock_final_groundguide.png",
+            "stage_qa/floor_final_sheet.png"
+          ],
+          "floor_apron_limit": "Floor itself becomes fully supported by y500 at this normalization, rather than y480. Architecture supplies earlier support; the combined non-sky layers have no uncovered pixels at every sampled row from470 through600, including the former gap."
+        },
+        {
+          "stage_id": "stage_regency_g5",
+          "initial_floor_sha256": "2408dfcb6ef672561e95fc5483494e56705f184a16795423aa5ae85d76067e59",
+          "selected_floor": {
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v17/stage_regency_g5/floor.png",
+            "dimensions": [
+              1671,
+              941
+            ],
+            "mode": "RGBA",
+            "sha256": "843518aa0cc089a8e6f0ab523a0c7603394a205d7d0476f5194fc7bd5749ea5a",
+            "bytes": 943659,
+            "alpha_extrema": [
+              0,
+              255
+            ],
+            "alpha_zero_fraction": 0.694727,
+            "alpha128_fraction": 0.29543,
+            "alpha128_bbox": [
+              0,
+              663,
+              1671,
+              941
+            ],
+            "id": "regency_floor",
+            "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0f5b1ecf-272f-4348-a736-1b45f24bf5b0.png",
+            "byte_identical_to_native_output": true,
+            "visually_inspected": true,
+            "inspection_method": "Native Canvas isolated checkerboard inspection and/or fresh full composite at1200x675"
+          },
+          "new_order": [
+            "far",
+            "horizon",
+            "floor",
+            "architecture",
+            "mid",
+            "foreground"
+          ],
+          "fresh_visual_check": true,
+          "previous_material_gaps_resolved": true,
+          "combat_y545_supported_pixels": 1200,
+          "canvas_width": 1200,
+          "props_occluded_by_floor": false,
+          "new_duplicate_props_observed": false,
+          "observations": [
+            "Ground material now continues beneath building/vehicle or planter/step bases.",
+            "Floor apron is behind architecture and mid props, preserving their lower silhouettes.",
+            "No blue-sky band remains in the previous gap at inspected rows.",
+            "No major hard material seam visible in fresh composite; lower pavement remains coherent."
+          ],
+          "inspection_artifacts": [
+            "stage_qa/regency_final_composite.png",
+            "stage_qa/regency_final_groundguide.png",
+            "stage_qa/floor_final_sheet.png"
+          ],
+          "floor_apron_limit": "Floor is supported over all1200 pixels by y480; combined layers cover the former495–516 gap. A few uncovered edge pixels above y480 lie outside the corrected apron and do not reintroduce the ground gap."
+        }
+      ],
+      "completed_targeted_check": {
+        "root_action_reported": "Regenerate both floor layers with continuous opaque ground apron extended toward logical y480. Preserve lower floor. Draw floor behind architecture and mid so apron does not cover vehicles or planters.",
+        "status": "completed_on_new_floor_pixels_and_final_order",
+        "checks_completed": [
+          "Fresh SHA of each replacement floor",
+          "New order far,horizon,floor,architecture,mid,foreground at1200x675",
+          "Non-sky coverage through prior gap rows and full y545 support",
+          "Cars, stairs, planter bases remain visible above apron",
+          "No hard seam, new sky band or painted duplicate props",
+          "Record exact corrected inputs separately from initialQA"
+        ]
+      },
+      "remaining_limits": [
+        "No exact canonical1:1 validation; source screenshots were recomposed for frontal2D fighting stages.",
+        "Fine map ornaments, layout, lettering, materials and surface damage remain illustrated approximations.",
+        "This review covers static Canvas composition at zero offset, without actors. Engine-specific camera/parallax extremes, actor scale and dynamic seam exposure are outside this review.",
+        "Corrected Gridlock horizon has minor colored fringe visible against a black inspection backdrop; no conspicuous halo in the current blue-sky static composite."
+      ]
+    },
+    "remaining_checks": [
+      "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+      "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v17/stage_gridlock_gow4/horizon_revision_1.png",
+      "sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+      "call_id": "gridlock_horizon",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17."
+    }
+  ]
+}

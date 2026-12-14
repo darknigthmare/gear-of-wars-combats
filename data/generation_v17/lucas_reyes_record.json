@@ -1,0 +1,139 @@
+{
+  "id": "lucas_reyes",
+  "subject_id": "lucas_reyes",
+  "name": "Lucas Reyes",
+  "category": "character",
+  "source_game": "Gears of War: E-Day",
+  "variant": "Gears of War: E-Day",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "No back view inspected.",
+    "Exact chest surface partly hidden by weapon in fullbody source; use upperbody renders only for covered source-compatible details.",
+    "E-Day identity and production renders are verified; no universal or final-release 1:1 certification follows from portfolio availability.",
+    "Do not import haircut or clothes from early Kev Chu concept into the capped production model."
+  ],
+  "previous_attempt": null,
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "lucas_reyes",
+  "source_review": "docs/references/characters_review_v17.json",
+  "source_urls": [
+    "https://vincerizzi.artstation.com/projects/o00XxB",
+    "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712"
+  ],
+  "reference_availability": "ready_primary_production_fullbody",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "lucas_reyes_eday",
+      "prompt": "Create ONE independent full-body 2D fighting-game character sprite of Lucas Reyes from Gears of War: E-Day, based faithfully on the provided primary production render by Vince Rizzi. Transparent background. Refined hand-painted 2D game rendering with clean precise contours and detailed material shading consistent with a high-quality 2D fighting game. Reproduce the actual outfit and proportions shown: olive military cap with circular front insignia, slim radio antenna behind the cap, short dark hair, headset, bulky weathered blue-steel chest and shoulder armor, olive-brown fabric, tan utility pouches and circular belt center, blue-steel knee and massive shin/boot armor with straps, tiny warm rectangular details on shin armor. The rectangular screen with keypad is on his ANATOMICAL RIGHT forearm, which is on the left side of the source image; preserve that asymmetry. Preserve this identity's face and relatively young adult appearance. Preserve the pictured rifle's exact distinctive silhouette with long rigid lower bayonet and cylindrical drum receiver: the bayonet is a metal blade, NOT a chainsaw. Keep the rifle fully visible, held across the body and pointing to the viewer's right as in the source. Same readable three-quarter combat-ready stance, whole person from cap and antenna to both boot soles, both boots fully included. Frame the complete silhouette, including rifle muzzle and blade, within the canvas with at least 8 percent clear transparent margin at every edge. Single character, single pose. No additional panels, no floor, no shadow plane, no source background, no lettering or captions. Use the source as the visual authority rather than substituting another Gears character or armor variant.",
+      "prompt_sha256": "bdf29f3ccdc6e1101283af8846c5ffeb03343375de2bca6f49b21c7fc37c85df",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+          "source_author": "Vince Rizzi",
+          "source_type": "production_artist_character_model_renders",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712",
+          "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+          "coverage": "Complete cap/antenna-to-boots silhouette; weapon obscures some chest.",
+          "view": "Front three-quarter aiming stance",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_003.webp",
+          "sha256": "4544de1583e24703b36079839cb3540bdd7499a5b1a4a1ec5fcfe7bf679074f1",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1831
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/lucas_rizzi_003.webp",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "refused",
+      "native_output": null,
+      "native_output_sha256": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "request_id": "b333fe26-c580-4908-ab7b-9bfbc4ee9d71",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID b333fe26-c580-4908-ab7b-9bfbc4ee9d71.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "blocked_generator_refusal",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "prompt": "Create ONE independent full-body 2D fighting-game character sprite of Lucas Reyes from Gears of War: E-Day, based faithfully on the provided primary production render by Vince Rizzi. Transparent background. Refined hand-painted 2D game rendering with clean precise contours and detailed material shading consistent with a high-quality 2D fighting game. Reproduce the actual outfit and proportions shown: olive military cap with circular front insignia, slim radio antenna behind the cap, short dark hair, headset, bulky weathered blue-steel chest and shoulder armor, olive-brown fabric, tan utility pouches and circular belt center, blue-steel knee and massive shin/boot armor with straps, tiny warm rectangular details on shin armor. The rectangular screen with keypad is on his ANATOMICAL RIGHT forearm, which is on the left side of the source image; preserve that asymmetry. Preserve this identity's face and relatively young adult appearance. Preserve the pictured rifle's exact distinctive silhouette with long rigid lower bayonet and cylindrical drum receiver: the bayonet is a metal blade, NOT a chainsaw. Keep the rifle fully visible, held across the body and pointing to the viewer's right as in the source. Same readable three-quarter combat-ready stance, whole person from cap and antenna to both boot soles, both boots fully included. Frame the complete silhouette, including rifle muzzle and blade, within the canvas with at least 8 percent clear transparent margin at every edge. Single character, single pose. No additional panels, no floor, no shadow plane, no source background, no lettering or captions. Use the source as the visual authority rather than substituting another Gears character or armor variant.",
+  "prompt_sha256": "bdf29f3ccdc6e1101283af8846c5ffeb03343375de2bca6f49b21c7fc37c85df",
+  "sources": [
+    {
+      "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+      "source_author": "Vince Rizzi",
+      "source_type": "production_artist_character_model_renders",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Complete cap/antenna-to-boots silhouette; weapon obscures some chest.",
+      "view": "Front three-quarter aiming stance",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_003.webp",
+      "sha256": "4544de1583e24703b36079839cb3540bdd7499a5b1a4a1ec5fcfe7bf679074f1",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1831
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/lucas_rizzi_003.webp",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+      "source_author": "Vince Rizzi",
+      "source_type": "production_artist_character_model_renders",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Complete cap/antenna-to-boots silhouette; weapon obscures some chest.",
+      "view": "Front three-quarter aiming stance",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_003.webp",
+      "sha256": "4544de1583e24703b36079839cb3540bdd7499a5b1a4a1ec5fcfe7bf679074f1",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1831
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/lucas_rizzi_003.webp",
+      "preserved_native_reference": true
+    }
+  ],
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "No back view inspected.",
+      "Exact chest surface partly hidden by weapon in fullbody source; use upperbody renders only for covered source-compatible details.",
+      "E-Day identity and production renders are verified; no universal or final-release 1:1 certification follows from portfolio availability.",
+      "Do not import haircut or clothes from early Kev Chu concept into the capped production model."
+    ]
+  }
+}

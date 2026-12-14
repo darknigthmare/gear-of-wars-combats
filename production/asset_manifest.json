@@ -7,12 +7,12 @@
     "roster_characters": 36,
     "characters_with_reference": 36,
     "characters_missing": 0,
-    "production_character_entries": 21,
-    "production_characters_with_reference": 19,
-    "character_catalog_entries": 57,
-    "catalog_characters_with_reference": 55,
-    "catalog_characters_missing": 2,
-    "character_png_files": 64,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 20,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 56,
+    "catalog_characters_missing": 5,
+    "character_png_files": 65,
     "costume_catalog_entries": 85,
     "costumes_with_reference": 70,
     "costumes_without_explicit_reference": 15,
@@ -24,15 +24,18 @@
     "boss_png_files": 30,
     "stage_catalog_entries": 34,
     "stages_with_reference": 34,
-    "stage_png_files": 35,
+    "stage_png_files": 47,
+    "stage_master_png_files": 35,
+    "stage_layer_png_files": 12,
+    "stages_with_six_layer_candidates": 2,
     "projectile_catalog_entries": 9,
     "projectiles_with_reference": 6,
     "projectiles_missing": 3,
     "projectile_png_files": 6,
     "additional_reference_groups": 1,
-    "active_png_files": 168,
-    "unique_active_png_sha256": 168,
-    "archived_png_files": 20,
+    "active_png_files": 181,
+    "unique_active_png_sha256": 181,
+    "archived_png_files": 25,
     "canonical_fidelity_validated": 0,
     "completed_animation_sets": 0
   },
@@ -3103,6 +3106,68 @@
           40,
           193,
           23
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/characters_v17/mags_carter.png",
+      "subject_id": "mags_carter",
+      "category": "character",
+      "name": "Mags Carter",
+      "source_variant": "Gears of War: E-Day",
+      "purpose": "reference_fullbody",
+      "character_id": "mags_carter",
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/mags_carter_record.json"
+      ],
+      "source_urls": [
+        "https://viniciusfavero.artstation.com/projects/q00KNN",
+        "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+        "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "007 is a mirror reflection, unsuitable as left/right reference.",
+        "Hand covering varies across artist renders: 001 bare fingers, 004/005 gloves. Choose 005 gloved aiming configuration consistently.",
+        "Do not use unused Kev Chu grenadier concepts or early casual designs as final model details.",
+        "Complete front and back exist, but no orthographic turntable or final in-engine 360 was reviewed; fidelity remains to be visually assessed per output."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "asset_id": "assets_characters_v17_mags_carter_png",
+      "sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+      "size_bytes": 1009147,
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.768307,
+        "near_opaque_fraction_alpha_ge_240": 0.218037,
+        "subject_bbox_alpha_ge_128": [
+          262,
+          129,
+          947,
+          1188
+        ],
+        "subject_margins_ltrb_px": [
+          262,
+          129,
+          252,
+          124
         ]
       },
       "has_transparency": true,
@@ -9067,6 +9132,824 @@
       "prototype_integration": "not_integrated"
     },
     {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/architecture.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — architecture",
+      "source_variant": "Gears of War 4 — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0.126,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_architecture_png",
+      "sha256": "478bdaab13d12cd660ae2e8576a96a3d96425c4a3b34ba9675e2276cc7bfa216",
+      "size_bytes": 2332782,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.426306,
+        "near_opaque_fraction_alpha_ge_240": 0.506785,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          15,
+          1672,
+          740
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          15,
+          0,
+          201
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/far.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — far",
+      "source_variant": "Gears of War 4 — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_far_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_far",
+      "layer_role": "far",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0.014,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_far_png",
+      "sha256": "7f4a51b8560922411384bf27143dc08e84ba48142d203ee6b381e30640522788",
+      "size_bytes": 1797069,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — floor",
+      "source_variant": "Gears of War 4 — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_floor_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 2,
+      "parallax_x": 1,
+      "parallax_y": 1,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_floor_png",
+      "sha256": "b8eb845babfb36370399f1816b21d00af8401fd2ab77ad1e20f6abd24d0e1ada",
+      "size_bytes": 971618,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.723476,
+        "near_opaque_fraction_alpha_ge_240": 0.269919,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          685,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          685,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/foreground.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — foreground",
+      "source_variant": "Gears of War 4 — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0.392,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_foreground_png",
+      "sha256": "afd5bb3d426add8dc105afdc8a937118e1f938422f9d58be3ea16c022887d4db",
+      "size_bytes": 125581,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.983801,
+        "near_opaque_fraction_alpha_ge_240": 0.008441,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          830,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          830,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — horizon",
+      "source_variant": "Gears of War 4 — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0.052,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_horizon_png",
+      "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+      "size_bytes": 488836,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.804758,
+        "near_opaque_fraction_alpha_ge_240": 0.122643,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          444,
+          1672,
+          623
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          444,
+          0,
+          318
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_gridlock_gow4/mid.png",
+      "subject_id": "stage_gridlock_gow4",
+      "category": "stage",
+      "name": "Gridlock — mid",
+      "source_variant": "Gears of War 4 — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_gridlock_gow4_mid_record.json"
+      ],
+      "source_urls": [
+        "https://macer.artstation.com/projects/3n1Rv",
+        "https://cdnb.artstation.com/p/assets/images/images/007/372/581/large/matthew-macer-gridlock-belltower-2.jpg?1505691584"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_gridlock_gow4_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_gridlock_gow4_v17",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0.227,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_gridlock_gow4_mid_png",
+      "sha256": "6dd348149f6fbcd042eacb255b2c73cf7736430dfd353102d6bcf33fbab6e7f0",
+      "size_bytes": 352563,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.921305,
+        "near_opaque_fraction_alpha_ge_240": 0.058131,
+        "subject_bbox_alpha_ge_128": [
+          11,
+          592,
+          1672,
+          763
+        ],
+        "subject_margins_ltrb_px": [
+          11,
+          592,
+          0,
+          178
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/architecture.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — architecture",
+      "source_variant": "Gears 5 — Operation 5 — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0.126,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_architecture_png",
+      "sha256": "cce797a8a379d48fc3295ef1845244f80d46baf9b5d4387de5742da327d80206",
+      "size_bytes": 1153330,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.698207,
+        "near_opaque_fraction_alpha_ge_240": 0.225713,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          149,
+          1648,
+          693
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          149,
+          24,
+          248
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/far.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — far",
+      "source_variant": "Gears 5 — Operation 5 — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_far_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_far",
+      "layer_role": "far",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0.014,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_far_png",
+      "sha256": "70964b14163e36c3b4701cdf114c6190ad0d91301b40782a181c28781f575e70",
+      "size_bytes": 1492729,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/floor.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — floor",
+      "source_variant": "Gears 5 — Operation 5 — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_floor_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 2,
+      "parallax_x": 1,
+      "parallax_y": 1,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_floor_png",
+      "sha256": "843518aa0cc089a8e6f0ab523a0c7603394a205d7d0476f5194fc7bd5749ea5a",
+      "size_bytes": 943659,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.694727,
+        "near_opaque_fraction_alpha_ge_240": 0.294368,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          663,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          663,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/foreground.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — foreground",
+      "source_variant": "Gears 5 — Operation 5 — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0.392,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_foreground_png",
+      "sha256": "e2ffac0c42427455fa147d6ae4ff64ba429c8f9870e42661f06067f6cb823b5a",
+      "size_bytes": 133933,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.980116,
+        "near_opaque_fraction_alpha_ge_240": 0.017662,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          821,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          821,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/horizon.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — horizon",
+      "source_variant": "Gears 5 — Operation 5 — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0.052,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_horizon_png",
+      "sha256": "ceff4d0ed51c38b2b3cf94d5f1d4fa4d7bb8cdff340adff04497d1b4798fc24b",
+      "size_bytes": 620617,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.758633,
+        "near_opaque_fraction_alpha_ge_240": 0.139591,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          316,
+          1672,
+          585
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          316,
+          0,
+          356
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v17/stage_regency_g5/mid.png",
+      "subject_id": "stage_regency_g5",
+      "category": "stage",
+      "name": "Regency — mid",
+      "source_variant": "Gears 5 — Operation 5 — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v17_2026-12-14",
+      "metadata_records": [
+        "data/generation_v17/stage_regency_g5_mid_record.json"
+      ],
+      "source_urls": [
+        "https://partypat.artstation.com/projects/bKm1xa",
+        "https://cdnb.artstation.com/p/assets/images/images/032/334/029/large/derek-patterson-regency-001.jpg?1606150771"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Cadrage latéral et surfaces jusque-là cachées adaptés à partir du master existant ; géométrie complète du jeu non certifiée.",
+        "Les contrôles de raccord, alpha et lisibilité portent sur la composition Canvas ; la fidélité exacte des détails demeure à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 47,
+      "layer_id": "stage_regency_g5_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_regency_g5_v17",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0.227,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/regency_gears5_master.png",
+      "asset_id": "assets_stage_layers_v17_stage_regency_g5_mid_png",
+      "sha256": "3cabea2ce309729fe797ea414fe420b5f3ae1654d0fbe986d6cb2a40e21f3444",
+      "size_bytes": 754856,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.81806,
+        "near_opaque_fraction_alpha_ge_240": 0.159985,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          360,
+          1672,
+          717
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          360,
+          0,
+          224
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
       "path": "assets/stages_v10/azura_tower_gears3_terrace_master.png",
       "subject_id": "stage_azura_tower",
       "category": "stage",
@@ -10101,7 +10984,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v7/dawn_gears5_master.png",
@@ -10283,7 +11166,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v9/anvil_gate_gears3_master.png",
@@ -10703,6 +11586,68 @@
           5,
           179,
           11
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/characters_v17/mags_carter_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
+      "sha256": "a6ff48d6f5781c70256c15605bc8876e9d57914e1295eef70c653ff87f849074",
+      "size_bytes": 1418869,
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.67814,
+        "near_opaque_fraction_alpha_ge_240": 0.297812,
+        "subject_bbox_alpha_ge_128": [
+          186,
+          21,
+          995,
+          1291
+        ],
+        "subject_margins_ltrb_px": [
+          186,
+          21,
+          204,
+          21
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/characters_v17/mags_carter_revision_2.png",
+      "status": "archived_not_active",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
+      "sha256": "3c5e743c808e86e71e36f2b09d42c4ac751dba70951e09ad7d35e53bb7b4269a",
+      "size_bytes": 961467,
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.774248,
+        "near_opaque_fraction_alpha_ge_240": 0.210265,
+        "subject_bbox_alpha_ge_128": [
+          259,
+          123,
+          935,
+          1175
+        ],
+        "subject_margins_ltrb_px": [
+          259,
+          123,
+          264,
+          137
         ]
       },
       "has_transparency": true,
@@ -11168,6 +12113,99 @@
           64,
           152,
           50
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v17/stage_gridlock_gow4/floor_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
+      "sha256": "65eb1398d235a07d049fe0801d404550d144e11d8e45ae588067dccaab5d10b5",
+      "size_bytes": 777046,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.791311,
+        "near_opaque_fraction_alpha_ge_240": 0.201155,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          750,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          750,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v17/stage_gridlock_gow4/horizon_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
+      "sha256": "3416c21e78aee06defa37bafc0556965e2981d4161e00f4262b9fe534058ad94",
+      "size_bytes": 735439,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.723256,
+        "near_opaque_fraction_alpha_ge_240": 0.161788,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          141,
+          1672,
+          593
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          141,
+          0,
+          348
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v17/stage_regency_g5/floor_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
+      "sha256": "2408dfcb6ef672561e95fc5483494e56705f184a16795423aa5ae85d76067e59",
+      "size_bytes": 798142,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.755763,
+        "near_opaque_fraction_alpha_ge_240": 0.234655,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          719,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          719,
+          0,
+          0
         ]
       },
       "has_transparency": true,

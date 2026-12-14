@@ -2,7 +2,37 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V16 — références fixes et raccordement des boss
+## État courant — passe V17 — personnages et décors en couches
+
+**13 nouveaux PNG actifs** : 1 référence(s) de personnage, 0 costume(s) et **12 calques indépendants** pour Gridlock et Regency. **5 premières versions archivées après correction**, **3 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 56 | 61 | 5 |
+| Costumes | 70 | 85 | 15 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — master | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**181 PNG actifs uniques**, **25 archives**, **223 entrées de catalogue** et **27 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Mags Carter E-Day** dispose d’un sprite en pied corrigé sur les vues de production. **Gridlock Gears 4 et Regency Gears 5** disposent chacun de six calques séparés, affichés dans le prototype avec choix du décor et mouvement réduit. Les nouvelles identités recensées restent distinctes des combattants jouables.
+
+**Les détails 1:1 restent à valider** : références partielles, zones reconstruites, sources de concepts et refus de génération sont conservés dans les journaux. Lucas, Myrrah G5 et Dom Gears 2 n’ont pas de PNG après leurs refus V17.
+
+- [Prototype en paquet hors ligne](prototype/Gears_Combats_Prototype.html) et [fonctions disponibles / reconstruction du monofichier](prototype/README.md).
+- [Galerie complète et couches des stages](Galerie_Personnages.html).
+- [Bible V17](livrables/Gears_of_War_Combats_Bible_v17.md).
+- [Listing des PNG V17](docs/production/LISTING_V17.md).
+- [État des manquants](docs/production/REPRISE_V17.md).
+- [Audit des fichiers](docs/production/GAPS_AUDIT_V17.json).
+- [Revue visuelle](docs/production/VISUAL_QA_V17.json).
+- [Validation technique](docs/production/VALIDATION_V17.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V17.json).
+
+Les compteurs mesurent les références attribuées et les fichiers présents. Ils ne mesurent pas le nombre de combattants jouables ni une conformité finale.
+
+## Historique — passe V16 — références fixes et raccordement des boss
 
 **4 nouveaux PNG actifs**, **2 premières versions archivées après correction**, **8 refus de génération** et **16 entrées documentées sans génération faute de référence complète suffisante**. Les 28 manquants de départ ont tous un journal V16.
 

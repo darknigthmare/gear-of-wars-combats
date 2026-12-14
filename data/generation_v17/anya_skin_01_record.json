@@ -1,0 +1,229 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/anya_skin_01_record.json",
+    "record_sha256": "18a0a3723817b73cf41f633d7f07981082009864974fe83cc7231b9daebd04c9",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "anya",
+  "costume_id": "anya_skin_01",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "sources": [
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153469-021.jpg",
+      "source_type": "secondary_press_comparison_actual_game_capture",
+      "scope": "Section Anya Stroud : capture de campagne Gears 2 inspectée, visage et uniforme jusqu'à la taille seulement.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anya_g2_capture.jpg",
+        "reference_sha256": "c904dbde7d051c6fc6091597714db42cb7466ea374a2af807c3b336943b92376",
+        "reference_dimensions": [
+          768,
+          432
+        ],
+        "reference_visually_inspected": true,
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153471-021a.jpg",
+      "source_type": "secondary_press_comparison_wrong_edition_excluded",
+      "scope": "Capture Gears 1 inspectée uniquement pour distinguer les éditions ; elle ne sert pas de référence pour Gears 2 et ne montre pas les jambes.",
+      "excluded_from_target": true,
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anya_g1_capture.jpg",
+        "reference_sha256": "f3df24d5d62787bf2a0fe446ff9ecd7d0f774a426bb1a2d70fc9c0300fec3ec2",
+        "reference_dimensions": [
+          768,
+          432
+        ],
+        "reference_visually_inspected": true,
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://www.engadget.com/2008-09-04-pax-08-lead-gow2-artist-and-writer-talk-lancer-polys-deaths-an.html",
+      "source_type": "developer_interview_via_press",
+      "scope": "Entretien de Pete Hayes : refonte d'Anya pour Gears 2.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "visual_reference_used": false
+      }
+    },
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153469-021.jpg",
+      "source_type": "secondary_press_comparison_actual_game_capture",
+      "historical_scope": "Section Anya Stroud : capture de campagne Gears 2 inspectée, visage et uniforme jusqu'à la taille seulement.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/anya_skin_01_partial_v16.jpg",
+      "dimensions": [
+        768,
+        432
+      ],
+      "bytes": 68932,
+      "sha256": "c904dbde7d051c6fc6091597714db42cb7466ea374a2af807c3b336943b92376",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    },
+    {
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+      "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+      "source_type": "secondary_player_capture_of_original_final_game",
+      "edition": "Gears of War2 original game running by Xbox backward compatibility; no remaster substitution",
+      "publication_date": "2025-06-16",
+      "dimensions": [
+        640,
+        360
+      ],
+      "source_fps": 30,
+      "audio_inspected": false,
+      "frames": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t136.png",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 324619,
+          "sha256": "7174fb7e6522a3cc4509e86f000f686198de0ffd64bb6c249a51a61823396138",
+          "source_timestamp_seconds": 136,
+          "visually_inspected_v17": true,
+          "inspection_method": "Video Tool then lossless frame extraction",
+          "scope": "Anya upper costume; Dom upper costume at 136,138,160; Anya back at152"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 337630,
+          "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+          "source_timestamp_seconds": 138,
+          "visually_inspected_v17": true,
+          "inspection_method": "Video Tool then lossless frame extraction",
+          "scope": "Anya upper costume; Dom upper costume at 136,138,160; Anya back at152"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t152.png",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 241247,
+          "sha256": "e6668cefbc7590077aa3d75c1bc913255a19699aa38b98ce508c904637d99601",
+          "source_timestamp_seconds": 152,
+          "visually_inspected_v17": true,
+          "inspection_method": "Video Tool then lossless frame extraction",
+          "scope": "Anya upper costume; Dom upper costume at 136,138,160; Anya back at152"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t160.png",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 355016,
+          "sha256": "ffbbeaf770aeada43e1c388f6e109661879167578cd59734c2baec8c0b56d9ab",
+          "source_timestamp_seconds": 160,
+          "visually_inspected_v17": true,
+          "inspection_method": "Video Tool then lossless frame extraction",
+          "scope": "Anya upper costume; Dom upper costume at 136,138,160; Anya back at152"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_g2_intro_tail_t0.png",
+          "dimensions": [
+            640,
+            360
+          ],
+          "bytes": 307949,
+          "sha256": "14e84fb6e99af38be9edc05fe9ca8ae331ba67fc909469f119f2dfeec37fd6aa",
+          "clip_timestamp_seconds": 0,
+          "source_timestamp_approx_seconds": 184,
+          "timestamp_note": "copy-seek clip has nonexact first keyframe; do not treat184 as exact source frame PTS",
+          "visually_inspected_v17": true,
+          "inspection_method": "Video Tool then frame extraction",
+          "scope": "Anya face/front jacket and shoulder heraldic insignia"
+        }
+      ],
+      "scope": "Introduction originale Gears2, Anya physiquement observee. Ceinture, manches, haut du dos; aucune chaussure d Anya observee. Dom identifie par visage barbu, cheveux courts et bras en manches courtes, distinct de Marcus bandana.",
+      "native_video_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/g2_intro_00_186.mp4",
+          "video_tool_source_ref": "sediment://file_000000002b30820a831c126ccac233e3",
+          "duration_seconds": 186.1
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/g2_intro_from184.mp4",
+          "video_tool_source_ref": "sediment://file_00000000d0388210a419183617aed3b9",
+          "duration_seconds": 31.9
+        }
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+    "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153469-021.jpg",
+    "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153471-021a.jpg",
+    "https://www.engadget.com/2008-09-04-pax-08-lead-gow2-artist-and-writer-talk-lancer-polys-deaths-an.html",
+    "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+      "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+      "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+      "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+      "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "myrrah_skin_02",
+  "subject_id": "myrrah_skin_02",
+  "name": "Reine Myrrah — Apparence multijoueur Gears 5",
+  "category": "costume",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le corps entier est maintenant vu de face et trois-quarts dans le trailer officiel, mais l arme masque les mains et une partie du ventre/ceinture.",
+    "Les genoux, jambieres et bottes sont visibles ; leurs details fins restent limites par la compression, le mouvement et les lumieres vertes/rouges.",
+    "Dos complet, dessous des bottes et zones sous l arme toujours non verifies. Le visuel Steam apporte les couleurs et la couture du buste en plus grand.",
+    "Essai de génération V17 refusé, aucun PNG ; fidélité 1:1 non certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/myrrah_skin_02_record.json",
+    "record_sha256": "f8ff3b90f6188c7f05091aeef8b7f56ebca48540d7342aaad63f40e341cecd5f",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "myrrah",
+  "costume_id": "myrrah_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "corps_entier_avant_visible_avec_occlusions",
+  "sources": [
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+      "source_type": "official_publisher_trailer_via_press_mirror",
+      "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+      "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+      "source_timestamp_seconds": 82,
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t82.png",
+      "sha256": "3742f3c53fb75bd78b254d6a4f2ff0d004c0e87df297ffc310169f5cf3476e3f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t82.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+      "source_type": "official_publisher_trailer_via_press_mirror",
+      "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+      "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+      "source_timestamp_seconds": 83,
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t83.png",
+      "sha256": "9a065637cc76132d0b74b9744d072d420d2e6f4ec450880a44f0f1524352bac4",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t83.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+      "source_type": "official_developer_steam_announcement",
+      "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_skin_02_partial_v16.jpg",
+      "sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/myrrah_skin_02_partial_v16.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+    "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+    "https://i.imgur.com/zvgA2Qd.jpg"
+  ],
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "myrrah_skin_02",
+      "prompt": "Create ONE independent full-body static 2D fighting-game costume sprite: Queen Myrrah's classic armored appearance as actually shown in Gears 5 Operation 3: Gridiron. The supplied official trailer frames establish her full outfit, legs, boots and long side strips; the official promotional portrait establishes her face and upper armor. Preserve this exact version. Detailed clean hand-painted 2D fighting-game art, careful proportions, textured dark burgundy leather, worn silver/gunmetal engraved armor, dark inset grilles and restrained red lights. Adult pale-skinned face with stern expression; the open-faced sculpted headdress has swept outward pointed side fins and a red central crest, not hair or a generic crown. Keep the high ornate shoulder and chest plates, fitted covered red-brown leather torso with visible gold-colored cross-stitch seams, heavy segmented forearm armor, fitted burgundy trousers, circular engraved knee guards, tall dark curved shin and boot armor with small red insets. Preserve the TWO long narrow armored hanging side strips reaching almost to the ankles and ending in open ring-like terminals; these are not a skirt or a long cloth cape. Show a three-quarter neutral ready stance facing viewer's right, feet planted apart, arms held slightly away from the torso so the costume is readable. No weapon in this costume inspection pose. Keep both hands and both entire boots visible. Lighting neutral enough to show true materials, without the trailer's green fog, muzzle flash or orange sparks. True transparent background. The entire silhouette, including pointed headdress, side strips and boot soles, occupies only about 78 percent of the canvas height and is centered, leaving at least 10 percent transparent top and bottom padding. One figure, one pose, no environment, no shadow plane, no panels, no title or text. Do not mix in Queen Reyna, an unarmored Myrrah costume or another game's redesign.",
+      "prompt_sha256": "4d41e77438438cec0bb9d447d1a45f176bbd465cfa242054e3f77bb166e42a94",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+          "source_type": "official_publisher_trailer_via_press_mirror",
+          "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+          "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+          "source_timestamp_seconds": 82,
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t82.png",
+          "sha256": "3742f3c53fb75bd78b254d6a4f2ff0d004c0e87df297ffc310169f5cf3476e3f",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t82.png",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+          "source_type": "official_publisher_trailer_via_press_mirror",
+          "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+          "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+          "source_timestamp_seconds": 83,
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t83.png",
+          "sha256": "9a065637cc76132d0b74b9744d072d420d2e6f4ec450880a44f0f1524352bac4",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t83.png",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+          "source_type": "official_developer_steam_announcement",
+          "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_skin_02_partial_v16.jpg",
+          "sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v17/myrrah_skin_02_partial_v16.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "refused",
+      "native_output": null,
+      "native_output_sha256": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "request_id": "c63588e3-af2f-4fc5-8139-873057fea6c0",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID c63588e3-af2f-4fc5-8139-873057fea6c0.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "blocked_generator_refusal",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "prompt": "Create ONE independent full-body static 2D fighting-game costume sprite: Queen Myrrah's classic armored appearance as actually shown in Gears 5 Operation 3: Gridiron. The supplied official trailer frames establish her full outfit, legs, boots and long side strips; the official promotional portrait establishes her face and upper armor. Preserve this exact version. Detailed clean hand-painted 2D fighting-game art, careful proportions, textured dark burgundy leather, worn silver/gunmetal engraved armor, dark inset grilles and restrained red lights. Adult pale-skinned face with stern expression; the open-faced sculpted headdress has swept outward pointed side fins and a red central crest, not hair or a generic crown. Keep the high ornate shoulder and chest plates, fitted covered red-brown leather torso with visible gold-colored cross-stitch seams, heavy segmented forearm armor, fitted burgundy trousers, circular engraved knee guards, tall dark curved shin and boot armor with small red insets. Preserve the TWO long narrow armored hanging side strips reaching almost to the ankles and ending in open ring-like terminals; these are not a skirt or a long cloth cape. Show a three-quarter neutral ready stance facing viewer's right, feet planted apart, arms held slightly away from the torso so the costume is readable. No weapon in this costume inspection pose. Keep both hands and both entire boots visible. Lighting neutral enough to show true materials, without the trailer's green fog, muzzle flash or orange sparks. True transparent background. The entire silhouette, including pointed headdress, side strips and boot soles, occupies only about 78 percent of the canvas height and is centered, leaving at least 10 percent transparent top and bottom padding. One figure, one pose, no environment, no shadow plane, no panels, no title or text. Do not mix in Queen Reyna, an unarmored Myrrah costume or another game's redesign.",
+  "prompt_sha256": "4d41e77438438cec0bb9d447d1a45f176bbd465cfa242054e3f77bb166e42a94",
+  "reference_inputs": [
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+      "source_type": "official_publisher_trailer_via_press_mirror",
+      "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+      "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+      "source_timestamp_seconds": 82,
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t82.png",
+      "sha256": "3742f3c53fb75bd78b254d6a4f2ff0d004c0e87df297ffc310169f5cf3476e3f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t82.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+      "source_type": "official_publisher_trailer_via_press_mirror",
+      "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+      "media_sha256": "5ebc221b03a79c0c1f2ad850a28cd1767bfd8a6805779073745a333abbb424b6",
+      "source_timestamp_seconds": 83,
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/myrrah_g5_op3_t83.png",
+      "sha256": "9a065637cc76132d0b74b9744d072d420d2e6f4ec450880a44f0f1524352bac4",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/myrrah_g5_op3_t83.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+      "source_type": "official_developer_steam_announcement",
+      "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_skin_02_partial_v16.jpg",
+      "sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/myrrah_skin_02_partial_v16.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Le corps entier est maintenant vu de face et trois-quarts dans le trailer officiel, mais l arme masque les mains et une partie du ventre/ceinture.",
+      "Les genoux, jambieres et bottes sont visibles ; leurs details fins restent limites par la compression, le mouvement et les lumieres vertes/rouges.",
+      "Dos complet, dessous des bottes et zones sous l arme toujours non verifies. Le visuel Steam apporte les couleurs et la couture du buste en plus grand.",
+      "Essai de génération V17 refusé, aucun PNG ; fidélité 1:1 non certifiée."
+    ]
+  }
+}
