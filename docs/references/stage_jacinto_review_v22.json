@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "pass": "V22",
+  "date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "subject_id": "stage_jacinto",
+  "source_game": "Gears of War 2 — Tenuous Footing",
+  "status": "six_layer_candidate_reviewed",
+  "registration_master": {
+    "role": "registration_master",
+    "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_gears2_collapse_master_v10.png",
+    "repository_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+    "sha256": "0e92959dcf4623e39b706198e2f0d4b9d2f4a05eed7ef888cbe448d0dab25c98",
+    "visually_inspected": true,
+    "generated_reference": true,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "bytes": 2778291,
+    "source_type": "previous_generated_registration_master",
+    "visual_reference_used": true,
+    "source_pixels_modified": false,
+    "preserved_native_reference": true,
+    "accessed_date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "role": "licensed_guide_gameplay_capture",
+      "source_type": "licensed_guide_gameplay_capture",
+      "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+      "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_prima_a5c4e01.jpg",
+      "repository_path": "production/reference_inputs/v22/jacinto_prima_a5c4e01.jpg",
+      "sha256": "42d16e0f3c4bc0c11fbcb9688cc8f26ad5a877259995b50115fe31a1f1ffb88f",
+      "bytes": 53721,
+      "dimensions": [
+        673,
+        379
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "used_for_generation": true,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de Gears of War 2, Acte V Tenuous Footing, entrée du gouffre avec grue à droite.",
+        "Source déjà citée dans le journal V10, téléchargée à nouveau ; les octets CDN actuels diffèrent du SHA historique 136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121.",
+        "673×379 pixels ; joueur et titre masquent une partie du premier plan, détails des façades insuffisants pour un contrôle 1:1."
+      ]
+    },
+    {
+      "role": "secondary_hosted_gameplay_capture_same_chapter",
+      "source_type": "secondary_hosted_gameplay_capture_same_chapter",
+      "page_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+      "image_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0686-medium.webp",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_portforward_0686.webp",
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0686.webp",
+      "sha256": "8a9a9060f213923fa89d9f25c67b075f0463bf3940aa345f3b8ad622db90c485",
+      "bytes": 64614,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "used_for_generation": false,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de jeu 1024×575 du même début de chapitre, cadrage plus à gauche.",
+        "Joueur, titre et filigrane PortForward visibles dans le fichier source conservé intact.",
+        "Confirme le gouffre, la grue droite et une autre grue à gauche absente du cadrage du master frontal ; non transmise au générateur."
+      ]
+    },
+    {
+      "role": "secondary_hosted_gameplay_capture_alternate_camera",
+      "source_type": "secondary_hosted_gameplay_capture_alternate_camera",
+      "page_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+      "image_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0688-medium.webp",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_portforward_0688.webp",
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0688.webp",
+      "sha256": "51dce25308fd4b27a3d1fd2514db1192a3320edc8ff404f384ce27dafdfa05e5",
+      "bytes": 71862,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "used_for_generation": false,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de jeu 1024×575 depuis la grue, avec façades fracturées et poutres.",
+        "Camera différente et filigrane ; corrobore les matériaux et la structure, sans fixer la composition frontale.",
+        "Consultée pour comparaison seulement ; non transmise au générateur."
+      ]
+    }
+  ],
+  "actual_generation_calls": 10,
+  "active_pngs": 6,
+  "archived_pngs": 4,
+  "refusals": 0,
+  "indeterminate_calls": 0,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "native_pixels_modified": false,
+  "layers": [
+    {
+      "layer_id": "stage_jacinto_far",
+      "layer_role": "far",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/far.png",
+      "sha256": "d3536f17cd166ad95bf3052832f33e329632b4137954dcfea0bd310cdc438ef2",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_jacinto_horizon",
+      "layer_role": "horizon",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/horizon.png",
+      "sha256": "2194653d9ef45b009ab860f3b7d58a31433b7487695793855f6531a402777103",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_jacinto_architecture",
+      "layer_role": "architecture",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/architecture.png",
+      "sha256": "e3d88297c053eada302fb3b7edfff9dac6c6c9d4888f063b64554a13cc4eed31",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1670,
+      "height": 942
+    },
+    {
+      "layer_id": "stage_jacinto_mid",
+      "layer_role": "mid",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/mid.png",
+      "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_jacinto_floor",
+      "layer_role": "floor",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/floor.png",
+      "sha256": "fef8086e7a40193f54d83e92b3304e839d7345f8bd44e6d7786f1eb6471ba6d1",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_jacinto_foreground",
+      "layer_role": "foreground",
+      "asset_path": "assets/stage_layers_v22/stage_jacinto/foreground.png",
+      "sha256": "fd4e0a35c1e0e724daa29ea278c32f3797e88a5fb3611b6fcdd3d37caea11f64",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "render_opacity": 1,
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "archived_outputs": [
+    {
+      "call_id": "jacinto_horizon_1",
+      "role": "horizon",
+      "path": "rejected_candidates/stage_layers_v22/stage_jacinto/horizon_initial_pale_lower_void.png",
+      "asset_path": "rejected_candidates/stage_layers_v22/stage_jacinto/horizon_initial_pale_lower_void.png",
+      "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-43cc81fc-c94b-48aa-a2f1-17a11630076f.png",
+      "sha256": "38da3d298353b2e81a09165e87f29030b845ff2459795228c2ed953ab8a4d622",
+      "bytes": 1845414,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "reason": "La fumée s’efface trop haut et présente une bordure pâle ; un vide brun uniforme apparaît sous les structures."
+    },
+    {
+      "call_id": "jacinto_architecture_1",
+      "role": "architecture",
+      "path": "rejected_candidates/stage_layers_v22/stage_jacinto/architecture_initial_truncated_foundations.png",
+      "asset_path": "rejected_candidates/stage_layers_v22/stage_jacinto/architecture_initial_truncated_foundations.png",
+      "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-8753d4a7-3ae2-4fe9-9ee8-d124a1f1e45d.png",
+      "sha256": "13f838f85ae1fe05c47b3d2e9a24e20cc46ecdea7747c5e12a73b2164be7ebfc",
+      "bytes": 922043,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "reason": "Les bases de la terrasse gauche et de la grue s’arrêtent trop haut ; elles semblent flotter au-dessus des gravats dans le premier composite."
+    },
+    {
+      "call_id": "jacinto_architecture_2",
+      "role": "architecture",
+      "path": "rejected_candidates/stage_layers_v22/stage_jacinto/architecture_second_front_rubble_duplicates.png",
+      "asset_path": "rejected_candidates/stage_layers_v22/stage_jacinto/architecture_second_front_rubble_duplicates.png",
+      "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d8096856-d163-4fba-9666-012b12447fdc.png",
+      "sha256": "a8562fe3b535f31edad0446c04c7102256776317d45a1e220beeb48239165804",
+      "bytes": 1332282,
+      "dimensions": [
+        1670,
+        941
+      ],
+      "reason": "Les fondations sont restaurées, mais la génération a aussi recopié les deux souches de muret et les poteaux de premier plan déjà séparés dans mid."
+    },
+    {
+      "call_id": "jacinto_floor_1",
+      "role": "floor",
+      "path": "rejected_candidates/stage_layers_v22/stage_jacinto/floor_initial_foreground_duplicates.png",
+      "asset_path": "rejected_candidates/stage_layers_v22/stage_jacinto/floor_initial_foreground_duplicates.png",
+      "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-dff16537-b999-4848-9af2-b21b725e6cc9.png",
+      "sha256": "38b0717f2cb7ab4eaa019d98a24938964e17c969e42faabb7563a5e4e4a7c733",
+      "bytes": 1004521,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "reason": "Les grandes dalles des coins inférieurs sont présentes dans floor et foreground ; leur séparation évite un dédoublement en parallaxe."
+    }
+  ],
+  "composition_review": {
+    "schema_version": 1,
+    "subject_id": "stage_jacinto",
+    "pass": "V22",
+    "method": "Native Canvas composition only; production PNGs are read without modification.",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "render_order": [
+      "far",
+      "horizon",
+      "floor",
+      "architecture",
+      "mid",
+      "foreground"
+    ],
+    "parallax_x": {
+      "far": 0.04,
+      "horizon": 0.15,
+      "architecture": 0.36,
+      "mid": 0.65,
+      "floor": 0,
+      "foreground": 1.12
+    },
+    "parallax_y": 0,
+    "floor_anchor_y": 545,
+    "foreground_opacity": 1,
+    "far_render_bounds": [
+      -2,
+      -2,
+      1204,
+      679
+    ],
+    "artifacts": [
+      {
+        "path": "docs/qa_v22/jacinto_parallax_left.png",
+        "sha256": "5f72d822b57111f9734f530972c2c0d7107109ea293585bde15e435a1d16de8b",
+        "bytes": 1473443,
+        "canvas": [
+          1200,
+          675
+        ],
+        "camera_offset": -10,
+        "alpha_min": 255
+      },
+      {
+        "path": "docs/qa_v22/jacinto_static_composite.png",
+        "sha256": "1b6f22eb4b5b81ce781b7e78fc7c1c46143993729c72075ce0f5f70648db996a",
+        "bytes": 1473388,
+        "canvas": [
+          1200,
+          675
+        ],
+        "camera_offset": 0,
+        "alpha_min": 255
+      },
+      {
+        "path": "docs/qa_v22/jacinto_parallax_right.png",
+        "sha256": "67da89cf5c58b77b964487786f4b791d47d8bdcd0ff5ea1731613c23b6a8bcdf",
+        "bytes": 1472469,
+        "canvas": [
+          1200,
+          675
+        ],
+        "camera_offset": 10,
+        "alpha_min": 255
+      },
+      {
+        "path": "docs/qa_v22/jacinto_master_comparison.png",
+        "sha256": "7ca13e19c8e8f44fec88337671be3691045bacf73dc6726e9a2cb1e519038bd0",
+        "bytes": 2954416,
+        "canvas": [
+          1200,
+          1350
+        ],
+        "layout": "master above / six-layer candidate below"
+      }
+    ],
+    "visual_inspection_status": "completed_for_final_three_positions_and_master_comparison",
+    "observations": [
+      "Les six rôles sont présents sur le même cadre ; les repères principaux restent la ville en haut à gauche, le gouffre fumant, la passerelle effondrée et la grande grue à droite.",
+      "Le premier composite révélait un vide clair sous les structures ; l’horizon assombri et prolongé et les fondations restaurées suppriment ce vide visible.",
+      "Les deux souches de muret et poteaux courts ont été retirés de la version finale architecture pour être portés par mid ; les dalles des coins ont été retirées de floor pour être portées par foreground.",
+      "Les trois composites finaux aux décalages −10, 0 et +10 ne montrent pas de dédoublement majeur des gravats ni de trou opaque dans le cadre. Le sol reste fixe.",
+      "Couverture du sol seul continue à alpha≥240 à partir de y493,52 logique ; la ligne y545 est couverte sur toute la largeur, alpha minimum252.",
+      "Les trois composites finaux sont entièrement opaques grâce au fond far, alpha minimum255 ; cela ne constitue pas une preuve de conformité canonique."
+    ]
+  },
+  "floor_metrics": {
+    "floor_rows": {
+      "480": {
+        "native_y": 669,
+        "min": 0,
+        "max": 0,
+        "pixels_below240": 1670
+      },
+      "490": {
+        "native_y": 683,
+        "min": 0,
+        "max": 255,
+        "pixels_below240": 1468
+      },
+      "495": {
+        "native_y": 690,
+        "min": 248,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "500": {
+        "native_y": 697,
+        "min": 251,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "510": {
+        "native_y": 711,
+        "min": 252,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "530": {
+        "native_y": 739,
+        "min": 252,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "545": {
+        "native_y": 760,
+        "min": 252,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "600": {
+        "native_y": 836,
+        "min": 252,
+        "max": 253,
+        "pixels_below240": 0
+      },
+      "674": {
+        "native_y": 940,
+        "min": 246,
+        "max": 254,
+        "pixels_below240": 0
+      }
+    },
+    "complete_from_native_y": 688,
+    "complete_from_logical_y": 493.51753453772585
+  },
+  "observations": [
+    "Les six rôles sont présents sur le même cadre ; les repères principaux restent la ville en haut à gauche, le gouffre fumant, la passerelle effondrée et la grande grue à droite.",
+    "Le premier composite révélait un vide clair sous les structures ; l’horizon assombri et prolongé et les fondations restaurées suppriment ce vide visible.",
+    "Les deux souches de muret et poteaux courts ont été retirés de la version finale architecture pour être portés par mid ; les dalles des coins ont été retirées de floor pour être portées par foreground.",
+    "Les trois composites finaux aux décalages −10, 0 et +10 ne montrent pas de dédoublement majeur des gravats ni de trou opaque dans le cadre. Le sol reste fixe.",
+    "Couverture du sol seul continue à alpha≥240 à partir de y493,52 logique ; la ligne y545 est couverte sur toute la largeur, alpha minimum252.",
+    "Les trois composites finaux sont entièrement opaques grâce au fond far, alpha minimum255 ; cela ne constitue pas une preuve de conformité canonique."
+  ],
+  "remaining_limitations": [
+    "Le master V10 est déjà une adaptation frontale de la campagne Tenuous Footing. La géométrie des collisions et le point de vue du jeu original ne sont pas reproduits à 1:1.",
+    "La capture Prima de 673×379 masque le sol avec le joueur et le titre. Les deux captures supplémentaires de 1024×575 restent secondaires, avec filigrane et angles différents ; aucun modèle HD complet n’est certifié.",
+    "Le ciel final est plus orangé et les fumées changent de densité ; les détails des façades, de la grue et des poutres sont réinterprétés.",
+    "Les corrections des fondations restaurent la continuité sous la terrasse et la grue, avec des parties auparavant cachées reconstruites ; les surfaces ne sont pas une extraction pixel-identique du master.",
+    "Le sol corrigé conserve la bande de combat, mais certaines fissures et textures fines sont lissées. Les grandes dalles des coins sont portées uniquement par foreground.",
+    "Les PNG natifs présentent de faibles résidus alpha ; aucun détourage, recadrage, redimensionnement ou nettoyage des pixels de production par script.",
+    "Cadre logique 1200×675, sol physique y545. Les dimensions natives varient de 1670 à 1672 pixels de large et 941 à 942 de haut ; seule la mise à l’échelle de rendu les normalise.",
+    "La revue couvre les composites Canvas aux décalages de caméra −10, 0 et +10. Intégration dans le prototype, acteurs, navigateur et contrôleurs restent à vérifier par la passe commune.",
+    "Aucune fidélité canonique 1:1, animation complète ou disponibilité finale en production certifiée."
+  ],
+  "runtime_review": {
+    "status": "pending_root_prototype_integration",
+    "isolated_canvas_review_complete": true,
+    "real_browser_review_complete": false
+  },
+  "research_exclusions": [
+    "Les cartes multijoueurs Jacinto de Gears 2/Gears 3 ne remplacent pas cette scène de campagne.",
+    "Les vues conceptuelles de la ville avant destruction ne servent pas à inventer les détails du gouffre."
+  ]
+}

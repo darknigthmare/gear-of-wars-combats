@@ -2,7 +2,40 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V21 — Jermad, Ritual et Clocktower
+## État courant — passe V22 — Gary, Jacinto et Galangi
+
+**13 nouveaux PNG actifs** : **Gary Carmine en pied** et **12 calques indépendants** pour Jacinto et Galangi Beach. **8 révisions archivées**, **2 refus confirmés** et **aucun appel indéterminé** dans cette passe.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | ---: | ---: | ---: |
+| Personnages | 59 | 61 | 2 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**250 PNG actifs uniques**, **55 archives**, **223 entrées de catalogue** et **19 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Gary complète la galerie avec une candidate statique Gears of War 4 ; les détails des bottes, des revers et du bas du pantalon restent partiellement interprétés. Jacinto — campagne Gears of War 2, Tenuous Footing — et Galangi Beach — Gears 5, Hivebusters — disposent chacun de six calques séparés. Les quatre corrections de Jacinto et les trois corrections de Galangi sont conservées dans les journaux et les archives. Une fine limite périphérique de Galangi reste à surveiller aux extrêmes de parallaxe.
+
+**12 arènes sur 34** possèdent les six calques candidats ; **22 ensembles** restent à produire. Les masters antérieurs sont conservés.
+
+Le prototype propose **13 stages**, utilise **89 PNG natifs** et conserve ses **3 rencontres**. Ses 75 images précédentes et son moteur sont identiques à V21. Les 14 images nouvellement référencées sont les 12 calques et les 2 masters antérieurs ; Gary reste une référence de galerie. Les contrôles exécutés comprennent **35 tests Python**, **17 tests du moteur** et **19 groupes de QA Canvas**. Les **24 captures** comprennent **13 vues inspectées**. Les périmètres et résultats sont détaillés dans la [validation V22](docs/production/VALIDATION_V22.json) et le [rapport de rendu](docs/qa_v22/render-report-v22.json).
+
+Le paquet standard comprend `prototype/Gears_Combats_Prototype.html` (**66 732 octets**) et la hiérarchie native `assets/` utilisée par ses 89 images. Le [contrôle de construction](docs/qa_v22/build-report-v22.json) vérifie les sources et leur identité. `node prototype/build.mjs --standalone` permet de reconstruire un HTML autonome de **160 488 345 octets** ; sa comparaison exacte a été vérifiée dans un fichier temporaire. Ce monofichier de contrôle ne fait pas partie du paquet standard. Le retrait du temporaire est suivi dans le [journal de nettoyage](docs/qa_v22/standalone_cleanup_v22.json).
+
+**23 appels confirmés = 10 Jacinto + 9 Galangi + 2 Gary + 2 costumes**. Les **21 PNG retournés** sont tous conservés, soit **13 actifs et 8 archives**. Les refus V22 concernent Anthony Black Steel Gears 5 et RAAM’s Shadow, avec un seul appel par sujet et aucune relance après refus. Les **22 journaux** comprennent aussi **7 recherches sans appel**. Les sources et les surfaces non vérifiées restent détaillées dans la revue V22.
+
+La **[Bible V22](livrables/Gears_of_War_Combats_Bible_v22.md)** ajoute le chapitre Gary, Jacinto et Galangi et conserve les trois guides originaux, les **68 rubriques** et les **40 cas d’acceptation de conception**. Ces 40 cas restent **non exécutés** et ne sont pas inclus dans les tests techniques annoncés ci-dessus.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V22](livrables/Gears_of_War_Combats_Bible_v22.md).
+- [Listing](docs/production/LISTING_V22.md), [manquants](docs/production/REPRISE_V22.md) et [revue des références](docs/production/REFERENCE_REVIEW_V22.md).
+- [Audit](docs/production/GAPS_AUDIT_V22.json), [QA visuelle](docs/production/VISUAL_QA_V22.json), [validation](docs/production/VALIDATION_V22.json) et [construction de la bible](docs/production/BIBLE_BUILD_V22.json).
+
+Les résultats Canvas ne remplacent pas une validation du navigateur, du tactile ou d’une manette physique. Les compteurs mesurent la présence de références et de fichiers ; ils ne certifient ni la fidélité canonique ni un nouveau combattant jouable. L’historique V21 et les passes précédentes sont conservés ci-dessous.
+
+## Historique — passe V21 — Jermad, Ritual et Clocktower
 
 **13 nouveaux PNG actifs** : **Jermad en pied** et **12 calques indépendants** pour Ritual et Clocktower. **5 révisions archivées**, **1 refus confirmé**, **3 intentions d’appel au statut indéterminé** séparées des appels confirmés.
 

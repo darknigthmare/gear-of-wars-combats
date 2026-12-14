@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "pass": "V22",
+  "status": "removed_after_exact_verification",
+  "temporary_file": "/workspace/scratch/75cc2432ca95/references_v22/prototype_v22_standalone.html",
+  "bytes_verified_before_removal": 160488345,
+  "sha256_verified_before_removal": "aff29816335ba5b15d4661bc297d943bc7dfcf41f7835f6385892bee73f4126d",
+  "file_absent_after_removal": true,
+  "native_pngs_verified_in_standalone": 89,
+  "verification_report": "docs/qa_v22/build-report-v22.json",
+  "verification_report_sha256": "c71d1c98ff5d878c8e202835fdc196fd2dc5844a97a9bd2179f26a99a532cf1c",
+  "standard_html_retained": "prototype/Gears_Combats_Prototype.html",
+  "standard_html_sha256": "21139d6339f011b07701441332607027241dfe022efc8e6e072d0d492f264afe",
+  "native_assets_removed": 0,
+  "tracked_files_removed": 0,
+  "rebuild_command": "node prototype/build.mjs --standalone",
+  "scope": "Only the scratch standalone verification copy, whose byte identity was checked; no historical PNG, QA report, repository asset or native reference removed. Runtime review retains the true state at its earlier inspection time."
+}

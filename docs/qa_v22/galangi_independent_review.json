@@ -1,0 +1,151 @@
+{
+  "id": "stage_galangi_beach_v22_independent_visual_review",
+  "date": "2026-12-14",
+  "reviewer": "v22_characters_agent_independent_of_stage_generation",
+  "scope": "Visual review of the stored static composition and two small horizontal parallax samples against the V11 generated master and the supplied production cinematic screenshot.",
+  "verdict": "static_candidate_acceptable_with_documented_fidelity_and_parallax_edge_reservations",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation_validated": false,
+  "browser_runtime_validated": false,
+  "inspected_images": [
+    {
+      "role": "static_composite",
+      "path": "docs/qa_v22/galangi_static_composite.png",
+      "sha256": "bdfca4c6bc56987e41d4fb0940c6088f63e48f5eae7065133b65b7e8d9643d5d",
+      "bytes": 1480081,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "visually_inspected": true,
+      "review_method": "Direct view_image inspection of the unmodified stored image"
+    },
+    {
+      "role": "parallax_left_minus_10",
+      "path": "docs/qa_v22/galangi_parallax_left.png",
+      "sha256": "d154e7c6a7872d7a2084efb3a379a81c6b2f5230311d1c4f0c60f0b150283f1f",
+      "bytes": 1479820,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "visually_inspected": true,
+      "review_method": "Direct view_image inspection of the unmodified stored image"
+    },
+    {
+      "role": "parallax_right_plus_10",
+      "path": "docs/qa_v22/galangi_parallax_right.png",
+      "sha256": "e3db99c162b108dbebf384ca7ed61e7230f2cf35148078ec78f36d5f0b061c89",
+      "bytes": 1479402,
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGBA",
+      "visually_inspected": true,
+      "review_method": "Direct view_image inspection of the unmodified stored image"
+    },
+    {
+      "role": "generated_registration_master_v11",
+      "path": "assets/stages_v11/stage_galangi_beach.png",
+      "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+      "bytes": 2725598,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "review_method": "Direct view_image inspection of the unmodified stored image"
+    },
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "review_method": "Direct view_image inspection of the unmodified stored image"
+    }
+  ],
+  "render_context": {
+    "script_path": "/workspace/scratch/75cc2432ca95/references_v22/render_galangi.cjs",
+    "sha256": "bb0c02a0ca952819e234018fddb1118bc613f40263706ada8d3c16752834f9d6",
+    "script_read": true,
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "camera_offsets_reviewed": [
+      0,
+      -10,
+      10
+    ],
+    "architecture_horizontal_shift_at_extremes_px": 3.6,
+    "far_layer_overscan_only": true,
+    "note": "The existing render script was read, not modified or rerun by this reviewer. The images are static Canvas QA snapshots, not a live browser validation."
+  },
+  "checks": [
+    {
+      "check": "center_right_palm_duplicate",
+      "result": "no_visible_duplicate_in_reviewed_compositions",
+      "detail": "Un seul palmier moyen bien lisible se trouve au centre droit, devant les grands troncs. Aucun deuxième tronc ou deuxième couronne superposée de ce palmier n’apparaît dans les trois vues finales."
+    },
+    {
+      "check": "rear_sand_join",
+      "result": "continuous_in_reviewed_compositions",
+      "detail": "Le sable rejoint les rochers, racines et végétation sur toute la largeur. Aucune bande vide ni rupture horizontale claire n’est visible entre le sol et le décor dans les trois composites."
+    },
+    {
+      "check": "smoke_and_alpha_edges",
+      "result": "no_obtrusive_light_fringe_at_reviewed_scale",
+      "detail": "Les deux souches en feu gardent une fumée localisée et diffuse. Aucun halo blanc ni rectangle de détourage gênant n’est visible sur le fond forestier à l’échelle des images de 1200 × 675. Cette observation ne certifie pas chaque pixel alpha isolé."
+    },
+    {
+      "check": "recognizable_master_landmarks",
+      "result": "preserved_as_adaptation",
+      "detail": "Le palmier courbe gauche, les rochers côtiers, les deux souches en feu et le groupe de grands palmiers droits restent reconnaissables. La scène conserve une plage latérale dégagée."
+    },
+    {
+      "check": "parallax_outer_edges",
+      "result": "minor_visible_boundary_requires_runtime_framing_attention",
+      "detail": "Une étroite limite verticale devient visible au bord droit de parallax_right, là où le calque décalé découvre les couches de fond. Le script applique un déplacement de 3,6 px à architecture pour un offset caméra de 10 et ne donne de marge supplémentaire qu’à far. La limite reste périphérique et le sol reste continu. Le cadrage ou une marge de rendu doit la masquer avant une validation de parallaxe en jeu."
+    }
+  ],
+  "differences_from_master_v11": [
+    "L’eau à gauche est réduite à une bande étroite, avec beaucoup moins d’écume et de ressac visibles que dans le master.",
+    "Le sous-bois est globalement plus clair et plus vert ; les niveaux de brume et la silhouette fine des feuillages changent.",
+    "Le sol est plus propre et sa texture est plus régulière. Plusieurs petits débris, contrastes et accidents de sable du master ne sont pas conservés.",
+    "La géométrie fine des souches, racines et rochers a été réinterprétée ; leur présence générale ne démontre pas une correspondance pixel à pixel.",
+    "La fumée est plus localisée et l’atmosphère globale moins voilée."
+  ],
+  "differences_from_primary_cinematic_reference": [
+    "La source utilise une caméra plongeante oblique avec une plage en profondeur ; le composite est une adaptation latérale pour une aire de combat.",
+    "Les flaques ou nappes vertes, les silhouettes de créatures et les nombreux débris et éléments brûlants visibles dans la capture ne sont pas reproduits.",
+    "L’éclairage, la fumée et la répartition des arbres diffèrent nettement de la capture. La source sert d’identité visuelle, pas de preuve de topologie 1:1."
+  ],
+  "recommended_followup": [
+    {
+      "priority": "before_live_parallax_validation",
+      "action": "Masquer la très faible découverte latérale des calques au cadrage du renderer ou vérifier une marge de rendu suffisante, sans retoucher les PNG natifs."
+    },
+    {
+      "priority": "documentation",
+      "action": "Conserver le statut de candidate adaptée, les différences de caméra et de matériaux, et les réserves de fidélité canonique."
+    }
+  ],
+  "limits": [
+    "Inspection limitée aux cinq fichiers listés et au script QA existant.",
+    "Aucune animation temporelle, collision, déplacement de combattant ou exécution navigateur n’a été testée dans cette revue.",
+    "Le nombre d’appels de génération et l’exhaustivité des archives relèvent des journaux de root ; ce rapport ne les recompte pas.",
+    "Aucun asset de production, catalogue, journal de génération central ou fichier Git n’a été modifié par cette revue."
+  ]
+}

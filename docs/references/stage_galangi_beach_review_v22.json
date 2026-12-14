@@ -1,0 +1,194 @@
+{
+  "pass": "V22",
+  "subject_id": "stage_galangi_beach",
+  "date": "2026-12-14",
+  "generation_calls_confirmed": 9,
+  "active_pngs": 6,
+  "archived_pngs": 3,
+  "refusals": 0,
+  "indeterminate_calls": 0,
+  "source_master": {
+    "role": "registration_master",
+    "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+    "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+    "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+    "visually_inspected": true,
+    "generated_reference": true,
+    "visual_reference_used": true,
+    "source_pixels_modified": false,
+    "accessed_date": "2026-12-14"
+  },
+  "sources": [
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "page_url": "https://bruno.artstation.com/projects/L3BZev",
+      "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+      "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+      "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "preserved_native_reference": true,
+      "historical_reference_rearchived": true,
+      "limitations": [
+        "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+      ]
+    }
+  ],
+  "source_limitations": [
+    "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+    "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+    "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+    "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+    "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+    "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+    "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales."
+  ],
+  "floor_measurements": {
+    "alpha_min_at_y545": 252,
+    "full_width_alpha_ge240_from_native_y": 504,
+    "full_width_alpha_ge240_from_logical_y": 361.53028692879917
+  },
+  "composition": {
+    "id": "stage_galangi_beach_v22",
+    "subject_id": "stage_galangi_beach",
+    "source_game": "Gears 5 — Hivebusters",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_anchor_y": 545,
+    "render_order": [
+      "far",
+      "floor",
+      "horizon",
+      "architecture",
+      "mid",
+      "foreground"
+    ],
+    "actors_after": "mid",
+    "parallax_y_enabled": false,
+    "foreground_opacity": 1,
+    "runtime_stage_properties": {
+      "backgroundLayerOrder": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "foregroundOpacity": 1
+    },
+    "source_master_path": "assets/stages_v11/stage_galangi_beach.png",
+    "source_master_sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+    "source_review": "docs/references/stage_galangi_beach_review_v22.json",
+    "canonical_fidelity_validated": false,
+    "fidelity_1to1_certified": false,
+    "production_ready": false,
+    "status": "six_layer_candidate_with_review",
+    "layers": [
+      {
+        "layer_id": "stage_galangi_beach_far",
+        "layer_role": "far",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/far.png",
+        "sha256": "1487bf880592282ea85d14fb151ca41a2182cb7027f8b39b49e5f0a6686199ef",
+        "z": 0,
+        "parallax_x": 0.04,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "layer_id": "stage_galangi_beach_horizon",
+        "layer_role": "horizon",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+        "sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+        "z": 2,
+        "parallax_x": 0.15,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1671,
+        "height": 941
+      },
+      {
+        "layer_id": "stage_galangi_beach_architecture",
+        "layer_role": "architecture",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+        "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+        "z": 3,
+        "parallax_x": 0.36,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1671,
+        "height": 941
+      },
+      {
+        "layer_id": "stage_galangi_beach_mid",
+        "layer_role": "mid",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/mid.png",
+        "sha256": "aa06403f912f37877b1bfb68880da0efa7329115e877fdbc6336f23febafaab1",
+        "z": 4,
+        "parallax_x": 0.65,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1671,
+        "height": 941
+      },
+      {
+        "layer_id": "stage_galangi_beach_floor",
+        "layer_role": "floor",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/floor.png",
+        "sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+        "z": 1,
+        "parallax_x": 0,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1671,
+        "height": 941
+      },
+      {
+        "layer_id": "stage_galangi_beach_foreground",
+        "layer_role": "foreground",
+        "asset_path": "assets/stage_layers_v22/stage_galangi_beach/foreground.png",
+        "sha256": "fcc29865169f224296e70cdd7289cae4dedf07b1847b0d1eca98f6df1ffc94a9",
+        "z": 5,
+        "parallax_x": 1.12,
+        "parallax_y": 0,
+        "registration_offset_y": 0,
+        "render_opacity": 1,
+        "width": 1672,
+        "height": 941
+      }
+    ],
+    "floor_measurements": {
+      "alpha_min_at_y545": 252,
+      "full_width_alpha_ge240_from_native_y": 504,
+      "full_width_alpha_ge240_from_logical_y": 361.53028692879917
+    }
+  },
+  "visual_review": {
+    "static_composite": "docs/qa_v22/galangi_static_composite.png",
+    "static_composite_sha256": "bdfca4c6bc56987e41d4fb0940c6088f63e48f5eae7065133b65b7e8d9643d5d",
+    "visually_inspected_by_root": true,
+    "parallax_review": {
+      "report": "docs/qa_v22/galangi_independent_review.json",
+      "sha256": "6cf46fd2e937e6c2bf9b58111090229c74ca7e85b00ffada0bcdbd61bd9803d2",
+      "status": "reviewed_with_edge_reservation"
+    }
+  },
+  "canonical_fidelity_validated": false
+}

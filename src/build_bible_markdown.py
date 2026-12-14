@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V21"
+VERSION = "V22"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -29,6 +29,7 @@ CHAPTERS = [
     ("Cole, Dom, River et Tomb V19", "docs/production/REFERENCE_REVIEW_V19.md"),
     ("Myrrah, DeeBee, Village et Dawn V20", "docs/production/REFERENCE_REVIEW_V20.md"),
     ("Jermad, Ritual et Clocktower V21", "docs/production/REFERENCE_REVIEW_V21.md"),
+    ("Gary, Jacinto et Galangi V22", "docs/production/REFERENCE_REVIEW_V22.md"),
 ]
 
 
@@ -249,7 +250,7 @@ def build() -> dict:
     parts = [
         f"# Gears of War Combats — Bible de conception {VERSION}",
         f"**Darknigthmare · Consolidation du {snapshot} · Guide général et deux extensions inclus dans la conception.**",
-        "Cette édition rassemble les chapitres de conception existants, le chapitre d'adaptation des guides, le catalogue visuel courant, les 68 rubriques de suivi et les 40 scénarios d'acceptation des extensions. Les copies exactes des trois guides sont conservées séparément avec leurs empreintes. Ce document ne remplace pas leurs originaux.",
+        "Cette édition rassemble les chapitres de conception existants, le chapitre d'adaptation des guides, le catalogue visuel courant, les 68 rubriques de suivi et les 40 scénarios d'acceptation des extensions. Ces 40 cas restent des scénarios de conception non exécutés ; ils sont distincts des tests techniques du prototype. Les copies exactes des trois guides sont conservées séparément avec leurs empreintes. Ce document ne remplace pas leurs originaux.",
         "## Lecture et perimetre",
         "La priorité de production actuelle reste les **assets fixes manquants, un sujet par image**. Les règles, valeurs, routes et chorégraphies proposées sont des adaptations pour un jeu de combat 2D. Les animations futures sont spécifiées dans les chapitres historiques et dans les extensions ; elles ne sont pas déclarées produites.",
         "Les chapitres initiaux décrivent le noyau de conception V1 : 36 personnages, 24 rencontres et 24 arènes. Le catalogue courant ci-dessous inclut les extensions de production postérieures. Les tableaux historiques gardent leur date et ne doivent pas être utilisés comme état courant.",
@@ -269,6 +270,7 @@ def build() -> dict:
             "- [Cole, Dom, River et Tomb V19](#cole-dom-river-et-tomb-v19)",
             "- [Myrrah, DeeBee, Village et Dawn V20](#myrrah-deebee-village-et-dawn-v20)",
             "- [Jermad, Ritual et Clocktower V21](#jermad-ritual-et-clocktower-v21)",
+            "- [Gary, Jacinto et Galangi V22](#gary-jacinto-et-galangi-v22)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -285,7 +287,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V21.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V22.md":
+            note = "Passe V22 : Gary Carmine Gears of War 4 en référence statique avec détails du bas du corps encore interprétés ; Jacinto et Galangi Beach en six calques chacun, quatre et trois corrections respectivement. Les 23 appels confirmés produisent 21 PNG conservés et deux refus de costumes, sans fidélité canonique 1:1 certifiée. La réserve de bord en parallaxe de Galangi et la provenance des sources restent explicites."
+        elif relative == "docs/production/REFERENCE_REVIEW_V21.md":
             note = "Passe V21 : Jermad en pied documenté, Ritual et Clocktower en six calques, corrections natives et recherches costumes tracées."
         elif relative == "docs/production/REFERENCE_REVIEW_V20.md":
             note = "Passe V20 : costumes Myrrah et DeeBee Gears 5, Village et Dawn en six calques, corrections natives documentées et limites des références restantes."
@@ -340,6 +344,8 @@ def build() -> dict:
             "Dawn Gears 5 stage with six separate layers",
             "Ritual Gears 5 stage with six separate layers",
             "Clocktower Gears 5 stage with six separate layers",
+            "Jacinto Gears of War 2 Tenuous Footing stage with six separate layers",
+            "Galangi Beach Gears 5 Hivebusters stage with six separate layers",
             "Stage selection and reduced-motion preference",
         ],
         "new_combat_mechanics_claimed": False,
