@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "pass": "V20",
+  "date": "2026-12-14",
+  "compositions": [
+    {
+      "id": "stage_village_g5_v20",
+      "subject_id": "stage_village_g5",
+      "source_game": "Gears 5 — Operation 8 Drop 2",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "source_master_sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+      "source_review": "docs/references/stage_village_g5_review_v20.json",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_village_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/far.png",
+          "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_village_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/horizon.png",
+          "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_village_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+          "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_village_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/mid.png",
+          "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_village_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/floor.png",
+          "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_village_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v20/stage_village_g5/foreground.png",
+          "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "id": "stage_dawn_g5_v20",
+      "subject_id": "stage_dawn_g5",
+      "source_game": "Gears 5 — Operation 8 Drop 2",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "source_master_sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_dawn_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+          "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_dawn_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+          "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_dawn_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+          "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_dawn_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+          "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_dawn_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+          "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_dawn_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+          "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        }
+      ]
+    }
+  ]
+}

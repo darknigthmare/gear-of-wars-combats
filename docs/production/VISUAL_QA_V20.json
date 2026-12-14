@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "pass": "V20",
+  "date": "2026-12-14",
+  "status": "passed_with_documented_limits",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "new_active_images": 14,
+  "new_archived_revisions": 6,
+  "native_source_pixels_modified": false,
+  "costumes_independent_review": "docs/qa_v20/costumes_independent_review.json",
+  "stages_independent_review": "docs/qa_v20/stages_independent_review.json",
+  "dawn_review": "docs/references/stage_dawn_g5_review_v20.json",
+  "village_review": "docs/references/stage_village_g5_review_v20.json",
+  "runtime_review": "docs/qa_v20/runtime_visual_review.json",
+  "render_report": "docs/qa_v20/render-report-v20.json",
+  "build_report": "docs/qa_v20/build-report-v20.json",
+  "runtime_capture_count": 13,
+  "runtime_captures_visually_reviewed": 13,
+  "costume_alpha_board_count": 2,
+  "runtime_embedded_images": 61,
+  "decoded_png_count": 61,
+  "runtime_check_groups": 15,
+  "prototype_tests": {
+    "command": "node prototype/tests.cjs",
+    "passed": 17,
+    "failed": 0
+  },
+  "prototype_stages": [
+    "stage_ephyra",
+    "stage_gridlock_gow4",
+    "stage_regency_g5",
+    "stage_nexus_g5",
+    "stage_vasgar_airport",
+    "stage_river_g5",
+    "stage_tomb_g5",
+    "stage_village_g5",
+    "stage_dawn_g5"
+  ],
+  "local_asset_script_count": 17,
+  "previous_v19_png_bytes_preserved": 47,
+  "source_engine_unchanged_from_v19": true,
+  "browser_css_responsive_validation": false,
+  "real_file_browser_validation": false,
+  "physical_gamepad_validation": false,
+  "real_touch_validation": false,
+  "actual_browser_memory_profiled": false,
+  "reports_sha256": {
+    "docs/qa_v20/costumes_independent_review.json": "08c60ba62ac90c00a4cb5ec68db833c4ef35bfe6dcf27dce6f05f8a67cc6de58",
+    "docs/qa_v20/stages_independent_review.json": "2644541ad9b5083b10f702f1c392bc8047ba3bc92d4149ade8ca54196c0eb2e4",
+    "docs/qa_v20/runtime_visual_review.json": "92dc7d3e37ab5623b5591644d8b56410ca31fb44841ccad419853a84690982bc",
+    "docs/qa_v20/render-report-v20.json": "0651c5c1afe3b2451f3a32045df91f4a725ecb89ab7650ba329a01ee63b2922e",
+    "docs/qa_v20/build-report-v20.json": "6148bc2c7cecbe5d067e0e9ba48a42b166f2f49a518657e02abdd873e07e020c",
+    "docs/references/stage_dawn_g5_review_v20.json": "2272a9963b7a0cbf4e83966ce49ee65e4e493a49e8394dfe1dbb81279bda0300",
+    "docs/references/stage_village_g5_review_v20.json": "8d779c355d3afb58419b02e9dfac1dbdc7e8bd2d3bc1584ef770073a6a56987e",
+    "docs/references/costumes_review_v20.json": "05278a3cc5f09146e700441dc4ae2aad86b1b6ca3e134d5fd0a66f0a55121843",
+    "docs/references/characters_review_v20.json": "4dcb66a7b8469237329abf74c22aa8ebf06d1e7c5bdff319ba48fa00807efcee"
+  },
+  "image_metrics": [
+    {
+      "path": "assets/costumes_v20/deebee_skin_02.png",
+      "sha256": "0f0d11eef10eda206530cb22fc2ae0b24966a1bff3762a184e402b1957444462",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.742815,
+        "near_opaque_fraction_alpha_ge_240": 0.236238,
+        "subject_bbox_alpha_ge_128": [
+          253,
+          94,
+          744,
+          1425
+        ],
+        "subject_margins_ltrb_px": [
+          253,
+          94,
+          280,
+          111
+        ]
+      }
+    },
+    {
+      "path": "assets/costumes_v20/myrrah_skin_02.png",
+      "sha256": "a6739d98732ec804a60c779796f5976868ea7f4b06b61025f4e82d2e47e893c7",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.711613,
+        "near_opaque_fraction_alpha_ge_240": 0.257342,
+        "subject_bbox_alpha_ge_128": [
+          201,
+          91,
+          797,
+          1415
+        ],
+        "subject_margins_ltrb_px": [
+          201,
+          91,
+          227,
+          121
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.515603,
+        "near_opaque_fraction_alpha_ge_240": 0.405546,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          765
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          176
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+      "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": null
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+      "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.652205,
+        "near_opaque_fraction_alpha_ge_240": 0.342182,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          618,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          618,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+      "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.980754,
+        "near_opaque_fraction_alpha_ge_240": 0.008282,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          854,
+          1671,
+          929
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          854,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.868794,
+        "near_opaque_fraction_alpha_ge_240": 0.089364,
+        "subject_bbox_alpha_ge_128": [
+          297,
+          1,
+          1428,
+          644
+        ],
+        "subject_margins_ltrb_px": [
+          297,
+          1,
+          242,
+          297
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+      "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.904019,
+        "near_opaque_fraction_alpha_ge_240": 0.076649,
+        "subject_bbox_alpha_ge_128": [
+          140,
+          532,
+          1608,
+          788
+        ],
+        "subject_margins_ltrb_px": [
+          140,
+          532,
+          62,
+          153
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+      "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.284754,
+        "near_opaque_fraction_alpha_ge_240": 0.631812,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          799
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          142
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/far.png",
+      "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": null
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/floor.png",
+      "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.679457,
+        "near_opaque_fraction_alpha_ge_240": 0.314768,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          643,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          643,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/foreground.png",
+      "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.977377,
+        "near_opaque_fraction_alpha_ge_240": 0.002237,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1672,
+          239
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          702
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/horizon.png",
+      "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.950332,
+        "near_opaque_fraction_alpha_ge_240": 0.03721,
+        "subject_bbox_alpha_ge_128": [
+          704,
+          205,
+          966,
+          691
+        ],
+        "subject_margins_ltrb_px": [
+          704,
+          205,
+          706,
+          250
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/mid.png",
+      "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.934898,
+        "near_opaque_fraction_alpha_ge_240": 0.055616,
+        "subject_bbox_alpha_ge_128": [
+          491,
+          587,
+          1181,
+          805
+        ],
+        "subject_margins_ltrb_px": [
+          491,
+          587,
+          491,
+          136
+        ]
+      }
+    }
+  ],
+  "costume_verdicts": [
+    {
+      "id": "myrrah_skin_02",
+      "verdict": "accept_static_candidate_with_documented_limits",
+      "blocking_defects": [],
+      "limitations": [
+        "Le visage, notamment joues, mâchoire et expression, reste approximatif ; les angles et éclairages différents empêchent une correspondance exacte avec le portrait. Les gravures, coutures, épaisseurs de plaques et terminaisons des pendants ne sont pas certifiées.",
+        "L’arme masque une partie du ventre, de la ceinture et des mains dans le trailer. Les mains ouvertes du candidat et les volumes ainsi révélés sont interprétés ; le dos et le dessous des bottes ne sont pas documentés.",
+        "Marges haut/bas de 5,924 % et 7,878 %, inférieures aux 10 % demandés. Le corps reste intégralement visible ; cadrage accepté uniquement comme candidat statique."
+      ],
+      "alpha_findings": [
+        "Les compositions respectant l’alpha sur trois fonds ne montrent ni halo opaque ni fond peint. Les six échantillons de la lueur RGB extérieure ont alpha 0.",
+        "Résidus très faibles conservés : alpha maximal 9/255 au-delà de 4 px du masque alpha ≥ 128, puis 1/255 au-delà de 16 px. Les pixels non nuls de bord ont tous alpha 1/255 ; aucun n’est une partie coupée du personnage.",
+        "Opacité maximale 254/255 ; aucun nettoyage ou changement des octets natifs."
+      ],
+      "alpha_background_board": "docs/qa_v20/myrrah_skin_02_alpha_backgrounds.png"
+    },
+    {
+      "id": "deebee_skin_02",
+      "verdict": "accept_static_candidate_with_documented_limits",
+      "blocking_defects": [],
+      "limitations": [
+        "Les petits points lumineux visibles sur la main du plan 30 s ne sont pas reproduits de façon lisible sur les mains finales. La forme exacte des gants, les articulations internes, coutures, rivets et détails des tibias restent à comparer ; la pose sans arme expose des surfaces non documentées.",
+        "Les sources en pied montrent des feux rouges, tandis que le plan de jeu montre des capteurs et indicateurs bleus. Les feux bleus des chaussures sont une harmonisation déclarée de la palette ; leur couleur n’est pas directement validée par une source en pied bleue.",
+        "Le dos, les paumes complètes et le dessous des semelles ne sont pas vérifiés. Marges haut/bas de 6,120 % et 7,227 %, inférieures à la cible de 10 %, avec corps intégralement contenu."
+      ],
+      "alpha_findings": [
+        "Les trois compositions ne montrent ni grand halo opaque ni plan de fond. Les six échantillons de la lueur RGB extérieure sont alpha 0.",
+        "Résidus très faibles conservés : alpha maximal 5/255 au-delà de 4 px du masque alpha ≥ 128, puis 1/255 au-delà de 16 px. Les pixels de bord non nuls sont tous alpha 1/255.",
+        "Opacité maximale 254/255 ; aucun pixel natif modifié pour cette revue."
+      ],
+      "alpha_background_board": "docs/qa_v20/deebee_skin_02_alpha_backgrounds.png"
+    }
+  ],
+  "final_stage_verdicts": [
+    {
+      "stage": "stage_dawn_g5",
+      "composite_sha256": "c90eeaf9f30cbd30c7196f2735831544f0675ee7835b785d5345e24694e48980",
+      "static_verdict": "accepted_static_candidate_with_fidelity_reservations",
+      "remaining_reservations": [
+        {
+          "id": "dawn_sparse_secondary_depth_props",
+          "finding": "Certains murets, caisses, partitions en bois et petits bâtiments entre la machine de gauche, le puits et le village sont simplifiés ou omis ; la bande de terre derrière les éléments proches reste plus dégagée que dans le master.",
+          "logical_region_approx": [
+            190,
+            435,
+            1030,
+            520
+          ],
+          "severity": "fidelity_and_depth_difference"
+        },
+        {
+          "id": "dawn_floor_foreground_simplification",
+          "finding": "Le sol est plus uniformément caillouteux ; les herbes et rochers des coins inférieurs sont moins visibles avec l’opacité du premier plan utilisée par le rendu.",
+          "severity": "material_and_density_difference"
+        },
+        {
+          "id": "dawn_banner_scale",
+          "finding": "La bannière restaurée descend légèrement plus bas que dans le master ; sa longueur exacte, son emblème et les petits détails des machines et échafaudages restent à vérifier.",
+          "severity": "minor_scale_and_detail_difference"
+        },
+        {
+          "id": "dawn_source_perspective",
+          "finding": "La capture officielle est oblique et surélevée ; le master V7 est une adaptation frontale. Ces changements de caméra, de profondeur et de topologie se distinguent des omissions propres aux calques et empêchent une certification 1:1 du décor original.",
+          "severity": "scope_limit"
+        }
+      ],
+      "runtime_report": "docs/qa_v20/runtime_visual_review.json"
+    },
+    {
+      "stage": "stage_village_g5",
+      "composite_sha256": "6d83efe2e1e6923f40a52f4fdd0ff5053a0bdacb31e59b5a44b86b51aab8a921",
+      "static_verdict": "accepted_static_candidate_with_fidelity_reservations",
+      "remaining_reservations": [
+        {
+          "id": "village_totem_scale",
+          "finding": "Le totem et sa couronne de feuilles restent légèrement plus grands et plus hauts que dans le master ; les sculptures fines et la disposition des bougies sont interprétées.",
+          "severity": "scale_and_detail_difference"
+        },
+        {
+          "id": "village_left_brazier_registration",
+          "finding": "Le brasero gauche est légèrement décalé à gauche par rapport au master. Le brasero droit et l’autel central conservent une position globalement cohérente.",
+          "severity": "minor_registration_difference"
+        },
+        {
+          "id": "village_rear_palisade_simplification",
+          "finding": "La fine palissade derrière la base du totem est moins visible ou absente ; l’ouverture bleue apparaît plus dégagée que dans le master.",
+          "severity": "secondary_fidelity_omission"
+        },
+        {
+          "id": "village_material_lighting_variation",
+          "finding": "Le bois sculpté et les lianes sont un peu plus clairs et éclairés de façon plus uniforme que dans le master. Sculptures, pièces du toit, petits éléments suspendus et feuillages diffèrent.",
+          "severity": "material_and_lighting_difference"
+        },
+        {
+          "id": "village_source_perspective",
+          "finding": "La capture officielle est plus sombre et oblique. La composition frontale symétrique et la bande de sol plus large et lumineuse sont héritées du master V7 ; la cohérence des calques ne certifie pas la caméra ou la topologie originale à 1:1.",
+          "severity": "scope_limit"
+        },
+        {
+          "id": "village_occluded_background_reconstruction",
+          "finding": "La forêt masquée par l’architecture et les faces cachées des objets sont reconstruites ; ces zones ne sont pas directement attestées par la source.",
+          "severity": "source_coverage_limit"
+        }
+      ],
+      "runtime_report": "docs/qa_v20/runtime_visual_review.json"
+    }
+  ],
+  "runtime_captures": [
+    {
+      "path": "docs/qa_v20/canvas-village-duel.png",
+      "sha256": "7660cf1146e470908f3b670f06432ce86a685e3aa1d61d347a4b379bebf101eb",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-village-berserker.png",
+      "sha256": "0cb5d49ad25443464b8eebb67afa0d8d6034b7029da7d631f1c30b42c843db5a",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-village-raven.png",
+      "sha256": "5b5ff4f28b38e5427db446972fcf5b606fddc2fc063a9558ffbfe5230f068304",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-village-fallback.png",
+      "sha256": "2c5448c5abdaa9b3d5f3a95d914ab660da0e2e7d2edb890be6d8860909b5d158",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-village-parallax-left.png",
+      "sha256": "94da80bf704ee51520fb430af4646861d2686faae4f5d24f9132bf7a438ffbea",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-village-parallax-right.png",
+      "sha256": "9aecb3fdcf3d168411fef8a950ce9311b9220ce0fae507ed7980004394f99e24",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-duel.png",
+      "sha256": "bcc778be63e161fa22c998afbad5683e7dced0ec655e113895fb1378e46bc404",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-berserker.png",
+      "sha256": "35928564657177a06d5e590febe2634e938a997b78d83e35efb48c3dede97a79",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-raven.png",
+      "sha256": "57ecc40f301cb1e8456b6087b93aa9da9cf7a9197bc3fcc40ab09babc6a52324",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-fallback.png",
+      "sha256": "9208a3dffde7c9d5e0a346225ef037124863c8050678a7c67bb799c52ad0512d",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-parallax-left.png",
+      "sha256": "a84e6aa7818ccd34c86dfe8995d49e7b18862102cd51eb9bdd2e14a7041d628a",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-parallax-right.png",
+      "sha256": "c5db84a026e6f54a88b3ba894938bd1adef56c8a9bf622d6becd8bf129c780cd",
+      "dimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "path": "docs/qa_v20/canvas-dawn-square-layout.png",
+      "sha256": "8e192a7affc7d431b0cea9026a7f4e47e12219fc764b7abef77333e68fe9155c",
+      "dimensions": [
+        1200,
+        1200
+      ]
+    }
+  ],
+  "build_summary": {
+    "result": "pass",
+    "main_html": {
+      "path": "prototype/Gears_Combats_Prototype.html",
+      "bytes": 59258,
+      "sha256": "83413cc1c0ae0c61611675cf8ef9ad0980ab5255525e503465dea852e1d87590"
+    },
+    "local_scripts_total_bytes": 110422832,
+    "packet_total_bytes": 110482090,
+    "standalone": {
+      "file": "prototype/Gears_Combats_Prototype_Standalone.html",
+      "bytes": 110480365,
+      "sha256": "1f128075bd5f363f13f980607ea4a02d376f292c3c9de1caf37e5c66d64421ad",
+      "ignored_by_git": true,
+      "build_command": "node prototype/build.mjs --standalone",
+      "verification": "exact byte comparison streamed from the current template, code and ordered embedded assets"
+    },
+    "embedded_assets_sha256_match_source": true,
+    "reconstructed_standalone_identical": true,
+    "external_network_dependencies": false
+  },
+  "limits": [
+    "Canvas natif et VM JavaScript ; aucune ouverture réelle du paquet file:// dans un navigateur.",
+    "Responsive HTML/CSS, tactile réel et manette physique non validés.",
+    "Le contrôle par chargement successif ne mesure pas la mémoire réelle d’un navigateur chargeant le paquet.",
+    "Adaptation en calques de vues de production ; aucune conformité canonique 1:1 certifiée.",
+    "Les props restent décoratifs et certaines bases traversent visuellement la ligne physique dans le fond ; ils ne constituent pas une géométrie de collision originale.",
+    "Village : totem encore un peu grand, brasero gauche légèrement décalé, sculptures et végétation interprétées ; ouvertures de fond plus hautes suivies dans la revue des sources.",
+    "Dawn : volumes des falaises, échafaudages et intervalles entre props encore distincts du master ; détails de bois, rouille et sol interprétés.",
+    "Les illustrations des combattants restent des poses fixes existantes ; aucun nouveau combattant jouable ni animation complète.",
+    "Visages, gravures, coutures et petites lumières des costumes restent approximatifs.",
+    "Des résidus alpha très faibles subsistent hors silhouette ; les marges des deux costumes restent sous 10 %.",
+    "Revue positive de candidats statiques seulement ; aucune nouvelle animation ni certification canonique."
+  ]
+}

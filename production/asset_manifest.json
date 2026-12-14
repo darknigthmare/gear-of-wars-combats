@@ -14,9 +14,9 @@
     "catalog_characters_missing": 4,
     "character_png_files": 66,
     "costume_catalog_entries": 85,
-    "costumes_with_reference": 73,
-    "costumes_without_explicit_reference": 12,
-    "costume_png_files": 36,
+    "costumes_with_reference": 75,
+    "costumes_without_explicit_reference": 10,
+    "costume_png_files": 38,
     "costume_reference_aliases": 2,
     "reused_character_pngs_for_costumes": 35,
     "boss_catalog_entries": 34,
@@ -24,18 +24,18 @@
     "boss_png_files": 30,
     "stage_catalog_entries": 34,
     "stages_with_reference": 34,
-    "stage_png_files": 72,
+    "stage_png_files": 84,
     "stage_master_png_files": 36,
-    "stage_layer_png_files": 36,
-    "stages_with_six_layer_candidates": 6,
+    "stage_layer_png_files": 48,
+    "stages_with_six_layer_candidates": 8,
     "projectile_catalog_entries": 9,
     "projectiles_with_reference": 6,
     "projectiles_missing": 3,
     "projectile_png_files": 6,
     "additional_reference_groups": 1,
-    "active_png_files": 210,
-    "unique_active_png_sha256": 210,
-    "archived_png_files": 36,
+    "active_png_files": 224,
+    "unique_active_png_sha256": 224,
+    "archived_png_files": 42,
     "canonical_fidelity_validated": 0,
     "completed_animation_sets": 0
   },
@@ -8370,6 +8370,146 @@
       "prototype_integration": "not_integrated"
     },
     {
+      "path": "assets/costumes_v20/deebee_skin_02.png",
+      "subject_id": "deebee_skin_02",
+      "category": "costume",
+      "name": "DeeBee — DeeBee multijoueur Gears 5",
+      "source_variant": "Gears 5 — multijoueur",
+      "purpose": "costume_reference_fullbody",
+      "character_id": "deebee",
+      "costume_id": "deebee_skin_02",
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/deebee_skin_02_record.json"
+      ],
+      "source_urls": [
+        "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458"
+      ],
+      "qa_notes": [
+        "Poursuite V20 demandée ; reprise bornée du prompt original complet et des mêmes octets de référence après contrôle du contenu et réinspection visuelle.",
+        "Les refus précédents restent dans les journaux historiques et ne comptent pas comme de nouveaux appels V20.",
+        "Aucune reformulation pour éviter un refus ; aucune substitution d’édition.",
+        "PNG natif préservé et lié au dépôt par os.link, avec égalité des SHA et des octets vérifiée ; aucune retouche, recomposition, découpe ou rééchantillonnage par script.",
+        "Candidat statique à revue indépendante ; aucune conformité canonique, animation complète ou nouveau combattant jouable déclaré.",
+        "Deux appels réels en V20 pour DeeBee : génération initiale au prompt historique inchangé, puis un edit natif ciblé après revue indépendante des matières.",
+        "Initial archivé intact ; nouveau PNG natif lié au chemin actif par os.link, provenance et SHA vérifiés.",
+        "L’edit ne constitue pas une relance après refus : l’appel initial V20 avait réussi. Aucune retouche de pixels par script et aucun nouvel essai.",
+        "Arme devant le torse/abdomen et les mains ; reconstruction sans arme demande une interprétation locale.",
+        "Dos complet, intérieur des jambes, dessous des semelles et détails fins des articulations arrière non vérifiés. Le plan de gameplay 32 s montre seulement une partie du haut du dos à faible définition.",
+        "Le plan en pied comporte des feux rouges, la vue de gameplay des feux bleus. Le candidat standard peut suivre la palette bleue du gameplay, mais la conversion des feux des pieds vers le bleu reste une décision d’harmonisation à tracer, pas une vue directement observée.",
+        "Compression et éclairage sombre limitent les très petits détails ; aucune certification 1:1 de la future reconstruction.",
+        "Marges de la silhouette à alpha ≥ 128 : 6,1 % en haut et 7,2 % en bas, inférieures aux 10 % demandés ; tête, doigts et semelles complets.",
+        "Proportions fines du torse, des genoux et des chaussures à contrôler ; le dos et les dessous de semelles ne sont pas documentés dans cette vue.",
+        "Les doigts désormais gainés bleu-gris suivent la matière visible de t30 ; les paumes, la pose main vide et le micro-détail non visible restent interprétés.",
+        "L’edit conserve le cadre et la pose générale mais ne garantit pas l’identité de chaque pixel hors zones ciblées ; un léger changement de contour/détail des genoux et jambières reste à comparer. Silhouette alpha ≥128 : IoU 0,9804 avec l’initial ; limites latérales ±1 px, limites haute/basse inchangées.",
+        "Alpha réel : 74,3 % des pixels entièrement transparents ; alpha maximal 254/255. Résidus hors silhouette : maximum 5/255 à plus de 4 px et 1/255 à plus de 16 px. Aucun nettoyage par script."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "asset_id": "assets_costumes_v20_deebee_skin_02_png",
+      "sha256": "0f0d11eef10eda206530cb22fc2ae0b24966a1bff3762a184e402b1957444462",
+      "size_bytes": 1698869,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.742815,
+        "near_opaque_fraction_alpha_ge_240": 0.236238,
+        "subject_bbox_alpha_ge_128": [
+          253,
+          94,
+          744,
+          1425
+        ],
+        "subject_margins_ltrb_px": [
+          253,
+          94,
+          280,
+          111
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/costumes_v20/myrrah_skin_02.png",
+      "subject_id": "myrrah_skin_02",
+      "category": "costume",
+      "name": "Reine Myrrah — Apparence multijoueur Gears 5",
+      "source_variant": "Gears 5",
+      "purpose": "costume_reference_fullbody",
+      "character_id": "myrrah",
+      "costume_id": "myrrah_skin_02",
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/myrrah_skin_02_record.json"
+      ],
+      "source_urls": [
+        "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+        "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+        "https://i.imgur.com/zvgA2Qd.jpg"
+      ],
+      "qa_notes": [
+        "Poursuite V20 demandée ; reprise bornée du prompt original complet et des mêmes octets de référence après contrôle du contenu et réinspection visuelle.",
+        "Les refus précédents restent dans les journaux historiques et ne comptent pas comme de nouveaux appels V20.",
+        "Aucune reformulation pour éviter un refus ; aucune substitution d’édition.",
+        "Un seul appel imagegen natif effectué pour ce costume en V20, sans correction supplémentaire.",
+        "PNG natif préservé et lié au dépôt par os.link, avec égalité des SHA et des octets vérifiée ; aucune retouche, recomposition, découpe ou rééchantillonnage par script.",
+        "Candidat statique à revue indépendante ; aucune conformité canonique, animation complète ou nouveau combattant jouable déclaré.",
+        "Le corps entier est maintenant vu de face et trois-quarts dans le trailer officiel, mais l arme masque les mains et une partie du ventre/ceinture.",
+        "Les genoux, jambieres et bottes sont visibles ; leurs details fins restent limites par la compression, le mouvement et les lumieres vertes/rouges.",
+        "Dos complet, dessous des bottes et zones sous l arme toujours non verifies. Le visuel Steam apporte les couleurs et la couture du buste en plus grand.",
+        "Marges de la silhouette à alpha ≥ 128 : 5,9 % en haut et 7,9 % en bas, inférieures aux 10 % demandés ; silhouette complète sans membre coupé.",
+        "Les volumes masqués par l’arme dans les sources, les mains ouvertes, le visage et les très petits ornements restent interprétés ; le dos n’est pas validé.",
+        "Épaisseur des plaques, proportions fines, coutures et géométrie des extrémités des pendants à comparer davantage ; aucune conformité 1:1 certifiée.",
+        "Alpha réel : 71.2 % des pixels entièrement transparents ; alpha maximal 254/255. Résidus hors silhouette : maximum 9/255 à plus de 4 px et 1/255 à plus de 16 px. Aucun nettoyage par script."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "asset_id": "assets_costumes_v20_myrrah_skin_02_png",
+      "sha256": "a6739d98732ec804a60c779796f5976868ea7f4b06b61025f4e82d2e47e893c7",
+      "size_bytes": 2001344,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.711613,
+        "near_opaque_fraction_alpha_ge_240": 0.257342,
+        "subject_bbox_alpha_ge_128": [
+          201,
+          91,
+          797,
+          1415
+        ],
+        "subject_margins_ltrb_px": [
+          201,
+          91,
+          227,
+          121
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
       "path": "assets/costumes_v6/mac_mechanic_gears5_fullbody.png",
       "subject_id": "mac_skin_02",
       "category": "costume",
@@ -12005,6 +12145,933 @@
       "prototype_integration": "static_reference"
     },
     {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — architecture",
+      "source_variant": "Gears 5 Operation 8 — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_architecture_png",
+      "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+      "size_bytes": 1674693,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.515603,
+        "near_opaque_fraction_alpha_ge_240": 0.405546,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          765
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          176
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — far",
+      "source_variant": "Gears 5 Operation 8 — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_far_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_far",
+      "layer_role": "far",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_far_png",
+      "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+      "size_bytes": 2185809,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — floor",
+      "source_variant": "Gears 5 Operation 8 — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_floor_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_floor_png",
+      "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+      "size_bytes": 1459732,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.652205,
+        "near_opaque_fraction_alpha_ge_240": 0.342182,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          618,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          618,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — foreground",
+      "source_variant": "Gears 5 Operation 8 — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_foreground_png",
+      "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+      "size_bytes": 135770,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.980754,
+        "near_opaque_fraction_alpha_ge_240": 0.008282,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          854,
+          1671,
+          929
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          854,
+          0,
+          12
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — horizon",
+      "source_variant": "Gears 5 Operation 8 — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_horizon_png",
+      "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+      "size_bytes": 515212,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.868794,
+        "near_opaque_fraction_alpha_ge_240": 0.089364,
+        "subject_bbox_alpha_ge_128": [
+          297,
+          1,
+          1428,
+          644
+        ],
+        "subject_margins_ltrb_px": [
+          297,
+          1,
+          242,
+          297
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+      "subject_id": "stage_dawn_g5",
+      "category": "stage",
+      "name": "Dawn — mid",
+      "source_variant": "Gears 5 Operation 8 — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_dawn_g5_mid_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+      ],
+      "qa_notes": [
+        "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+        "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées.",
+        "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+        "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds.",
+        "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+        "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+        "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+        "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+        "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+        "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+        "Aucune conformité 1:1 ni animation complète n’est certifiée."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_dawn_g5_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_dawn_g5_v20",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_dawn_g5_mid_png",
+      "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+      "size_bytes": 399652,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.904019,
+        "near_opaque_fraction_alpha_ge_240": 0.076649,
+        "subject_bbox_alpha_ge_128": [
+          140,
+          532,
+          1608,
+          788
+        ],
+        "subject_margins_ltrb_px": [
+          140,
+          532,
+          62,
+          153
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — architecture",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Quatre colonnes principales, toit, lanternes et escaliers latéraux ; aucun totem, autel ou brasero dupliqué.",
+        "La correction restaure les traverses arrière, les lianes centrales et les parties opaques du toit omises dans la première extraction.",
+        "Les motifs sculptés, le nombre exact de brins et certaines teintes plus jaunes de végétation restent interprétés.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_village_g5_v20",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_architecture_png",
+      "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+      "size_bytes": 2736682,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.284754,
+        "near_opaque_fraction_alpha_ge_240": 0.631812,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          799
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          142
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/far.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — far",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_far_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Jungle bleu-turquoise opaque, sans totem ni architecture.",
+        "Le contraste et les silhouettes lointaines sont réinterprétés ; fond plus clair que plusieurs zones de la capture.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_far",
+      "layer_role": "far",
+      "composition_id": "stage_village_g5_v20",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_far_png",
+      "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+      "size_bytes": 2006858,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/floor.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — floor",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_floor_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Plancher large continu sous la bande de combat ; le composite mesuré à y545 a un alpha minimal de 252/255 hors FAR et FOREGROUND.",
+        "Le haut du plancher apparaît vers y462 logique, au lieu de y420 demandé. Quelques ouvertures sur la jungle demeurent entre les structures vers y420–450, derrière la bande de combat.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_village_g5_v20",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_floor_png",
+      "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+      "size_bytes": 992734,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.679457,
+        "near_opaque_fraction_alpha_ge_240": 0.314768,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          643,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          643,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/foreground.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — foreground",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Quelques lianes et feuilles dans les coins supérieurs ; aucune masse au milieu de la scène ni devant les pieds.",
+        "Le prototype utilise son opacité décorative existante de 0,12 ; la géométrie des brins n’est pas identique pixel par pixel à la capture.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_village_g5_v20",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_foreground_png",
+      "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+      "size_bytes": 131837,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.977377,
+        "near_opaque_fraction_alpha_ge_240": 0.002237,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1672,
+          239
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          702
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/horizon.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — horizon",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Un seul totem et sa plateforme de bougies. La révision native réduit la hauteur du groupe de 643 à 486 pixels au seuil alpha ≥128.",
+        "La réduction observée est de 24,4 %, contre environ 35 % demandés ; le groupe demeure légèrement plus grand et plus haut que la cible estimée du master.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_village_g5_v20",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_horizon_png",
+      "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+      "size_bytes": 250101,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.950332,
+        "near_opaque_fraction_alpha_ge_240": 0.03721,
+        "subject_bbox_alpha_ge_128": [
+          704,
+          205,
+          966,
+          691
+        ],
+        "subject_margins_ltrb_px": [
+          704,
+          205,
+          706,
+          250
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/mid.png",
+      "subject_id": "stage_village_g5",
+      "category": "stage",
+      "name": "Village — mid",
+      "source_variant": "Gears 5 — Village — intérieur cérémoniel — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v20_2026-12-14",
+      "metadata_records": [
+        "data/generation_v20/stage_village_g5_mid_record.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+      ],
+      "qa_notes": [
+        "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+        "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+        "Les captures sources officielles et le master V7 restent inchangés.",
+        "Un seul autel bas central avec disque et deux braseros ; les trois silhouettes gardent des zones transparentes entre elles.",
+        "Le brasero gauche est un peu décalé par rapport au master, et les flammes ont des formes et hauteurs générées.",
+        "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+        "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+        "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+        "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+        "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+        "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+        "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+        "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+      ],
+      "quality_state": "static_candidate_reviewed_with_limits",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 50,
+      "layer_id": "stage_village_g5_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_village_g5_v20",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v7/village_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v20_stage_village_g5_mid_png",
+      "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+      "size_bytes": 279951,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.934898,
+        "near_opaque_fraction_alpha_ge_240": 0.055616,
+        "subject_bbox_alpha_ge_128": [
+          491,
+          587,
+          1181,
+          805
+        ],
+        "subject_margins_ltrb_px": [
+          491,
+          587,
+          491,
+          136
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
       "path": "assets/stages_v10/azura_tower_gears3_terrace_master.png",
       "subject_id": "stage_azura_tower",
       "category": "stage",
@@ -13126,7 +14193,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v7/village_gears5_master.png",
@@ -13171,7 +14238,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v8/nexus_gears5_master.png",
@@ -14341,6 +15408,37 @@
       "technical_status": "image_decoded_and_alpha_measured"
     },
     {
+      "path": "rejected_candidates/costumes_v20/deebee_skin_02_initial.png",
+      "status": "archived_not_active",
+      "reason": "Superseded: unsupported bright shoulder-top light combs and bare metal finger surfaces. Native bytes retained.",
+      "sha256": "ce8917e99821d917d859facf583b2344304220ec90a4b5d7a980f9f61fc30f3e",
+      "size_bytes": 1685199,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.743667,
+        "near_opaque_fraction_alpha_ge_240": 0.234336,
+        "subject_bbox_alpha_ge_128": [
+          254,
+          94,
+          743,
+          1425
+        ],
+        "subject_margins_ltrb_px": [
+          254,
+          94,
+          281,
+          111
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
       "path": "rejected_candidates/stage_layers_v17/stage_gridlock_gow4/floor_revision_1.png",
       "status": "archived_not_active",
       "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
@@ -14583,6 +15681,161 @@
           295,
           1,
           372
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+      "status": "archived_not_active",
+      "reason": "Bannière jaune haute et muret de soutien à gauche omis ; remplacé par la correction native ciblée.",
+      "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+      "size_bytes": 1422663,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.609645,
+        "near_opaque_fraction_alpha_ge_240": 0.378,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1671,
+          741
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          200
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+      "status": "archived_not_active",
+      "reason": "Échafaudages lointains contre la falaise droite omis ; remplacé par la correction native ciblée.",
+      "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+      "size_bytes": 260025,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.942458,
+        "near_opaque_fraction_alpha_ge_240": 0.042694,
+        "subject_bbox_alpha_ge_128": [
+          297,
+          436,
+          1070,
+          640
+        ],
+        "subject_margins_ltrb_px": [
+          297,
+          436,
+          601,
+          301
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/mid_initial.png",
+      "status": "archived_not_active",
+      "reason": "Deux rails courbes observés en bas à droite omis ; remplacé par la correction native ciblée.",
+      "sha256": "4d1dd9859fa5d75527a6c5c3fb2ad8a2b61d5fca37d8da7573cf31928190a94e",
+      "size_bytes": 393855,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.910543,
+        "near_opaque_fraction_alpha_ge_240": 0.072976,
+        "subject_bbox_alpha_ge_128": [
+          140,
+          533,
+          1389,
+          773
+        ],
+        "subject_margins_ltrb_px": [
+          140,
+          533,
+          282,
+          168
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+      "status": "archived_not_active",
+      "reason": "Le premier composite révélait des panneaux de toit, traverses arrière et lianes centrales manquants ; ces détails observés sont restaurés par une correction native.",
+      "sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+      "size_bytes": 2412646,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.366271,
+        "near_opaque_fraction_alpha_ge_240": 0.577239,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1671,
+          799
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          142
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_village_g5/horizon_initial_oversized.png",
+      "status": "archived_not_active",
+      "reason": "Le premier totem et sa plateforme occupaient environ y115–576 logique ; la révision native réduit leur échelle pour rejoindre la structure arrière du master.",
+      "sha256": "664ee4c94f15332b40a9d026732da845f4d4de51a50419d85369c655c7dd1c5b",
+      "size_bytes": 393405,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.915576,
+        "near_opaque_fraction_alpha_ge_240": 0.064411,
+        "subject_bbox_alpha_ge_128": [
+          663,
+          160,
+          1008,
+          803
+        ],
+        "subject_margins_ltrb_px": [
+          663,
+          160,
+          663,
+          138
         ]
       },
       "has_transparency": true,

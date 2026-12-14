@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "pass": "V20",
+  "date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "source_coverage": "production/coverage.json",
+  "source_asset_manifest": "production/asset_manifest.json",
+  "input_reports_sha256": {
+    "production/coverage.json": "a19095afb589de6f5f1f2f9ef1fa28c43aac295982cf9a87769b5450196e9873",
+    "production/asset_manifest.json": "0b08cf34b8070a9d31e415bb335d63cb26d58383c68f6370cbb3f35d41b9c84c",
+    "production/reference_inputs/v20/manifest.json": "5c916d474d9fa60cd7fb536a2adb83def7cb4f8506e9db1035ee95e4309014d2"
+  },
+  "catalog_entries": 223,
+  "entries_without_reference": 21,
+  "totals": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 21,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 57,
+    "catalog_characters_missing": 4,
+    "character_png_files": 66,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 75,
+    "costumes_without_explicit_reference": 10,
+    "costume_png_files": 38,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 84,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 48,
+    "stages_with_six_layer_candidates": 8,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 224,
+    "unique_active_png_sha256": 224,
+    "archived_png_files": 42,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "missing": {
+    "characters": [],
+    "production_characters": [
+      "prescott",
+      "lucas_reyes",
+      "gary_carmine",
+      "jermad"
+    ],
+    "costumes": [
+      "baird_skin_02",
+      "anya_skin_01",
+      "kait_skin_03",
+      "raam_skin_02",
+      "theron_skin_01",
+      "theron_skin_02",
+      "gabe_skin_02",
+      "grenadier_skin_02",
+      "anthony_black_steel_g5",
+      "fahz_hivebuster_g5"
+    ],
+    "bosses": [
+      "boss_hydra_skorge",
+      "boss_wakaatu",
+      "boss_scion_g4",
+      "boss_sire_g5"
+    ],
+    "stages": [],
+    "projectiles": [
+      "projectile_torque_bow_bolt_g3",
+      "projectile_incendiary_grenade_g4",
+      "projectile_boomshot_shell_g4"
+    ]
+  },
+  "missing_entries_detail": [
+    {
+      "id": "prescott",
+      "name": "Chairman Prescott",
+      "category": "production_characters",
+      "latest_record": "data/generation_v20/prescott_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Armored Prescott Gears 5 : bas des jambes, bottes et dos encore incomplets. Recherches V20 sans nouvelle image qualifiée."
+    },
+    {
+      "id": "lucas_reyes",
+      "name": "Lucas Reyes",
+      "category": "production_characters",
+      "latest_record": "data/generation_v20/lucas_reyes_record.json",
+      "status": "blocked_generator_refusal",
+      "limitation_summary": "Refus du seul appel V20 ; aucun PNG et aucune relance ensuite. Dos non inspecté et plastron partiellement masqué dans la source en pied."
+    },
+    {
+      "id": "gary_carmine",
+      "name": "Gary Carmine",
+      "category": "production_characters",
+      "latest_record": "data/generation_v20/gary_carmine_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Gears of War 4 : documenter les deux bottes lisibles, les jambes et genoux dégagés, puis le dos complet. Vidéo identifiée en V20, sans trame exploitable."
+    },
+    {
+      "id": "jermad",
+      "name": "Krav Jermad",
+      "category": "production_characters",
+      "latest_record": "data/generation_v20/jermad_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Gears 5 : chaussures complètes gauche et droite, dos et taille dégagée de l’arme encore à documenter."
+    },
+    {
+      "id": "baird_skin_02",
+      "name": "Damon Baird — Campagne Gears of War 2006",
+      "category": "costumes",
+      "latest_record": "data/generation_v19/baird_skin_02_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Modèle final Gears of War 2006 : la capture de prépublication ne prouve pas tous les détails ; certaines bottes, coutures et volumes restent masqués. Aucun appel V20."
+    },
+    {
+      "id": "anya_skin_01",
+      "name": "Anya Stroud — Contrôle Gears of War 2",
+      "category": "costumes",
+      "latest_record": "data/generation_v20/anya_skin_01_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Contrôle Gears of War 2 : bas des jambes, chaussures et dos complet manquants. Page V20 confirmée textuellement, aucune nouvelle image vidéo."
+    },
+    {
+      "id": "kait_skin_03",
+      "name": "Kait Diaz — Désert Gears 5",
+      "category": "costumes",
+      "latest_record": "data/generation_v19/kait_skin_03_record.json",
+      "status": "blocked_generator_refusal",
+      "limitation_summary": "Refus V19 conservé ; aucun appel V20. La pose et le profil exact de la tête restent à comparer aux références."
+    },
+    {
+      "id": "raam_skin_02",
+      "name": "Général RAAM — RAAM’s Shadow à documenter séparément",
+      "category": "costumes",
+      "latest_record": "data/generation_v18/raam_skin_02_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "RAAM’s Shadow : sources coupées aux cuisses ; jambes, pieds, dos et attaches basses non documentés. Aucun emprunt à une autre édition."
+    },
+    {
+      "id": "theron_skin_01",
+      "name": "Garde Theron — Garde Theron Gears of War 2006",
+      "category": "costumes",
+      "latest_record": "data/generation_v19/theron_skin_01_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Theron final de 2006 à documenter ; ancien candidat écarté pour casque et armure non conformes. Pas de substitution Ultimate Edition ou de remake."
+    },
+    {
+      "id": "theron_skin_02",
+      "name": "Garde Theron — Garde Theron Gears Tactics",
+      "category": "costumes",
+      "latest_record": "data/generation_v19/theron_skin_02_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Gears Tactics : chevilles, pieds et dos absents des vues exploitables. Les captures déjà inspectées restent cadrées aux cuisses ou aux genoux."
+    },
+    {
+      "id": "gabe_skin_02",
+      "name": "Gabe Diaz — Gabe Gears 5",
+      "category": "costumes",
+      "latest_record": "data/generation_v19/gabe_skin_02_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Gears 5 : modèle révisé après lancement non vérifié visuellement ; abdomen, genoux, bottes et dos encore masqués ou hors cadre."
+    },
+    {
+      "id": "grenadier_skin_02",
+      "name": "Grenadier locuste — Grenadier Gears of War 2006 à documenter",
+      "category": "costumes",
+      "latest_record": "data/generation_v18/grenadier_skin_02_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Grenadier final Xbox 360 de 2006 à corroborer ; le Hunter PC et le modèle Ultimate Edition ne suffisent pas à établir cette cible."
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "name": "Anthony Carmine — Black Steel Anthony Carmine",
+      "category": "costumes",
+      "latest_record": "data/generation_v20/anthony_black_steel_g5_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Gears 5 : pieds et dos encore non documentés ; effet doré gênant sur la capture historique. Vidéo liée par le riggeur ouverte en V20, aucune trame exploitable."
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "name": "Fahz Chutani — Hivebuster Fahz",
+      "category": "costumes",
+      "latest_record": "data/generation_v20/fahz_hivebuster_g5_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Costume exact Gears 5 : pantalon, hanches, genouillères et chaussure gauche non vérifiés. Le modèle standard et sa prothèse ne prouvent pas le bas Hivebuster."
+    },
+    {
+      "id": "boss_hydra_skorge",
+      "name": "Hydra de Skorge",
+      "category": "bosses",
+      "latest_record": "data/generation_v16/boss_hydra_skorge_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Hydra intacte Gears of War 2 : corps complet, appendices, armure, tourelle et poste du cavalier ; vues arrière et dessous encore nécessaires."
+    },
+    {
+      "id": "boss_wakaatu",
+      "name": "Wakaatu",
+      "category": "bosses",
+      "latest_record": "data/generation_v16/boss_wakaatu_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Modèle final complet à relier au concept ; couleurs et plumage des ailes, ventre, queues et dos non vérifiés sur le jeu."
+    },
+    {
+      "id": "boss_scion_g4",
+      "name": "Scion",
+      "category": "bosses",
+      "latest_record": "data/generation_v16/boss_scion_g4_record.json",
+      "status": "blocked_generator_refusal",
+      "limitation_summary": "Refus V16 conservé ; aucun appel V20. La référence couvre un trois-quarts avant, sans vérification complète du dos."
+    },
+    {
+      "id": "boss_sire_g5",
+      "name": "Sire — épreuve de capture",
+      "category": "bosses",
+      "latest_record": "data/generation_v16/boss_sire_g5_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Sire Gears 5 isolé sans soldat capturé : mains, pieds, visage, excroissances dorsales et liens à documenter sur le modèle final."
+    },
+    {
+      "id": "projectile_torque_bow_bolt_g3",
+      "name": "Torque Bow — carreau",
+      "category": "projectiles",
+      "latest_record": "data/generation_v16/projectile_torque_bow_bolt_g3_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Carreau détaché Gears of War 3 : pointe, corps et base complets à documenter, sans déduction depuis le lanceur."
+    },
+    {
+      "id": "projectile_incendiary_grenade_g4",
+      "name": "Grenade incendiaire",
+      "category": "projectiles",
+      "latest_record": "data/generation_v16/projectile_incendiary_grenade_g4_record.json",
+      "status": "blocked_generator_refusal",
+      "limitation_summary": "Refus V16 conservé ; aucun appel V20. Une seule vue extérieure, avec arrière et dessous partiellement masqués."
+    },
+    {
+      "id": "projectile_boomshot_shell_g4",
+      "name": "Boomshot — munition",
+      "category": "projectiles",
+      "latest_record": "data/generation_v16/projectile_boomshot_shell_g4_record.json",
+      "status": "reference_research_pending",
+      "limitation_summary": "Munition Gears of War 4 : enveloppe extérieure complète, deux extrémités et provenance de l’édition cible à établir."
+    }
+  ],
+  "stage_compositions_complete": 8,
+  "complete_stage_composition_ids": [
+    "stage_vasgar_airport",
+    "stage_gridlock_gow4",
+    "stage_tomb_g5",
+    "stage_village_g5",
+    "stage_dawn_g5",
+    "stage_river_g5",
+    "stage_nexus_g5",
+    "stage_regency_g5"
+  ],
+  "stages_without_six_layer_composition": [
+    "stage_sovereigns",
+    "stage_fenix_estate",
+    "stage_tyro_pillar",
+    "stage_hollow",
+    "stage_hollow_lake",
+    "stage_stromson",
+    "stage_jacinto",
+    "stage_anvil_gate",
+    "stage_sovereign_deck",
+    "stage_azura_tower",
+    "stage_halvo_plaza",
+    "stage_tactics_depot",
+    "stage_tactics_lab",
+    "stage_settlement5",
+    "stage_swarm_hive",
+    "stage_tollen_dam",
+    "stage_new_hope",
+    "stage_kadar_lab",
+    "stage_new_ephyra",
+    "stage_galangi_beach",
+    "stage_galangi_volcano",
+    "stage_training_hangar",
+    "stage_training_range",
+    "stage_ritual_g5",
+    "stage_clocktower_g5",
+    "stage_ilima_raams_shadow"
+  ],
+  "new_active_pngs": 14,
+  "new_archived_pngs": 6,
+  "actual_generation_calls": 21,
+  "calls_by_subject_group": {
+    "Dawn": 9,
+    "Village": 8,
+    "Myrrah": 1,
+    "DeeBee": 2,
+    "Lucas_Reyes": 1
+  },
+  "returned_images": 20,
+  "retained_native_pngs": 20,
+  "generated_outputs_not_persisted": 0,
+  "new_refused_subjects": [
+    "lucas_reyes"
+  ],
+  "current_refusal_details": [
+    {
+      "id": "lucas_reyes",
+      "record": "data/generation_v20/lucas_reyes_record.json",
+      "request_id": "ed232367-0fb0-43a9-8bc1-8e053e12787b",
+      "code": "moderation_blocked",
+      "stage": "output",
+      "categories": [
+        "other"
+      ],
+      "retry_after_current_refusal": false
+    }
+  ],
+  "historical_refusals_without_v20_call": [
+    {
+      "id": "kait_skin_03",
+      "pass": "V19",
+      "record": "data/generation_v19/kait_skin_03_record.json"
+    },
+    {
+      "id": "boss_scion_g4",
+      "pass": "V16",
+      "record": "data/generation_v16/boss_scion_g4_record.json"
+    },
+    {
+      "id": "projectile_incendiary_grenade_g4",
+      "pass": "V16",
+      "record": "data/generation_v16/projectile_incendiary_grenade_g4_record.json"
+    }
+  ],
+  "current_journal_count": 21,
+  "journals_with_generation_calls": 15,
+  "research_only_journals": 6,
+  "research_only_subjects": [
+    "anthony_black_steel_g5",
+    "anya_skin_01",
+    "fahz_hivebuster_g5",
+    "gary_carmine",
+    "jermad",
+    "prescott"
+  ],
+  "current_journals": [
+    {
+      "record": "data/generation_v20/anthony_black_steel_g5_record.json",
+      "sha256": "55936b96f37ea21e13fc4eac0833db0341df1ea93bf1488b54695c9c9a981d57",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/anya_skin_01_record.json",
+      "sha256": "992c96780d6b865609a0c02d69f5c1d437e33307abaa2b20135ff6867c244375",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/deebee_skin_02_record.json",
+      "sha256": "51fe0bf422d24a67217fb19c6e592e47e63d5f1a0eb2c6fc5cc260b7b5c1a8bb",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/fahz_hivebuster_g5_record.json",
+      "sha256": "ae8cece28fd59b977568622aa88acc4fce8c31e55c996b11f9a72fc09b70c185",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/gary_carmine_record.json",
+      "sha256": "8d46dd360d762a5a46c90d73459a1be41dc003991c8b64bf4eccf2e4e6f69b8d",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/jermad_record.json",
+      "sha256": "37c6d574066303b3619c408f4107981a1135ac01a6555c20a1dca520ecb60584",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/lucas_reyes_record.json",
+      "sha256": "2932de71cd7d166c28252aa515872efb3d7b0388c5b7a5d42675136ff9da2546",
+      "calls": 1,
+      "status": "blocked_generator_refusal"
+    },
+    {
+      "record": "data/generation_v20/myrrah_skin_02_record.json",
+      "sha256": "a617db64a40f68ffe8dee767b7a0dac364ef533fcb6cd157a74c58a0c6f11ece",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/prescott_record.json",
+      "sha256": "55815eb7548b48d6a4758a0397fe6fe12cb1e3fec3a53b3a4e6e43c67770ede9",
+      "calls": 0,
+      "status": "reference_research_pending"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_architecture_record.json",
+      "sha256": "49f2af494cd85da6e5acc2925c84b303fbed7e322f9351a9bf5dba9503ac9d6e",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_far_record.json",
+      "sha256": "82aa2f647f511233b4d4a726535307651fb2622b0892481a59101cddb43f87be",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_floor_record.json",
+      "sha256": "f2b73e0efdc6f09c42dba16e5f17812d9f11cbb3758ca2c78d038e2ed2e7f351",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_foreground_record.json",
+      "sha256": "b82de931e544bcd0d16ef8c7522b9b37bd48da86f6deaa0a9b196b3d648bff7d",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_horizon_record.json",
+      "sha256": "153e8df9d046054dee0bba90f5264f86a8765a6f5cd2c744ad7d62b4f5bf5913",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_dawn_g5_mid_record.json",
+      "sha256": "9059e6c01004341474f8e75215db0e8945d2dc4a3501f9c285463a27ded09857",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_architecture_record.json",
+      "sha256": "11a85335aee36e2a570123279fd31377bc75dceb55cd30f791a28ef382df5934",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_far_record.json",
+      "sha256": "565f634426fd1aaf9f94d72cca298f35f3c85cd6f5cb68bf2b1d3a13dfa84060",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_floor_record.json",
+      "sha256": "0eb91d0130b15295f6c52c93b5972645b07f7397347288a641a8085d3abd93a1",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_foreground_record.json",
+      "sha256": "9a7d4eac8309f9ce16239872ccae490396dc71ea9f37544621b480a14bf51411",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_horizon_record.json",
+      "sha256": "a0425419aa6bad1f18aeb1e725c10704e34f0720d072a5063506de13f30a01b5",
+      "calls": 2,
+      "status": "generated_reference_pending_validation"
+    },
+    {
+      "record": "data/generation_v20/stage_village_g5_mid_record.json",
+      "sha256": "a97e4e0b233b7897feccb53744680e62eb5476cc1219c5a66d5d0ec81438d4cb",
+      "calls": 1,
+      "status": "generated_reference_pending_validation"
+    }
+  ],
+  "new_external_reference_files": 2,
+  "reused_external_reference_files": 7,
+  "reference_manifest": "production/reference_inputs/v20/manifest.json",
+  "prototype": {
+    "stage_count": 9,
+    "embedded_png_count": 61,
+    "unchanged_previous_png_count": 47,
+    "new_embedded_pngs": 14,
+    "new_embedded_image_roles": {
+      "new_stage_layers": 12,
+      "existing_v7_masters": 2
+    },
+    "local_script_count": 17,
+    "encounter_count": 3,
+    "engine_unchanged": true,
+    "new_playable_combatants": 0
+  },
+  "warnings": [],
+  "canonical_fidelity_validated": false,
+  "complete_animation_sets": 0,
+  "new_complete_animation_sets": 0,
+  "assets": [
+    {
+      "path": "assets/costumes_v20/deebee_skin_02.png",
+      "sha256": "0f0d11eef10eda206530cb22fc2ae0b24966a1bff3762a184e402b1957444462",
+      "subject_id": "deebee_skin_02",
+      "purpose": "costume_reference_fullbody",
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 1698869
+    },
+    {
+      "path": "assets/costumes_v20/myrrah_skin_02.png",
+      "sha256": "a6739d98732ec804a60c779796f5976868ea7f4b06b61025f4e82d2e47e893c7",
+      "subject_id": "myrrah_skin_02",
+      "purpose": "costume_reference_fullbody",
+      "width": 1024,
+      "height": 1536,
+      "size_bytes": 2001344
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1670,
+      "height": 941,
+      "size_bytes": 1674693
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+      "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 2185809
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+      "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1671,
+      "height": 941,
+      "size_bytes": 1459732
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+      "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1671,
+      "height": 941,
+      "size_bytes": 135770
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1670,
+      "height": 941,
+      "size_bytes": 515212
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+      "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+      "subject_id": "stage_dawn_g5",
+      "purpose": "stage_layer",
+      "width": 1670,
+      "height": 941,
+      "size_bytes": 399652
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+      "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1670,
+      "height": 941,
+      "size_bytes": 2736682
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/far.png",
+      "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1671,
+      "height": 941,
+      "size_bytes": 2006858
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/floor.png",
+      "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1671,
+      "height": 941,
+      "size_bytes": 992734
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/foreground.png",
+      "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 131837
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/horizon.png",
+      "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 250101
+    },
+    {
+      "path": "assets/stage_layers_v20/stage_village_g5/mid.png",
+      "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+      "subject_id": "stage_village_g5",
+      "purpose": "stage_layer",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 279951
+    }
+  ],
+  "archives": [
+    {
+      "path": "rejected_candidates/costumes_v20/deebee_skin_02_initial.png",
+      "sha256": "ce8917e99821d917d859facf583b2344304220ec90a4b5d7a980f9f61fc30f3e",
+      "size_bytes": 1685199,
+      "width": 1024,
+      "height": 1536,
+      "reason": "Grands peignes lumineux sur les épaules et doigts métalliques non conformes à la matière observée ; remplacés par un edit natif ciblé."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+      "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+      "size_bytes": 1422663,
+      "width": 1671,
+      "height": 941,
+      "reason": "Bannière jaune haute et support maçonné de gauche omis ; restaurés par correction native."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+      "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+      "size_bytes": 260025,
+      "width": 1671,
+      "height": 941,
+      "reason": "Échafaudages contre la falaise droite omis ; restaurés par correction native."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/mid_initial.png",
+      "sha256": "4d1dd9859fa5d75527a6c5c3fb2ad8a2b61d5fca37d8da7573cf31928190a94e",
+      "size_bytes": 393855,
+      "width": 1671,
+      "height": 941,
+      "reason": "Rails courbes en bas à droite omis ; restaurés par correction native."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+      "sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+      "size_bytes": 2412646,
+      "width": 1671,
+      "height": 941,
+      "reason": "Panneaux de toit, traverses arrière et lianes centrales manquants ; restaurés par correction native."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_village_g5/horizon_initial_oversized.png",
+      "sha256": "664ee4c94f15332b40a9d026732da845f4d4de51a50419d85369c655c7dd1c5b",
+      "size_bytes": 393405,
+      "width": 1671,
+      "height": 941,
+      "reason": "Totem et plateforme trop grands ; échelle réduite par correction native."
+    }
+  ],
+  "notes": [
+    "Les 34 fiches de stages possèdent un master ; cela ne certifie pas une fidélité 1:1 ni un ensemble de calques complet.",
+    "Les 224 PNG actifs et 42 archives sont des fichiers uniques ; les alias de costume ne créent pas de nouveaux PNG.",
+    "Les personnages et costumes produits dans les passes antérieures ne sont pas comptés parmi les nouveautés V20.",
+    "Les 20 sorties natives V20 sont conservées ; aucune sortie perdue."
+  ]
+}

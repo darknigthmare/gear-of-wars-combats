@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/v20_costumes",
+  "scope": "Independent static visual review; source assets read only; no generation or pixel editing",
+  "canonical_fidelity_validated": false,
+  "runtime_qa": "pending_parent",
+  "versions": [
+    {
+      "stage": "stage_dawn_g5",
+      "version": "initial_composite_before_architecture_and_horizon_correction",
+      "observed_at": "2026-12-14T14:35:23.826550+00:00",
+      "composite": {
+        "file": "/workspace/scratch/75cc2432ca95/references_v20/dawn_composite.png",
+        "sha256": "48efc46fe16d7c8bbca5948f0c3c63974ab011588601756a741448f5ad0abde9",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "mode": "RGBA",
+        "bytes": 1723712,
+        "path_is_mutable": true,
+        "provenance_note": "SHA and dimensions captured immediately before view_image. Parent subsequently replaced the composite at the same path; this entry records the earlier observed version."
+      },
+      "references": [
+        {
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 3266597
+        },
+        {
+          "file": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "bytes": 104511
+        }
+      ],
+      "verdict": "provisional_observations_only_awaiting_final_correction_signal",
+      "canonical_fidelity_validated": false,
+      "runtime_qa": "not_performed",
+      "registration": "Principal machine silhouettes, well roof, cyan tank and front carts remain at broadly coherent positions relative to the frontal master; no conspicuous full-width horizontal join observed in the static composite.",
+      "known_pending_corrections": [
+        {
+          "id": "dawn_missing_upper_banner_and_left_retaining_support",
+          "finding": "Upper yellow banner and left mossy retaining/support structure missing. Parent correction already in progress.",
+          "severity": "major_fidelity_omission"
+        },
+        {
+          "id": "dawn_missing_right_cliff_scaffolds",
+          "finding": "Tall thin industrial scaffold towers behind the right curved machine absent. Parent correction already in progress.",
+          "severity": "major_fidelity_omission"
+        }
+      ],
+      "additional_reservations": [
+        {
+          "id": "dawn_missing_right_curved_rails",
+          "finding": "Curved rails at the lower-right corner, visible in the frontal master and official source, are not visible in this initial composite.",
+          "logical_region_approx": [
+            1010,
+            490,
+            1200,
+            565
+          ],
+          "severity": "fidelity_omission"
+        },
+        {
+          "id": "dawn_sparse_secondary_depth_props",
+          "finding": "Several low walls, crates, short timber partitions and secondary structures around and behind the well/carts are absent or simplified; the broad exposed earth band reads more empty than the frontal master.",
+          "logical_region_approx": [
+            190,
+            435,
+            1030,
+            520
+          ],
+          "severity": "fidelity_and_depth_difference"
+        },
+        {
+          "id": "dawn_floor_foreground_simplification",
+          "finding": "Ground rocks and grass at the lower corners are much less visible, and the floor texture is more uniformly pebbled than the master; foreground is rendered at 0.12 opacity by the supplied recipe.",
+          "severity": "material_and_density_difference"
+        },
+        {
+          "id": "dawn_source_perspective",
+          "finding": "The official screenshot is oblique and elevated; the master is a frontal adaptation. Matching the master cannot establish exact 1:1 original-game perspective or topology.",
+          "severity": "scope_limit"
+        }
+      ],
+      "layers_at_observation": [
+        {
+          "role": "far",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+          "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "horizon",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+          "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "floor",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+          "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "architecture",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+          "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "mid",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+          "sha256": "4d1dd9859fa5d75527a6c5c3fb2ad8a2b61d5fca37d8da7573cf31928190a94e",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "foreground",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+          "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        }
+      ],
+      "native_pixels_modified_by_reviewer": false
+    },
+    {
+      "stage": "stage_dawn_g5",
+      "version": "architecture_horizon_corrected_before_rail_edit",
+      "observed_at": "2026-12-14T14:37:22.989373+00:00",
+      "composite": {
+        "file": "/workspace/scratch/75cc2432ca95/references_v20/dawn_composite.png",
+        "sha256": "b1ac09fc256c9fe3b4ec7eda0445fdb180949d1173acd9a3e05c01c96b445a8c",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "mode": "RGBA",
+        "bytes": 1768655
+      },
+      "references": [
+        {
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 3266597
+        },
+        {
+          "file": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "bytes": 104511
+        }
+      ],
+      "verdict": "accepted_static_candidate_with_fidelity_reservations",
+      "canonical_fidelity_validated": false,
+      "runtime_qa": "pending_parent",
+      "registration": "The main machine silhouettes, huts, well, cyan tank and front carts remain coherent with the frontal registration master. No conspicuous full-width horizontal join observed. The complete play-floor band is visually covered in this static render.",
+      "resolved_findings": [
+        "Upper worn yellow hanging banner restored.",
+        "Left mossy stone retaining/support structure restored.",
+        "Right cliff scaffold towers and small distant platforms restored."
+      ],
+      "remaining_reservations": [
+        {
+          "id": "dawn_missing_right_curved_rails",
+          "finding": "Two curved rail lines remain visible at the lower right of the frontal V7 master, as well as in the official oblique source. They are absent from this corrected composite. This is a layer-decomposition omission rather than a feature absent from the master.",
+          "logical_region_approx": [
+            1040,
+            520,
+            1200,
+            555
+          ],
+          "severity": "fidelity_omission"
+        },
+        {
+          "id": "dawn_sparse_secondary_depth_props",
+          "finding": "Short walls, crates, small timber partitions and secondary structures between the left machine, well and background village remain simplified or omitted. The exposed earth band behind the front props remains wider and emptier than the master.",
+          "logical_region_approx": [
+            190,
+            435,
+            1030,
+            520
+          ],
+          "severity": "fidelity_and_depth_difference"
+        },
+        {
+          "id": "dawn_floor_foreground_simplification",
+          "finding": "The floor remains a more uniform pebble surface; master grass and rocks at the lower corners are much less visible with foreground opacity 0.12.",
+          "severity": "material_and_density_difference"
+        },
+        {
+          "id": "dawn_banner_scale",
+          "finding": "The restored upper banner extends slightly lower than in the frontal master; its exact length and emblem detail are not certified.",
+          "severity": "minor_scale_and_detail_difference"
+        },
+        {
+          "id": "dawn_source_perspective",
+          "finding": "The official source is oblique and elevated; the V7 master is a frontal adaptation. Camera, depth and original map topology changes inherited from that master are distinct from the omissions introduced by layer decomposition.",
+          "severity": "scope_limit"
+        }
+      ],
+      "layers_at_observation": [
+        {
+          "role": "far",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+          "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "horizon",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+          "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "floor",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+          "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "architecture",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+          "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "mid",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+          "sha256": "4d1dd9859fa5d75527a6c5c3fb2ad8a2b61d5fca37d8da7573cf31928190a94e",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "foreground",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+          "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        }
+      ],
+      "native_pixels_modified_by_reviewer": false,
+      "generation_performed_by_reviewer": false,
+      "supersession_status": "Parent performing one mid-layer rail correction; final verdict awaits resulting composite."
+    },
+    {
+      "stage": "stage_dawn_g5",
+      "version": "final_static_composite_after_architecture_horizon_and_mid_corrections",
+      "observed_at": "2026-12-14T14:45:31.586835+00:00",
+      "composite": {
+        "file": "/workspace/scratch/75cc2432ca95/references_v20/dawn_composite.png",
+        "sha256": "c90eeaf9f30cbd30c7196f2735831544f0675ee7835b785d5345e24694e48980",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "mode": "RGBA",
+        "bytes": 1761601
+      },
+      "references": [
+        {
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 3266597
+        },
+        {
+          "file": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "bytes": 104511
+        }
+      ],
+      "verdict": "accepted_static_candidate_with_fidelity_reservations",
+      "canonical_fidelity_validated": false,
+      "runtime_qa": "pending_parent",
+      "registration": "The main machines, huts, well, cyan tank and carts remain spatially coherent with the frontal registration master. Curved rails now reconnect the right foreground to the machine area. No conspicuous full-width horizontal join or isolated floating major prop observed.",
+      "resolved_findings": [
+        "Upper worn yellow hanging banner restored.",
+        "Left mossy stone retaining/support structure restored.",
+        "Right cliff scaffold towers and small distant platforms restored.",
+        "Two curved lower-right rails now visible, resolving the earlier layer omission."
+      ],
+      "remaining_reservations": [
+        {
+          "id": "dawn_sparse_secondary_depth_props",
+          "finding": "Some low walls, crates, short timber partitions and secondary structures between the left machine, well and background village remain simplified or omitted; the earth band behind the front props is more exposed than the master.",
+          "logical_region_approx": [
+            190,
+            435,
+            1030,
+            520
+          ],
+          "severity": "fidelity_and_depth_difference"
+        },
+        {
+          "id": "dawn_floor_foreground_simplification",
+          "finding": "The floor remains a more uniform pebble surface; master grass and rocks at the lower corners are much less visible with the foreground opacity used by the recipe.",
+          "severity": "material_and_density_difference"
+        },
+        {
+          "id": "dawn_banner_scale",
+          "finding": "The restored upper banner extends slightly lower than in the frontal master; exact length, emblem, fine machine details and scaffold joints remain unverified.",
+          "severity": "minor_scale_and_detail_difference"
+        },
+        {
+          "id": "dawn_source_perspective",
+          "finding": "The official source is oblique and elevated; V7 is a frontal adaptation. Camera, depth and original map topology changes inherited from V7 are distinct from layer omissions and prevent an exact original-game 1:1 claim.",
+          "severity": "scope_limit"
+        }
+      ],
+      "layers_at_observation": [
+        {
+          "role": "far",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+          "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "horizon",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+          "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "floor",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+          "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "architecture",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+          "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "mid",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+          "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "foreground",
+          "file": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+          "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        }
+      ],
+      "coverage_from_supplied_recipe": {
+        "floor_y": 545,
+        "at_floor_y": {
+          "alpha_min": 252,
+          "pixels_below128": 0,
+          "pixels_below240": 0
+        },
+        "independently_recomputed": false
+      },
+      "native_pixels_modified_by_reviewer": false,
+      "generation_performed_by_reviewer": false
+    },
+    {
+      "stage": "stage_village_g5",
+      "version": "final_static_composite_with_horizon_revision_2_and_architecture_revision_2",
+      "observed_at": "2026-12-14T14:45:31.586835+00:00",
+      "composite": {
+        "file": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_composite.png",
+        "sha256": "6d83efe2e1e6923f40a52f4fdd0ff5053a0bdacb31e59b5a44b86b51aab8a921",
+        "dimensions": [
+          1200,
+          675
+        ],
+        "mode": "RGBA",
+        "bytes": 1791060
+      },
+      "references": [
+        {
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/village_gears5_master.png",
+          "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 3101669
+        },
+        {
+          "file": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_official_op8.jpg",
+          "sha256": "abd5cafbd952a57aa2a4cd0ff92965a124b418c85384e03d90859794c8a41fb7",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "bytes": 89072
+        }
+      ],
+      "verdict": "accepted_static_candidate_with_fidelity_reservations",
+      "canonical_fidelity_validated": false,
+      "runtime_qa": "pending_parent",
+      "registration": "Roof, four main carved columns, central totem, candle niches, front altar, two braziers and side stairs form a coherent frontal composition. The floor is visually continuous across the play band; no conspicuous full-width join, duplicate totem, or floating major prop observed.",
+      "layers_at_observation": [
+        {
+          "role": "far",
+          "file": "assets/stage_layers_v20/stage_village_g5/far.png",
+          "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "horizon",
+          "file": "assets/stage_layers_v20/stage_village_g5/horizon.png",
+          "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "floor",
+          "file": "assets/stage_layers_v20/stage_village_g5/floor.png",
+          "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "architecture",
+          "file": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+          "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "mid",
+          "file": "assets/stage_layers_v20/stage_village_g5/mid.png",
+          "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        },
+        {
+          "role": "foreground",
+          "file": "assets/stage_layers_v20/stage_village_g5/foreground.png",
+          "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "offset_y": 0
+        }
+      ],
+      "layer_visual_reviews": [
+        {
+          "role": "far",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/far.png",
+          "sha256": "6ef8a904f3b53711df6ce10bc63f63aa9833c050bb94f12e0ff3316f33824606",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 2006858,
+          "visually_inspected": true,
+          "verdict": "accepted_as_reconstructed_background",
+          "observations": "Opaque blue forest backplate; broad cyan atmosphere consistent with the master. Previously occluded vegetation is reconstructed and is not exact source evidence."
+        },
+        {
+          "role": "horizon",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/horizon.png",
+          "sha256": "206d42854f564de4b41a2224c6d883ad7ddcbf8c4c61f6dec5702adba9bb3716",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "bytes": 250101,
+          "visually_inspected": true,
+          "verdict": "accepted_with_scale_reservation",
+          "observations": "One central carved totem, leaf crown, candles and base. It remains slightly larger than the master, especially the crown; no duplicate foreground pillars in this layer."
+        },
+        {
+          "role": "floor",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/floor.png",
+          "sha256": "c16137faf5792e417de423c15a71c24cd7389aed0baf782c4fac00ac5f587cf8",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGBA",
+          "bytes": 992734,
+          "visually_inspected": true,
+          "verdict": "accepted_static_floor",
+          "observations": "Continuous wide wooden planks with warm reflected light, upper portion transparent. Native upper edge is flat; architecture and props conceal that edge in the observed composite."
+        },
+        {
+          "role": "architecture",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/architecture.png",
+          "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+          "dimensions": [
+            1670,
+            941
+          ],
+          "mode": "RGBA",
+          "bytes": 2736682,
+          "visually_inspected": true,
+          "verdict": "accepted_with_detail_reservations",
+          "observations": "Major roof beams, carved columns, side walls, vines, lamps, stairs and candle niches visible. Central opening remains clear for the totem. Wood carvings, vegetation and lighting details vary from the master."
+        },
+        {
+          "role": "mid",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/mid.png",
+          "sha256": "2311e43546d02e56131accbe3af3cdf96f886b2c533ce05942136a2f69f91ed7",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "bytes": 279951,
+          "visually_inspected": true,
+          "verdict": "accepted_with_placement_reservation",
+          "observations": "Central glowing altar and both lit braziers present, with empty surrounding alpha. Left brazier is slightly left of its master registration; fine flame and metal details are reconstructed."
+        },
+        {
+          "role": "foreground",
+          "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_village_g5/foreground.png",
+          "sha256": "13400df247370548ae557d7b8772e5621817159b967e710daf80046ff43470d9",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "bytes": 131837,
+          "visually_inspected": true,
+          "verdict": "accepted_static_foreground",
+          "observations": "Sparse hanging vines and foliage at the extreme upper corners; large central and lower regions clear. No meaningful combat-area obstruction observed."
+        }
+      ],
+      "remaining_reservations": [
+        {
+          "id": "village_totem_scale",
+          "finding": "The central totem and leaf crown remain slightly larger/taller than the frontal master; its fine carved shapes and candle layout are interpreted.",
+          "severity": "scale_and_detail_difference"
+        },
+        {
+          "id": "village_left_brazier_registration",
+          "finding": "The left brazier is shifted slightly left relative to the frontal master. The right brazier and central altar retain broadly coherent placement.",
+          "severity": "minor_registration_difference"
+        },
+        {
+          "id": "village_rear_palisade_simplification",
+          "finding": "Fine picket fencing behind the central totem base is less visible or absent in the composite, leaving a cleaner blue opening than in the master.",
+          "severity": "secondary_fidelity_omission"
+        },
+        {
+          "id": "village_material_lighting_variation",
+          "finding": "Carved wood and vines read somewhat brighter and more evenly lit than the master; carvings, roof pieces, small hanging details and foliage are not pixel-identical.",
+          "severity": "material_and_lighting_difference"
+        },
+        {
+          "id": "village_source_perspective",
+          "finding": "The official screenshot is darker and viewed from an oblique angle. The frontal symmetric composition and broader bright floor are inherited from V7; layer coherence does not validate original-game camera or topology 1:1.",
+          "severity": "scope_limit"
+        },
+        {
+          "id": "village_occluded_background_reconstruction",
+          "finding": "Forest behind the architecture and finer object backs were hidden in the source; reconstructed regions are not direct reference proof.",
+          "severity": "source_coverage_limit"
+        }
+      ],
+      "coverage_from_supplied_recipe": {
+        "floor_y": 545,
+        "at_floor_y": {
+          "alpha_min": 252,
+          "pixels_below128": 0,
+          "pixels_below240": 0
+        },
+        "independently_recomputed": false
+      },
+      "native_pixels_modified_by_reviewer": false,
+      "generation_performed_by_reviewer": false,
+      "only_final_village_composite_reviewed": true,
+      "candidate_composite_not_validated": true
+    }
+  ],
+  "updated_at": "2026-12-14T14:45:31.586835+00:00",
+  "status": "independent_static_review_completed_runtime_pending",
+  "final_observed_composites": {
+    "stage_dawn_g5": "c90eeaf9f30cbd30c7196f2735831544f0675ee7835b785d5345e24694e48980",
+    "stage_village_g5": "6d83efe2e1e6923f40a52f4fdd0ff5053a0bdacb31e59b5a44b86b51aab8a921"
+  },
+  "summary": [
+    "Dawn final: banner, left retaining support, right scaffolds and curved rails present.",
+    "Village final: all six layers visually inspected; coherent frontal composite with documented scale, placement and detail limits.",
+    "Both accepted only as static candidates. Canonical 1:1 fidelity and runtime behavior remain unvalidated."
+  ]
+}

@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V19"
+VERSION = "V20"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -27,6 +27,7 @@ CHAPTERS = [
     ("Personnages, costumes et decors en calques V17", "docs/production/REFERENCE_REVIEW_V17.md"),
     ("Mina, Sam et nouveaux decors separes V18", "docs/production/REFERENCE_REVIEW_V18.md"),
     ("Cole, Dom, River et Tomb V19", "docs/production/REFERENCE_REVIEW_V19.md"),
+    ("Myrrah, DeeBee, Village et Dawn V20", "docs/production/REFERENCE_REVIEW_V20.md"),
 ]
 
 
@@ -265,6 +266,7 @@ def build() -> dict:
             "- [Personnages, costumes et décors en calques V17](#personnages-costumes-et-decors-en-calques-v17)",
             "- [Mina, Sam et nouveaux décors séparés V18](#mina-sam-et-nouveaux-decors-separes-v18)",
             "- [Cole, Dom, River et Tomb V19](#cole-dom-river-et-tomb-v19)",
+            "- [Myrrah, DeeBee, Village et Dawn V20](#myrrah-deebee-village-et-dawn-v20)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -281,7 +283,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V19.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V20.md":
+            note = "Passe V20 : costumes Myrrah et DeeBee Gears 5, Village et Dawn en six calques, corrections natives documentées et limites des références restantes."
+        elif relative == "docs/production/REFERENCE_REVIEW_V19.md":
             note = "Passe V19 : costumes Cole Judgment et Dom Gears2, River et Tomb en six calques, preuves supplémentaires des personnages manquants et limites de fidélité conservées."
         elif relative == "docs/production/REFERENCE_REVIEW_V18.md":
             note = "Passe V18 : Mina Jinn Gears 4, costume vétéran de Sam, Nexus et Vasgar, sources conservées et réserves de fidélité explicites."
@@ -328,6 +332,8 @@ def build() -> dict:
             "Vasgar Gears 5 single-source master and six separate layers",
             "River Gears 5 stage with six separate layers",
             "Tomb Gears 5 stage with six separate layers",
+            "Village Gears 5 stage with six separate layers",
+            "Dawn Gears 5 stage with six separate layers",
             "Stage selection and reduced-motion preference",
         ],
         "new_combat_mechanics_claimed": False,

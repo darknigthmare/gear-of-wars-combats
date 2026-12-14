@@ -1,0 +1,240 @@
+{
+  "id": "jermad",
+  "subject_id": "jermad",
+  "name": "Krav Jermad",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v20.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "complete left and right footwear silhouettes and details",
+    "back",
+    "unobstructed waist under weapon"
+  ],
+  "sources": [
+    {
+      "file_name": "jermad_g5_spanishwiki.png",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/b/ba/Jermad_Gears5.png/revision/latest?cb=20200301054452&path-prefix=es",
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/jermad_g5_spanishwiki.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 137952,
+      "sha256": "26c6619ee2278209316fdefc015c2f42d13b146e5c774827e4c5cb0d648c6215",
+      "source_page": "https://gearsofwar.fandom.com/es/wiki/Jermad",
+      "source_author": "Game render by The Coalition, reproduced by GearsPedia; exact upload author unverified",
+      "source_type": "secondary_wiki_in_game_render",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Unarmed front three-quarter torso through upper thighs, larger than V18 torso image",
+      "visible_parts": [
+        "helmet and red monocle",
+        "brown scarf",
+        "red shoulder accents",
+        "gauntlets",
+        "belt and upper skirt"
+      ],
+      "missing_or_insufficient_parts": [
+        "knees",
+        "lower legs",
+        "both feet",
+        "back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_spanishwiki.png",
+      "preserved_native_reference": true
+    },
+    {
+      "file_name": "jermad_g5_gamesatlas.webp",
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_jermad.webp",
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/jermad_g5_gamesatlas.webp",
+      "dimensions": [
+        134,
+        130
+      ],
+      "mode": "RGBA",
+      "bytes": 4876,
+      "sha256": "b1637ae3660613bbb9ee04a8c33237b6c132466aa881bb86531a35ebd21cd5ee",
+      "source_page": "https://www.gamesatlas.com/gears-5/characters/jermad",
+      "source_author": "Games Atlas; game render by The Coalition",
+      "source_type": "secondary_database_thumbnail",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "134x130 head-and-shoulders thumbnail; rejected as no useful improvement",
+      "visible_parts": [
+        "head",
+        "shoulders"
+      ],
+      "missing_or_insufficient_parts": [
+        "entire lower body",
+        "feet",
+        "back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_gamesatlas.webp",
+      "preserved_native_reference": true
+    },
+    {
+      "file_name": "jermad_g5_twitter_action_a.jpg",
+      "url": "https://pbs.twimg.com/media/EL2YqA5WsAAd00M.jpg",
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/jermad_g5_twitter_action_a.jpg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGB",
+      "bytes": 149987,
+      "sha256": "3408a2abf0a25d2a7de8c31b18f1236fbd1cd5f13b37fcbf5428d9e47130b6f8",
+      "source_page": "https://x.com/MM_CtOs/status/1206288215793164293",
+      "source_author": "MatiazBlue (@MM_CtOs), December 2019 player capture",
+      "source_type": "secondary_player_in_game_capture",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Close execution angle; leaning torso and back-mounted weapon",
+      "visible_parts": [
+        "head profile",
+        "scarf",
+        "arms",
+        "part of back"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete foot silhouettes",
+        "fine lower-leg design",
+        "complete unobstructed back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_twitter_action_a.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "file_name": "jermad_g5_twitter_action_b.jpg",
+      "url": "https://pbs.twimg.com/media/EL2YqA7X0AEu0NH.jpg",
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/jermad_g5_twitter_action_b.jpg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGB",
+      "bytes": 134266,
+      "sha256": "07abb44244b95f5dfa8b0c7a708d089d74ba5a759bd312577d93ae4655d5a56a",
+      "source_page": "https://x.com/MM_CtOs/status/1206288215793164293",
+      "source_author": "MatiazBlue (@MM_CtOs), December 2019 player capture",
+      "source_type": "secondary_player_in_game_capture",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Kneeling front three-quarter action image with foreground body/gore",
+      "visible_parts": [
+        "head",
+        "scarf",
+        "torso",
+        "front skirt with square metal plates",
+        "part of thighs and knee armor"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete foot silhouettes",
+        "fine lower-leg design",
+        "complete unobstructed back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_twitter_action_b.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v19/characters/jermad_g5_op2_62s.png",
+      "file_name": "jermad_g5_op2_62s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gears5_op2_gamespot.mp4",
+      "source_time_seconds": 62,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "9cdb6a48f4ccc5250871420bac95966d2acc4fb41fcb5b731aa8902974a8bec3",
+      "bytes": 716196,
+      "dimensions": [
+        960,
+        540
+      ],
+      "mode": "RGB",
+      "source_page": "https://www.gamespot.com/videos/gears-5-operation-2-free-for-all-gameplay-features/2300-6451723/",
+      "source_author": "The Coalition / Xbox official Operation 2 trailer, mirrored by GameSpot; page by Ben Janca, 2019-12-04",
+      "source_type": "official_trailer_content_on_third_party_host",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Jermad stands on cover beside Locust Drone at 62.0s; same presentation scene used by the already known official promotion",
+      "visible_parts": [
+        "helmet",
+        "scarf",
+        "torso",
+        "gauntlets",
+        "skirt and knee plates",
+        "front/top of boot tips"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete footwear and sole silhouettes hidden by cover lip",
+        "back",
+        "clean unarmed waist"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_op2_62s.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "notes": [
+    "Recherche V20 documentée, sans nouvelle image source complète qualifiée et sans appel de génération pour ce personnage.",
+    "Les sources visuelles V18/V19 restent des références partielles ; aucune réinspection visuelle de leurs images ni promotion de fidélité n’est attribuée à V20."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "pass": "V19",
+    "record_path": "data/generation_v19/jermad_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "new_evidence": [],
+  "new_video_sources": [],
+  "target_variant": "Base Operation 2 December 2019 Jermad, not Collector/Chrome Steel",
+  "historical_generation_refusal_retried": false,
+  "character_id": "jermad",
+  "research_leads_v20": [
+    {
+      "url": "https://cults3d.com/en/3d-model/game/jermad-armor-3d-model-gears-of-war",
+      "source_author": "Atlas_3d",
+      "source_type": "secondary_printable_model",
+      "published_date": "2026-10-24",
+      "page_read_this_pass": false,
+      "search_metadata_read": true,
+      "archive_downloaded": false,
+      "images_visually_inspected": false,
+      "result": "Modèle d’armure pour impression, avec pièces bota/spinilla/casco listées. Provenance d’un modèle final du jeu non établie, géométrie/couleurs non inspectées ; pas de nouvelle référence qualifiée."
+    },
+    {
+      "url": "https://gearsofwar.fandom.com/es/wiki/Jermad",
+      "source_type": "secondary_game_wiki",
+      "page_read_this_pass": true,
+      "new_visual_angle": false,
+      "result": "La recherche d’images retrouve les rendus et captures déjà conservés V19. Aucun nouvel angle complet qualifié ; Collector et Chrome Steel restent exclus de la cible de base."
+    }
+  ]
+}

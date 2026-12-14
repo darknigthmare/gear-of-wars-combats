@@ -16,7 +16,7 @@
 <header><div class="brand"><div class="emblem" aria-hidden="true"><span>G</span></div><div><div class="eyebrow">Dossier de combat 01</div><h1>GEARS OF WAR COMBATS</h1></div></div><span class="badge">Prototype de mécaniques</span></header>
 <main class="layout">
  <div class="toolbar"><div><h2 id="mode-title">Arène d’entraînement</h2><p id="mode-subtitle">Duel de profil · Boss géant · Simulation véhicule</p></div><div class="tools"><button class="small" id="help-btn">Commandes</button><button class="small" id="pause-btn" disabled>Pause</button><button class="small" id="menu-btn">Menu</button></div></div>
- <div class="stage-controls"><label class="stage-choice" for="stage-select"><span>Décor</span><select id="stage-select" aria-describedby="stage-status"><option value="stage_ephyra">Ephyra</option><option value="stage_gridlock_gow4">Gridlock · Gears of War 4</option><option value="stage_regency_g5">Regency · Gears 5</option><option value="stage_nexus_g5">Nexus · Gears 5</option><option value="stage_vasgar_airport">Vasgar · Gears 5</option><option value="stage_river_g5">River · Gears 5</option><option value="stage_tomb_g5">Tomb · Gears 5</option></select></label><span id="stage-status" role="status" aria-live="polite">Chargement du décor…</span><label class="stage-motion"><input id="reduce-motion" type="checkbox"> Réduire les mouvements</label></div>
+ <div class="stage-controls"><label class="stage-choice" for="stage-select"><span>Décor</span><select id="stage-select" aria-describedby="stage-status"><option value="stage_ephyra">Ephyra</option><option value="stage_gridlock_gow4">Gridlock · Gears of War 4</option><option value="stage_regency_g5">Regency · Gears 5</option><option value="stage_nexus_g5">Nexus · Gears 5</option><option value="stage_vasgar_airport">Vasgar · Gears 5</option><option value="stage_river_g5">River · Gears 5</option><option value="stage_tomb_g5">Tomb · Gears 5</option><option value="stage_village_g5">Village · Gears 5</option><option value="stage_dawn_g5">Dawn · Gears 5</option></select></label><span id="stage-status" role="status" aria-live="polite">Chargement du décor…</span><label class="stage-motion"><input id="reduce-motion" type="checkbox"> Réduire les mouvements</label></div>
  <section class="arena" id="arena" tabindex="0" aria-label="Arène de combat. Consultez les commandes sous le jeu.">
   <canvas id="game" width="1200" height="675" aria-label="Combat 2D jouable"></canvas>
   <div class="hud"><div><div class="fighter-label"><span>MARCUS FENIX</span><span id="player-hp">1000 / 1000</span></div><div class="health"><i id="player-health"></i></div><div class="submeters"><div class="tinybar"><i id="guard-fill"></i></div><div class="tinybar meter"><i id="meter-fill"></i></div><span class="resource" id="ammo">08 / 08</span></div></div><div class="timer"><span id="clock">99</span><small id="clock-label">SECONDES</small></div><div><div class="fighter-label enemy"><span id="enemy-name">GÉNÉRAL RAAM</span><span id="enemy-hp">1250 / 1250</span></div><div class="health foe"><i id="enemy-health"></i></div><div class="phase" id="phase">DUEL</div></div></div>
@@ -45,6 +45,10 @@
 <script src="Gears_Combats_Assets_11.js"></script>
 <script src="Gears_Combats_Assets_12.js"></script>
 <script src="Gears_Combats_Assets_13.js"></script>
+<script src="Gears_Combats_Assets_14.js"></script>
+<script src="Gears_Combats_Assets_15.js"></script>
+<script src="Gears_Combats_Assets_16.js"></script>
+<script src="Gears_Combats_Assets_17.js"></script>
 <script>/* Gears of War Combats — prototype mechanics, original adaptation values. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
@@ -294,6 +298,8 @@
     stage_vasgar_airport:{label:'Vasgar · Gears 5',master:'stage_vasgar_airport_master',layerKeys:layerRoles.map(role=>'stage_vasgar_airport_'+role),registrationOffsetY:{mid:-55}},
     stage_river_g5:{label:'River · Gears 5',master:'stage_river_g5_master',layerKeys:layerRoles.map(role=>'stage_river_g5_'+role)},
     stage_tomb_g5:{label:'Tomb · Gears 5',master:'stage_tomb_g5_master',layerKeys:layerRoles.map(role=>'stage_tomb_g5_'+role)},
+    stage_village_g5:{label:'Village · Gears 5',master:'stage_village_g5_master',layerKeys:layerRoles.map(role=>'stage_village_g5_'+role)},
+    stage_dawn_g5:{label:'Dawn · Gears 5',master:'stage_dawn_g5_master',layerKeys:layerRoles.map(role=>'stage_dawn_g5_'+role)},
   };
   const images={};let selected='duel',game=E.create('duel'),screen='menu',last=0,accumulator=0,decorFrame=0,renderHeight=675,lastAnnouncement='',useIllustrations=true,selectedStage='stage_ephyra',reducedMotion=!!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const keyboard={},touch={},gamepad={},pressed={};

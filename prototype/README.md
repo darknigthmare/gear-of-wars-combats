@@ -10,7 +10,7 @@ Ouvrir **Gears_Combats_Prototype.html** dans un navigateur moderne en conservant
 - Déplacement, coup léger, coup lourd, garde avec jauge, esquive temporairement invulnérable, tir, chargeur de huit tirs, recharge active et tir spécial.
 - Recharge parfaite : deux tirs renforcés de 10 %, arrondis à l’entier. Erreur de timing : enrayage temporaire.
 - Chronomètre, vie, jauge spéciale, série de coups, score, pause, victoire, défaite et reprise.
-- Choix du décor indépendant de la rencontre : Ephyra, Gridlock de Gears of War 4, puis Regency, Nexus, Vasgar, River et Tomb de Gears 5. Les six derniers utilisent chacun six PNG séparés lorsque leur ensemble est chargé.
+- Choix du décor indépendant de la rencontre : Ephyra, Gridlock de Gears of War 4, puis Regency, Nexus, Vasgar, River, Tomb, Village et Dawn de Gears 5. Les huit derniers utilisent chacun six PNG séparés lorsque leur ensemble est chargé.
 - Parallaxe horizontale modérée, sol fixe et option « Réduire les mouvements », initialisée selon la préférence du navigateur.
 - Commandes clavier AZERTY et QWERTY, tactiles et manettes compatibles avec l’API standard du navigateur.
 
@@ -24,13 +24,13 @@ L’option « Afficher les illustrations des combattants » s’applique aux qua
 
 Le sélecteur au-dessus de l’arène permet de changer de décor avant ou pendant le combat. Ce choix conserve la rencontre, la vie, les jauges, les positions et le chronomètre. Ephyra reste le choix initial et utilise son fond peint existant.
 
-Gridlock, Regency, Nexus, Vasgar, River et Tomb affichent « Décor en profondeur » lorsque leurs six images ont toutes été décodées. Si l’une manque ou échoue au chargement, l’ensemble revient au master fixe du décor sélectionné, signalé par « Décor fixe ». Si ce master manque également, le décor géométrique de secours reste disponible. Aucune partie d’un ensemble incomplet n’est superposée au master. Le contrôle des illustrations des combattants est indépendant de ce choix.
+Gridlock, Regency, Nexus, Vasgar, River, Tomb, Village et Dawn affichent « Décor en profondeur » lorsque leurs six images ont toutes été décodées. Si l’une manque ou échoue au chargement, l’ensemble revient au master fixe du décor sélectionné, signalé par « Décor fixe ». Si ce master manque également, le décor géométrique de secours reste disponible. Aucune partie d’un ensemble incomplet n’est superposée au master. Le contrôle des illustrations des combattants est indépendant de ce choix.
 
 L’option « Réduire les mouvements » arrête la parallaxe, les oscillations décoratives et le tremblement de caméra. Les déplacements, les attaques et leurs signaux continuent de suivre le moteur de combat. Les flèches restent utilisables pour parcourir le sélecteur ; cliquer ou tabuler dans l’arène rend les commandes de combat au clavier.
 
 ### Composition des six plans
 
-Les trente-six PNG V17 à V19 conservent leur cadre complet et leur transparence d’origine. Le rendu les normalise dans le canevas logique de **1 200 × 675** sans modifier les fichiers. Le sol physique reste à **y = 545** pour les sept décors et les trois rencontres. Son tablier peint remonte derrière l’architecture et les props pour couvrir les raccords ; cette extension visuelle ne déplace aucune hitbox.
+Les quarante-huit PNG V17 à V20 conservent leur cadre complet et leur transparence d’origine. Le rendu les normalise dans le canevas logique de **1 200 × 675** sans modifier les fichiers. Le sol physique reste à **y = 545** pour les neuf décors et les trois rencontres. Son tablier peint remonte derrière l’architecture et les props pour couvrir les raccords ; cette extension visuelle ne déplace aucune hitbox.
 
 | Ordre de dessin | Plan | Déplacement horizontal relatif |
 |---|---|---|
@@ -47,9 +47,11 @@ La course de référence de la parallaxe est limitée à ±10 pixels logiques. A
 
 Le plan `mid` de Vasgar possède un ancrage statique de **−55 pixels logiques en y**, appliqué après normalisation dans le cadre 1 200 × 675. Ses bases visibles se trouvent ainsi vers y526, environ 19 pixels au-dessus de la ligne physique y545. Cet ancrage compense le placement dans le PNG natif ; il reste identique avec ou sans réduction des mouvements. Tous les autres ancrages valent zéro. Le sol, les acteurs et les hitboxes conservent leurs coordonnées, et aucun pixel du fichier source n’est déplacé ou modifié.
 
-Les scènes reprennent des vues de production identifiées pour chaque opus. Leur cadrage latéral et la bande de déplacement sont une adaptation au prototype : les images ne certifient pas une reproduction géométrique intégrale des niveaux 3D. Ces six ensembles ne valident pas encore tous les décors du catalogue ni les animations de leurs éléments. Nexus reprend la galerie humide à capsule documentée dans Gears 5 Operation 5 ; Vasgar reprend le hall de billetterie de la carte multijoueur. Ils ne représentent pas l’intégralité de ces lieux. Les proportions, certains intervalles et les contours de profondeur restent des adaptations 2D ; aucune fidélité 1:1 n’est certifiée.
+Les scènes reprennent des vues de production identifiées pour chaque opus. Leur cadrage latéral et la bande de déplacement sont une adaptation au prototype : les images ne certifient pas une reproduction géométrique intégrale des niveaux 3D. Ces huit ensembles ne valident pas encore tous les décors du catalogue ni les animations de leurs éléments. Nexus reprend la galerie humide à capsule documentée dans Gears 5 Operation 5 ; Vasgar reprend le hall de billetterie de la carte multijoueur. Ils ne représentent pas l’intégralité de ces lieux. Les proportions, certains intervalles et les contours de profondeur restent des adaptations 2D ; aucune fidélité 1:1 n’est certifiée.
 
 River utilise l’intérieur de taverne documenté par Julius Peters pour Gears 5 Operation 5 : enduit bordeaux, quatre ouvertures et charpente rompue. Tomb reprend le cimetière de Gears 5 Operation 6, documenté par Adam Bodden. Les deux ensembles V19 conservent leurs masters V9 et V10 comme référence de cadrage et comme secours fixe. Dans River, le PNG du sol devient pleinement opaque vers y455 ; l’architecture et les extérieurs couvrent la bande arrière aux lignes contrôlées dès y420. Les barricades restent derrière le sol physique y545. Les très faibles résidus d’alpha et les écarts de reconstruction sont suivis dans les journaux visuels.
+
+Village et Dawn utilisent chacun six nouveaux plans V20 et conservent leur master V7 comme secours fixe. Leurs ancrages statiques sont nuls ; le sol reste à y545 et les plans ne reçoivent aucune parallaxe verticale. Leur cadrage et leur étagement restent des adaptations 2D à examiner dans la revue des sources et des compositions.
 
 ## Commandes
 
@@ -77,24 +79,24 @@ Les étiquettes manette suivent la disposition Xbox. Le navigateur peut demander
 
 ## Structure et intégration
 
-`engine.js` expose un moteur déterministe à 60 mises à jour par seconde, indépendant du rendu. `app.js` gère le canvas, les commandes et l’interface. `index.html` contient les styles et le balisage. `build.mjs` produit le paquet hors ligne ou, avec `--standalone`, le monofichier. `tests.cjs` vérifie les interactions critiques et `qa-v19-bundle.cjs` vérifie les octets et l’ordre de chargement du paquet courant. Les contrôles V16, V17 et V18 sont conservés comme historiques.
+`engine.js` expose un moteur déterministe à 60 mises à jour par seconde, indépendant du rendu. `app.js` gère le canvas, les commandes et l’interface. `index.html` contient les styles et le balisage. `build.mjs` produit le paquet hors ligne ou, avec `--standalone`, le monofichier. `tests.cjs` vérifie les interactions critiques et `qa-v20-bundle.cjs` vérifie les octets et l’ordre de chargement du paquet courant. Les contrôles V16, V17, V18 et V19 sont conservés comme historiques.
 
-Les actifs peuvent être indiqués avant le chargement par `window.GEARS_ASSETS`. `asset-map.json` contient les 47 clés : quatre sujets, sept masters et trente-six plans séparés. Les sources utilisent les fichiers sous `../assets/`. Pour les deux distributions, la carte contient les mêmes clés et les noms relatifs au dossier `assets`. Le constructeur signale les fichiers absents et le nombre de plans intégrés par scène, puis retire les chemins relatifs des images. Il arrête la construction si la déclaration des chemins du rendu n’est plus reconnue.
+Les actifs peuvent être indiqués avant le chargement par `window.GEARS_ASSETS`. `asset-map.json` contient les 61 clés : quatre sujets, neuf masters et quarante-huit plans séparés. Les sources utilisent les fichiers sous `../assets/`. Pour les deux distributions, la carte contient les mêmes clés et les noms relatifs au dossier `assets`. Le constructeur signale les fichiers absents et le nombre de plans intégrés par scène, puis retire les chemins relatifs des images. Il arrête la construction si la déclaration des chemins du rendu n’est plus reconnue.
 
 Depuis la racine du dépôt :
 
 ```bash
 node prototype/build.mjs
 node prototype/build.mjs --standalone
-node prototype/qa-v19-render.cjs . docs/qa_v19
-node prototype/qa-v19-bundle.cjs . docs/qa_v19
+node prototype/qa-v20-render.cjs . docs/qa_v20
+node prototype/qa-v20-bundle.cjs . docs/qa_v20
 ```
 
 La première commande produit `Gears_Combats_Prototype.html` et ses scripts de données adjacents. Leur nombre dépend du volume des PNG ; conserver tous ceux du même build. Chaque script reste sous 8 Mio. Le HTML initialise `window.GEARS_EMBEDDED_ASSETS` et son alias `window.GEARS_ASSETS`, puis charge les scripts locaux classiques dans l’ordre avant le moteur et l’application. Les images sont des URI de données ; aucune requête `fetch`, aucun module ni accès à une API n’intervient. Le dossier `assets/` n’est pas requis pour ouvrir ce paquet déjà construit.
 
-La deuxième commande produit séparément **Gears_Combats_Prototype_Standalone.html** : les mêmes 47 images, le code et les styles tiennent dans un seul HTML, ignoré par git. La troisième contrôle le rendu Canvas et enregistre ses sources ; la quatrième vérifie les 47 PNG octet par octet, les tailles et l’ordre des scripts, l’absence de dépendance externe et la reconstruction exacte du monofichier V19 à partir du paquet. Elle compare aussi le HTML, les styles et le code aux sources courantes, puis vérifie que les 33 anciens PNG et `engine.js` restent ceux de V18. Aucune image n’est recompressée ou redimensionnée par ces commandes.
+La deuxième commande produit séparément **Gears_Combats_Prototype_Standalone.html** : les mêmes 61 images, le code et les styles tiennent dans un seul HTML, ignoré par git. La troisième contrôle le rendu Canvas et enregistre ses sources ; la quatrième vérifie les 61 PNG octet par octet, les tailles et l’ordre des scripts, l’absence de dépendance externe et la reconstruction exacte du monofichier V20 à partir du paquet. Elle compare aussi le HTML, les styles et le code aux sources courantes, puis vérifie que les 47 anciens PNG et `engine.js` restent ceux de V19. Aucune image n’est recompressée ou redimensionnée par ces commandes. Le monofichier est écrit par parties et comparé par lecture bornée, afin de conserver exactement les mêmes octets sans plusieurs copies complètes du grand HTML en mémoire.
 
-La reconstruction historique V17 reste documentée dans son rapport : 37 316 098 octets, SHA-256 `947318b8acb901e989e74d89b5122ad4bcd55622d8648474e00f54d3174dd42b`, à partir de la révision `1e59a898b5ad535390ae0dde09e9441f820c3e22`. Les commandes et scripts V17 se relancent sur cette révision. Le constructeur courant produit V19 et ne réécrit aucun rapport historique.
+La reconstruction historique V17 reste documentée dans son rapport : 37 316 098 octets, SHA-256 `947318b8acb901e989e74d89b5122ad4bcd55622d8648474e00f54d3174dd42b`, à partir de la révision `1e59a898b5ad535390ae0dde09e9441f820c3e22`. Les commandes et scripts V17 se relancent sur cette révision. Le constructeur courant produit V20 et ne réécrit aucun rapport historique.
 
 Les cinq clés existantes restent compatibles :
 
@@ -108,7 +110,7 @@ Les cinq clés existantes restent compatibles :
 }
 ```
 
-Les clés de décors V17 à V19 et leurs chemins relatifs sont les suivants. `<role>` représente `far`, `horizon`, `architecture`, `mid`, `floor` ou `foreground`.
+Les clés de décors V17 à V20 et leurs chemins relatifs sont les suivants. `<role>` représente `far`, `horizon`, `architecture`, `mid`, `floor` ou `foreground`.
 
 | Clé | Fichier sous `assets/` |
 |---|---|
@@ -124,6 +126,10 @@ Les clés de décors V17 à V19 et leurs chemins relatifs sont les suivants. `<r
 | `stage_tomb_g5_master` | `stages_v10/tomb_gears5_cemetery_master.png` |
 | `stage_river_g5_<role>` | `stage_layers_v19/stage_river_g5/<role>.png` |
 | `stage_tomb_g5_<role>` | `stage_layers_v19/stage_tomb_g5/<role>.png` |
+| `stage_village_g5_master` | `stages_v7/village_gears5_master.png` |
+| `stage_dawn_g5_master` | `stages_v7/dawn_gears5_master.png` |
+| `stage_village_g5_<role>` | `stage_layers_v20/stage_village_g5/<role>.png` |
+| `stage_dawn_g5_<role>` | `stage_layers_v20/stage_dawn_g5/<role>.png` |
 
 ## Validation
 
@@ -140,6 +146,8 @@ Le [rapport du paquet et du monofichier](../docs/qa_v17/build-report-v17.json) c
 La passe V18 conserve ces fichiers historiques et ajoute deux contrôles distincts. Le [rapport de rendu V18](../docs/qa_v18/render-report-v18.json) charge les 33 vrais PNG, vérifie les deux nouveaux décors dans les trois rencontres, le repli atomique pour chacun des six rôles manquants, le secours sans master, le sol fixe, la parallaxe horizontale et son arrêt. Les trois décors précédents restent disponibles. Les captures V18 portent sur Nexus et Vasgar ; les captures V17 ne sont pas régénérées. Le [rapport du paquet V18](../docs/qa_v18/build-report-v18.json) lie les sources du rendu au HTML, aux scripts adjacents et au monofichier par leurs SHA-256. Les données natives des 19 actifs V17 et le moteur sont comparés aux rapports antérieurs.
 
 La passe V19 ajoute River et Tomb sans réécrire les preuves V16 à V18. Le [rapport de rendu V19](../docs/qa_v19/render-report-v19.json) charge les 47 PNG, contrôle les deux nouveaux décors dans les trois rencontres, puis les six cas de calque manquant, le secours sans master, la parallaxe et son arrêt. Les cinq stages précédents sont également vérifiés, y compris l’ancrage fixe de Vasgar. Les captures V19 concernent River et Tomb. Le [rapport du paquet V19](../docs/qa_v19/build-report-v19.json) vérifie la même carte de 47 actifs dans le paquet et le monofichier, leurs octets natifs et leur lien avec les sources du rendu. Les 33 PNG V18 et le moteur sont comparés aux preuves précédentes.
+
+La passe V20 ajoute Village et Dawn et conserve les preuves V16 à V19. Le [rapport de rendu V20](../docs/qa_v20/render-report-v20.json) décode les 61 PNG, rend les deux nouveaux décors dans les trois rencontres et vérifie les six cas de plan manquant, le secours sans master, la parallaxe et son arrêt. Les sept décors précédents sont également vérifiés. Les 13 captures ont été inspectées dans la [revue visuelle du prototype V20](../docs/qa_v20/runtime_visual_review.json), y compris le centrage dans une sortie Canvas carrée. Le contrôle charge les quatre figures puis un décor à la fois pour limiter sa mémoire native ; il ne mesure pas celle d’un navigateur réel. Le [rapport du paquet V20](../docs/qa_v20/build-report-v20.json) vérifie les 61 PNG natifs dans le HTML et ses 17 scripts adjacents, tous sous 8 Mio, ainsi que la reconstruction exacte du monofichier. Les 47 sources V19 et `engine.js` restent identiques. Village et Dawn ont des ancrages statiques nuls ; les limites de détail et d’espacement des compositions restent documentées.
 
 Ces contrôles s’exécutent en Canvas natif et en VM JavaScript. Ils ne constituent pas une ouverture réelle du paquet `file://` dans un navigateur, ni une validation responsive du HTML/CSS ou d’une manette physique. La revue visuelle des sources et des compositions reste distincte des contrôles de code.
 
@@ -170,6 +178,6 @@ Campagne complète, tournoi, sélection de tout le roster, coups propres à chaq
 | Esquive | 30 frames ; fenêtre d’évitement de 16 frames ; retour disponible après 66 frames | Endurance et coût de 25 points non implémentés |
 | Série | Impacts rapprochés dans une fenêtre de 80 frames | Le compteur ne certifie pas un combo sans échappatoire |
 | Boss | Phases à 66 % puis 33 %, ouverture de faiblesse, temps limite de 180 s | Parties destructibles, caméra avancée et coopération à intégrer |
-| Décor | Ephyra fixe ; Gridlock Gears 4, Regency, Nexus, Vasgar, River et Tomb Gears 5 en six PNG séparés, repli sur leur master | Autres ensembles de six plans et animations de décor à produire |
+| Décor | Ephyra fixe ; Gridlock Gears 4, Regency, Nexus, Vasgar, River, Tomb, Village et Dawn Gears 5 en six PNG séparés, repli sur leur master | Autres ensembles de six plans et animations de décor à produire |
 
 La roulade réussie accorde également huit frames de protection contre les impacts multiples d’une même attaque géante. Les rencontres du prototype n’incluent pas d’attaques instantanément létales.

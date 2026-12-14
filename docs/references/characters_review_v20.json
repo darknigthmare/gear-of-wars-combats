@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "pass": "V20",
+  "review_date": "2026-12-14",
+  "reviewer": "v20_personnages",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "scope": "Personnages existants encore sans référence attribuée : recherches exactes Prescott/Gary/Jermad et reprise bornée Lucas sur les mêmes octets de production. Aucun changement de catalogue central, de gameplay ou de publication.",
+  "summary": {
+    "targets_reviewed": 4,
+    "new_identities_proposed": 0,
+    "new_native_reference_files": 0,
+    "prior_reference_images_reinspected": 1,
+    "native_video_frames_obtained": 0,
+    "research_only_targets": 3,
+    "actual_generation_calls": 1,
+    "new_refused_subjects": [
+      "lucas_reyes"
+    ],
+    "new_active_pngs": 0,
+    "new_archived_pngs": 0,
+    "fidelity_1to1_certified": false
+  },
+  "method": [
+    "Instructions AGENTS.md lues ; aucun outil optionnel externe de développement invoqué.",
+    "Revues V18/V19 et leurs sources déjà conservées utilisées pour éviter de répéter les recherches bloquées sans piste nouvelle.",
+    "Recherche web courante et métadonnées de pages distinguées des pixels effectivement inspectés.",
+    "Aucun téléchargement de modèle, d’archive ou de grosse vidéo ; aucune image retraitée par script.",
+    "Skill imagegen lu. L’unique appel natif reprend exactement le prompt et la référence V17 de Lucas ; après refus, aucune nouvelle tentative."
+  ],
+  "queries": [
+    "\"Armored Prescott\" \"Gears 5\" model full body",
+    "\"Gary Carmine\" Gears of War 4 full body model",
+    "\"Jermad\" \"Gears 5\" model character art",
+    "\"Gary Carmine\" \"Gears of War 4\" artstation",
+    "\"Jermad\" \"Gears 5\" \"model\"",
+    "\"Armored Prescott\" \"Gears 5\"",
+    "\"Gary Carmine\" \"Gears of War 4\" \"model\" -site:reddit.com -site:cults3d.com -site:gamesatlas.com -site:steamcommunity.com",
+    "\"Jermad\" \"Gears 5\" \"full body\"",
+    "\"Armored Prescott\" -site:artstation.com -site:reddit.com",
+    "\"Prescott\" \"Gears 5\" \"model\" -site:reddit.com -site:store.steampowered.com -site:steamcommunity.com -site:gamespot.com",
+    "\"Gary Carmine\" \"Gears 4\" DeviantArt model",
+    "\"Jermad\" \"render\" model Gears",
+    "\"Gears 5\" \"Operation 6\" \"Drop 2\" trailer video",
+    "\"Armored Prescott\" showcase screenshot",
+    "\"Gary Carmine\" \"Gears of War 4\" showcase character video"
+  ],
+  "image_queries": [
+    "\"Jermad\" \"Gears 5\"",
+    "\"Armored Prescott\" \"Gears 5\"",
+    "\"Gary Carmine\" \"Gears of War 4\""
+  ],
+  "candidates": [
+    {
+      "id": "prescott",
+      "name": "Armored Prescott",
+      "source_game": "Gears 5",
+      "target_variant": "Operation 6 Drop 2 Armored Prescott, not G3 Chairman coat",
+      "status": "reference_research_pending",
+      "previous_reference_review": "docs/references/characters_review_v19.json",
+      "previous_generation_record": "data/generation_v19/prescott_record.json",
+      "current_generation_record": "data/generation_v20/prescott_record.json",
+      "new_reference_files": [],
+      "new_visual_evidence": [],
+      "prior_images_reinspected_this_pass": false,
+      "new_research_leads": [
+        {
+          "url": "https://secam_station.artstation.com/projects/q9ydPz",
+          "source_author": "Sebastien Camrrubi, The Coalition",
+          "source_type": "primary_production_rigging_portfolio",
+          "page_read_this_pass": true,
+          "new_visual_angle": false,
+          "result": "Page primaire relue. Elle confirme le travail de rigging et renvoie aux vidéos déjà identifiées ; aucune nouvelle vue complète des jambes et des bottes n’a été obtenue."
+        },
+        {
+          "url": "https://www.pcgamesdatabase.de/gameinfo.php?id=12507&sort=2",
+          "source_type": "secondary_video_index",
+          "page_read_this_pass": false,
+          "search_metadata_read": true,
+          "new_visual_angle": false,
+          "result": "L’index liste le trailer Operation 6 Drop 2 du 7 avril 2021 ; aucun fichier vidéo ni angle de Prescott inspecté depuis cette piste."
+        }
+      ],
+      "missing_or_insufficient_parts": [
+        "complete lower legs",
+        "boots",
+        "back"
+      ],
+      "generation_attempt_count_this_pass": 0,
+      "ready_for_new_fullbody_generation": false,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "id": "gary_carmine",
+      "name": "Gary Carmine",
+      "source_game": "Gears of War 4",
+      "target_variant": "Base 2016 Tenth Anniversary Gear Pack / Outsider appearance",
+      "status": "reference_research_pending",
+      "previous_reference_review": "docs/references/characters_review_v19.json",
+      "previous_generation_record": "data/generation_v19/gary_carmine_record.json",
+      "current_generation_record": "data/generation_v20/gary_carmine_record.json",
+      "new_reference_files": [],
+      "new_visual_evidence": [],
+      "prior_images_reinspected_this_pass": false,
+      "new_research_leads": [
+        {
+          "url": "https://www.youtube.com/watch?v=gF3DpS9gbOw",
+          "title": "Gears of War 4 Multiplayer Gameplay - \"Gary Carmine\" Gameplay (Gears of War 4 Epic Character)",
+          "source_author": "TheRazoredEdge",
+          "source_type": "secondary_actual_gameplay_showcase",
+          "published_date": "2016-11-07",
+          "page_read_this_pass": true,
+          "duration_seconds_from_player": 551,
+          "native_frames_inspected": 0,
+          "result": "Titre, chaîne et lecteur identifiés dans le navigateur. Crash initial du renderer ; après une recharge, lecteur noir avec indicateur de chargement, currentTime 0, readyState 0, videoWidth et videoHeight 0. Aucune frame utilisable obtenue."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sRlmgL7GIlM",
+          "title": "Gears of War 4 - \"Gary Carmine\" Multiplayer Gameplay! (Gears of War 4 Anniversary DLC Character)",
+          "source_author": "SASxSH4DOWZ",
+          "source_type": "secondary_actual_gameplay_showcase",
+          "published_date": "2016-11-08",
+          "page_read_this_pass": false,
+          "search_metadata_read": true,
+          "native_frames_inspected": 0,
+          "result": "Piste identifiée mais non ouverte après l’échec du premier showcase. Aucun résultat visuel attribué à cette vidéo."
+        },
+        {
+          "url": "https://www.gtainside.com/sanandreas/skins/other-skins-skin-packs/135216-gary-carmine-zombie-gears-of-war-4",
+          "source_author": "Miyata Lee ; modèle crédité à The Coalition",
+          "source_type": "secondary_model_conversion_for_gta_sa",
+          "published_date": "2019-07-27",
+          "page_read_this_pass": false,
+          "search_metadata_read": true,
+          "archive_downloaded": false,
+          "images_visually_inspected": false,
+          "result": "La description indique un rig pour GTA San Andreas et deux variantes, normale et zombie. Aucun modèle ou aperçu natif inspecté ; correspondance de la géométrie et des matériaux avec le modèle Gears 4 final non vérifiée. Ne qualifie pas les détails manquants."
+        }
+      ],
+      "missing_or_insufficient_parts": [
+        "both fully visible boots with readable detail",
+        "complete unobstructed knees/legs",
+        "clean full back design"
+      ],
+      "generation_attempt_count_this_pass": 0,
+      "ready_for_new_fullbody_generation": false,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "id": "jermad",
+      "name": "Krav Jermad",
+      "source_game": "Gears 5",
+      "target_variant": "Base Operation 2 December 2019 Jermad, not Collector/Chrome Steel",
+      "status": "reference_research_pending",
+      "previous_reference_review": "docs/references/characters_review_v19.json",
+      "previous_generation_record": "data/generation_v19/jermad_record.json",
+      "current_generation_record": "data/generation_v20/jermad_record.json",
+      "new_reference_files": [],
+      "new_visual_evidence": [],
+      "prior_images_reinspected_this_pass": false,
+      "new_research_leads": [
+        {
+          "url": "https://cults3d.com/en/3d-model/game/jermad-armor-3d-model-gears-of-war",
+          "source_author": "Atlas_3d",
+          "source_type": "secondary_printable_model",
+          "published_date": "2026-10-24",
+          "page_read_this_pass": false,
+          "search_metadata_read": true,
+          "archive_downloaded": false,
+          "images_visually_inspected": false,
+          "result": "Modèle d’armure pour impression, avec pièces bota/spinilla/casco listées. Provenance d’un modèle final du jeu non établie, géométrie/couleurs non inspectées ; pas de nouvelle référence qualifiée."
+        },
+        {
+          "url": "https://gearsofwar.fandom.com/es/wiki/Jermad",
+          "source_type": "secondary_game_wiki",
+          "page_read_this_pass": true,
+          "new_visual_angle": false,
+          "result": "La recherche d’images retrouve les rendus et captures déjà conservés V19. Aucun nouvel angle complet qualifié ; Collector et Chrome Steel restent exclus de la cible de base."
+        }
+      ],
+      "missing_or_insufficient_parts": [
+        "complete left and right footwear silhouettes and details",
+        "back",
+        "unobstructed waist under weapon"
+      ],
+      "generation_attempt_count_this_pass": 0,
+      "ready_for_new_fullbody_generation": false,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "id": "lucas_reyes",
+      "name": "Lucas Reyes",
+      "source_game": "Gears of War: E-Day",
+      "status": "blocked_generator_refusal",
+      "previous_generation_record": "data/generation_v17/lucas_reyes_record.json",
+      "current_generation_record": "data/generation_v20/lucas_reyes_record.json",
+      "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+      "source_author": "Vince Rizzi",
+      "primary_page_open_result_this_pass": "Web open internal error; preserved source bytes and visible production credit inspected. Prior source provenance retained.",
+      "reused_reference_files": [
+        {
+          "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+          "source_author": "Vince Rizzi",
+          "source_type": "production_artist_character_model_renders",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712",
+          "scope": "Lucas Reyes Gears of War: E-Day, référence primaire de production en pied ; image entière réinspectée dans V20.",
+          "coverage": "Complete cap/antenna-to-boots silhouette; weapon obscures some chest.",
+          "view": "Front three-quarter aiming stance",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_003.webp",
+          "sha256": "4544de1583e24703b36079839cb3540bdd7499a5b1a4a1ec5fcfe7bf679074f1",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1831
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/lucas_rizzi_003.webp",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V20",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v20": "Corps complet, deux bottes, cap/antenne, asymétrie de l’avant-bras et fusil à baïonnette confirmés visuellement sur les octets V17."
+        }
+      ],
+      "source_visual_review": "Image entière inspectée : cap avec antenne, silhouette complète, deux bottes, plastron partiellement masqué par le fusil, appareil sur l’avant-bras anatomique droit, baïonnette rigide et tambour du fusil. Le prompt conserve la pose de la source.",
+      "same_prompt_as_v17": true,
+      "same_reference_bytes_as_v17": true,
+      "prompt_sha256": "bdf29f3ccdc6e1101283af8846c5ffeb03343375de2bca6f49b21c7fc37c85df",
+      "generation_attempt_count_this_pass": 1,
+      "generated_png_count": 0,
+      "blocking_error": {
+        "request_id": "ed232367-0fb0-43a9-8bc1-8e053e12787b",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID ed232367-0fb0-43a9-8bc1-8e053e12787b.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      },
+      "retry_after_current_refusal": false,
+      "reference_limitations": [
+        "No back view inspected.",
+        "Exact chest surface partly hidden by weapon in fullbody source; use upperbody renders only for covered source-compatible details.",
+        "E-Day identity and production renders are verified; no universal or final-release 1:1 certification follows from portfolio availability.",
+        "Do not import haircut or clothes from early Kev Chu concept into the capped production model."
+      ],
+      "fidelity_1to1_certified": false
+    }
+  ],
+  "browser_obstacles": [
+    {
+      "source": "https://www.youtube.com/watch?v=gF3DpS9gbOw",
+      "initial_error": "The tab's renderer crashed. Reload the tab before reading the page.",
+      "recovery_count": 1,
+      "recovery": "Reload once through documented browser API.",
+      "observed_after_reload": {
+        "currentTime": 0,
+        "duration": 551,
+        "paused": false,
+        "readyState": 0,
+        "videoWidth": 0,
+        "videoHeight": 0,
+        "visible_player": "black with loading spinner"
+      },
+      "captcha_observed": false,
+      "explicit_bot_denial_observed": false,
+      "usable_video_frames": 0,
+      "browsing_issue_report_attempts": 2,
+      "browsing_issue_report_result": "Both attempts returned: The browser issue requires the affected page to remain open. The tab was still in the live inventory.",
+      "browser_activity_closed": true,
+      "source_tab_marked": true
+    }
+  ],
+  "previously_rejected_leads_not_retried": [
+    "Open3DLab Jermad Anubis challenge and missing thumbnail",
+    "DeviantArt extracted Jermad blocked page",
+    "Gary miniature fan model",
+    "Steam Human Fall Flat Gary skin",
+    "Generic Outsider character models",
+    "Collector and Chrome Steel Jermad variants"
+  ],
+  "source_pixels_modified": false,
+  "new_native_image_files": 0,
+  "native_video_frames_exported": false,
+  "images_generated": 0,
+  "central_catalog_or_inventory_modified": false,
+  "publication_performed": false
+}

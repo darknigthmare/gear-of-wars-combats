@@ -2,7 +2,39 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V19 — Cole, Dom, River et Tomb
+## État courant — passe V20 — Myrrah, DeeBee, Dawn et Village
+
+**14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour Dawn et Village. **6 révisions archivées**, **1 refus de génération**, **aucune sortie perdue**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | ---: | ---: | ---: |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**224 PNG actifs uniques**, **42 archives**, **223 entrées de catalogue** et **21 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Myrrah et DeeBee dans leurs apparences multijoueurs de Gears 5 complètent la galerie de costumes. Dawn et Village de Gears 5 Operation 8 Drop 2 disposent chacun de six calques indépendants intégrés au sélecteur du prototype. Leurs masters V7 sont conservés. Les corrections ont rétabli les matières des épaules et des mains de DeeBee, les détails omis de Dawn et Village et les rails de Dawn.
+
+**8 arènes sur 34** possèdent les six calques candidats ; **26 arènes** restent à séparer. Le prototype propose **9 stages**, **61 PNG embarqués** et ses **3 rencontres conservées**. Les 47 PNG de V19 et le moteur sont identiques. Les 14 images nouvellement embarquées sont les 12 calques V20 et les 2 masters V7 ; les costumes restent des références de galerie, sans nouveau combattant jouable.
+
+Les **17 tests** passent. La QA Canvas couvre **15 groupes de vérification** et **13 captures inspectées** ; le paquet hors ligne de **17 scripts locaux** et son monofichier reconstruit ont été vérifiés. La QA ne valide pas une ouverture réelle du HTML dans un navigateur, le CSS responsive, le tactile réel, la manette physique ni la mémoire réelle du navigateur. [Rapport runtime](docs/qa_v20/runtime_visual_review.json) et [construction](docs/qa_v20/build-report-v20.json).
+
+Les deux costumes et les deux compositions sont acceptés comme candidats statiques avec réserves. Les visages, microdétails, marges et couleurs non directement attestées restent à revoir ; les stages adaptent la perspective des sources à une bande de combat. Aucune fidélité 1:1 n’est certifiée.
+
+Les **21 appels réels** ont donné **20 PNG natifs conservés** et **1 refus Lucas Reyes V20**, sans relance après ce refus. Les six recherches sans appel restent tracées dans les 21 journaux de la passe. Les refus Kait V19, Scion V16 et grenade incendiaire V16 restent historiques, sans nouvel appel V20.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions de reconstruction](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V20](livrables/Gears_of_War_Combats_Bible_v20.md).
+- [Listing V20](docs/production/LISTING_V20.md) et [manquants à reprendre](docs/production/REPRISE_V20.md).
+- [Sources et décisions visuelles](docs/production/REFERENCE_REVIEW_V20.md).
+- [Audit](docs/production/GAPS_AUDIT_V20.json), [QA visuelle](docs/production/VISUAL_QA_V20.json), [validation](docs/production/VALIDATION_V20.json) et [construction de la bible](docs/production/BIBLE_BUILD_V20.json).
+
+Les compteurs mesurent les fichiers et les références attribuées, sans certification canonique ni décompte de combattants jouables. L’historique des passes précédentes reste conservé ci-dessous.
+
+## Historique — passe V19 — Cole, Dom, River et Tomb
 
 **14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour River et Tomb. **2 révisions archivées**, **1 refus de génération**.
 

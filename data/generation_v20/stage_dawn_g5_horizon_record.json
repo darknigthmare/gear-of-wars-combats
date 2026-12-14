@@ -1,0 +1,274 @@
+{
+  "id": "stage_dawn_g5_horizon",
+  "subject_id": "stage_dawn_g5",
+  "name": "Dawn — horizon",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 8 Drop 2",
+  "variant": "Gears 5 Operation 8 — calque horizon",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "user_request": "Continue tous les manquants personnages, costumes et stages avec fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+    "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+    "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+    "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+    "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+    "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+    "Aucune conformité 1:1 ni animation complète n’est certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v7/dawn_record.json",
+    "record_sha256": "b2d03079cb37e927762bcdd92e2a03fa1e2d949a3db975e78718cf2369b86f45",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+    "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées."
+  ],
+  "layer_id": "stage_dawn_g5_horizon",
+  "layer_role": "horizon",
+  "composition_id": "stage_dawn_g5_v20",
+  "z": 1,
+  "parallax_x": 0.15,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+  "source_review": "docs/references/stage_dawn_g5_review_v20.json",
+  "qa_selected_output_sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "dawn_horizon_1",
+      "prompt": "Use case: stylized-concept. Asset type: one native raster layer of a 2D fighting-game stage. Subject: DAWN, specifically GEARS 5 OPERATION 8 DROP 2. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object positions, scale, material language and lighting. Image 2 is the official final-game screenshot and is the visual authority for identity, materials, machinery and canyon forms. The master has already adapted the oblique source view to a frontal fighting stage; do not introduce a second camera or a different edition. Produce only the single requested layer, full 16:9 canvas with exactly the same framing as Image 1. Do not zoom, crop, mirror, recenter objects or create an asset sheet. Detailed realistic raster game art with the existing warm sunlight, dusty earth, pale canyon cliffs, weathered timber and rusty turquoise/bronze metal. No characters, weapons, HUD, labels, extra lettering, watermark or invented large structures. This is one layer only; do not bake another role into it. LAYER HORIZON / transparent. Keep only the distant small mining-settlement timber rooftops, distant scaffold/platform fragments and the small central yellow pennants that are visibly behind the giant machinery in Image 1. Keep their observed low central placement and perspective. Exclude all sky and canyon cliffs, the huge left vertical duct, the large right curved industrial housing, the front timber huts/porches, the well, cyan tank, carts, retaining walls, dirt ground and close foliage. All excluded regions must be genuinely transparent, including the whole sky and the whole near ground. Preserve local placement in the full canvas rather than arranging isolated objects in a row.",
+      "prompt_sha256": "8426308a7fdee6a33411f398cd58a63c8ab4e80fda7bf267c0b44b2956cfda3b",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+          "source_author": "The Coalition / official Gears of War publication",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 104511,
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-09afbf3d-a805-40a8-8cdc-fb8034fd724e.png",
+      "native_output_sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+      "repository_output": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+      "blocking_error": null
+    },
+    {
+      "call_id": "dawn_horizon_2",
+      "prompt": "Use case: precise-object-edit. Correct the existing transparent DAWN Gears 5 Operation 8 HORIZON layer in Image 1. Image 2 is the unchanged frontal registration master; Image 3 is the official final-game screenshot. Restore ONLY the missing distant timber/metal scaffolding towers and their small industrial platform structures seen against the right canyon cliff in Image 2, above and behind the large curved foreground machine. They are the tall thin lattice structures toward the upper right, approximately normalized logical x=800..1040 and y=0..370 on a 1200x675 canvas; follow Image 2 rather than treating those bounds as a new shape. Keep their source perspective, subdued distant contrast and brown weathered structural materials. Preserve every existing low central mining village building and yellow pennant exactly where it is in Image 1, with no scaling or repositioning. Keep all openings between scaffold members genuinely transparent. No canyon pixels, sky, large foreground machine, foreground buildings, floor, retaining walls, close props, characters or extra towers. Do not zoom, mirror, recenter, resize the canvas or bake the master background into the layer. Deliver one corrected full-frame transparent raster layer, same framing and arrangement as Image 1 plus the missing observed distant scaffolding.",
+      "prompt_sha256": "fea09b20f622c48bfdb0780b9ae577919147ca0cc84a154ad94697afc3102113",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-09afbf3d-a805-40a8-8cdc-fb8034fd724e.png",
+          "requested_local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+          "repository_path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+          "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_targeted_correction"
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+          "source_author": "The Coalition / official Gears of War publication",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 104511,
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-a65024c8-6cef-49b0-b99e-a9bccc339aac.png",
+      "native_output_sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+      "repository_output": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Correct the existing transparent DAWN Gears 5 Operation 8 HORIZON layer in Image 1. Image 2 is the unchanged frontal registration master; Image 3 is the official final-game screenshot. Restore ONLY the missing distant timber/metal scaffolding towers and their small industrial platform structures seen against the right canyon cliff in Image 2, above and behind the large curved foreground machine. They are the tall thin lattice structures toward the upper right, approximately normalized logical x=800..1040 and y=0..370 on a 1200x675 canvas; follow Image 2 rather than treating those bounds as a new shape. Keep their source perspective, subdued distant contrast and brown weathered structural materials. Preserve every existing low central mining village building and yellow pennant exactly where it is in Image 1, with no scaling or repositioning. Keep all openings between scaffold members genuinely transparent. No canyon pixels, sky, large foreground machine, foreground buildings, floor, retaining walls, close props, characters or extra towers. Do not zoom, mirror, recenter, resize the canvas or bake the master background into the layer. Deliver one corrected full-frame transparent raster layer, same framing and arrangement as Image 1 plus the missing observed distant scaffolding.",
+  "prompt_sha256": "fea09b20f622c48bfdb0780b9ae577919147ca0cc84a154ad94697afc3102113",
+  "sources": [
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+      "source_author": "The Coalition / official Gears of War publication",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+      "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+      "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 104511,
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+    "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-09afbf3d-a805-40a8-8cdc-fb8034fd724e.png",
+      "requested_local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "repository_path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+      "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "previous_native_generated_candidate_for_targeted_correction"
+    },
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+      "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+      "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "existing_project_registration_master"
+    },
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+      "source_author": "The Coalition / official Gears of War publication",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+      "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+      "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 104511,
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-a65024c8-6cef-49b0-b99e-a9bccc339aac.png",
+  "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+  "width": 1670,
+  "height": 941,
+  "byte_size": 515212,
+  "image_metadata": {
+    "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+    "size_bytes": 515212,
+    "width": 1670,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.868794,
+      "near_opaque_fraction_alpha_ge_240": 0.089364,
+      "subject_bbox_alpha_ge_128": [
+        297,
+        1,
+        1428,
+        644
+      ],
+      "subject_margins_ltrb_px": [
+        297,
+        1,
+        242,
+        297
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+      "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds."
+    ],
+    "remaining_checks": [
+      "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+      "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+      "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+      "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+      "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+      "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+      "Aucune conformité 1:1 ni animation complète n’est certifiée."
+    ]
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/horizon_initial.png",
+      "sha256": "d10311086e781ad8817881305403632031ca283015c98c70fc29f7cbbeab0e9c",
+      "call_id": "dawn_horizon_1",
+      "reason": "Échafaudages lointains contre la falaise droite omis ; remplacé par la correction native ciblée."
+    }
+  ]
+}
