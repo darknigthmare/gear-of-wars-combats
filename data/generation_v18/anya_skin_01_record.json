@@ -1,0 +1,58 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v17/anya_skin_01_record.json",
+    "record_sha256": "732a05413d52d148081764dda14aa68b50313710732c470dffb221b9d6b1513a",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel V18 ; les preuves héritées et les recherches nouvelles sont distinguées dans le rapport."
+  ],
+  "character_id": "anya",
+  "costume_id": "anya_skin_01",
+  "source_review": "docs/references/remaining_costumes_review_v18.json",
+  "reference_availability": "baseline_retained_not_prioritized_this_pass",
+  "sources": [],
+  "source_urls": [],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+      "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+      "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+      "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+      "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+    ]
+  }
+}

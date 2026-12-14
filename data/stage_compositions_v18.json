@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "pass": "V18",
+  "date": "2026-12-14",
+  "compositions": [
+    {
+      "id": "stage_nexus_g5_v18",
+      "subject_id": "stage_nexus_g5",
+      "source_game": "Gears 5 — Operation 5",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "source_master_sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_nexus_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/far.png",
+          "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_nexus_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/horizon.png",
+          "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_nexus_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/architecture.png",
+          "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_nexus_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/mid.png",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_nexus_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/floor.png",
+          "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_nexus_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/foreground.png",
+          "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "id": "stage_vasgar_airport_v18",
+      "subject_id": "stage_vasgar_airport",
+      "source_game": "Gears 5",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "source_master_sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_vasgar_airport_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/far.png",
+          "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_vasgar_airport_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/horizon.png",
+          "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_vasgar_airport_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/architecture.png",
+          "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_vasgar_airport_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/mid.png",
+          "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": -55,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_vasgar_airport_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/floor.png",
+          "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_vasgar_airport_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/foreground.png",
+          "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    }
+  ]
+}

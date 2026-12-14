@@ -259,7 +259,7 @@ def collect_assets(registry: dict, roster: list[dict], catalog: dict | None = No
                 if not isinstance(record.get("composition_id"), str) or not record["composition_id"].strip():
                     raise ValueError(f"Stage layer requires a composition_id: {relative_record}")
                 for field in ("layer_id", "layer_role", "composition_id", "z", "parallax_x", "parallax_y",
-                              "logical_canvas", "floor_anchor_y", "source_master_path"):
+                              "logical_canvas", "floor_anchor_y", "source_master_path", "registration_offset_y"):
                     if field in record:
                         seeds[relative_asset][field] = deepcopy(record[field])
     # Never silently omit a newly copied PNG that has not received its result JSON.
@@ -397,7 +397,9 @@ def stage_layer_coverage(assets: list[dict]) -> dict:
                                           max(a["selection_priority"] for a in groups[key].values()),
                                           len(groups[key]), key), default=None)
     roles = groups.get(chosen, {})
-    layers = [{"role": role, "asset_id": roles[role]["asset_id"], "path": roles[role]["path"]}
+    layers = [{"role": role, "asset_id": roles[role]["asset_id"], "path": roles[role]["path"],
+               **({"registration_offset_y": roles[role]["registration_offset_y"]}
+                  if roles[role].get("registration_offset_y") else {})}
               for role in STAGE_LAYER_ROLES if role in roles]
     return {"parallax_composition_id": chosen, "parallax_layers": layers,
             "parallax_layer_count": len(layers),

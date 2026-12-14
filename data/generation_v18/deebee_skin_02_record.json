@@ -1,0 +1,260 @@
+{
+  "id": "deebee_skin_02",
+  "subject_id": "deebee_skin_02",
+  "name": "DeeBee — DeeBee multijoueur Gears 5",
+  "category": "costume",
+  "source_game": "Gears 5 — multijoueur",
+  "variant": "Gears 5 — multijoueur",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Arme devant le torse/abdomen et les mains ; reconstruction sans arme demande une interprétation locale.",
+    "Dos complet, intérieur des jambes, dessous des semelles et détails fins des articulations arrière non vérifiés. Le plan de gameplay 32 s montre seulement une partie du haut du dos à faible définition.",
+    "Le plan en pied comporte des feux rouges, la vue de gameplay des feux bleus. Le candidat standard peut suivre la palette bleue du gameplay, mais la conversion des feux des pieds vers le bleu reste une décision d’harmonisation à tracer, pas une vue directement observée.",
+    "Compression et éclairage sombre limitent les très petits détails ; aucune certification 1:1 de la future reconstruction."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v17/deebee_skin_02_record.json",
+    "record_sha256": "d495319e5c2d9e3e6b44734fa6afc9721308e0be7e0ab300fc311ec83e9289b4",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "deebee",
+  "costume_id": "deebee_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v18.json",
+  "reference_availability": "full_body_front_coverage_improved_exact_edition_candidate",
+  "sources": [
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 22,
+      "scope": "Deuxième silhouette depuis la gauche : DeeBee standard, tête et deux pieds entièrement dans le cadre. Capteurs et feux de pieds rouges ; arme masque une partie du tronc et des mains. Taille du personnage environ 450 pixels dans le PNG natif.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t22.png",
+      "sha256": "ae5d45f4a0afc8c50bccd106f02b22f6fcccff181085e7809f3d2c99a8eac66e",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t22.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 30,
+      "scope": "Gauche : DeeBee en jeu, tête, buste, ceinture, cuisses et genoux. Capteurs et indicateurs bleus. Les pieds restent hors cadre ; l’arme couvre le ventre.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t30.png",
+      "sha256": "1246283e6e5dd002909d93b05f990327bc2801eab5d1f080f33783db78167095",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t30.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 70,
+      "scope": "Quatrième silhouette depuis la gauche : DeeBee complet avec les deux pieds. Très bonne lisibilité des tibias et chaussures mécaniques. Bandeau CHARACTER masque une partie des cuisses ; le plan 22 s complète cette zone. Feux rouges sur ce rendu de présentation.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t70.png",
+      "sha256": "36440fd450c3a5568abde8528b5ce5d6787437612380ae100ca3ff867f5d73fc",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t70.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458"
+  ],
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "deebee_skin_02_1",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume sprite, deebee_skin_02.\nCreate the STANDARD SHEPHERD DEEBEE multiplayer robot from GEARS 5, Operation 1. These three input images are visual references from the official 2019 trailer, not edit targets. Reference 1 (t22): the DeeBee is SECOND FROM LEFT, authority for the full-body silhouette, hips, thighs and full legs. Reference 2 (t30): the DeeBee is AT FAR LEFT, authority for the blue-emitter gameplay palette and upper-body materials. Reference 3 (t70): the DeeBee is FOURTH FROM LEFT, authority for the detailed knee mechanisms, long shin plates and both mechanical shoes. Exclude every neighbouring COG Gear, Warden and RAAM and all trailer graphics.\nPreserve the elongated mechanical humanoid head with four teardrop face sensors in upper/lower pairs and a small upper central sensor, pale head side plates, recessed black center, metallic neck pistons, silver chest with two large dark circular mechanisms, paired luminous clavicle strips, blue-grey upper-arm and thigh coverings, mechanical belt and hip panels, large cylindrical knee joints, long dark shin plates with silver borders and rectangular pale ankle panels, broad closed mechanical shoes with thick soles and small low toe lights. Copy the reference robot proportions and silhouette faithfully. Show the real blue-grey fabric covering rather than invented armor panels. Use the blue gameplay emitter color from reference 2 consistently throughout this single robot; the red display emitters in references 1 and 3 supply geometry only. Neutral silver, charcoal and muted blue-grey materials with small blue lights, no red lights.\nPose: exactly ONE complete robot, standing calmly with empty mechanical hands relaxed beside and slightly separated from the body, front three-quarter facing screen RIGHT, head and toes to the right. Match the visible reference details; no weapon, no action and no additional equipment. The complete back is not documented, so this is a front three-quarter view.\nComposition: whole head, all fingers, both feet and soles visible; figure uses no more than 75 percent of canvas height with at least 10 percent empty transparent padding on every edge. Actual transparent alpha background and an opaque clean-edged character. Realistic original game materials, readable evenly lit game cutout, no stylization into a toy or cartoon. No scene, floor plane, ground shadow, smoke, halo, gradient, border, labels, text, logo, alternate view or animation. No Cardboard, Nutcracker, Reject, DR-1 or Gears 4 concept substitution.",
+      "prompt_sha256": "ffef193e1bd91a0739315d6adfbd6fb8d3fde6e710e5c35e9ae510757dc09e08",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+          "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+          "source_type": "first_party_official_trailer_mirrored_by_press",
+          "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+          "source_timestamp_seconds": 22,
+          "scope": "Deuxième silhouette depuis la gauche : DeeBee standard, tête et deux pieds entièrement dans le cadre. Capteurs et feux de pieds rouges ; arme masque une partie du tronc et des mains. Taille du personnage environ 450 pixels dans le PNG natif.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t22.png",
+          "sha256": "ae5d45f4a0afc8c50bccd106f02b22f6fcccff181085e7809f3d2c99a8eac66e",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t22.png",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+          "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+          "source_type": "first_party_official_trailer_mirrored_by_press",
+          "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+          "source_timestamp_seconds": 30,
+          "scope": "Gauche : DeeBee en jeu, tête, buste, ceinture, cuisses et genoux. Capteurs et indicateurs bleus. Les pieds restent hors cadre ; l’arme couvre le ventre.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t30.png",
+          "sha256": "1246283e6e5dd002909d93b05f990327bc2801eab5d1f080f33783db78167095",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t30.png",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+          "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+          "source_type": "first_party_official_trailer_mirrored_by_press",
+          "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+          "source_timestamp_seconds": 70,
+          "scope": "Quatrième silhouette depuis la gauche : DeeBee complet avec les deux pieds. Très bonne lisibilité des tibias et chaussures mécaniques. Bandeau CHARACTER masque une partie des cuisses ; le plan 22 s complète cette zone. Feux rouges sur ce rendu de présentation.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t70.png",
+          "sha256": "36440fd450c3a5568abde8528b5ce5d6787437612380ae100ca3ff867f5d73fc",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t70.png",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "refused",
+      "native_output": null,
+      "native_output_sha256": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "request_id": "30636e43-c8c8-42ea-8c36-f19c1f69805d",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 30636e43-c8c8-42ea-8c36-f19c1f69805d.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "blocked_generator_refusal",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume sprite, deebee_skin_02.\nCreate the STANDARD SHEPHERD DEEBEE multiplayer robot from GEARS 5, Operation 1. These three input images are visual references from the official 2019 trailer, not edit targets. Reference 1 (t22): the DeeBee is SECOND FROM LEFT, authority for the full-body silhouette, hips, thighs and full legs. Reference 2 (t30): the DeeBee is AT FAR LEFT, authority for the blue-emitter gameplay palette and upper-body materials. Reference 3 (t70): the DeeBee is FOURTH FROM LEFT, authority for the detailed knee mechanisms, long shin plates and both mechanical shoes. Exclude every neighbouring COG Gear, Warden and RAAM and all trailer graphics.\nPreserve the elongated mechanical humanoid head with four teardrop face sensors in upper/lower pairs and a small upper central sensor, pale head side plates, recessed black center, metallic neck pistons, silver chest with two large dark circular mechanisms, paired luminous clavicle strips, blue-grey upper-arm and thigh coverings, mechanical belt and hip panels, large cylindrical knee joints, long dark shin plates with silver borders and rectangular pale ankle panels, broad closed mechanical shoes with thick soles and small low toe lights. Copy the reference robot proportions and silhouette faithfully. Show the real blue-grey fabric covering rather than invented armor panels. Use the blue gameplay emitter color from reference 2 consistently throughout this single robot; the red display emitters in references 1 and 3 supply geometry only. Neutral silver, charcoal and muted blue-grey materials with small blue lights, no red lights.\nPose: exactly ONE complete robot, standing calmly with empty mechanical hands relaxed beside and slightly separated from the body, front three-quarter facing screen RIGHT, head and toes to the right. Match the visible reference details; no weapon, no action and no additional equipment. The complete back is not documented, so this is a front three-quarter view.\nComposition: whole head, all fingers, both feet and soles visible; figure uses no more than 75 percent of canvas height with at least 10 percent empty transparent padding on every edge. Actual transparent alpha background and an opaque clean-edged character. Realistic original game materials, readable evenly lit game cutout, no stylization into a toy or cartoon. No scene, floor plane, ground shadow, smoke, halo, gradient, border, labels, text, logo, alternate view or animation. No Cardboard, Nutcracker, Reject, DR-1 or Gears 4 concept substitution.",
+  "prompt_sha256": "ffef193e1bd91a0739315d6adfbd6fb8d3fde6e710e5c35e9ae510757dc09e08",
+  "reference_inputs": [
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 22,
+      "scope": "Deuxième silhouette depuis la gauche : DeeBee standard, tête et deux pieds entièrement dans le cadre. Capteurs et feux de pieds rouges ; arme masque une partie du tronc et des mains. Taille du personnage environ 450 pixels dans le PNG natif.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t22.png",
+      "sha256": "ae5d45f4a0afc8c50bccd106f02b22f6fcccff181085e7809f3d2c99a8eac66e",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t22.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 30,
+      "scope": "Gauche : DeeBee en jeu, tête, buste, ceinture, cuisses et genoux. Capteurs et indicateurs bleus. Les pieds restent hors cadre ; l’arme couvre le ventre.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t30.png",
+      "sha256": "1246283e6e5dd002909d93b05f990327bc2801eab5d1f080f33783db78167095",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t30.png",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+      "source_author": "The Coalition / Xbox (trailer), Gameswelt (hosting and dated publication)",
+      "source_type": "first_party_official_trailer_mirrored_by_press",
+      "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+      "source_timestamp_seconds": 70,
+      "scope": "Quatrième silhouette depuis la gauche : DeeBee complet avec les deux pieds. Très bonne lisibilité des tibias et chaussures mécaniques. Bandeau CHARACTER masque une partie des cuisses ; le plan 22 s complète cette zone. Feux rouges sur ce rendu de présentation.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/deebee_g5_op1_t70.png",
+      "sha256": "36440fd450c3a5568abde8528b5ce5d6787437612380ae100ca3ff867f5d73fc",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/deebee_g5_op1_t70.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Arme devant le torse/abdomen et les mains ; reconstruction sans arme demande une interprétation locale.",
+      "Dos complet, intérieur des jambes, dessous des semelles et détails fins des articulations arrière non vérifiés. Le plan de gameplay 32 s montre seulement une partie du haut du dos à faible définition.",
+      "Le plan en pied comporte des feux rouges, la vue de gameplay des feux bleus. Le candidat standard peut suivre la palette bleue du gameplay, mais la conversion des feux des pieds vers le bleu reste une décision d’harmonisation à tracer, pas une vue directement observée.",
+      "Compression et éclairage sombre limitent les très petits détails ; aucune certification 1:1 de la future reconstruction."
+    ]
+  }
+}

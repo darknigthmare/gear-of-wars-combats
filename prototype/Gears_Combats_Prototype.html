@@ -16,7 +16,7 @@
 <header><div class="brand"><div class="emblem" aria-hidden="true"><span>G</span></div><div><div class="eyebrow">Dossier de combat 01</div><h1>GEARS OF WAR COMBATS</h1></div></div><span class="badge">Prototype de mécaniques</span></header>
 <main class="layout">
  <div class="toolbar"><div><h2 id="mode-title">Arène d’entraînement</h2><p id="mode-subtitle">Duel de profil · Boss géant · Simulation véhicule</p></div><div class="tools"><button class="small" id="help-btn">Commandes</button><button class="small" id="pause-btn" disabled>Pause</button><button class="small" id="menu-btn">Menu</button></div></div>
- <div class="stage-controls"><label class="stage-choice" for="stage-select"><span>Décor</span><select id="stage-select" aria-describedby="stage-status"><option value="stage_ephyra">Ephyra</option><option value="stage_gridlock_gow4">Gridlock · Gears of War 4</option><option value="stage_regency_g5">Regency · Gears 5</option></select></label><span id="stage-status" role="status" aria-live="polite">Chargement du décor…</span><label class="stage-motion"><input id="reduce-motion" type="checkbox"> Réduire les mouvements</label></div>
+ <div class="stage-controls"><label class="stage-choice" for="stage-select"><span>Décor</span><select id="stage-select" aria-describedby="stage-status"><option value="stage_ephyra">Ephyra</option><option value="stage_gridlock_gow4">Gridlock · Gears of War 4</option><option value="stage_regency_g5">Regency · Gears 5</option><option value="stage_nexus_g5">Nexus · Gears 5</option><option value="stage_vasgar_airport">Vasgar · Gears 5</option></select></label><span id="stage-status" role="status" aria-live="polite">Chargement du décor…</span><label class="stage-motion"><input id="reduce-motion" type="checkbox"> Réduire les mouvements</label></div>
  <section class="arena" id="arena" tabindex="0" aria-label="Arène de combat. Consultez les commandes sous le jeu.">
   <canvas id="game" width="1200" height="675" aria-label="Combat 2D jouable"></canvas>
   <div class="hud"><div><div class="fighter-label"><span>MARCUS FENIX</span><span id="player-hp">1000 / 1000</span></div><div class="health"><i id="player-health"></i></div><div class="submeters"><div class="tinybar"><i id="guard-fill"></i></div><div class="tinybar meter"><i id="meter-fill"></i></div><span class="resource" id="ammo">08 / 08</span></div></div><div class="timer"><span id="clock">99</span><small id="clock-label">SECONDES</small></div><div><div class="fighter-label enemy"><span id="enemy-name">GÉNÉRAL RAAM</span><span id="enemy-hp">1250 / 1250</span></div><div class="health foe"><i id="enemy-health"></i></div><div class="phase" id="phase">DUEL</div></div></div>
@@ -38,6 +38,9 @@
 <script src="Gears_Combats_Assets_04.js"></script>
 <script src="Gears_Combats_Assets_05.js"></script>
 <script src="Gears_Combats_Assets_06.js"></script>
+<script src="Gears_Combats_Assets_07.js"></script>
+<script src="Gears_Combats_Assets_08.js"></script>
+<script src="Gears_Combats_Assets_09.js"></script>
 <script>/* Gears of War Combats — prototype mechanics, original adaptation values. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
@@ -283,13 +286,15 @@
     stage_ephyra:{label:'Ephyra',master:'stage',layerKeys:[]},
     stage_gridlock_gow4:{label:'Gridlock · Gears of War 4',master:'stage_gridlock_gow4_master',layerKeys:layerRoles.map(role=>'stage_gridlock_gow4_'+role)},
     stage_regency_g5:{label:'Regency · Gears 5',master:'stage_regency_g5_master',layerKeys:layerRoles.map(role=>'stage_regency_g5_'+role)},
+    stage_nexus_g5:{label:'Nexus · Gears 5',master:'stage_nexus_g5_master',layerKeys:layerRoles.map(role=>'stage_nexus_g5_'+role)},
+    stage_vasgar_airport:{label:'Vasgar · Gears 5',master:'stage_vasgar_airport_master',layerKeys:layerRoles.map(role=>'stage_vasgar_airport_'+role),registrationOffsetY:{mid:-55}},
   };
   const images={};let selected='duel',game=E.create('duel'),screen='menu',last=0,accumulator=0,decorFrame=0,renderHeight=675,lastAnnouncement='',useIllustrations=true,selectedStage='stage_ephyra',reducedMotion=!!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const keyboard={},touch={},gamepad={},pressed={};
   function hasImage(key){return !!(images[key]&&images[key].width>0&&images[key].height>0);}
   function stageState(){
     const definition=stageDefinitions[selectedStage],missingLayers=definition.layerKeys.filter(key=>!hasImage(key));
-    return {id:selectedStage,label:definition.label,renderer:definition.layerKeys.length===6&&!missingLayers.length?'layers':hasImage(definition.master)?'master':'blockout',loadedLayers:definition.layerKeys.length-missingLayers.length,missingLayers,floorY:E.FLOOR,reducedMotion};
+    return {id:selectedStage,label:definition.label,renderer:definition.layerKeys.length===6&&!missingLayers.length?'layers':hasImage(definition.master)?'master':'blockout',loadedLayers:definition.layerKeys.length-missingLayers.length,missingLayers,floorY:E.FLOOR,reducedMotion,registrationOffsetY:{...definition.registrationOffsetY}};
   }
   function updateStageStatus(){const art=stageState(),label=art.renderer==='layers'?'Décor en profondeur':art.renderer==='master'?'Décor fixe':'Décor de secours';if($('stage-status').textContent!==label)$('stage-status').textContent=label;}
   function chooseStage(id){if(!Object.hasOwn(stageDefinitions,id))return false;selectedStage=id;$('stage-select').value=id;clearInput();updateStageStatus();return true;}
@@ -334,13 +339,15 @@
   function text(t,x,y,size=14,color='#dfe5df',align='left'){ctx.save();ctx.font=`600 ${size}px system-ui, sans-serif`;ctx.fillStyle=color;ctx.textAlign=align;ctx.shadowColor='#081219';ctx.shadowBlur=3;ctx.fillText(t,x,y);ctx.restore();}
   function stageOffset(){return reducedMotion?0:Math.max(-10,Math.min(10,(game.player.x-600)*.02));}
   function drawStageLayer(index){
-    const key=stageDefinitions[selectedStage].layerKeys[index],img=images[key],role=layerRoles[index];
+    const definition=stageDefinitions[selectedStage],key=definition.layerKeys[index],img=images[key],role=layerRoles[index];
     // Every source keeps the full registered frame. Normalize only while drawing;
     // the floor and all engine coordinates stay fixed at y=545.
     const shift=role==='floor'?0:-stageOffset()*layerParallax[index];
+    // Fixed source registration is independent of motion. Never move the floor.
+    const offsetY=role==='floor'?0:(definition.registrationOffsetY?.[role]??0);
     ctx.save();ctx.globalAlpha=role==='foreground'?.12:1;
-    if(role==='far')ctx.drawImage(img,-2+shift,-2,1204,679);
-    else ctx.drawImage(img,shift,0,1200,675);
+    if(role==='far')ctx.drawImage(img,-2+shift,-2+offsetY,1204,679);
+    else ctx.drawImage(img,shift,offsetY,1200,675);
     ctx.restore();
   }
   function stageForeground(){if(stageState().renderer==='layers')drawStageLayer(5);}

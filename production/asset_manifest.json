@@ -8,15 +8,15 @@
     "characters_with_reference": 36,
     "characters_missing": 0,
     "production_character_entries": 25,
-    "production_characters_with_reference": 20,
+    "production_characters_with_reference": 21,
     "character_catalog_entries": 61,
-    "catalog_characters_with_reference": 56,
-    "catalog_characters_missing": 5,
-    "character_png_files": 65,
+    "catalog_characters_with_reference": 57,
+    "catalog_characters_missing": 4,
+    "character_png_files": 66,
     "costume_catalog_entries": 85,
-    "costumes_with_reference": 70,
-    "costumes_without_explicit_reference": 15,
-    "costume_png_files": 33,
+    "costumes_with_reference": 71,
+    "costumes_without_explicit_reference": 14,
+    "costume_png_files": 34,
     "costume_reference_aliases": 2,
     "reused_character_pngs_for_costumes": 35,
     "boss_catalog_entries": 34,
@@ -24,18 +24,18 @@
     "boss_png_files": 30,
     "stage_catalog_entries": 34,
     "stages_with_reference": 34,
-    "stage_png_files": 47,
-    "stage_master_png_files": 35,
-    "stage_layer_png_files": 12,
-    "stages_with_six_layer_candidates": 2,
+    "stage_png_files": 60,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 24,
+    "stages_with_six_layer_candidates": 4,
     "projectile_catalog_entries": 9,
     "projectiles_with_reference": 6,
     "projectiles_missing": 3,
     "projectile_png_files": 6,
     "additional_reference_groups": 1,
-    "active_png_files": 181,
-    "unique_active_png_sha256": 181,
-    "archived_png_files": 25,
+    "active_png_files": 196,
+    "unique_active_png_sha256": 196,
+    "archived_png_files": 34,
     "canonical_fidelity_validated": 0,
     "completed_animation_sets": 0
   },
@@ -3168,6 +3168,67 @@
           129,
           252,
           124
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/characters_v18/mina_jinn_g4.png",
+      "subject_id": "mina_jinn_g4",
+      "category": "character",
+      "name": "Mina Jinn",
+      "source_variant": "Gears of War 4",
+      "purpose": "reference_fullbody",
+      "character_id": "mina_jinn_g4",
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/mina_jinn_g4_record.json"
+      ],
+      "source_urls": [
+        "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+        "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+        "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Fullbody source is the same complete sheet already available in V16, re-downloaded and re-inspected; it is not claimed as a new fullbody discovery.",
+        "V18 adds the closer final head reference, materially improving glasses, beauty mark, earrings and facial detail.",
+        "No complete side or sole view; small details and generated pose still approximate. No 1:1 certification."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "asset_id": "assets_characters_v18_mina_jinn_g4_png",
+      "sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+      "size_bytes": 1277232,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.827997,
+        "near_opaque_fraction_alpha_ge_240": 0.159952,
+        "subject_bbox_alpha_ge_128": [
+          335,
+          170,
+          702,
+          1414
+        ],
+        "subject_margins_ltrb_px": [
+          335,
+          170,
+          322,
+          122
         ]
       },
       "has_transparency": true,
@@ -8107,6 +8168,68 @@
       "prototype_integration": "not_integrated"
     },
     {
+      "path": "assets/costumes_v18/sam_skin_02.png",
+      "subject_id": "sam_skin_02",
+      "category": "costume",
+      "name": "Samantha Byrne — Vétérane Gears of War 4, Old Sam Armored",
+      "source_variant": "Gears of War 4 (2016) — Sam vétéran en armure de campagne",
+      "purpose": "costume_reference_fullbody",
+      "character_id": "sam",
+      "costume_id": "sam_skin_02",
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/sam_skin_02_record.json"
+      ],
+      "source_urls": [
+        "https://mindwalkstudios.artstation.com/projects/oA1Y0w"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Absence de vraie vue latérale orthographique et du dessous des semelles ; certaines surfaces internes entre bras et torse restent naturellement cachées.",
+        "Le visage est intégré à une planche de deux personnages ; les détails microscopiques et la déformation vers une autre pose nécessitent une QA, sans portrait alternatif inventé.",
+        "Très petits motifs du tatouage, usure et détails de visage restent approximatifs.",
+        "Des traces de faible alpha existent hors silhouette ; le fond RGB visible dans certains lecteurs n’est pas à lui seul un fond opaque.",
+        "Pas de vue latérale opposée, d’animation ni de nouveau combattant jouable produit.",
+        "Un point de contrôle entre les jambes (512,1120) présente encore alpha37/255 ; le détourage n’est donc pas entièrement exempt de résidu translucide."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "asset_id": "assets_costumes_v18_sam_skin_02_png",
+      "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+      "size_bytes": 1612058,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.781231,
+        "near_opaque_fraction_alpha_ge_240": 0.202824,
+        "subject_bbox_alpha_ge_128": [
+          242,
+          178,
+          790,
+          1399
+        ],
+        "subject_margins_ltrb_px": [
+          242,
+          178,
+          234,
+          137
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
       "path": "assets/costumes_v6/mac_mechanic_gears5_fullbody.png",
       "subject_id": "mac_skin_02",
       "category": "costume",
@@ -9950,6 +10073,878 @@
       "prototype_integration": "static_reference"
     },
     {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/architecture.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — architecture",
+      "source_variant": "Gears 5 — Operation 5 — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_architecture_png",
+      "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+      "size_bytes": 1998326,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.41248,
+        "near_opaque_fraction_alpha_ge_240": 0.506545,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1672,
+          653
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          288
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/far.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — far",
+      "source_variant": "Gears 5 — Operation 5 — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_far_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_far",
+      "layer_role": "far",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_far_png",
+      "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+      "size_bytes": 1510334,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/floor.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — floor",
+      "source_variant": "Gears 5 — Operation 5 — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_floor_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_floor_png",
+      "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+      "size_bytes": 1169431,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.63786,
+        "near_opaque_fraction_alpha_ge_240": 0.352756,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          608,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          608,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/foreground.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — foreground",
+      "source_variant": "Gears 5 — Operation 5 — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_foreground_png",
+      "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+      "size_bytes": 113077,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.987095,
+        "near_opaque_fraction_alpha_ge_240": 0.007194,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          852,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          852,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/horizon.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — horizon",
+      "source_variant": "Gears 5 — Operation 5 — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_horizon_png",
+      "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+      "size_bytes": 692864,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.711731,
+        "near_opaque_fraction_alpha_ge_240": 0.265627,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          132,
+          1180,
+          609
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          132,
+          491,
+          332
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_nexus_g5/mid.png",
+      "subject_id": "stage_nexus_g5",
+      "category": "stage",
+      "name": "Nexus — mid",
+      "source_variant": "Gears 5 — Operation 5 — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_nexus_g5_mid_record.json"
+      ],
+      "source_urls": [
+        "https://abodden.artstation.com/projects/xJekrm",
+        "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+        "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_nexus_g5_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_nexus_g5_v18",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_nexus_g5_mid_png",
+      "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+      "size_bytes": 565508,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.858223,
+        "near_opaque_fraction_alpha_ge_240": 0.125288,
+        "subject_bbox_alpha_ge_128": [
+          9,
+          378,
+          1622,
+          692
+        ],
+        "subject_margins_ltrb_px": [
+          9,
+          378,
+          50,
+          249
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/architecture.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — architecture",
+      "source_variant": "Gears 5 — calque architecture",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_architecture_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_architecture",
+      "layer_role": "architecture",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_architecture_png",
+      "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+      "size_bytes": 2347886,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.34937,
+        "near_opaque_fraction_alpha_ge_240": 0.626121,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1672,
+          719
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          222
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/far.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — far",
+      "source_variant": "Gears 5 — calque far",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_far_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_far",
+      "layer_role": "far",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_far_png",
+      "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+      "size_bytes": 1514728,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/floor.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — floor",
+      "source_variant": "Gears 5 — calque floor",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_floor_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_floor",
+      "layer_role": "floor",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_floor_png",
+      "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+      "size_bytes": 1148736,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.618434,
+        "near_opaque_fraction_alpha_ge_240": 0.37364,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          586,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          586,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/foreground.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — foreground",
+      "source_variant": "Gears 5 — calque foreground",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_foreground_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_foreground",
+      "layer_role": "foreground",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_foreground_png",
+      "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+      "size_bytes": 79523,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.993402,
+        "near_opaque_fraction_alpha_ge_240": 0.000676,
+        "subject_bbox_alpha_ge_128": [
+          19,
+          897,
+          1656,
+          927
+        ],
+        "subject_margins_ltrb_px": [
+          19,
+          897,
+          16,
+          14
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/horizon.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — horizon",
+      "source_variant": "Gears 5 — calque horizon",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_horizon_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_horizon",
+      "layer_role": "horizon",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": 0,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_horizon_png",
+      "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+      "size_bytes": 158835,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.964766,
+        "near_opaque_fraction_alpha_ge_240": 0.016193,
+        "subject_bbox_alpha_ge_128": [
+          35,
+          461,
+          1244,
+          633
+        ],
+        "subject_margins_ltrb_px": [
+          35,
+          461,
+          428,
+          308
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
+      "path": "assets/stage_layers_v18/stage_vasgar_airport/mid.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Aéroport de Vasgar — mid",
+      "source_variant": "Gears 5 — calque mid",
+      "purpose": "stage_layer",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_mid_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+        "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+        "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "layer_id": "stage_vasgar_airport_mid",
+      "layer_role": "mid",
+      "composition_id": "stage_vasgar_airport_v18",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "registration_offset_y": -55,
+      "asset_id": "assets_stage_layers_v18_stage_vasgar_airport_mid_png",
+      "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+      "size_bytes": 567943,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.858606,
+        "near_opaque_fraction_alpha_ge_240": 0.122263,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          532,
+          1671,
+          810
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          532,
+          0,
+          131
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "alternate_candidate",
+      "prototype_integration": "static_reference"
+    },
+    {
       "path": "assets/stages_v10/azura_tower_gears3_terrace_master.png",
       "subject_id": "stage_azura_tower",
       "category": "stage",
@@ -10937,8 +11932,51 @@
       "canonical_fidelity_validated": false,
       "production_ready": false,
       "animation_status": "not_produced",
-      "selection_status": "selected_reference",
+      "selection_status": "alternate_candidate",
       "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "subject_id": "stage_vasgar_airport",
+      "category": "stage",
+      "name": "Vasgar — hall de billetterie, Gears 5",
+      "source_variant": "Gears 5",
+      "purpose": "stage_master",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v18_2026-12-14",
+      "metadata_records": [
+        "data/generation_v18/stage_vasgar_airport_master_record.json"
+      ],
+      "source_urls": [
+        "https://willtparker.com/projects/d8QvdK",
+        "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+      ],
+      "qa_notes": [
+        "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+        "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+        "Une seule vue de production ancre le cadrage : Vasgar 03 de William Taylor-Parker.",
+        "Le tablier de combat est mis à plat ; la marge derrière la ligne y545 reste faible dans le master corrigé et ne valide pas une géométrie 1:1.",
+        "Le master V11 est conservé comme alternative historique, issue de plusieurs cadrages ; ses portiques ne sont pas repris ici."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 48,
+      "asset_id": "assets_stages_v18_vasgar_gears5_ticket_hall_master_png",
+      "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "size_bytes": 2859372,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v6/gridlock_gow4_master.png",
@@ -11120,7 +12158,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/stages_v8/regency_gears5_master.png",
@@ -11654,6 +12692,37 @@
       "technical_status": "image_decoded_and_alpha_measured"
     },
     {
+      "path": "rejected_candidates/characters_v18/mina_jinn_g4_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+      "size_bytes": 1519894,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.763744,
+        "near_opaque_fraction_alpha_ge_240": 0.217865,
+        "subject_bbox_alpha_ge_128": [
+          294,
+          36,
+          716,
+          1513
+        ],
+        "subject_margins_ltrb_px": [
+          294,
+          36,
+          308,
+          23
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
       "path": "rejected_candidates/characters_v2/baird_reference_v2.png",
       "status": "archived_not_active",
       "reason": "Version historique écartée ; voir les sélections et QA de generation_v2.",
@@ -12119,6 +13188,68 @@
       "technical_status": "image_decoded_and_alpha_measured"
     },
     {
+      "path": "rejected_candidates/costumes_v18/sam_skin_02_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+      "size_bytes": 1956521,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.684547,
+        "near_opaque_fraction_alpha_ge_240": 0.290625,
+        "subject_bbox_alpha_ge_128": [
+          186,
+          31,
+          829,
+          1511
+        ],
+        "subject_margins_ltrb_px": [
+          186,
+          31,
+          195,
+          25
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/costumes_v18/sam_skin_02_revision_2.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "52dd7e2e87f655a7abb2fac53a5c7be8d9f1540a019f4351fd43962d7e66a15a",
+      "size_bytes": 1804342,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.701301,
+        "near_opaque_fraction_alpha_ge_240": 0.275336,
+        "subject_bbox_alpha_ge_128": [
+          227,
+          69,
+          813,
+          1493
+        ],
+        "subject_margins_ltrb_px": [
+          227,
+          69,
+          211,
+          43
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
       "path": "rejected_candidates/stage_layers_v17/stage_gridlock_gow4/floor_revision_1.png",
       "status": "archived_not_active",
       "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17.",
@@ -12209,6 +13340,175 @@
         ]
       },
       "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_nexus_g5/horizon_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "e981754945c196af7c5c2e2effee93296d7d75a9a11b5e116d009928b60c34c0",
+      "size_bytes": 497664,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.804104,
+        "near_opaque_fraction_alpha_ge_240": 0.181317,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          216,
+          1180,
+          609
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          216,
+          492,
+          332
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_nexus_g5/mid_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+      "size_bytes": 312159,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.930368,
+        "near_opaque_fraction_alpha_ge_240": 0.060698,
+        "subject_bbox_alpha_ge_128": [
+          19,
+          349,
+          1478,
+          558
+        ],
+        "subject_margins_ltrb_px": [
+          19,
+          349,
+          194,
+          383
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_nexus_g5/mid_revision_2.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "130ee19cbb3e71fbd220aaaf5e18da1ef0bb1b13ecfe5ed1c1d891e077679708",
+      "size_bytes": 481611,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.874426,
+        "near_opaque_fraction_alpha_ge_240": 0.115342,
+        "subject_bbox_alpha_ge_128": [
+          4,
+          431,
+          1599,
+          719
+        ],
+        "subject_margins_ltrb_px": [
+          4,
+          431,
+          73,
+          222
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_vasgar_airport/floor_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "7b4b0c3f8ab06ad6170bb1001ccda23649265795973ca3442479e1a433e5f179",
+      "size_bytes": 681293,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.788627,
+        "near_opaque_fraction_alpha_ge_240": 0.197909,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          749,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          749,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_vasgar_airport/mid_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "a77fcc3f740118819387df001a5d4851c4fa6f68e1532c2311f7f12415509e02",
+      "size_bytes": 558071,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.864826,
+        "near_opaque_fraction_alpha_ge_240": 0.116448,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          295,
+          1671,
+          569
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          295,
+          1,
+          372
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/stages_v18/vasgar_ticket_hall_master_revision_1.png",
+      "status": "archived_not_active",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18.",
+      "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+      "size_bytes": 3058487,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false,
       "technical_status": "image_decoded_and_alpha_measured"
     }
   ],

@@ -1,0 +1,1347 @@
+{
+  "id": "stage_nexus_g5_mid",
+  "subject_id": "stage_nexus_g5",
+  "name": "Nexus — mid",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 5",
+  "variant": "Gears 5 — Operation 5 — calque mid",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+    "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+    "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+    "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+    "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v8/nexus_record.json",
+    "record_sha256": "04b0447755f18dde24dceeae5873ea8850794ec98c25b443359e6c6f447af144",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "layer_id": "stage_nexus_g5_mid",
+  "layer_role": "mid",
+  "composition_id": "stage_nexus_g5_v18",
+  "z": 4,
+  "parallax_x": 0.65,
+  "parallax_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v8/nexus_gears5_master.png",
+  "source_review": "docs/references/stages_review_v18.json",
+  "qa_selected_output_sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+  "registration_offset_y": 0,
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 3,
+  "generation_steps": [
+    {
+      "call_id": "nexus_mid",
+      "prompt": "Create ONE separately usable native PNG scenery layer for Nexus, Gears 5 Operation 5, as a faithful source-anchored 2D fighting-stage adaptation. The FIRST attached image is the project registration master; preserve its wide 16:9 camera framing, scale and landmark positions. The next two images are actual production screenshots for material and prop details. Use a logical coordinate canvas of 1200 by 675; these coordinates describe positions within the entire wide image, not labels. Do not zoom, crop, rotate or reframe. High-detail textured 2D game scenery matching the master. No characters, weapons, HUD, titles, credits, logos or framing border. Render only the requested layer, not a finished composite. Layer MID PROPS only, all cut out on genuine transparent alpha. On the LEFT reproduce the master’s clustered porous yellow-green glowing formations with their pitted honeycomb holes, roughly x0–355,y300–480, and a few small dark stones at their base. On the RIGHT reproduce exactly ONE weathered blue-grey industrial capsule at roughly x870–1055,y285–455, with rounded top, curved striped shell, its side door open to the LEFT and yellow vertical grille within. Consult the third screenshot for this capsule’s actual form, but keep the FIRST master’s placement and scale. Add only its small supporting mineral pebbles beneath. The entire middle between these two prop groups stays fully transparent. No wall, ceiling, roots, pillars, distant facades, floor, extra capsule or background glow cloud. All object bases must end by y500; the lower strip y530–675 must be fully transparent. Preserve the props at their existing relative positions, do not arrange them as a contact sheet.",
+      "prompt_sha256": "3d75ef52589abdb649c7065c9e764d69eed50b30b38de82be8fe2b8205b34a46",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+          "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "repository_path": "assets/stages_v8/nexus_gears5_master.png",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+          "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/nexus_05.jpg",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+          "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/nexus_02.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+      "native_output_sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+      "blocking_error": null
+    },
+    {
+      "call_id": "nexus_mid_registration",
+      "prompt": "Targeted source-registration correction to ONE existing Nexus Gears5 MID PROPS alpha layer. First input is the layer to correct; second input is the registration MASTER and is the authority for POSITION AND SCALE. Third and fourth are actual production views for material and prop form. Keep the SAME wide16:9 full canvas, no crop or zoom. In the first layer both prop groups became too large and too low: correct them to fit their original positions in the second image. Use logical1200x675 coordinates. LEFT porous glowing yellow-green group should occupy x0–350,y300–475 (reduce this group's current width by about15 percent while preserving its top and left alignment). RIGHT: exactlyONE blue-grey capsule including its open door should occupy approximately x875–1045,y285–455, with small supporting stones only as low as y480. Reduce its current height and width about20 percent and move its base upward to align with the back calcite benches from the master. The capsule must read as the more distant prop from the source, not a large foreground kiosk. Keep its curved striped weathered shell, rounded top, open blue side door on its LEFT and interior yellow vertical grille faithfully. Keep all original pores/material details and source colors. Maintain true alpha transparency everywhere else, especially the whole central gap and y500–675. Do NOT draw the benches, wall, floor, pillars or a second capsule. No new props or background. One isolated layer only, keeping both correctly registered groups in the same full frame.",
+      "prompt_sha256": "3d0b630ee2d111284d593561f05443b8171b176e1eabc97f421ce08b5085ecf0",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+          "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "repository_path": "assets/stages_v8/nexus_gears5_master.png",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+          "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/nexus_05.jpg",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+          "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/nexus_02.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-e7e3df74-45b8-412c-9a87-17836b084eb3.png",
+      "native_output_sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+      "blocking_error": null
+    },
+    {
+      "call_id": "nexus_mid_ground_alignment",
+      "prompt": "Correct ONLY registration of these two prop groups on the transparent layer. The first input is the layer to edit. It currently puts both groups much too high. The second image is the stage master and the third is its actual Gears5 Nexus source. Keep a wide16:9 canvas. Bring the two groups DOWN to rest at about70 percent of total image height: both prop bases at roughly y655 in the native1672x941 image (logical y470 on1200x675). Their current bases near y550 must move DOWN around100 pixels. Slightly enlarge each group by15 percent around its own center while keeping that final base line. Place the left porous yellow-green cluster against the LEFT edge, approximately x0–500 nativepixels, and the ONE right blue capsule at approximately x1220–1485 nativepixels, with its bottom near y650 and top near y400. These are unprinted positioning instructions. Match the second image's visible prop placement; do not move the objects to the middle of the canvas. Preserve their existing design, materials and lighting: left honeycomb pores, right curved blue-grey ribbed capsule, open door onLEFT, interior yellow bars, tiny supporting pebbles. The entire background stays true transparent alpha; do not draw any ground, wall, bench, root, column or architecture. Both groups must be separated by a completely transparent large central gap. Leave the entire lower200 nativepixels transparent, and the whole upper350pixels transparent. Do not copy the full master; one corrected prop layer only. No additional prop or second capsule.",
+      "prompt_sha256": "f1700fa4f6f799e393e62af32c6f89840a6250509d5cbd59fee875942f61b44e",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e7e3df74-45b8-412c-9a87-17836b084eb3.png",
+          "sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+          "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "repository_path": "assets/stages_v8/nexus_gears5_master.png",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+          "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/nexus_05.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-a9fe99fd-f216-4179-ad74-6df86871d619.png",
+      "native_output_sha256": "130ee19cbb3e71fbd220aaaf5e18da1ef0bb1b13ecfe5ed1c1d891e077679708",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v18/stage_nexus_g5/mid.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Create ONE separately usable native PNG scenery layer for Nexus, Gears 5 Operation 5, as a faithful source-anchored 2D fighting-stage adaptation. The FIRST attached image is the project registration master; preserve its wide 16:9 camera framing, scale and landmark positions. The next two images are actual production screenshots for material and prop details. Use a logical coordinate canvas of 1200 by 675; these coordinates describe positions within the entire wide image, not labels. Do not zoom, crop, rotate or reframe. High-detail textured 2D game scenery matching the master. No characters, weapons, HUD, titles, credits, logos or framing border. Render only the requested layer, not a finished composite. Layer MID PROPS only, all cut out on genuine transparent alpha. On the LEFT reproduce the master’s clustered porous yellow-green glowing formations with their pitted honeycomb holes, roughly x0–355,y300–480, and a few small dark stones at their base. On the RIGHT reproduce exactly ONE weathered blue-grey industrial capsule at roughly x870–1055,y285–455, with rounded top, curved striped shell, its side door open to the LEFT and yellow vertical grille within. Consult the third screenshot for this capsule’s actual form, but keep the FIRST master’s placement and scale. Add only its small supporting mineral pebbles beneath. The entire middle between these two prop groups stays fully transparent. No wall, ceiling, roots, pillars, distant facades, floor, extra capsule or background glow cloud. All object bases must end by y500; the lower strip y530–675 must be fully transparent. Preserve the props at their existing relative positions, do not arrange them as a contact sheet.",
+  "prompt_sha256": "3d75ef52589abdb649c7065c9e764d69eed50b30b38de82be8fe2b8205b34a46",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+      "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "repository_path": "assets/stages_v8/nexus_gears5_master.png",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+      "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/nexus_05.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+      "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/nexus_02.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+      "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "repository_path": "assets/stages_v8/nexus_gears5_master.png",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+      "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/nexus_05.jpg",
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+      "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/nexus_02.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://abodden.artstation.com/projects/xJekrm",
+    "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+    "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+  "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+  "width": 1672,
+  "height": 941,
+  "byte_size": 565508,
+  "image_metadata": {
+    "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+    "size_bytes": 565508,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.858223,
+      "near_opaque_fraction_alpha_ge_240": 0.125288,
+      "subject_bbox_alpha_ge_128": [
+        9,
+        378,
+        1622,
+        692
+      ],
+      "subject_margins_ltrb_px": [
+        9,
+        378,
+        50,
+        249
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": "1.0",
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "references_costumes",
+      "subject_id": "stage_nexus_g5",
+      "composition_id": "stage_nexus_g5_v18",
+      "source_game": "Gears 5 — Operation 5",
+      "status": "accepted",
+      "recommendation": "Accept mid INITIAL with the FINAL raised horizon and the unchanged far, architecture, floor and foreground layers. The first mid correction is too small/high and visibly floats; the second remains too low and extends the prop groups toward the combat lane. Initial is the closest usable registration among the three, with the original scale/placement reserve retained.",
+      "layers": [
+        {
+          "role": "far",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fe285b9a-8a57-452d-a7f9-e3fde8577c17.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+          "bytes": 1510334,
+          "alpha_extrema": [
+            255,
+            255
+          ],
+          "alpha_counts": {
+            "255": 1573352,
+            "zero": 0,
+            "1_15": 0,
+            "16_127": 0,
+            "128_254": 0
+          },
+          "bboxes": {
+            "1": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              0,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "horizon",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+          "bytes": 692864,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 288,
+            "zero": 1119134,
+            "1_15": 30036,
+            "16_127": 2479,
+            "128_254": 420474
+          },
+          "bboxes": {
+            "1": [
+              0,
+              3,
+              1641,
+              941
+            ],
+            "16": [
+              0,
+              131,
+              1180,
+              610
+            ],
+            "128": [
+              0,
+              132,
+              1180,
+              609
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "architecture",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6f00bf21-d583-43bb-9bab-2d0517ba5731.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+          "bytes": 1998326,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 432,
+            "zero": 648976,
+            "1_15": 107155,
+            "16_127": 8085,
+            "128_254": 808704
+          },
+          "bboxes": {
+            "1": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              0,
+              1672,
+              654
+            ],
+            "128": [
+              0,
+              0,
+              1672,
+              653
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "mid",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "bytes": 565508,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 455,
+            "zero": 1350287,
+            "1_15": 20536,
+            "16_127": 2599,
+            "128_254": 199475
+          },
+          "bboxes": {
+            "1": [
+              0,
+              35,
+              1656,
+              923
+            ],
+            "16": [
+              8,
+              377,
+              1623,
+              693
+            ],
+            "128": [
+              9,
+              378,
+              1622,
+              692
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "floor",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38349be7-eb01-4ffb-86f9-95e675377d09.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+          "bytes": 1169431,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 104,
+            "zero": 1003578,
+            "1_15": 12272,
+            "16_127": 760,
+            "128_254": 556638
+          },
+          "bboxes": {
+            "1": [
+              0,
+              33,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              607,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              608,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "foreground",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-aa201e45-393c-4f9a-ba58-9c01f7013f92.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+          "bytes": 113077,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 15,
+            "zero": 1553048,
+            "1_15": 4231,
+            "16_127": 2275,
+            "128_254": 13783
+          },
+          "bboxes": {
+            "1": [
+              0,
+              242,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              850,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              852,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        }
+      ],
+      "references": [
+        {
+          "path": "assets/stages_v8/nexus_gears5_master.png",
+          "absolute_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+          "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+          "bytes": 2752121,
+          "width": 1672,
+          "height": 941,
+          "record": "data/generation_v8/nexus_record.json",
+          "visually_inspected": true,
+          "has_alpha": false,
+          "fidelity_1to1_certified": false,
+          "role": "registration_master",
+          "reinspected_by_reviewer": true
+        },
+        {
+          "id": "nexus_05",
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+          "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+          "bytes": 562117,
+          "width": 1920,
+          "height": 1013,
+          "mode": "RGB",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "download_method": "public_portfolio_visible_link_downloadMedia",
+          "bytes_modified": false,
+          "visually_inspected": true,
+          "inspection_method": "view_image_original_local_bytes",
+          "inspection_date": "2026-12-14",
+          "review_role": "primary_spatial_reference",
+          "observations": [
+            "Galerie humide complète : formations poreuses éclairées jaune-vert à gauche, architecture locuste lointaine à torches orange, piliers/racines sombres, banquettes calcaires turquoise à droite.",
+            "Une capsule métallique bleue à droite, porte ouverte sur son côté gauche et grille intérieure jaune ; sol humide noir.",
+            "Bande de crédits en bas ; ne pas l’intégrer à une nouvelle illustration."
+          ],
+          "proposed_generation_input": true,
+          "reinspected_by_reviewer": true
+        },
+        {
+          "id": "nexus_02",
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+          "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+          "bytes": 486017,
+          "width": 1920,
+          "height": 1013,
+          "mode": "RGB",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "download_method": "public_portfolio_visible_link_downloadMedia",
+          "bytes_modified": false,
+          "visually_inspected": true,
+          "inspection_method": "view_image_original_local_bytes",
+          "inspection_date": "2026-12-14",
+          "review_role": "secondary_detail_reference_same_chamber",
+          "observations": [
+            "Angle rapproché du même côté droit : capsule, porte ouverte, grille, gradins calcaires humides et lumière bleue.",
+            "Confirme les matières et le volume de la capsule, pas un deuxième objet à ajouter à la vue 05."
+          ],
+          "proposed_generation_input": true,
+          "reinspected_by_reviewer": true
+        }
+      ],
+      "composition": {
+        "renderer": "@napi-rs/canvas",
+        "canvas": [
+          1200,
+          675
+        ],
+        "draw_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "actors (runtime only)",
+          "foreground"
+        ],
+        "foreground_opacity": 0.12,
+        "floor_anchor_y": 545,
+        "all_six_original_pngs_visually_inspected": true,
+        "master_and_two_primary_screenshots_visually_inspected": true,
+        "composite_and_checkerboard_visually_inspected": true,
+        "source_images_modified": false,
+        "native_canvas_qa_artifacts_only": true,
+        "captures": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+            "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_1_final_horizon.png",
+            "sha256": "548c12760ccb43ebbcae5cfdd8eda29c58cb60c553acbaf3561f6eed78f5db82",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_2_final_horizon.png",
+            "sha256": "63674c9288e9c6f2d8f74b3568eb620ca76c85d9373421cb335085c2b9f4cd50",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_mid_comparison_master.png",
+            "sha256": "d4362e66856482f976bb0c24a5a4d68690effab0398af03b9270d01cd046175f",
+            "dimensions": [
+              2400,
+              1410
+            ]
+          }
+        ],
+        "final_selected_layers_visually_inspected_in_composite": true,
+        "all_three_mid_variants_compared_to_master": true,
+        "final_horizon_compared_to_prior_composite": true,
+        "selected_composite": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+          "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+          "dimensions": [
+            1200,
+            675
+          ]
+        },
+        "comparison_renderer": "@napi-rs/canvas, same1200x675 placement and draw order for all three variants",
+        "initial_capture_archive": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/initial"
+      },
+      "findings": [
+        {
+          "severity": "pass",
+          "area": "ground_continuity",
+          "finding": "The floor covers the complete 1200px combat width at y545 (alpha min251, max253 after native Canvas sampling). Across all 234,000 pixels in y480–674, alpha is247–254, with no pixel below240. There is no missing-ground gap under actors."
+        },
+        {
+          "severity": "pass_with_minor_registration_limit",
+          "area": "rear_overlap",
+          "finding": "The unchanged floor becomes visibly continuous around logical y437–440 and overlaps architecture bases. With the FINAL horizon and INITIAL mid, the combined horizon/floor/architecture/mid band y420–479 has zero pixels below alpha128 (minimum215). No missing support seam appears under the props; opaque far is not needed to hide a structural hole in that band."
+        },
+        {
+          "severity": "pass",
+          "area": "prop_uniqueness",
+          "finding": "Exactly one blue industrial capsule appears, on the mid layer at right. Its open left-side door, blue shell and yellow grille remain recognizable. Porous yellow-green formations occur only in the left mid group. Main root supports and turquoise benches occur only in architecture; distant torch architecture occurs in horizon. No duplicated capsule or near support is observed."
+        },
+        {
+          "severity": "pass",
+          "area": "alpha_and_layer_separation",
+          "finding": "Far is full-frame RGB and opaque. The remaining five images are RGBA with genuine transparent openings and bottom/upper empty regions as appropriate. The native checkerboard confirms separate props/structures; RGB under alpha0 is not treated as retained background."
+        },
+        {
+          "severity": "pass",
+          "area": "foreground_and_occlusion",
+          "finding": "Foreground stays in the extreme lower corners. In logical center x144–1055 there are no pixels with alpha≥16 (maximum1), and no pixel above y580 with alpha≥16. At runtime opacity0.12 it does not visibly mask the combat lane. Mid props end above y500 and are behind actors by the specified order."
+        },
+        {
+          "severity": "documented_visual_deviation",
+          "area": "mid_scale_and_registration",
+          "finding": "Final comparison retains the INITIAL mid. Its one capsule and porous cluster preserve grounded assembly better than both corrections. The first correction visibly floats and is too small/high; the second lowers both groups another17–22px at their bases toward the combat lane. Initial remains enlarged/shifted against the master, so 1:1 positioning is not claimed. Group measurements include supporting stones."
+        },
+        {
+          "severity": "improved_with_residual_visual_deviation",
+          "area": "horizon_upper_edge",
+          "finding": "Selected final horizon raises the distant background and reduces the obvious jagged cutout boundary of the first horizon, as compared in the old and final Canvas composites. Dark openings and an adapted contour remain under some central-right roots. This is a source-fidelity reserve, not a transparency hole: final composite alpha is255 everywhere."
+        },
+        {
+          "severity": "documented_visual_deviation",
+          "area": "materials_and_depth",
+          "finding": "Cold blue wet stone, yellow-green porous formations and orange background torches match the source family. Generated surfaces are brighter and crisper, the wet floor is a more regular horizontal fighting apron, and its rear line is straighter than the in-game perspective. Hidden depth and exact root/calcite shapes remain adapted."
+        },
+        {
+          "severity": "minor_alpha_limit",
+          "area": "strict_opacity",
+          "finding": "Most solid cutout interiors use alpha near253 rather than mathematically255, and very faint alpha1–15 residue extends beyond visible objects. The source PNGs were preserved. The opaque far layer provides an opaque final composite; a perfect binary matte is not asserted."
+        }
+      ],
+      "measurements": {
+        "floor_rows": [
+          {
+            "y": 420,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "alpha_ge128": 0,
+            "missing_runs_ge128": [
+              [
+                0,
+                1200
+              ]
+            ]
+          },
+          {
+            "y": 430,
+            "min": 0,
+            "max": 2,
+            "mean": 0.2991666666666667,
+            "alpha_ge128": 0,
+            "missing_runs_ge128": [
+              [
+                0,
+                1200
+              ]
+            ]
+          },
+          {
+            "y": 436,
+            "min": 120,
+            "max": 193,
+            "mean": 151.12916666666666,
+            "alpha_ge128": 1181,
+            "missing_runs_ge128": [
+              [
+                178,
+                182
+              ],
+              [
+                209,
+                212
+              ],
+              [
+                675,
+                680
+              ],
+              [
+                756,
+                763
+              ]
+            ]
+          },
+          {
+            "y": 440,
+            "min": 247,
+            "max": 252,
+            "mean": 249.78166666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 450,
+            "min": 251,
+            "max": 253,
+            "mean": 252.4775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 460,
+            "min": 252,
+            "max": 254,
+            "mean": 252.60666666666665,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 470,
+            "min": 252,
+            "max": 253,
+            "mean": 252.60583333333332,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 480,
+            "min": 251,
+            "max": 253,
+            "mean": 252.61083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 500,
+            "min": 251,
+            "max": 253,
+            "mean": 252.6575,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 510,
+            "min": 252,
+            "max": 253,
+            "mean": 252.74666666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 530,
+            "min": 252,
+            "max": 254,
+            "mean": 252.86083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 545,
+            "min": 251,
+            "max": 253,
+            "mean": 252.84333333333333,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 600,
+            "min": 252,
+            "max": 254,
+            "mean": 252.83166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 674,
+            "min": 247,
+            "max": 254,
+            "mean": 252.8775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          }
+        ],
+        "structural_support_excluding_far_rows": [
+          {
+            "y": 420,
+            "min": 252,
+            "max": 255,
+            "mean": 254.38,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 430,
+            "min": 250,
+            "max": 255,
+            "mean": 254.25916666666666,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 436,
+            "min": 215,
+            "max": 255,
+            "mean": 251.31916666666666,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 440,
+            "min": 249,
+            "max": 255,
+            "mean": 254.48333333333332,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 450,
+            "min": 252,
+            "max": 255,
+            "mean": 254.73833333333334,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 460,
+            "min": 252,
+            "max": 255,
+            "mean": 254.73,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 470,
+            "min": 252,
+            "max": 255,
+            "mean": 253.89166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 480,
+            "min": 252,
+            "max": 255,
+            "mean": 254.0175,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 500,
+            "min": 251,
+            "max": 253,
+            "mean": 252.6575,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 510,
+            "min": 252,
+            "max": 253,
+            "mean": 252.74666666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 530,
+            "min": 252,
+            "max": 254,
+            "mean": 252.86083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 545,
+            "min": 251,
+            "max": 253,
+            "mean": 252.84333333333333,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 600,
+            "min": 252,
+            "max": 254,
+            "mean": 252.83166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 674,
+            "min": 247,
+            "max": 254,
+            "mean": 252.8775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          }
+        ],
+        "floor_region_y480_674": {
+          "pixels": 234000,
+          "below_alpha128": 0,
+          "below_alpha240": 0,
+          "min_alpha": 247,
+          "max_alpha": 254
+        },
+        "structural_support_region_y420_479": {
+          "pixels": 72000,
+          "below_alpha128": 0,
+          "min_alpha": 215
+        },
+        "foreground": {
+          "center_x144_1055_alpha_ge16": 0,
+          "center_x144_1055_alpha_ge128": 0,
+          "center_max_alpha": 1,
+          "above_y580_alpha_ge16": 0
+        },
+        "mid_prop_group_bboxes": {
+          "left_porous_and_stones": {
+            "bbox": [
+              6,
+              303,
+              436,
+              493
+            ],
+            "pixels_ge128": 59505
+          },
+          "right_capsule_and_stones": {
+            "bbox": [
+              873,
+              271,
+              1164,
+              497
+            ],
+            "pixels_ge128": 43419
+          }
+        },
+        "final_composite_min_alpha": 255
+      },
+      "limits": [
+        "This is the selected wet gallery from Nexus Gears5 Operation5, not a reconstruction of all Nexus or of Gears2 Nexus.",
+        "Primary view05 establishes room placement; view02 clarifies the same capsule and benches. The other corridor view03 was not mixed into the composition.",
+        "Static Canvas QA does not by itself validate browser CSS, runtime actor/HUD legibility, fallback behavior or moving parallax. Those will be checked separately when integrated.",
+        "No PNG source pixels were edited, no generated layer replaced the master, and no new layer generation was performed by the reviewer.",
+        "canonical_fidelity_validated=false; fidelity_1to1_certified=false.",
+        "Final selection rejects both attempted mid corrections. Accepting the original mid as the best available static candidate does not remove its scale/placement deviations from the registration master."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "correction_required": false,
+      "review_commands": [
+        "Pillow read-only native PNG dimensions, SHA256 and alpha metrics",
+        "node references_v18/qa_nexus/compose_nexus.cjs (@napi-rs/canvas)",
+        "view_image of six original layer PNGs, master, two primary sources, final composite and layer checkerboard",
+        "node references_v18/qa_nexus/compare_mid_candidates.cjs (@napi-rs/canvas) — three mid variants with final horizon and same other four layers",
+        "view_image of master, four-panel comparison, selected final composite and prior-horizon composite",
+        "Pillow/NumPy read-only native SHA, dimensions and alpha metrics for all six final selected layers"
+      ],
+      "repo_edits": false,
+      "reviewers": [
+        "references_creatures (initial six-layer audit)",
+        "references_costumes (final horizon and three-mid-candidate comparison)"
+      ],
+      "acceptance_scope": "Static candidate layer assembly only; native PNGs preserved. No canonical/pixel-exact fidelity certification.",
+      "selected": {
+        "far": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fe285b9a-8a57-452d-a7f9-e3fde8577c17.png",
+          "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "horizon": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+          "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+          "status": "accepted",
+          "native_pixels_modified": false,
+          "candidate": "final_raised_background"
+        },
+        "architecture": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6f00bf21-d583-43bb-9bab-2d0517ba5731.png",
+          "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "mid": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "status": "accepted",
+          "native_pixels_modified": false,
+          "candidate": "initial"
+        },
+        "floor": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38349be7-eb01-4ffb-86f9-95e675377d09.png",
+          "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "foreground": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-aa201e45-393c-4f9a-ba58-9c01f7013f92.png",
+          "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+          "status": "accepted",
+          "native_pixels_modified": false
+        }
+      },
+      "replaced_horizon": {
+        "previous_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6d3a48ab-a885-4af1-bf1d-6964690c38c0.png",
+        "previous_sha256": "e981754945c196af7c5c2e2effee93296d7d75a9a11b5e116d009928b60c34c0",
+        "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+        "selected_sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+        "reason": "Higher distant background reduces the conspicuous jagged cutout boundary. Some dark openings/contour adaptation remain visible; not a perfect reconstruction."
+      },
+      "mid_candidates_review": {
+        "comparison_capture": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_mid_comparison_master.png",
+          "sha256": "d4362e66856482f976bb0c24a5a4d68690effab0398af03b9270d01cd046175f",
+          "dimensions": [
+            2400,
+            1410
+          ]
+        },
+        "metrics_path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/mid_comparison_metrics.json",
+        "master_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+        "selected": "initial",
+        "candidate_verdicts": [
+          {
+            "candidate": "initial",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+            "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+            "left_group": {
+              "bbox": [
+                6,
+                303,
+                436,
+                493
+              ],
+              "pixels_ge128": 59505
+            },
+            "right_group": {
+              "bbox": [
+                873,
+                271,
+                1164,
+                497
+              ],
+              "pixels_ge128": 43419
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+              "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "accepted_with_reserves",
+            "reason": "Best overall ground contact and registration among three. One capsule and one porous cluster, no visible floating strip. Props remain larger/farther toward the lane than master; this existing source-fidelity reserve remains."
+          },
+          {
+            "candidate": "correction_1",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e7e3df74-45b8-412c-9a87-17836b084eb3.png",
+            "sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+            "left_group": {
+              "bbox": [
+                14,
+                260,
+                333,
+                401
+              ],
+              "pixels_ge128": 32578
+            },
+            "right_group": {
+              "bbox": [
+                887,
+                250,
+                1061,
+                391
+              ],
+              "pixels_ge128": 17570
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_1_final_horizon.png",
+              "sha256": "548c12760ccb43ebbcae5cfdd8eda29c58cb60c553acbaf3561f6eed78f5db82",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "rejected_archive",
+            "reason": "Both prop groups are too small and too high. Left base y401 and right base y391 versus initial493/497; left cluster visibly floats above the floor/terrace contact. Wrong scale and support despite recognizable prop identity."
+          },
+          {
+            "candidate": "correction_2",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-a9fe99fd-f216-4179-ad74-6df86871d619.png",
+            "sha256": "130ee19cbb3e71fbd220aaaf5e18da1ef0bb1b13ecfe5ed1c1d891e077679708",
+            "left_group": {
+              "bbox": [
+                3,
+                327,
+                419,
+                515
+              ],
+              "pixels_ge128": 56787
+            },
+            "right_group": {
+              "bbox": [
+                892,
+                309,
+                1147,
+                514
+              ],
+              "pixels_ge128": 38090
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_2_final_horizon.png",
+              "sha256": "63674c9288e9c6f2d8f74b3568eb620ca76c85d9373421cb335085c2b9f4cd50",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "rejected_archive",
+            "reason": "Groups move too low: left base515/right514 versus initial493/497, bringing them farther onto the combat apron. The right group is actually smaller than initial by measured extents, so rejection is not falsely described as larger than initial; placement remains worse relative to master."
+          }
+        ],
+        "note": "Measured bounds describe prop PLUS supporting-stone groups at alpha>=128, not exact capsule-only extents or claimed pixel-perfect master bounding boxes."
+      }
+    },
+    "remaining_checks": [
+      "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+      "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+      "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes.",
+      "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+      "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_nexus_g5/mid_revision_1.png",
+      "sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+      "call_id": "nexus_mid_registration",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_nexus_g5/mid_revision_2.png",
+      "sha256": "130ee19cbb3e71fbd220aaaf5e18da1ef0bb1b13ecfe5ed1c1d891e077679708",
+      "call_id": "nexus_mid_ground_alignment",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    }
+  ]
+}

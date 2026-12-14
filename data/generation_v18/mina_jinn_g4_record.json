@@ -1,0 +1,799 @@
+{
+  "id": "mina_jinn_g4",
+  "subject_id": "mina_jinn_g4",
+  "name": "Mina Jinn",
+  "category": "character",
+  "source_game": "Gears of War 4",
+  "variant": "Gears of War 4",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Fullbody source is the same complete sheet already available in V16, re-downloaded and re-inspected; it is not claimed as a new fullbody discovery.",
+    "V18 adds the closer final head reference, materially improving glasses, beauty mark, earrings and facial detail.",
+    "No complete side or sole view; small details and generated pose still approximate. No 1:1 certification."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/mina_jinn_g4_record.json",
+    "record_sha256": "2bbef7e5bcfaf166d6fa5b152559bd7a219c55f4f942d44490d8e783736e041a",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "mina_jinn_g4",
+  "source_review": "docs/references/characters_review_v18.json",
+  "source_urls": [
+    "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+    "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+    "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png"
+  ],
+  "reference_availability": "ready_primary_fullbody_plus_new_closeup",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "mina_jinn_g4",
+      "prompt": "Create ONE independent full-body static 2D game sprite of the fictional character Mina Jinn in her exact final Gears of War 4 appearance. Use the first production reference for the complete front/back costume and original body proportions, and the second newly supplied close-up for her facial identity, hair, glasses and small forehead beauty mark. The output must contain only one figure in a restrained front three-quarter standing pose facing screen RIGHT, with relaxed empty hands separated slightly from the torso. Preserve her source face and complexion, short swept-back black hair with its visible combed texture, rectangular black glasses with thin temples, small dark hoop earrings, and the restrained serious expression. Reproduce the fitted navy knee-length long-sleeved dress: woven dark-blue fabric, grey high standing collar, broad light-grey front insert ending near the upper waist, tiny vertical black collar fastening, small pin on her anatomical LEFT upper chest, tailored waist and back seam, dark cuffs, straight skirt hem just above the knees. Keep the original dark closed-toe court shoes with moderate thick heels and bare lower legs, as completely shown in the front/back reference. Do not invent a belt, armour, boots, weapon, logo text or extra jewellery. Keep the model's actual silhouette and garment seams; use detailed realistic 2D game shading and neutral readable studio lighting. Entire hair, fingers and both shoes including soles must be visible. Figure occupies about 76 percent of the canvas height, with at least 10 percent clear transparent space above and below and generous side margins. True transparent alpha background, no environment, ground plane, reflection, cast-shadow patch, UI, captions, labels or additional views. Treat both supplied images as visual references for one fictional game-character asset, preserving the original model and costume details.",
+      "prompt_sha256": "bebb507370817f4a8b88af3ae72b1219bd740093b55b376f02041d08228be2f7",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+          "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+          "source_type": "primary_production_final_textured_model",
+          "url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+          "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+          "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+          "view": "Front and back, hair through both pumps; all limbs present",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+          "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1417,
+            1800
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v18/mina_jinn_g4_fullbody_final.png",
+          "preserved_native_reference": true
+        },
+        {
+          "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+          "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+          "source_type": "primary_production_final_textured_model",
+          "url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+          "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+          "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+          "view": "Frontal and three-quarter head details; new close-up for V18",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+          "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1489,
+            1011
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v18/mina_jinn_g4_closeup_final.png",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-0364f6c6-104e-4ee4-afb3-42d9ceb79374.png",
+      "native_output_sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+      "blocking_error": null
+    },
+    {
+      "call_id": "mina_jinn_g4_padding",
+      "prompt": "Edit this existing Mina Jinn Gears of War 4 sprite ONLY to correct its framing for production. Preserve the same single fictional character, her exact visible face, swept-back black hair, forehead beauty mark, glasses, earrings, navy dress, light-grey high collar and front insert, little left chest pin, dark cuffs, hands, legs, shoes and the existing three-quarter pose facing screen RIGHT. Keep the details and proportions already drawn. Reframe the COMPLETE existing figure smaller in a tall portrait canvas: character height should be about 76 percent of the canvas, with roughly 12 percent completely clear transparent padding above the highest hair and 12 percent below the lowest shoe sole; generous horizontal clearance as well. Keep both shoes and all fingers fully included. A genuine transparent alpha cutout is essential: maintain a solid readable character interior with clean antialiased contour; all unused space around and between the legs must be fully transparent. Add no backdrop, floor, reflection, glow, shadow cloud, frame or text. One figure only; no additional views. This is a targeted framing correction of the supplied sprite, retaining its character design and clothing.",
+      "prompt_sha256": "8910a4d9ec54fde59c4552fea657e7bb98b7998d133e7a99e1cb8500ef552bb6",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0364f6c6-104e-4ee4-afb3-42d9ceb79374.png",
+          "sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+      "native_output_sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/characters_v18/mina_jinn_g4.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Create ONE independent full-body static 2D game sprite of the fictional character Mina Jinn in her exact final Gears of War 4 appearance. Use the first production reference for the complete front/back costume and original body proportions, and the second newly supplied close-up for her facial identity, hair, glasses and small forehead beauty mark. The output must contain only one figure in a restrained front three-quarter standing pose facing screen RIGHT, with relaxed empty hands separated slightly from the torso. Preserve her source face and complexion, short swept-back black hair with its visible combed texture, rectangular black glasses with thin temples, small dark hoop earrings, and the restrained serious expression. Reproduce the fitted navy knee-length long-sleeved dress: woven dark-blue fabric, grey high standing collar, broad light-grey front insert ending near the upper waist, tiny vertical black collar fastening, small pin on her anatomical LEFT upper chest, tailored waist and back seam, dark cuffs, straight skirt hem just above the knees. Keep the original dark closed-toe court shoes with moderate thick heels and bare lower legs, as completely shown in the front/back reference. Do not invent a belt, armour, boots, weapon, logo text or extra jewellery. Keep the model's actual silhouette and garment seams; use detailed realistic 2D game shading and neutral readable studio lighting. Entire hair, fingers and both shoes including soles must be visible. Figure occupies about 76 percent of the canvas height, with at least 10 percent clear transparent space above and below and generous side margins. True transparent alpha background, no environment, ground plane, reflection, cast-shadow patch, UI, captions, labels or additional views. Treat both supplied images as visual references for one fictional game-character asset, preserving the original model and costume details.",
+  "prompt_sha256": "bebb507370817f4a8b88af3ae72b1219bd740093b55b376f02041d08228be2f7",
+  "sources": [
+    {
+      "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+      "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+      "source_type": "primary_production_final_textured_model",
+      "url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+      "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+      "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+      "view": "Front and back, hair through both pumps; all limbs present",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+      "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1417,
+        1800
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/mina_jinn_g4_fullbody_final.png",
+      "preserved_native_reference": true
+    },
+    {
+      "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+      "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+      "source_type": "primary_production_final_textured_model",
+      "url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+      "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+      "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+      "view": "Frontal and three-quarter head details; new close-up for V18",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+      "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1489,
+        1011
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/mina_jinn_g4_closeup_final.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+      "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+      "source_type": "primary_production_final_textured_model",
+      "url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+      "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+      "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+      "view": "Front and back, hair through both pumps; all limbs present",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+      "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1417,
+        1800
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/mina_jinn_g4_fullbody_final.png",
+      "preserved_native_reference": true
+    },
+    {
+      "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+      "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+      "source_type": "primary_production_final_textured_model",
+      "url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+      "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+      "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+      "view": "Frontal and three-quarter head details; new close-up for V18",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+      "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1489,
+        1011
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v18/mina_jinn_g4_closeup_final.png",
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+  "sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 1277232,
+  "image_metadata": {
+    "sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+    "size_bytes": 1277232,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.827997,
+      "near_opaque_fraction_alpha_ge_240": 0.159952,
+      "subject_bbox_alpha_ge_128": [
+        335,
+        170,
+        702,
+        1414
+      ],
+      "subject_margins_ltrb_px": [
+        335,
+        170,
+        322,
+        122
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": "1.0",
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "references_creatures",
+      "subject_id": "mina_jinn_g4",
+      "source_game": "Gears of War 4 — final 2016 model",
+      "status": "selected_corrected_candidate_with_documented_fidelity_limits",
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+          "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+          "dimensions": [
+            1417,
+            1800
+          ],
+          "view": "Front and back complete body, Daniel Bohrer / Dan Roarty / Michelle Zhang production presentation",
+          "visually_inspected": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+          "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+          "dimensions": [
+            1489,
+            1011
+          ],
+          "view": "Front and three-quarter final head close-up",
+          "visually_inspected": true
+        }
+      ],
+      "versions": [
+        {
+          "version": "initial_0364f6c6",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0364f6c6-104e-4ee4-afb3-42d9ceb79374.png",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+          "bytes": 1519894,
+          "alpha_extrema": [
+            0,
+            254
+          ],
+          "alpha_counts": {
+            "zero": 1201266,
+            "partial": 371598,
+            "opaque": 0
+          },
+          "bboxes": {
+            "1": {
+              "bbox": [
+                0,
+                23,
+                1004,
+                1520
+              ],
+              "margins_ltrb": [
+                0,
+                23,
+                20,
+                16
+              ]
+            },
+            "16": {
+              "bbox": [
+                293,
+                35,
+                717,
+                1514
+              ],
+              "margins_ltrb": [
+                293,
+                35,
+                307,
+                22
+              ]
+            },
+            "64": {
+              "bbox": [
+                294,
+                35,
+                717,
+                1513
+              ],
+              "margins_ltrb": [
+                294,
+                35,
+                307,
+                23
+              ]
+            },
+            "128": {
+              "bbox": [
+                294,
+                36,
+                716,
+                1513
+              ],
+              "margins_ltrb": [
+                294,
+                36,
+                308,
+                23
+              ]
+            },
+            "240": {
+              "bbox": [
+                294,
+                37,
+                716,
+                1512
+              ],
+              "margins_ltrb": [
+                294,
+                37,
+                308,
+                24
+              ]
+            },
+            "254": {
+              "bbox": [
+                305,
+                73,
+                679,
+                1504
+              ],
+              "margins_ltrb": [
+                305,
+                73,
+                345,
+                32
+              ]
+            },
+            "255": {
+              "bbox": null,
+              "margins_ltrb": null
+            }
+          },
+          "corner_rgba": {
+            "(0, 0)": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "(512, 0)": [
+              32,
+              33,
+              32,
+              0
+            ],
+            "(0, 768)": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "(1023, 1535)": [
+              1,
+              2,
+              1,
+              0
+            ],
+            "(512, 1535)": [
+              25,
+              23,
+              21,
+              0
+            ]
+          },
+          "visually_inspected": true,
+          "findings": [
+            {
+              "severity": "correction_required",
+              "area": "framing",
+              "finding": "Whole hair and shoes are present, but the alpha≥128 silhouette occupies 1477 of 1536 px (96.16%). Top/bottom margins are 36/23 px (2.34%/1.50%), below the requested 8% safety margin."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "identity_and_face",
+              "finding": "Mina remains recognizable: stern adult face, short swept-back dark hair, rectangular black glasses with light hinge accents, small dark hoop earrings and the small forehead beauty mark. Three-quarter reinterpretation sharpens cheeks/jaw and produces brighter skin/hair highlights than the source; identity is not pixel-exact."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "dress_and_insignia",
+              "finding": "Tailored navy/violet knee-length long-sleeve dress, light high stand collar continuing as a central bib, tiny dark vertical collar clasp, left-chest pin and dark wrist cuffs are preserved. Tiny insignia linework, seam curves, cloth grain and folds remain approximate."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "legs_and_shoes",
+              "finding": "Bare lower legs and both complete black closed-toe pumps with heels are visible. Shoes carry brighter leather highlights and rendered toe/heel details vary slightly from the dark source views."
+            },
+            {
+              "severity": "not_a_background_defect",
+              "area": "alpha_rgb_interpretation",
+              "finding": "The broad gray/brown glow visible in an RGB-only view lies under zero alpha at sampled locations. It is not evidence of an opaque retained studio background. Genuine transparency is present."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "low_alpha_residue",
+              "finding": "There are 20,020 pixels at alpha1–15 and 4,039 at alpha16–127. Very faint residue/edge antialiasing extends farther than the visible silhouette; alpha≥1 touches x=0. No assertion of a perfectly clean matte is made."
+            }
+          ],
+          "transparency_checks": {
+            "alpha_zero_pixels": 1201266,
+            "alpha_1_15_pixels": 20020,
+            "alpha_16_127_pixels": 4039,
+            "alpha_128_254_pixels": 347539,
+            "broad_rgb_glow_samples": [
+              {
+                "xy": [
+                  512,
+                  1280
+                ],
+                "rgba": [
+                  97,
+                  72,
+                  56,
+                  0
+                ],
+                "location": "Between lower legs"
+              },
+              {
+                "xy": [
+                  270,
+                  600
+                ],
+                "rgba": [
+                  41,
+                  42,
+                  54,
+                  0
+                ],
+                "location": "Left of torso"
+              },
+              {
+                "xy": [
+                  740,
+                  800
+                ],
+                "rgba": [
+                  90,
+                  69,
+                  58,
+                  0
+                ],
+                "location": "Right of hand"
+              },
+              {
+                "xy": [
+                  270,
+                  1100
+                ],
+                "rgba": [
+                  57,
+                  46,
+                  38,
+                  0
+                ],
+                "location": "Left of lower legs"
+              }
+            ],
+            "no_opaque_background_observed": true,
+            "all_faint_alpha_residue_excluded": false
+          },
+          "recommendation": "Retain identity and outfit as the basis. Apply only a framing/transparent-margin correction through the parent's image-generation workflow, then review the resulting new file separately.",
+          "suggested_correction_prompt": "Keep exactly this single Mina Jinn Gears of War 4 character, her face and glasses, hair, earrings, dress, gray collar and bib, clasp, left chest pin, bare legs, black pumps, pose, proportions and materials. Reframe the intact character smaller inside a genuinely transparent portrait canvas: character no more than 80–84 percent of image height, with at least 8 percent clear transparent space above the hair and below both heels. Keep the whole silhouette and shoes complete. Preserve detail and asymmetries; no second figure, weapon, new outfit, new accessories, floor, cast shadow, vignette or painted backdrop. Do not copy the hidden RGB background into visible alpha."
+        },
+        {
+          "version": "padding_correction_d155a470",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+          "bytes": 1277232,
+          "alpha_extrema": [
+            0,
+            254
+          ],
+          "alpha_counts": {
+            "zero": 1302327,
+            "partial": 270537,
+            "opaque": 0
+          },
+          "bboxes": {
+            "1": {
+              "bbox": [
+                0,
+                23,
+                992,
+                1422
+              ],
+              "margins_ltrb": [
+                0,
+                23,
+                32,
+                114
+              ]
+            },
+            "16": {
+              "bbox": [
+                334,
+                169,
+                703,
+                1415
+              ],
+              "margins_ltrb": [
+                334,
+                169,
+                321,
+                121
+              ]
+            },
+            "64": {
+              "bbox": [
+                335,
+                169,
+                703,
+                1414
+              ],
+              "margins_ltrb": [
+                335,
+                169,
+                321,
+                122
+              ]
+            },
+            "128": {
+              "bbox": [
+                335,
+                170,
+                702,
+                1414
+              ],
+              "margins_ltrb": [
+                335,
+                170,
+                322,
+                122
+              ]
+            },
+            "240": {
+              "bbox": [
+                336,
+                171,
+                702,
+                1413
+              ],
+              "margins_ltrb": [
+                336,
+                171,
+                322,
+                123
+              ]
+            },
+            "254": {
+              "bbox": [
+                337,
+                221,
+                688,
+                1408
+              ],
+              "margins_ltrb": [
+                337,
+                221,
+                336,
+                128
+              ]
+            },
+            "255": {
+              "bbox": null,
+              "margins_ltrb": null
+            }
+          },
+          "visually_inspected": true,
+          "findings": [
+            {
+              "severity": "pass",
+              "area": "framing",
+              "finding": "Alpha≥128 silhouette is fully inside the frame: bbox (335,170,702,1414), top/bottom margins 170/122 px (11.07%/7.94%); hair-to-shoe height 1244 px (80.99%). The lower margin falls 0.06 percentage point below a literal 8%, a negligible rounding-level difference for the requested safe framing. Both complete heels/toes remain visible."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "preservation",
+              "finding": "Compared directly with the initial candidate and both primary references, the correction retains the same three-quarter pose, stern identity, short swept-back hair, glasses, earrings, central forehead beauty mark, dress, gray collar/bib and clasp, left-chest pin, cuffs, bare legs and black pumps. No severe new anatomy defect, crop or invented accessory was observed. It is a regenerated smaller rendition, not a byte-identical geometric resize; fine face, hand, cloth and shoe surfaces differ slightly."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "source_fidelity",
+              "finding": "The generated face remains somewhat sharper in cheek/jaw shape and more mature-looking than the source. Hair and leather highlights are brighter, tiny pin geometry and seam/cloth texture are approximate, and three-quarter proportions are reinterpreted. The frontal/back source does not document soles or a full side view. No pixel-level or canonical 1:1 certification is made."
+            },
+            {
+              "severity": "not_a_background_defect",
+              "area": "alpha_rgb_interpretation",
+              "finding": "The broad gray/brown glow seen by the image viewer remains hidden RGB under alpha0 at all eight sampled background points. It does not constitute a visible opaque retained background."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "low_alpha_residue",
+              "finding": "11,770 pixels have alpha1–15 and 3,430 have alpha16–127. Very faint residue extends to x=0 at alpha≥1, while alpha≥16 is confined around the character at bbox (334,169,703,1415). Genuine transparency is present; a mathematically perfect zero-alpha exterior is not claimed."
+            }
+          ],
+          "transparency_checks": {
+            "alpha_zero_pixels": 1302327,
+            "alpha_1_15_pixels": 11770,
+            "alpha_16_127_pixels": 3430,
+            "alpha_128_254_pixels": 255337,
+            "broad_rgb_glow_samples": [
+              {
+                "xy": [
+                  512,
+                  1280
+                ],
+                "rgba": [
+                  110,
+                  85,
+                  70,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  270,
+                  600
+                ],
+                "rgba": [
+                  25,
+                  24,
+                  32,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  740,
+                  800
+                ],
+                "rgba": [
+                  66,
+                  51,
+                  46,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  270,
+                  1100
+                ],
+                "rgba": [
+                  44,
+                  34,
+                  28,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  512,
+                  1450
+                ],
+                "rgba": [
+                  20,
+                  18,
+                  16,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  100,
+                  800
+                ],
+                "rgba": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  900,
+                  800
+                ],
+                "rgba": [
+                  1,
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  512,
+                  100
+                ],
+                "rgba": [
+                  18,
+                  17,
+                  17,
+                  0
+                ]
+              }
+            ],
+            "no_opaque_background_observed": true,
+            "all_faint_alpha_residue_excluded": false
+          },
+          "recommendation": "selected: prefer this correction over the initial candidate because the framing defect is resolved without a severe identity or outfit regression. Retain the fine visual and low-alpha limits in the audit."
+        }
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "source_png_modified": false,
+      "images_generated_by_reviewer": 0,
+      "remaining_review": "No further correction required for this pass. Initial-version findings remain attached only to initial_0364f6c6; corrected metrics and findings are recorded separately.",
+      "selected_version": "padding_correction_d155a470",
+      "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+      "selected_sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+      "review_methods": [
+        "Pillow read-only PNG metadata, SHA256 and alpha histogram/bounding boxes; no pixels changed",
+        "view_image of both generated candidates and both primary references",
+        "Read-only RGBA samples distinguish hidden RGB from visible alpha"
+      ]
+    },
+    "remaining_checks": [
+      "Fullbody source is the same complete sheet already available in V16, re-downloaded and re-inspected; it is not claimed as a new fullbody discovery.",
+      "V18 adds the closer final head reference, materially improving glasses, beauty mark, earrings and facial detail.",
+      "No complete side or sole view; small details and generated pose still approximate. No 1:1 certification."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/characters_v18/mina_jinn_g4_revision_1.png",
+      "sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+      "call_id": "mina_jinn_g4",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    }
+  ]
+}

@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V17"
+VERSION = "V18"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -25,6 +25,7 @@ CHAPTERS = [
     ("Reprise des references et revue des editions V15", "docs/production/REFERENCE_REVIEW_V15.md"),
     ("References fixes et integration visuelle V16", "docs/production/REFERENCE_REVIEW_V16.md"),
     ("Personnages, costumes et decors en calques V17", "docs/production/REFERENCE_REVIEW_V17.md"),
+    ("Mina, Sam et nouveaux decors separes V18", "docs/production/REFERENCE_REVIEW_V18.md"),
 ]
 
 
@@ -261,6 +262,7 @@ def build() -> dict:
             "- [Reprise des références et revue des éditions V15](#reprise-des-references-et-revue-des-editions-v15)",
             "- [Références fixes et intégration visuelle V16](#references-fixes-et-integration-visuelle-v16)",
             "- [Personnages, costumes et décors en calques V17](#personnages-costumes-et-decors-en-calques-v17)",
+            "- [Mina, Sam et nouveaux décors séparés V18](#mina-sam-et-nouveaux-decors-separes-v18)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -277,7 +279,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V17.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V18.md":
+            note = "Passe V18 : Mina Jinn Gears 4, costume vétéran de Sam, Nexus et Vasgar, sources conservées et réserves de fidélité explicites."
+        elif relative == "docs/production/REFERENCE_REVIEW_V17.md":
             note = "Passe V17 : nouvelles identités documentées, costumes sur références complémentaires et premières compositions en six calques séparés."
         elif relative == "docs/production/REFERENCE_REVIEW_V16.md":
             note = "Passe V16 : références statiques, sources et réserves, raccordement des illustrations existantes de deux boss au prototype."
@@ -316,6 +320,8 @@ def build() -> dict:
             "Berserker illustration and toggle", "King Raven illustration and weakpoint overlay",
             "Gridlock Gears of War 4 stage with six separate layers",
             "Regency Gears 5 stage with six separate layers",
+            "Nexus Gears 5 stage with six separate layers",
+            "Vasgar Gears 5 single-source master and six separate layers",
             "Stage selection and reduced-motion preference",
         ],
         "new_combat_mechanics_claimed": False,

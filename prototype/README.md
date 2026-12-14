@@ -1,6 +1,6 @@
 # Prototype jouable de Gears of War Combats
 
-Ouvrir **Gears_Combats_Prototype.html** dans un navigateur moderne en conservant à côté les six fichiers **Gears_Combats_Assets_01.js** à **Gears_Combats_Assets_06.js**. Ces sept fichiers forment le paquet hors ligne : les images natives, le code et les styles sont inclus. Il fonctionne en ouvrant directement le fichier HTML, sans compte, serveur, installation ni connexion réseau. Un véritable monofichier peut également être reconstruit avec la commande indiquée plus bas. Le dossier source peut être servi localement pour travailler sur `index.html`.
+Ouvrir **Gears_Combats_Prototype.html** dans un navigateur moderne en conservant à côté tous les fichiers adjacents **Gears_Combats_Assets_XX.js** issus du même build. Le HTML et ces scripts forment le paquet hors ligne : les images natives, le code et les styles sont inclus. Il fonctionne en ouvrant directement le fichier HTML, sans compte, serveur, installation ni connexion réseau. Un véritable monofichier peut également être reconstruit avec la commande indiquée plus bas. Le dossier source peut être servi localement pour travailler sur `index.html`.
 
 ## Contenu réellement jouable
 
@@ -10,7 +10,7 @@ Ouvrir **Gears_Combats_Prototype.html** dans un navigateur moderne en conservant
 - Déplacement, coup léger, coup lourd, garde avec jauge, esquive temporairement invulnérable, tir, chargeur de huit tirs, recharge active et tir spécial.
 - Recharge parfaite : deux tirs renforcés de 10 %, arrondis à l’entier. Erreur de timing : enrayage temporaire.
 - Chronomètre, vie, jauge spéciale, série de coups, score, pause, victoire, défaite et reprise.
-- Choix du décor indépendant de la rencontre : Ephyra, Gridlock de Gears of War 4 et Regency de Gears 5. Gridlock et Regency utilisent chacun six PNG séparés lorsque leur ensemble est chargé.
+- Choix du décor indépendant de la rencontre : Ephyra, Gridlock de Gears of War 4, puis Regency, Nexus et Vasgar de Gears 5. Les quatre derniers utilisent chacun six PNG séparés lorsque leur ensemble est chargé.
 - Parallaxe horizontale modérée, sol fixe et option « Réduire les mouvements », initialisée selon la préférence du navigateur.
 - Commandes clavier AZERTY et QWERTY, tactiles et manettes compatibles avec l’API standard du navigateur.
 
@@ -24,28 +24,30 @@ L’option « Afficher les illustrations des combattants » s’applique aux qua
 
 Le sélecteur au-dessus de l’arène permet de changer de décor avant ou pendant le combat. Ce choix conserve la rencontre, la vie, les jauges, les positions et le chronomètre. Ephyra reste le choix initial et utilise son fond peint existant.
 
-Gridlock et Regency affichent « Décor en profondeur » lorsque leurs six images ont toutes été décodées. Si l’une manque ou échoue au chargement, l’ensemble revient au master fixe du décor sélectionné, signalé par « Décor fixe ». Si ce master manque également, le décor géométrique de secours reste disponible. Aucune partie d’un ensemble incomplet n’est superposée au master. Le contrôle des illustrations des combattants est indépendant de ce choix.
+Gridlock, Regency, Nexus et Vasgar affichent « Décor en profondeur » lorsque leurs six images ont toutes été décodées. Si l’une manque ou échoue au chargement, l’ensemble revient au master fixe du décor sélectionné, signalé par « Décor fixe ». Si ce master manque également, le décor géométrique de secours reste disponible. Aucune partie d’un ensemble incomplet n’est superposée au master. Le contrôle des illustrations des combattants est indépendant de ce choix.
 
 L’option « Réduire les mouvements » arrête la parallaxe, les oscillations décoratives et le tremblement de caméra. Les déplacements, les attaques et leurs signaux continuent de suivre le moteur de combat. Les flèches restent utilisables pour parcourir le sélecteur ; cliquer ou tabuler dans l’arène rend les commandes de combat au clavier.
 
 ### Composition des six plans
 
-Les douze PNG V17 conservent leur cadre complet et leur transparence d’origine. Le rendu les normalise dans le canevas logique de **1 200 × 675** sans modifier les fichiers. Le sol physique reste à **y = 545** pour les trois décors et les trois rencontres. Son tablier peint remonte derrière l’architecture et les props pour couvrir les raccords ; cette extension visuelle ne déplace aucune hitbox.
+Les vingt-quatre PNG V17 et V18 conservent leur cadre complet et leur transparence d’origine. Le rendu les normalise dans le canevas logique de **1 200 × 675** sans modifier les fichiers. Le sol physique reste à **y = 545** pour les cinq décors et les trois rencontres. Son tablier peint remonte derrière l’architecture et les props pour couvrir les raccords ; cette extension visuelle ne déplace aucune hitbox.
 
 | Ordre de dessin | Plan | Déplacement horizontal relatif |
 |---|---|---|
-| 1 | `far` : ciel | 0,04 |
+| 1 | `far` : ciel ou atmosphère de caverne | 0,04 |
 | 2 | `horizon` : lointains | 0,15 |
 | 3 | `floor` : sol et tablier arrière | 0, fixe |
-| 4 | `architecture` : bâtiments, monuments | 0,36 |
-| 5 | `mid` : véhicules, jardinières et petits obstacles visuels | 0,65 |
+| 4 | `architecture` : bâtiments, monuments, voûtes et piliers | 0,36 |
+| 5 | `mid` : véhicules, jardinières, capsule et petits obstacles visuels | 0,65 |
 | 6 | Combattants et véhicules de la rencontre | Coordonnées du moteur |
 | 7 | `foreground` : éléments proches | 1,12 ; opacité limitée à 12 % |
 | 8 | Effets, zones de danger et indications du combat | Coordonnées du moteur |
 
-La course de référence de la parallaxe est limitée à ±10 pixels logiques. Aucune parallaxe verticale n’est appliquée. Le ciel déborde de deux pixels pour couvrir le bord pendant son déplacement. L’ordre du tablier de sol, derrière l’architecture et les props, évite qu’il masque leurs bases. Les indications du combat restent au-dessus du premier plan.
+La course de référence de la parallaxe est limitée à ±10 pixels logiques. Aucune parallaxe verticale n’est appliquée. Le plan atmosphérique déborde de deux pixels pour couvrir le bord pendant son déplacement. L’ordre du tablier de sol, derrière l’architecture et les props, évite qu’il masque leurs bases. Les indications du combat restent au-dessus du premier plan.
 
-Les scènes reprennent des vues de production identifiées pour chaque opus. Leur cadrage latéral et la bande de déplacement sont une adaptation au prototype : les images ne certifient pas une reproduction géométrique intégrale des niveaux 3D. Ces deux ensembles ne valident pas encore tous les décors du catalogue ni les animations de leurs éléments.
+Le plan `mid` de Vasgar possède un ancrage statique de **−55 pixels logiques en y**, appliqué après normalisation dans le cadre 1 200 × 675. Ses bases visibles se trouvent ainsi vers y526, environ 19 pixels au-dessus de la ligne physique y545. Cet ancrage compense le placement dans le PNG natif ; il reste identique avec ou sans réduction des mouvements. Tous les autres ancrages valent zéro. Le sol, les acteurs et les hitboxes conservent leurs coordonnées, et aucun pixel du fichier source n’est déplacé ou modifié.
+
+Les scènes reprennent des vues de production identifiées pour chaque opus. Leur cadrage latéral et la bande de déplacement sont une adaptation au prototype : les images ne certifient pas une reproduction géométrique intégrale des niveaux 3D. Ces quatre ensembles ne valident pas encore tous les décors du catalogue ni les animations de leurs éléments. Nexus reprend la galerie humide à capsule documentée dans Gears 5 Operation 5 ; Vasgar reprend le hall de billetterie de la carte multijoueur. Ils ne représentent pas l’intégralité de ces lieux. Les proportions, certains intervalles et les contours de profondeur restent des adaptations 2D ; aucune fidélité 1:1 n’est certifiée.
 
 ## Commandes
 
@@ -73,21 +75,24 @@ Les étiquettes manette suivent la disposition Xbox. Le navigateur peut demander
 
 ## Structure et intégration
 
-`engine.js` expose un moteur déterministe à 60 mises à jour par seconde, indépendant du rendu. `app.js` gère le canvas, les commandes et l’interface. `index.html` contient les styles et le balisage. `build.mjs` produit le paquet hors ligne ou, avec `--standalone`, le monofichier. `tests.cjs` vérifie les interactions critiques et `qa-v17-bundle.cjs` vérifie les octets et l’ordre de chargement du paquet.
+`engine.js` expose un moteur déterministe à 60 mises à jour par seconde, indépendant du rendu. `app.js` gère le canvas, les commandes et l’interface. `index.html` contient les styles et le balisage. `build.mjs` produit le paquet hors ligne ou, avec `--standalone`, le monofichier. `tests.cjs` vérifie les interactions critiques et `qa-v18-bundle.cjs` vérifie les octets et l’ordre de chargement du paquet courant. Les contrôles V16 et V17 sont conservés comme historiques.
 
-Les actifs peuvent être indiqués avant le chargement par `window.GEARS_ASSETS`. `asset-map.json` contient les 19 clés : quatre sujets, trois masters et douze plans séparés. Les sources utilisent les fichiers sous `../assets/`. Pour les deux distributions, la carte contient les mêmes clés et les noms relatifs au dossier `assets`. Le constructeur signale les fichiers absents et le nombre de plans intégrés par scène, puis retire les chemins relatifs des images. Il arrête la construction si la déclaration des chemins du rendu n’est plus reconnue.
+Les actifs peuvent être indiqués avant le chargement par `window.GEARS_ASSETS`. `asset-map.json` contient les 33 clés : quatre sujets, cinq masters et vingt-quatre plans séparés. Les sources utilisent les fichiers sous `../assets/`. Pour les deux distributions, la carte contient les mêmes clés et les noms relatifs au dossier `assets`. Le constructeur signale les fichiers absents et le nombre de plans intégrés par scène, puis retire les chemins relatifs des images. Il arrête la construction si la déclaration des chemins du rendu n’est plus reconnue.
 
 Depuis la racine du dépôt :
 
 ```bash
 node prototype/build.mjs
 node prototype/build.mjs --standalone
-node prototype/qa-v17-bundle.cjs
+node prototype/qa-v18-render.cjs . docs/qa_v18
+node prototype/qa-v18-bundle.cjs . docs/qa_v18
 ```
 
-La première commande produit `Gears_Combats_Prototype.html` et ses six scripts de données adjacents. Chaque script reste sous 8 Mio. Le HTML initialise `window.GEARS_EMBEDDED_ASSETS` et son alias `window.GEARS_ASSETS`, puis charge les scripts locaux classiques dans l’ordre avant le moteur et l’application. Les images sont des URI de données ; aucune requête `fetch`, aucun module ni accès à une API n’intervient. Le dossier `assets/` n’est pas requis pour ouvrir ce paquet déjà construit.
+La première commande produit `Gears_Combats_Prototype.html` et ses scripts de données adjacents. Leur nombre dépend du volume des PNG ; conserver tous ceux du même build. Chaque script reste sous 8 Mio. Le HTML initialise `window.GEARS_EMBEDDED_ASSETS` et son alias `window.GEARS_ASSETS`, puis charge les scripts locaux classiques dans l’ordre avant le moteur et l’application. Les images sont des URI de données ; aucune requête `fetch`, aucun module ni accès à une API n’intervient. Le dossier `assets/` n’est pas requis pour ouvrir ce paquet déjà construit.
 
-La deuxième commande produit séparément **Gears_Combats_Prototype_Standalone.html** : les mêmes 19 images, le code et les styles tiennent alors dans un seul HTML de 37 316 098 octets. Ce fichier généré est ignoré par git. Pour cette passe V17, il reproduit exactement le monofichier initial, SHA-256 `947318b8acb901e989e74d89b5122ad4bcd55622d8648474e00f54d3174dd42b`. La troisième commande vérifie l’identité des 19 PNG natifs dans le paquet, les tailles et l’ordre des scripts, l’absence de dépendance externe et la reconstruction exacte du monofichier. Aucune image n’est recompressée ou redimensionnée par ces commandes.
+La deuxième commande produit séparément **Gears_Combats_Prototype_Standalone.html** : les mêmes 33 images, le code et les styles tiennent dans un seul HTML, ignoré par git. La troisième contrôle le rendu Canvas et enregistre ses sources ; la quatrième vérifie les 33 PNG octet par octet, les tailles et l’ordre des scripts, l’absence de dépendance externe et la reconstruction exacte du monofichier V18 à partir du paquet. Elle compare aussi le HTML, les styles et le code aux sources courantes, puis vérifie que les 19 anciens PNG et `engine.js` restent ceux de V17. Aucune image n’est recompressée ou redimensionnée par ces commandes.
+
+La reconstruction historique V17 reste documentée dans son rapport : 37 316 098 octets, SHA-256 `947318b8acb901e989e74d89b5122ad4bcd55622d8648474e00f54d3174dd42b`, à partir de la révision `1e59a898b5ad535390ae0dde09e9441f820c3e22`. Les commandes et scripts V17 se relancent sur cette révision. Le constructeur courant produit V18 et ne réécrit aucun rapport historique.
 
 Les cinq clés existantes restent compatibles :
 
@@ -101,7 +106,7 @@ Les cinq clés existantes restent compatibles :
 }
 ```
 
-Les clés V17 et leurs chemins relatifs sont les suivants. `<role>` représente `far`, `horizon`, `architecture`, `mid`, `floor` ou `foreground`.
+Les clés de décors V17 et V18 et leurs chemins relatifs sont les suivants. `<role>` représente `far`, `horizon`, `architecture`, `mid`, `floor` ou `foreground`.
 
 | Clé | Fichier sous `assets/` |
 |---|---|
@@ -109,6 +114,10 @@ Les clés V17 et leurs chemins relatifs sont les suivants. `<role>` représente 
 | `stage_regency_g5_master` | `stages_v8/regency_gears5_master.png` |
 | `stage_gridlock_gow4_<role>` | `stage_layers_v17/stage_gridlock_gow4/<role>.png` |
 | `stage_regency_g5_<role>` | `stage_layers_v17/stage_regency_g5/<role>.png` |
+| `stage_nexus_g5_master` | `stages_v8/nexus_gears5_master.png` |
+| `stage_vasgar_airport_master` | `stages_v18/vasgar_gears5_ticket_hall_master.png` |
+| `stage_nexus_g5_<role>` | `stage_layers_v18/stage_nexus_g5/<role>.png` |
+| `stage_vasgar_airport_<role>` | `stage_layers_v18/stage_vasgar_airport/<role>.png` |
 
 ## Validation
 
@@ -118,9 +127,13 @@ Les deux rencontres de boss ont également été rendues et inspectées en 1200 
 
 Le [rapport V16 et ses captures](../docs/qa_v16/render-report-v16.json) sont conservés séparément. Depuis la racine du dépôt, `node prototype/qa-v16-render.cjs . docs/qa_v16` reproduit le contrôle avec `@napi-rs/canvas` installé localement, ou avec les dépendances du runtime désigné par `CODEX_PRIMARY_RUNTIME_NODE_MODULES`.
 
-Le contrôle V17 charge les 19 vrais PNG, rend les deux nouveaux décors dans les trois rencontres et vérifie leur repli sur le master. Il vérifie également la parallaxe horizontale avec sol fixe, la conservation d’Ephyra, les signaux des boss et le centrage du canevas pour une arène carrée. Depuis la racine, lancer `node prototype/qa-v17-render.cjs . docs/qa_v17` avec les mêmes dépendances. Le [rapport V17](../docs/qa_v17/render-report-v17.json) liste les SHA-256 des fichiers chargés et les captures. Ce contrôle du canvas ne constitue pas un contrôle du HTML/CSS dans un navigateur ni de la fidélité canonique des images.
+Le contrôle V17 charge les 19 vrais PNG, rend les deux nouveaux décors dans les trois rencontres et vérifie leur repli sur le master. Il vérifie également la parallaxe horizontale avec sol fixe, la conservation d’Ephyra, les signaux des boss et le centrage du canevas pour une arène carrée. Ce contrôle se reproduit sur la révision V17 avec `node prototype/qa-v17-render.cjs . docs/qa_v17` et les mêmes dépendances. Le [rapport V17](../docs/qa_v17/render-report-v17.json) liste les SHA-256 des fichiers chargés et les captures. Ce contrôle du canvas ne constitue pas un contrôle du HTML/CSS dans un navigateur ni de la fidélité canonique des images.
 
 Le [rapport du paquet et du monofichier](../docs/qa_v17/build-report-v17.json) conserve les hashes du HTML, des six scripts et de la sortie monofichier, ainsi que l’identité des 19 sources. Le test du paquet passe séparément des 17 tests de gameplay et de rendu. Le changement de distribution n’a modifié ni `app.js`, ni `engine.js`, ni `index.html`, ni les PNG validés par les captures V17.
+
+La passe V18 conserve ces fichiers historiques et ajoute deux contrôles distincts. Le [rapport de rendu V18](../docs/qa_v18/render-report-v18.json) charge les 33 vrais PNG, vérifie les deux nouveaux décors dans les trois rencontres, le repli atomique pour chacun des six rôles manquants, le secours sans master, le sol fixe, la parallaxe horizontale et son arrêt. Les trois décors précédents restent disponibles. Les captures V18 portent sur Nexus et Vasgar ; les captures V17 ne sont pas régénérées. Le [rapport du paquet V18](../docs/qa_v18/build-report-v18.json) lie les sources du rendu au HTML, aux scripts adjacents et au monofichier par leurs SHA-256. Les données natives des 19 actifs V17 et le moteur sont comparés aux rapports antérieurs.
+
+Ces contrôles s’exécutent en Canvas natif et en VM JavaScript. Ils ne constituent pas une ouverture réelle du paquet `file://` dans un navigateur, ni une validation responsive du HTML/CSS ou d’une manette physique. La revue visuelle des sources et des compositions reste distincte des contrôles de code.
 
 Les fonctions `window.GearsPrototype.choose(mode)`, `start()`, `pause()` et `getState()` servent à l’inspection du combat. `chooseStage(id)`, `getStageState()` et `setReducedMotion(enabled)` exposent le choix du décor, son état de chargement et l’option de mouvement réduit. Elles ne communiquent avec aucun service externe.
 
@@ -149,6 +162,6 @@ Campagne complète, tournoi, sélection de tout le roster, coups propres à chaq
 | Esquive | 30 frames ; fenêtre d’évitement de 16 frames ; retour disponible après 66 frames | Endurance et coût de 25 points non implémentés |
 | Série | Impacts rapprochés dans une fenêtre de 80 frames | Le compteur ne certifie pas un combo sans échappatoire |
 | Boss | Phases à 66 % puis 33 %, ouverture de faiblesse, temps limite de 180 s | Parties destructibles, caméra avancée et coopération à intégrer |
-| Décor | Ephyra fixe ; Gridlock Gears 4 et Regency Gears 5 en six PNG séparés, repli sur leur master | Autres ensembles de six plans et animations de décor à produire |
+| Décor | Ephyra fixe ; Gridlock Gears 4, Regency, Nexus et Vasgar Gears 5 en six PNG séparés, repli sur leur master | Autres ensembles de six plans et animations de décor à produire |
 
 La roulade réussie accorde également huit frames de protection contre les impacts multiples d’une même attaque géante. Les rencontres du prototype n’incluent pas d’attaques instantanément létales.

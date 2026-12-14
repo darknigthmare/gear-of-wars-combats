@@ -2,7 +2,44 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V17 — personnages et décors en couches
+## État courant — passe V18 — Mina, Sam, Nexus et Vasgar
+
+**15 nouveaux PNG actifs** : 1 référence de personnage, 1 costume, 1 master de décor et **12 calques indépendants**. **9 versions archivées**, **1 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 71 | 85 | 14 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — master | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**196 PNG actifs uniques**, **34 archives**, **223 entrées de catalogue** et **25 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Mina Jinn et Sam vétéran Gears of War 4** disposent de références en pied fondées sur leurs modèles de production. **Nexus et Vasgar Gears 5** gagnent chacun une composition de décor en couches ; Vasgar dispose aussi d’un nouveau master fondé sur une seule vue précise du hall.
+
+**4 / 34 arènes** disposent d’un ensemble complet de 6 rôles candidats ; **30 arènes** restent à décomposer. Les **36 fichiers master inventoriés** et les **24 calques actifs** sont comptés séparément. Ephyra demeure une référence complémentaire hors des fiches de stages du catalogue ; le master historique de Vasgar est conservé à côté de la nouvelle sélection.
+
+**Les détails 1:1 restent à valider.** Sam conserve volontairement sa pose vers la gauche pour préserver les asymétries anatomiques. Nexus retient son plan intermédiaire initial après rejet de deux corrections moins fidèles. Les corrections et les raccords de Vasgar restent tracés. DeeBee G5 n’a pas de PNG après son refus de sortie V18.
+
+Ces fichiers complètent les références du catalogue et les décors du prototype ; aucun nouveau combattant jouable n’est ajouté.
+
+Le rendu applicatif a été contrôlé dans Canvas natif : **11 groupes de vérification** et **13 captures**. Le paquet hors ligne vérifie **33 PNG embarqués identiques aux sources**. L’enveloppe HTML/CSS responsive et une véritable ouverture file:// dans le navigateur ne sont pas revalidées dans cette passe ; voir les [rapports d’exécution](docs/qa_v18/runtime_visual_review.json).
+
+- [Prototype en paquet hors ligne](prototype/Gears_Combats_Prototype.html) et [fonctions disponibles / reconstruction du monofichier](prototype/README.md).
+- [Galerie complète et couches des stages](Galerie_Personnages.html).
+- [Bible V18](livrables/Gears_of_War_Combats_Bible_v18.md).
+- [Listing des PNG V18](docs/production/LISTING_V18.md).
+- [État des manquants](docs/production/REPRISE_V18.md).
+- [Sources et décisions visuelles](docs/production/REFERENCE_REVIEW_V18.md).
+- [Audit des fichiers](docs/production/GAPS_AUDIT_V18.json).
+- [Revue visuelle](docs/production/VISUAL_QA_V18.json).
+- [Validation technique](docs/production/VALIDATION_V18.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V18.json).
+
+Les compteurs mesurent les références attribuées et les fichiers présents. Ils ne mesurent pas le nombre de combattants jouables ni une conformité finale.
+
+## Historique — passe V17 — personnages et décors en couches
 
 **13 nouveaux PNG actifs** : 1 référence(s) de personnage, 0 costume(s) et **12 calques indépendants** pour Gridlock et Regency. **5 premières versions archivées après correction**, **3 refus de génération**.
 

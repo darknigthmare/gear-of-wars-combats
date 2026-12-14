@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const E=window.GearsEngine, $=id=>document.getElementById(id), canvas=$('game'),ctx=canvas.getContext('2d');
-  const paths={marcus:'../assets/marcus_neutral_cutout.png',raam:'../assets/characters_v5/raam_gow1_fullbody.png',berserker:'../assets/bosses_v9/berserker_gears2006_fullbody.png',king_raven:'../assets/bosses_v4/boss_king_raven_reference_v4.png',stage:'../assets/stage_ephyra.png',stage_gridlock_gow4_master:'../assets/stages_v6/gridlock_gow4_master.png',stage_regency_g5_master:'../assets/stages_v8/regency_gears5_master.png',stage_gridlock_gow4_far:'../assets/stage_layers_v17/stage_gridlock_gow4/far.png',stage_gridlock_gow4_horizon:'../assets/stage_layers_v17/stage_gridlock_gow4/horizon.png',stage_gridlock_gow4_architecture:'../assets/stage_layers_v17/stage_gridlock_gow4/architecture.png',stage_gridlock_gow4_mid:'../assets/stage_layers_v17/stage_gridlock_gow4/mid.png',stage_gridlock_gow4_floor:'../assets/stage_layers_v17/stage_gridlock_gow4/floor.png',stage_gridlock_gow4_foreground:'../assets/stage_layers_v17/stage_gridlock_gow4/foreground.png',stage_regency_g5_far:'../assets/stage_layers_v17/stage_regency_g5/far.png',stage_regency_g5_horizon:'../assets/stage_layers_v17/stage_regency_g5/horizon.png',stage_regency_g5_architecture:'../assets/stage_layers_v17/stage_regency_g5/architecture.png',stage_regency_g5_mid:'../assets/stage_layers_v17/stage_regency_g5/mid.png',stage_regency_g5_floor:'../assets/stage_layers_v17/stage_regency_g5/floor.png',stage_regency_g5_foreground:'../assets/stage_layers_v17/stage_regency_g5/foreground.png',...(window.GEARS_ASSETS||{})};
+  const paths={marcus:'../assets/marcus_neutral_cutout.png',raam:'../assets/characters_v5/raam_gow1_fullbody.png',berserker:'../assets/bosses_v9/berserker_gears2006_fullbody.png',king_raven:'../assets/bosses_v4/boss_king_raven_reference_v4.png',stage:'../assets/stage_ephyra.png',stage_gridlock_gow4_master:'../assets/stages_v6/gridlock_gow4_master.png',stage_regency_g5_master:'../assets/stages_v8/regency_gears5_master.png',stage_gridlock_gow4_far:'../assets/stage_layers_v17/stage_gridlock_gow4/far.png',stage_gridlock_gow4_horizon:'../assets/stage_layers_v17/stage_gridlock_gow4/horizon.png',stage_gridlock_gow4_architecture:'../assets/stage_layers_v17/stage_gridlock_gow4/architecture.png',stage_gridlock_gow4_mid:'../assets/stage_layers_v17/stage_gridlock_gow4/mid.png',stage_gridlock_gow4_floor:'../assets/stage_layers_v17/stage_gridlock_gow4/floor.png',stage_gridlock_gow4_foreground:'../assets/stage_layers_v17/stage_gridlock_gow4/foreground.png',stage_regency_g5_far:'../assets/stage_layers_v17/stage_regency_g5/far.png',stage_regency_g5_horizon:'../assets/stage_layers_v17/stage_regency_g5/horizon.png',stage_regency_g5_architecture:'../assets/stage_layers_v17/stage_regency_g5/architecture.png',stage_regency_g5_mid:'../assets/stage_layers_v17/stage_regency_g5/mid.png',stage_regency_g5_floor:'../assets/stage_layers_v17/stage_regency_g5/floor.png',stage_regency_g5_foreground:'../assets/stage_layers_v17/stage_regency_g5/foreground.png',stage_nexus_g5_master:'../assets/stages_v8/nexus_gears5_master.png',stage_vasgar_airport_master:'../assets/stages_v18/vasgar_gears5_ticket_hall_master.png',stage_nexus_g5_far:'../assets/stage_layers_v18/stage_nexus_g5/far.png',stage_nexus_g5_horizon:'../assets/stage_layers_v18/stage_nexus_g5/horizon.png',stage_nexus_g5_architecture:'../assets/stage_layers_v18/stage_nexus_g5/architecture.png',stage_nexus_g5_mid:'../assets/stage_layers_v18/stage_nexus_g5/mid.png',stage_nexus_g5_floor:'../assets/stage_layers_v18/stage_nexus_g5/floor.png',stage_nexus_g5_foreground:'../assets/stage_layers_v18/stage_nexus_g5/foreground.png',stage_vasgar_airport_far:'../assets/stage_layers_v18/stage_vasgar_airport/far.png',stage_vasgar_airport_horizon:'../assets/stage_layers_v18/stage_vasgar_airport/horizon.png',stage_vasgar_airport_architecture:'../assets/stage_layers_v18/stage_vasgar_airport/architecture.png',stage_vasgar_airport_mid:'../assets/stage_layers_v18/stage_vasgar_airport/mid.png',stage_vasgar_airport_floor:'../assets/stage_layers_v18/stage_vasgar_airport/floor.png',stage_vasgar_airport_foreground:'../assets/stage_layers_v18/stage_vasgar_airport/foreground.png',...(window.GEARS_ASSETS||{})};
   const figureKeys=['marcus','raam','berserker','king_raven'];
   const layerRoles=['far','horizon','architecture','mid','floor','foreground'],layerParallax=[.04,.15,.36,.65,1,1.12];
   // The floor apron extends behind the buildings and props to close their joins.
@@ -10,13 +10,15 @@
     stage_ephyra:{label:'Ephyra',master:'stage',layerKeys:[]},
     stage_gridlock_gow4:{label:'Gridlock · Gears of War 4',master:'stage_gridlock_gow4_master',layerKeys:layerRoles.map(role=>'stage_gridlock_gow4_'+role)},
     stage_regency_g5:{label:'Regency · Gears 5',master:'stage_regency_g5_master',layerKeys:layerRoles.map(role=>'stage_regency_g5_'+role)},
+    stage_nexus_g5:{label:'Nexus · Gears 5',master:'stage_nexus_g5_master',layerKeys:layerRoles.map(role=>'stage_nexus_g5_'+role)},
+    stage_vasgar_airport:{label:'Vasgar · Gears 5',master:'stage_vasgar_airport_master',layerKeys:layerRoles.map(role=>'stage_vasgar_airport_'+role),registrationOffsetY:{mid:-55}},
   };
   const images={};let selected='duel',game=E.create('duel'),screen='menu',last=0,accumulator=0,decorFrame=0,renderHeight=675,lastAnnouncement='',useIllustrations=true,selectedStage='stage_ephyra',reducedMotion=!!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   const keyboard={},touch={},gamepad={},pressed={};
   function hasImage(key){return !!(images[key]&&images[key].width>0&&images[key].height>0);}
   function stageState(){
     const definition=stageDefinitions[selectedStage],missingLayers=definition.layerKeys.filter(key=>!hasImage(key));
-    return {id:selectedStage,label:definition.label,renderer:definition.layerKeys.length===6&&!missingLayers.length?'layers':hasImage(definition.master)?'master':'blockout',loadedLayers:definition.layerKeys.length-missingLayers.length,missingLayers,floorY:E.FLOOR,reducedMotion};
+    return {id:selectedStage,label:definition.label,renderer:definition.layerKeys.length===6&&!missingLayers.length?'layers':hasImage(definition.master)?'master':'blockout',loadedLayers:definition.layerKeys.length-missingLayers.length,missingLayers,floorY:E.FLOOR,reducedMotion,registrationOffsetY:{...definition.registrationOffsetY}};
   }
   function updateStageStatus(){const art=stageState(),label=art.renderer==='layers'?'Décor en profondeur':art.renderer==='master'?'Décor fixe':'Décor de secours';if($('stage-status').textContent!==label)$('stage-status').textContent=label;}
   function chooseStage(id){if(!Object.hasOwn(stageDefinitions,id))return false;selectedStage=id;$('stage-select').value=id;clearInput();updateStageStatus();return true;}
@@ -61,13 +63,15 @@
   function text(t,x,y,size=14,color='#dfe5df',align='left'){ctx.save();ctx.font=`600 ${size}px system-ui, sans-serif`;ctx.fillStyle=color;ctx.textAlign=align;ctx.shadowColor='#081219';ctx.shadowBlur=3;ctx.fillText(t,x,y);ctx.restore();}
   function stageOffset(){return reducedMotion?0:Math.max(-10,Math.min(10,(game.player.x-600)*.02));}
   function drawStageLayer(index){
-    const key=stageDefinitions[selectedStage].layerKeys[index],img=images[key],role=layerRoles[index];
+    const definition=stageDefinitions[selectedStage],key=definition.layerKeys[index],img=images[key],role=layerRoles[index];
     // Every source keeps the full registered frame. Normalize only while drawing;
     // the floor and all engine coordinates stay fixed at y=545.
     const shift=role==='floor'?0:-stageOffset()*layerParallax[index];
+    // Fixed source registration is independent of motion. Never move the floor.
+    const offsetY=role==='floor'?0:(definition.registrationOffsetY?.[role]??0);
     ctx.save();ctx.globalAlpha=role==='foreground'?.12:1;
-    if(role==='far')ctx.drawImage(img,-2+shift,-2,1204,679);
-    else ctx.drawImage(img,shift,0,1200,675);
+    if(role==='far')ctx.drawImage(img,-2+shift,-2+offsetY,1204,679);
+    else ctx.drawImage(img,shift,offsetY,1200,675);
     ctx.restore();
   }
   function stageForeground(){if(stageState().renderer==='layers')drawStageLayer(5);}
