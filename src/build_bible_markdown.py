@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "V15"
+VERSION = "V16"
 OUTPUT = ROOT / f"livrables/Gears_of_War_Combats_Bible_{VERSION.lower()}.md"
 MANIFEST = ROOT / f"docs/production/BIBLE_BUILD_{VERSION}.json"
 CHAPTERS = [
@@ -23,6 +23,7 @@ CHAPTERS = [
     ("Guide commun et deux extensions adaptes a Gears", "docs/combat_extensions.md"),
     ("Personnages et creatures complementaires V14", "docs/production/CAST_AND_CREATURES_V14.md"),
     ("Reprise des references et revue des editions V15", "docs/production/REFERENCE_REVIEW_V15.md"),
+    ("References fixes et integration visuelle V16", "docs/production/REFERENCE_REVIEW_V16.md"),
 ]
 
 
@@ -228,6 +229,7 @@ def build() -> dict:
             "- [Guide et extensions adaptés à Gears](#guide-commun-et-deux-extensions-adaptes-a-gears)",
             "- [Personnages et créatures complémentaires V14](#personnages-et-creatures-complementaires-v14)",
             "- [Reprise des références et revue des éditions V15](#reprise-des-references-et-revue-des-editions-v15)",
+            "- [Références fixes et intégration visuelle V16](#references-fixes-et-integration-visuelle-v16)",
             "- [Catalogue de production](#catalogue-courant-de-production)",
             "- [Matrice des 68 rubriques](#matrice-complete-des-68-rubriques)",
             "- [Audit et 40 cas d'acceptation](#audit-et-cas-dacceptation-des-extensions)",
@@ -243,7 +245,9 @@ def build() -> dict:
         ]),
     ]
     for title, relative in CHAPTERS:
-        if relative == "docs/production/REFERENCE_REVIEW_V15.md":
+        if relative == "docs/production/REFERENCE_REVIEW_V16.md":
+            note = "Passe V16 : références statiques, sources et réserves, raccordement des illustrations existantes de deux boss au prototype."
+        elif relative == "docs/production/REFERENCE_REVIEW_V15.md":
             note = "Revue V15 des nouvelles tentatives, de leurs limites et des identités de costumes ; images fixes seulement."
         elif relative == "docs/production/CAST_AND_CREATURES_V14.md":
             note = "Compléments V14 : références de modèles de production et propositions d'intégration, sans nouveau comportement moteur livré."
@@ -274,6 +278,8 @@ def build() -> dict:
         "sha256": hashlib.sha256(OUTPUT.read_bytes()).hexdigest(),
         "source_chapters_included": len(CHAPTERS) + 2, "requirements_included": 68, "acceptance_cases_included": 40,
         "runtime_implementation_claimed": False, "historical_binaries_rebuilt": False,
+        "runtime_visual_integration": ["Berserker illustration and toggle", "King Raven illustration and weakpoint overlay"],
+        "new_combat_mechanics_claimed": False,
         "inputs": [{"path": relative, "sha256": hashlib.sha256((ROOT / relative).read_bytes()).hexdigest()} for relative in inputs],
     }
     MANIFEST.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

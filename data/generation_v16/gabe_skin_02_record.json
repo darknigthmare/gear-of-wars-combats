@@ -1,0 +1,162 @@
+{
+  "id": "gabe_skin_02",
+  "subject_id": "gabe_skin_02",
+  "name": "Gabe Diaz — Gabe Gears 5",
+  "category": "costume",
+  "character_id": "gabe",
+  "source_game": "Gears 5 — multijoueur Operation 5",
+  "catalog_target_game": "Gabe Gears 5",
+  "variant": "Armored Gabe Diaz, variante officielle disponible en novembre 2020",
+  "variant_relation": "target_version_requested",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+    "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/gabe_skin_02_record.json",
+    "record_sha256": "ff6f9998620a50a23b1ed5e74c45db2763337f5f15879f00e0b8f27afde549ff",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "costume_id": "gabe_skin_02",
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Annonce officielle du 12 octobre 2020 nommant Armored Gabe Diaz Skin pour Gears 5. Image inspectée : portrait jusqu’aux cuisses ; jambes, genoux et bottes non visibles.",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/10/GearsTactics_LaunchCele_Gabe_F2-5f8439943cc11-69cb11a657aca.jpg",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_g5_promo.jpg",
+        "reference_sha256": "0172a52c5954a8233cca2d63a85a38e695bf59c686c061c2b9f10c179f80e634",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Confirmation officielle de disponibilité Operation 5 ; image 1920 × 1080 inspectée, même cadrage promotionnel partiel et pas de vue en pied.",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2020/11/GearsTactics_LaunchCele_Gabe.jpg",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_operation5_promo.jpg",
+        "reference_sha256": "8a5edcbc52673567e0404ebbf60237ca0524d412193c7f3b231a404baecc47e8",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jBcbiPle1zg",
+      "source_type": "secondary_gameplay_thumbnail",
+      "scope": "Vignette secondaire SASxSH4DOWZ du 19 novembre 2020, Armored Gabe en jeu. Vignette seule inspectée, vidéo non accessible dans cette passe ; buste uniquement, ne complète pas les jambes.",
+      "source_author": "SASxSH4DOWZ",
+      "image_url": "https://i.ytimg.com/vi/jBcbiPle1zg/maxresdefault.jpg",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_g5_gameplay_thumbnail.jpg",
+        "reference_sha256": "248267654a404550c14efbf3a1810a01ef60daf5deb60514b4aa5dc009f93a7c",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.gearsofwar.com/en-nz/news/dev-blog-characters/",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Source initiale du catalogue et rendu en pied consacrés à Gears Tactics. Ne prouve pas à elle seule les détails du modèle multijoueur Gears 5 ; pas utilisée comme substitution d’édition.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1613412384&feed=steam_community_announcements",
+      "source_type": "first_party_publisher_patch_notes",
+      "scope": "Annonce officielle This Week in Gears du 1er février 2021 : Title Update 12.0.1 améliore le modèle et les textures de Gabe ; les références promotionnelles de lancement ne suffisent donc pas à valider la révision ultérieure. Aucun nouveau visuel complet inspecté dans cet article.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/10/GearsTactics_LaunchCele_Gabe_F2-5f8439943cc11-69cb11a657aca.jpg",
+      "source_type": "first_party_publisher_announcement",
+      "historical_scope": "Annonce officielle du 12 octobre 2020 nommant Armored Gabe Diaz Skin pour Gears 5. Image inspectée : portrait jusqu’aux cuisses ; jambes, genoux et bottes non visibles.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/gabe_skin_02_partial_v16.jpg",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 111639,
+      "sha256": "0172a52c5954a8233cca2d63a85a38e695bf59c686c061c2b9f10c179f80e634",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "source_urls": [
+    "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+    "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/10/GearsTactics_LaunchCele_Gabe_F2-5f8439943cc11-69cb11a657aca.jpg",
+    "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+    "https://xboxwire.thesourcemediaassets.com/sites/2/2020/11/GearsTactics_LaunchCele_Gabe.jpg",
+    "https://www.youtube.com/watch?v=jBcbiPle1zg",
+    "https://i.ytimg.com/vi/jBcbiPle1zg/maxresdefault.jpg",
+    "https://www.gearsofwar.com/en-nz/news/dev-blog-characters/",
+    "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1613412384&feed=steam_community_announcements"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+      "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+    ]
+  }
+}

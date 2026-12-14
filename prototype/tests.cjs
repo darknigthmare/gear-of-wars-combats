@@ -83,4 +83,44 @@ test('Le hasard des particules ne change pas la simulation de combat',()=>{
   for(let i=0;i<1500;i++){const input={shoot:i%160<100,reload:i%160===105||i%160===140,right:i%200<30,dodge:i%91===0};E.step(a,input);E.step(b,input);}
   for(const key of ['hp','x','ammo','meter'])assert.equal(a.player[key],b.player[key]);assert.equal(a.enemy.hp,b.enemy.hp);assert.equal(a.enemy.x,b.enemy.x);assert.equal(a.seed,b.seed);
 });
+test('Les deux boss affichent leurs images, leurs volumes de secours et les signaux de faiblesse',()=>{
+  const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+  const html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+  const sourceFor={berserker:'../assets/bosses_v9/berserker_gears2006_fullbody.png',king_raven:'../assets/bosses_v4/boss_king_raven_reference_v4.png'};
+  class Element{
+    constructor(id){this.hidden=['pause','result','help','illustration-control'].includes(id);this.style={};this.dataset={};this.checked=true;this.classList={toggle(){},add(){},remove(){}};}
+    addEventListener(){}focus(){}setPointerCapture(){}
+  }
+  const els={};for(const match of html.matchAll(/id="([^"]+)"/g))els[match[1]]=new Element(match[1]);
+  const modes=['duel','berserker','raven'].map(mode=>{const el=new Element(mode);el.dataset.mode=mode;return el;});
+  const actions=['left','right','guard','dodge','light','heavy','shoot','special','reload'].map(action=>{const el=new Element(action);el.dataset.action=action;return el;});
+  let drawn=[],labels=[],fills=0,now=1000;const frames=[];
+  const ctx=new Proxy({
+    createLinearGradient:()=>({addColorStop(){}}),
+    drawImage:(image,...values)=>{assert(values.every(Number.isFinite));drawn.push(image.src);},
+    fillText:value=>labels.push(value),fill:()=>fills++,
+  },{get:(target,key)=>key in target?target[key]:()=>{}});
+  els.game={getContext:()=>ctx,getBoundingClientRect:()=>({width:1200,height:675})};
+  // Only the boss images load: their option must remain available without Marcus.
+  class ImageStub{
+    set src(value){this.source=value;if(Object.values(sourceFor).includes(value)){this.width=value===sourceFor.king_raven?1774:1086;this.height=value===sourceFor.king_raven?887:1448;this.onload?.();}else this.onerror?.();}
+    get src(){return this.source;}
+  }
+  const context={Image:ImageStub,document:{getElementById:id=>els[id],querySelectorAll:selector=>selector==='[data-action]'?actions:modes,addEventListener(){}},navigator:{getGamepads:()=>[]},requestAnimationFrame:fn=>frames.push(fn),addEventListener(){}};
+  context.window=context;vm.createContext(context);
+  for(const file of ['engine.js','app.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,file),'utf8'),context);
+  const api=context.GearsPrototype;
+  assert.equal(els['illustration-control'].hidden,false);
+  function render(){drawn=[];labels=[];fills=0;now+=1000/60;frames.shift()(now);}
+  for(const [mode,key,label] of [['berserker','berserker','FAIBLESSE'],['raven','king_raven','MOTEUR EXPOSÉ']]){
+    api.choose(mode);api.start();const g=api.getState();g.enemy.state='exposed';g.enemy.vulnerable=true;g.enemy.clock=500;
+    api.setIllustrations(true);render();assert(drawn.includes(sourceFor[key]),mode+' image');assert(labels.includes(label),mode+' signal illustré');
+    const illustratedFills=fills;
+    api.setIllustrations(false);render();assert(!drawn.includes(sourceFor[key]),mode+' option');assert(labels.includes(label),mode+' signal sans illustration');assert(fills>illustratedFills,mode+' volume de secours dessiné');
+    const fallbackFills=fills,saved=api.assets[key];delete api.assets[key];
+    api.setIllustrations(true);render();assert(!drawn.includes(sourceFor[key]),mode+' image absente');assert.equal(fills,fallbackFills);assert(labels.includes(label),mode+' signal de secours');
+    api.assets[key]=saved;
+    if(mode==='berserker'){g.enemy.state='telegraph';g.enemy.vulnerable=false;g.enemy.move='charge';g.enemy.clock=500;render();assert(labels.includes('CHARGE'));}
+  }
+});
 console.log(`${count} tests passed.`);

@@ -1,0 +1,148 @@
+{
+  "id": "baird_skin_02",
+  "subject_id": "baird_skin_02",
+  "name": "Damon Baird — Campagne Gears of War 2006",
+  "category": "costume",
+  "character_id": "baird",
+  "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+  "catalog_target_game": "Campagne Gears of War 2006",
+  "variant": "Gears of War 2006 — capture de prépublication juin 2006",
+  "variant_relation": "prerelease_reference",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "blocked_generator_refusal",
+  "generation_status": "blocked_generator_refusal",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "blocked_generator_refusal",
+  "reference_limitations": [
+    "Capture de prépublication juin2006; non preuve de chaque détail final.",
+    "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+    "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/baird_skin_02_record.json",
+    "record_sha256": "b008f27cb61fe23f59e99dd43b7cf6260f2fc1ba1b23f9b36b886e6acc78d610",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Refus du seul essai initial V16; aucune reformulation ni changement de moteur après ce refus dans cette passe."
+  ],
+  "costume_id": "baird_skin_02",
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume candidate.\nPrimary request: Damon Baird in his campaign armor from the ORIGINAL 2006 Gears of War, costume id baird_skin_02.\nReference role: This is an official Epic/Microsoft promotional group screenshot accompanying a June 2006 interview with Cliff Bleszinski. BAIRD is the BLOND man at the FAR LEFT of the image, wearing blue goggles on his forehead, with a rifle raised vertically beside his right shoulder. Cole, Marcus and Dom are the three other men to the right: do not include them or borrow their faces/outfits. Reproduce only that leftmost Baird, not his Ultimate Edition redesign or older Gears 4/5 look. The source shows him from head to boots.\nPreserve Baird's young adult fair rugged face with light stubble, short spiky blond hair, thick dark-framed blue goggles pushed onto his forehead, stout muscular Gears proportions and the worn very dark gray-green original COG armor. Faithfully keep the thick chest/abdominal plate shapes, rounded shoulder/chest fittings with small cool blue lights, bulky side utility pouches, dark worn trousers, thigh straps and plates, broad armored knees, heavy shin guards and thick-soled armored boots visible in the source. Avoid inventing decals, logos, extra colored trim or decorative parts. Match the subdued grimy 2006 palette and original silhouette. The small details are to follow the visible reference, not modern remaster armor. Do not copy Marcus's bandana or Cole's skin or Dom's face.\nChange the pose only: set the rifle aside and give Baird two empty hands in a calm static combat guard, knees slightly bent, arms separated from torso. Predominantly SIDE VIEW with a small front three-quarter angle, looking and pointing toes to screen RIGHT. No attack, violence or particles.\nRendering: crisp realistic hand-painted 2D game cutout, neutral even light for readable armor relief.\nComposition: exactly one complete figure from hair to both boot soles, no cropping, body uses only 75% of image height with at least 10% transparent padding on all sides.\nBackground: actual transparent alpha, opaque character, clean antialiased edges. No scene, floor, ground shadow, haze, halo, gradient, backplate, text, watermark, second person, turnaround, sprite sheet or animation.",
+  "prompt_sha256": "72e3da4dc14e800565837b768496475fe2b86c2be09e702e4f3ccce0191b37d7",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": true,
+  "reference_inputs": [
+    {
+      "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+      "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+      "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+      "scope": "Entretien de Cliff Bleszinski du 16 juin 2006, images créditées Epic/Microsoft. La légende identifie de gauche à droite Baird, Cole, Marcus et Dom. Baird est visible en pied à gauche ; capture prépublication 1024 × 576, détails sombres et bras partiellement masqué. Il ne s'agit pas d'Ultimate Edition.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+      "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+      "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+      "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+      "scope": "Entretien de Cliff Bleszinski du 16 juin 2006, images créditées Epic/Microsoft. La légende identifie de gauche à droite Baird, Cole, Marcus et Dom. Baird est visible en pied à gauche ; capture prépublication 1024 × 576, détails sombres et bras partiellement masqué. Il ne s'agit pas d'Ultimate Edition.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+      "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume candidate.\nPrimary request: Damon Baird in his campaign armor from the ORIGINAL 2006 Gears of War, costume id baird_skin_02.\nReference role: This is an official Epic/Microsoft promotional group screenshot accompanying a June 2006 interview with Cliff Bleszinski. BAIRD is the BLOND man at the FAR LEFT of the image, wearing blue goggles on his forehead, with a rifle raised vertically beside his right shoulder. Cole, Marcus and Dom are the three other men to the right: do not include them or borrow their faces/outfits. Reproduce only that leftmost Baird, not his Ultimate Edition redesign or older Gears 4/5 look. The source shows him from head to boots.\nPreserve Baird's young adult fair rugged face with light stubble, short spiky blond hair, thick dark-framed blue goggles pushed onto his forehead, stout muscular Gears proportions and the worn very dark gray-green original COG armor. Faithfully keep the thick chest/abdominal plate shapes, rounded shoulder/chest fittings with small cool blue lights, bulky side utility pouches, dark worn trousers, thigh straps and plates, broad armored knees, heavy shin guards and thick-soled armored boots visible in the source. Avoid inventing decals, logos, extra colored trim or decorative parts. Match the subdued grimy 2006 palette and original silhouette. The small details are to follow the visible reference, not modern remaster armor. Do not copy Marcus's bandana or Cole's skin or Dom's face.\nChange the pose only: set the rifle aside and give Baird two empty hands in a calm static combat guard, knees slightly bent, arms separated from torso. Predominantly SIDE VIEW with a small front three-quarter angle, looking and pointing toes to screen RIGHT. No attack, violence or particles.\nRendering: crisp realistic hand-painted 2D game cutout, neutral even light for readable armor relief.\nComposition: exactly one complete figure from hair to both boot soles, no cropping, body uses only 75% of image height with at least 10% transparent padding on all sides.\nBackground: actual transparent alpha, opaque character, clean antialiased edges. No scene, floor, ground shadow, haze, halo, gradient, backplate, text, watermark, second person, turnaround, sprite sheet or animation.",
+      "prompt_sha256": "72e3da4dc14e800565837b768496475fe2b86c2be09e702e4f3ccce0191b37d7",
+      "reference_inputs": [
+        {
+          "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+          "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+          "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+          "scope": "Entretien de Cliff Bleszinski du 16 juin 2006, images créditées Epic/Microsoft. La légende identifie de gauche à droite Baird, Cole, Marcus et Dom. Baird est visible en pied à gauche ; capture prépublication 1024 × 576, détails sombres et bras partiellement masqué. Il ne s'agit pas d'Ultimate Edition.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+          "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1024,
+            576
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "c6ac0aca-d1e0-41fc-9388-3326ac4e571a",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID c6ac0aca-d1e0-41fc-9388-3326ac4e571a.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "other"
+    ],
+    "request_id": "c6ac0aca-d1e0-41fc-9388-3326ac4e571a",
+    "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID c6ac0aca-d1e0-41fc-9388-3326ac4e571a.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  "source_urls": [
+    "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+    "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Capture de prépublication juin2006; non preuve de chaque détail final.",
+      "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+      "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+    ]
+  }
+}

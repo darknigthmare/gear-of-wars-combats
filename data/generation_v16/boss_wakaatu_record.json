@@ -1,0 +1,95 @@
+{
+  "id": "boss_wakaatu",
+  "subject_id": "boss_wakaatu",
+  "name": "Wakaatu",
+  "category": "boss",
+  "character_id": null,
+  "source_game": "Gears 5: Hivebusters",
+  "catalog_target_game": "Gears 5 Hivebusters",
+  "variant": "Gears 5: Hivebusters",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Verified final-game colour and feather pattern across wings, abdomen, tails and back.",
+    "Final intact fullbody model or a set of sufficiently readable gameplay views establishing correspondence with the concept."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/boss_wakaatu_record.json",
+    "record_sha256": "7ee7d10b313030f9fe234df7094503ea91b489a95bdf4ea1725adbc8dd715d8f",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://tylerthebradley.artstation.com/projects/Krb5LB",
+      "source_type": "production_artist_concept",
+      "source_author": "Tyler Bradley",
+      "current_access": "web_page_text_and_local_image",
+      "web_ref": "turn662182452view1",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/038/686/682/large/tyler-bradley-predator-finalrender.jpg?1623778406",
+      "reference_local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/wakaatu_final_concept.jpg",
+      "reference_sha256": "e738a3dae8a506274ac15a81172d0738fb1e74b89c95bc32117094d9d585b5cc",
+      "reference_dimensions": [
+        1920,
+        941
+      ],
+      "visually_inspected_v16": true,
+      "scope": "Grayscale multi-angle creature sculpt/concept. Three pairs of wings, three long tail appendages, clawed feet and complex head/mouth. Shape concept only; final materials and colours unverified."
+    },
+    {
+      "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1612818534&feed=steam_community_announcements",
+      "source_type": "official_game_announcement",
+      "current_access": "search_result_text",
+      "web_ref": "turn664681399search2",
+      "scope": "Confirms creature/context in Hivebusters; does not provide complete final model."
+    },
+    {
+      "page_url": "https://steamcommunity.com/app/1097840/discussions/0/3017941618737456902/",
+      "source_type": "community_reproduction_of_developer_announcement",
+      "current_access": "page_text",
+      "web_ref": "turn870474049view0",
+      "scope": "January 2021 Predator Hunt text; no recovered fullbody image."
+    }
+  ],
+  "reference_availability": "reference_research_pending",
+  "source_urls": [
+    "https://tylerthebradley.artstation.com/projects/Krb5LB",
+    "https://cdna.artstation.com/p/assets/images/images/038/686/682/large/tyler-bradley-predator-finalrender.jpg?1623778406",
+    "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1612818534&feed=steam_community_announcements",
+    "https://steamcommunity.com/app/1097840/discussions/0/3017941618737456902/"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": false,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Verified final-game colour and feather pattern across wings, abdomen, tails and back.",
+      "Final intact fullbody model or a set of sufficiently readable gameplay views establishing correspondence with the concept."
+    ]
+  }
+}

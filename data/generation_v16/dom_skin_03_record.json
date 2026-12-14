@@ -1,0 +1,101 @@
+{
+  "id": "dom_skin_03",
+  "subject_id": "dom_skin_03",
+  "name": "Dominic Santiago — Campagne Gears of War 2",
+  "category": "costume",
+  "character_id": "dom",
+  "source_game": "Gears of War 2 (2008) — Xbox 360",
+  "catalog_target_game": "Campagne Gears of War 2",
+  "variant": "Tenue de campagne C.O.G. Armor",
+  "variant_relation": "target_version_requested",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Avant/arrière entier du modèle Xbox360 conservé en provenance V15 mais téléchargement V16 HTTP403.",
+    "Capture finale Gears2 vérifiée, mais visage petit, ceinture/bras partiellement masqués par le Lancer, jambes basses/pieds et dos hors champ."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/dom_skin_03_record.json",
+    "record_sha256": "18ff48eab3c98ab8c0252e05c4d267096897140c91520a500c9d564995a958ea",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "costume_id": "dom_skin_03",
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+      "source_type": "secondary_original_extracted_game_model_preview",
+      "scope": "Vue avant/arrière du modèle original Gears of War 2 Xbox 360, Dominic Santiago C.O.G. Armor, partagé par Ecelon. Identification d'édition explicite, aperçu faible résolution, corps entier.",
+      "access_v16": "failed_download",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "error": "HTTP Error 403: Forbidden",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/dom_g2_preview.png",
+        "reference_sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "dom_skin_03",
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+      "source_type": "secondary_press_actual_game_comparison",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+      "dimensions": [
+        768,
+        432
+      ],
+      "bytes": 79621,
+      "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "source_urls": [
+    "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+    "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+    "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+    "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Avant/arrière entier du modèle Xbox360 conservé en provenance V15 mais téléchargement V16 HTTP403.",
+      "Capture finale Gears2 vérifiée, mais visage petit, ceinture/bras partiellement masqués par le Lancer, jambes basses/pieds et dos hors champ."
+    ]
+  }
+}

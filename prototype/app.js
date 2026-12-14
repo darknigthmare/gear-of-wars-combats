@@ -1,10 +1,11 @@
 (function () {
   'use strict';
   const E=window.GearsEngine, $=id=>document.getElementById(id), canvas=$('game'),ctx=canvas.getContext('2d');
-  const paths={marcus:'../assets/marcus_neutral_cutout.png',raam:'../assets/characters_v5/raam_gow1_fullbody.png',berserker:'../assets/berserker.png',stage:'../assets/stage_ephyra.png',...(window.GEARS_ASSETS||{})};
+  const paths={marcus:'../assets/marcus_neutral_cutout.png',raam:'../assets/characters_v5/raam_gow1_fullbody.png',berserker:'../assets/bosses_v9/berserker_gears2006_fullbody.png',king_raven:'../assets/bosses_v4/boss_king_raven_reference_v4.png',stage:'../assets/stage_ephyra.png',...(window.GEARS_ASSETS||{})};
+  const figureKeys=['marcus','raam','berserker','king_raven'];
   const images={};let selected='duel',game=E.create('duel'),screen='menu',last=0,accumulator=0,decorFrame=0,renderHeight=675,lastAnnouncement='',useIllustrations=true;
   const keyboard={},touch={},gamepad={},pressed={};
-  for(const [name,src] of Object.entries(paths)){const img=new Image();img.onload=()=>{images[name]=img;if(name==='marcus')$('illustration-control').hidden=false;};img.onerror=()=>{};img.src=src;}
+  for(const [name,src] of Object.entries(paths)){const img=new Image();img.onload=()=>{images[name]=img;if(figureKeys.includes(name))$('illustration-control').hidden=false;};img.onerror=()=>{};img.src=src;}
   const keymap={a:'left',q:'left',ArrowLeft:'left',d:'right',ArrowRight:'right',j:'light',k:'heavy',l:'shoot',i:'special',f:'guard',ArrowDown:'guard',' ':'dodge',r:'reload'};
   function clearInput(){for(const o of [keyboard,touch,gamepad,pressed])for(const k of Object.keys(o))delete o[k];}
   function title(){const info={duel:['Duel de profil','Marcus Fenix contre RAAM · mécaniques d’adaptation'],berserker:['Boss Battle · Berserker','Charge, écrasement et fenêtres de faiblesse · 3 phases'],raven:['Boss Battle · King Raven','Simulation non canonique · appareil allié opposé au joueur pour l’entraînement']}[selected];$('mode-title').textContent=info[0];$('mode-subtitle').textContent=info[1];}
@@ -88,7 +89,8 @@
   function berserker(e){
     ellipse(e.x,E.FLOOR+5,85,17,'#04070980');ctx.save();ctx.translate(e.x,e.y);ctx.scale(e.facing,1);
     if(e.flash)ctx.globalAlpha=.7;
-    if(images.berserker){const h=264,w=h*images.berserker.width/images.berserker.height;ctx.drawImage(images.berserker,-w/2,-h,w,h);}
+    const img=useIllustrations?images.berserker:null,visualHeight=img?264:e.h;
+    if(img){const h=visualHeight,w=h*img.width/img.height;ctx.drawImage(img,-w/2,-h,w,h);}
     else{
       const body=e.vulnerable?'#847658':'#687474',edge=e.vulnerable?'#e2b76f':'#a0a8a2';
       polygon([[-52,-112],[-13,-105],[-15,-44],[-26,-3],[-66,-3],[-53,-48]],'#37494f',edge);polygon([[8,-109],[52,-104],[54,-43],[72,-4],[26,-4],[16,-40]],'#45565a',edge);
@@ -97,7 +99,7 @@
       if(e.vulnerable)ellipse(0,-155,19,25,'#e4b660');
     }
     ctx.restore();
-    if(e.vulnerable){ellipse(e.x,e.y-e.h*.6,12,12,'#f9ce7b');text('FAIBLESSE',e.x,e.y-e.h-20,15,'#f5cf8c','center');}
+    if(e.vulnerable){ellipse(e.x,e.y-e.h*.6,12,12,'#f9ce7b');text('FAIBLESSE',e.x,e.y-visualHeight-20,15,'#f5cf8c','center');}
     if(e.state==='telegraph'){
       const pulse=.4+Math.sin(decorFrame/5)*.15;
       if(e.move==='slam'){ellipse(e.x,E.FLOOR,230,26,`rgba(224,82,53,${pulse})`);ctx.strokeStyle='#ff9e68';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(e.x,E.FLOOR,230,26,0,0,Math.PI*2);ctx.stroke();}
@@ -106,14 +108,24 @@
     }
   }
   function raven(e){
-    const x=e.x,y=e.y;ellipse(x,E.FLOOR,130,14,'#0c141642');ctx.save();ctx.translate(x,y);if(e.flash)ctx.globalAlpha=.7;
-    /* Temporary vehicle blockout, not a canon-validated model. */
-    polygon([[-153,-24],[-123,-69],[22,-81],[98,-52],[91,6],[-90,20]],'#3d515b','#889a9d');polygon([[-148,-24],[-120,-61],[-71,-69],[-88,-19]],'#142b39','#66818a');polygon([[-66,-70],[-15,-74],[-12,-25],[-77,-22]],'#19333d','#80959b');rect(-20,-24,85,43,'#263d48');rect(5,-14,43,25,'#14252e');
-    polygon([[83,-45],[228,-67],[258,-121],[275,-118],[265,-55],[116,-9]],'#344a54','#7a8b8a');line(258,-53,280,-25,'#647f84',5);
-    rect(-19,-94,21,24,'#566e74');rect(-185,-105,365,7,'#9bb1ad88');line(-190,-98,183,-109,'#4a646b99',5);if(Math.floor(decorFrame)%4<2)rect(-195,-102,390,2,'#d7e1d0aa');
-    line(-103,18,-115,38,'#243a45',8);line(69,13,78,38,'#243a45',8);line(-130,41,106,41,'#73878b',7);rect(-120,1,52,12,'#1d303b');rect(-72,5,20,29,'#2e454f');
-    ellipse(37,-49,26,17,e.vulnerable?'#f6be63':'#102e38');if(e.vulnerable){ellipse(37,-49,11,9,'#fff0b1');ctx.strokeStyle='#ffd887';ctx.lineWidth=3;ctx.beginPath();ctx.arc(37,-49,39,0,Math.PI*2);ctx.stroke();}
-    ctx.restore();if(e.vulnerable)text('MOTEUR EXPOSÉ',x+37,y-125,15,'#eeca8e','center');
+    const x=e.x,y=e.y,img=useIllustrations?images.king_raven:null;
+    let weakX=37,weakY=-49;
+    ellipse(x,E.FLOOR,130,14,'#0c141642');ctx.save();ctx.translate(x,y);if(e.flash)ctx.globalAlpha=.7;
+    if(img){
+      // The fixed V4 reference faces left. Fit it inside the Raven's travel bounds;
+      // only the visual marker follows its engine, never the combat hitboxes.
+      const w=370,h=w*img.height/img.width;
+      ctx.drawImage(img,-w/2,-h*.75,w,h);weakX=-w*.116;weakY=-h*.4;
+    }else{
+      /* Temporary vehicle blockout, retained when the illustration is unavailable or disabled. */
+      polygon([[-153,-24],[-123,-69],[22,-81],[98,-52],[91,6],[-90,20]],'#3d515b','#889a9d');polygon([[-148,-24],[-120,-61],[-71,-69],[-88,-19]],'#142b39','#66818a');polygon([[-66,-70],[-15,-74],[-12,-25],[-77,-22]],'#19333d','#80959b');rect(-20,-24,85,43,'#263d48');rect(5,-14,43,25,'#14252e');
+      polygon([[83,-45],[228,-67],[258,-121],[275,-118],[265,-55],[116,-9]],'#344a54','#7a8b8a');line(258,-53,280,-25,'#647f84',5);
+      rect(-19,-94,21,24,'#566e74');rect(-185,-105,365,7,'#9bb1ad88');line(-190,-98,183,-109,'#4a646b99',5);if(Math.floor(decorFrame)%4<2)rect(-195,-102,390,2,'#d7e1d0aa');
+      line(-103,18,-115,38,'#243a45',8);line(69,13,78,38,'#243a45',8);line(-130,41,106,41,'#73878b',7);rect(-120,1,52,12,'#1d303b');rect(-72,5,20,29,'#2e454f');
+      ellipse(37,-49,26,17,e.vulnerable?'#f6be63':'#102e38');
+    }
+    if(e.vulnerable){ellipse(weakX,weakY,11,9,'#fff0b1');ctx.strokeStyle='#ffd887';ctx.lineWidth=3;ctx.beginPath();ctx.arc(weakX,weakY,39,0,Math.PI*2);ctx.stroke();}
+    ctx.restore();if(e.vulnerable)text('MOTEUR EXPOSÉ',x+weakX,y-(img?150:125),15,'#eeca8e','center');
   }
   function effects(){for(const z of game.zones){const pulse=.25+Math.sin(decorFrame/4)*.15;ellipse(z.x,E.FLOOR,z.radius,17,z.clock>0?`rgba(236,104,59,${pulse})`:'#ffc38faa');ctx.strokeStyle='#f4a06c';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(z.x,E.FLOOR,z.radius,17,0,0,Math.PI*2);ctx.stroke();if(z.clock>0){line(z.x,325,z.x,E.FLOOR,'#ef95666a',2);text((z.clock/60).toFixed(1),z.x,510,18,'#ffd3a4','center');}else{const fire=ctx.createLinearGradient(0,400,0,545);fire.addColorStop(0,'#ff983600');fire.addColorStop(1,'#ffad58b0');rect(z.x-z.radius*.6,400,z.radius*1.2,145,fire);}}
     for(const b of game.projectiles){line(b.x-b.vx*.8,b.y-b.vy*.8,b.x,b.y,b.owner==='enemy'?'#f48c6e':b.kind==='special'?'#f7c274':b.enhanced?'#b3e6ff':'#e6d9af',b.kind==='special'?10:4);if(b.kind==='special')ellipse(b.x,b.y,13,8,'#ffdb9a');}
@@ -146,6 +158,6 @@
   }
   function loop(now){const elapsed=Math.min(100,now-(last||now));last=now;decorFrame+=elapsed/(1000/60);pollPad();if(screen==='playing'&&!game.paused){accumulator+=elapsed;while(accumulator>=1000/60){E.step(game,input());accumulator-=1000/60;if(game.state!=='playing'){result();break;}}}else accumulator=0;updateHUD();draw();requestAnimationFrame(loop);}
   // Explicit, narrow inspection hooks for deterministic QA; no network or storage side effects.
-  window.GearsPrototype={start,choose,pause:togglePause,getState:()=>game,assets:images,setIllustrations:enabled=>{useIllustrations=!!enabled;$('show-illustration').checked=useIllustrations;},setAsset:(key,src)=>{const i=new Image();i.onload=()=>{images[key]=i;if(key==='marcus')$('illustration-control').hidden=false;};i.src=src;}};
+  window.GearsPrototype={start,choose,pause:togglePause,getState:()=>game,assets:images,setIllustrations:enabled=>{useIllustrations=!!enabled;$('show-illustration').checked=useIllustrations;},setAsset:(key,src)=>{const i=new Image();i.onload=()=>{images[key]=i;if(figureKeys.includes(key))$('illustration-control').hidden=false;};i.src=src;}};
   choose('duel');requestAnimationFrame(loop);
 })();

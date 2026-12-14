@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "status": "passed",
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "result": "passed",
+      "tests": 27
+    },
+    {
+      "command": "python src/validate_data.py",
+      "result": "passed",
+      "errors": 0,
+      "scope": "Design data cross-references; does not execute the 40 extension acceptance scenarios."
+    },
+    {
+      "command": "node prototype/tests.cjs",
+      "result": "passed",
+      "tests": 16
+    },
+    {
+      "command": "node prototype/qa-v16-render.cjs . docs/qa_v16",
+      "result": "passed",
+      "report": "docs/qa_v16/render-report-v16.json"
+    },
+    {
+      "check": "native_generated_pngs",
+      "result": "passed",
+      "active": 4,
+      "archived": 2,
+      "pixel_edits_by_script": false
+    },
+    {
+      "check": "prior_active_and_archived_image_hashes",
+      "result": "passed",
+      "unchanged_files": 182
+    },
+    {
+      "check": "embedded_images_equal_native_bytes",
+      "result": "passed",
+      "images": 5,
+      "standalone_html_bytes": 14653343
+    },
+    {
+      "check": "no_external_script_or_relative_image_dependency_in_standalone_html",
+      "result": "passed"
+    },
+    {
+      "check": "engine_unchanged",
+      "result": "passed"
+    },
+    {
+      "check": "generation_record_inputs_prompts_and_output_hashes",
+      "result": "passed",
+      "records": 28
+    },
+    {
+      "check": "bible_and_input_hashes",
+      "result": "passed",
+      "source_files": 16,
+      "chapters": 9
+    },
+    {
+      "check": "independent_documentation_findings_resolved",
+      "result": "passed",
+      "fixes": [
+        "Tai remains in targeted correction summary",
+        "Actual framing targets 78% initial and approximately 76% correction",
+        "Current prototype paragraph matches the V16 boss illustrations"
+      ]
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 21,
+    "production_characters_with_reference": 19,
+    "character_catalog_entries": 57,
+    "catalog_characters_with_reference": 55,
+    "catalog_characters_missing": 2,
+    "character_png_files": 64,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 70,
+    "costumes_without_explicit_reference": 15,
+    "costume_png_files": 33,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 35,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 168,
+    "unique_active_png_sha256": 168,
+    "archived_png_files": 20,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "limitations": [
+    "No 1:1 certification or animation set completed",
+    "Tai remains concept_reference and correction_required for tattoos",
+    "Benjamin lower body extrapolated from partial portrait",
+    "Browser CSS responsive validation and physical gamepad not run",
+    "Native canvas screenshots exclude the HTML/CSS HUD around the canvas",
+    "Forty extension acceptance cases are documented, not executed"
+  ],
+  "artifacts": {
+    "prototype/Gears_Combats_Prototype.html": "62393bf47618f79e6c9cef784421f09f673d8b34d528534f5c5cb8caa48d0297",
+    "prototype/app.js": "ae8a868354d00bdc1cf7803cd398718d049de19c426773a4165ea35ac54ee998",
+    "production/coverage.json": "d01bacc4a31f0ac126aa74e8705d938ec12aec3aab539116d1fbe3744365aace",
+    "production/asset_manifest.json": "b8bc48ef0479a2a288d25d995e89da066d08beccb0cc31c17635ac8c9ae81156",
+    "docs/production/VISUAL_QA_V16.json": "ca4e048549a197648c90219c10e62a43c721eacbf5197337a2374fcafd31a6a7",
+    "livrables/Gears_of_War_Combats_Bible_v16.md": "45fc5ed876fd0a617aac10d466370af2a4b1afc4ba2c580e739f33ac79754822"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "kait_skin_03",
+  "subject_id": "kait_skin_03",
+  "name": "Kait Diaz — Désert Gears 5",
+  "category": "costume",
+  "character_id": "kait",
+  "source_game": "Gears 5",
+  "catalog_target_game": "Désert Gears 5",
+  "variant": "Desert Armor Kait — Gears 5",
+  "variant_relation": "target_version_requested",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "blocked_generator_refusal",
+  "generation_status": "blocked_generator_refusal",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "blocked_generator_refusal",
+  "reference_limitations": [
+    "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/kait_skin_03_record.json",
+    "record_sha256": "5f4e3ab5d88860a919972788ef84a1e668aa7f58a2a3d76660521e68ccdfbbd6",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Refus du seul essai initial V16; aucune reformulation ni changement de moteur après ce refus dans cette passe."
+  ],
+  "costume_id": "kait_skin_03",
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D fighting-game costume reference.\nPrimary request: Kait Diaz, Desert Armor variant from Gears 5, costume id kait_skin_03.\nReference image: the attached OFFICIAL production turnaround by Aryan Hanbeck / The Coalition shows the same Desert Kait in three views. Match this exact final model, not Winter Kait or generic armored Kait. Use the three views for identity and equipment; output exactly ONE woman in ONE pose.\nPreserve her athletic adult proportions, face, swept short black hair and red braided hair cord, tied hair at back, gold ear jewelry, large round dark-lensed metal-rimmed goggles over the eyes, mustard-tan patterned neck scarf with its small tails. Sleeveless outfit with bare shoulders and arms, geometric tattoo around her ANATOMICAL LEFT upper arm, no tattoo on the right arm. Silver/dark-gray chest armor with blue circular ring details, COG center emblem, small blue shoulder lights and the exact blue backpack plate with central vertical vent. Pale sand undershirt, broad utilitarian belt with brown pouches and metal buckle, fitted dusty brown trousers, a side holster on her ANATOMICAL RIGHT thigh, correct side pouches/straps, knee guards and knee-high dark brown boots with multiple metal-buckled straps. Brown fingerless gloves and narrow wrist wraps. Match all visible asymmetries, materials and equipment placements, do not swap left/right, invent badges or add clothing.\nPose: calm neutral fighting guard, knees slightly flexed, body mostly in side view with a small front three-quarter angle, facing screen RIGHT. Keep the character's tattoo on her LEFT arm even if partly obscured from this right-facing camera. Both hands empty and held apart from the torso, no firearm or attack.\nDetailed realistic Gears skin, fabric and worn metal, crisp hand-painted 2D sprite rendering with neutral light and readable silhouette.\nComposition: one complete figure from hair to boot soles, including both hands. Figure occupies only 75% of canvas height, with at least 10% clean transparent padding on every side.\nActual transparent alpha background, opaque character with antialiased edges. No floor, environment, shadows outside the silhouette, fog, halo, gradient, title, letters, watermark, UI, second subject, turnaround or sprite sheet. One static pose only.",
+  "prompt_sha256": "2ef968f05a4e3846c7ee4f8870783e514d2efc5360eaea9a410aa1c9ad29fb93",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": true,
+  "reference_inputs": [
+    {
+      "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+      "source_type": "first_party_art_director_production_turnaround",
+      "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+      "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+      "source_type": "first_party_art_director_production_turnaround",
+      "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+      "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D fighting-game costume reference.\nPrimary request: Kait Diaz, Desert Armor variant from Gears 5, costume id kait_skin_03.\nReference image: the attached OFFICIAL production turnaround by Aryan Hanbeck / The Coalition shows the same Desert Kait in three views. Match this exact final model, not Winter Kait or generic armored Kait. Use the three views for identity and equipment; output exactly ONE woman in ONE pose.\nPreserve her athletic adult proportions, face, swept short black hair and red braided hair cord, tied hair at back, gold ear jewelry, large round dark-lensed metal-rimmed goggles over the eyes, mustard-tan patterned neck scarf with its small tails. Sleeveless outfit with bare shoulders and arms, geometric tattoo around her ANATOMICAL LEFT upper arm, no tattoo on the right arm. Silver/dark-gray chest armor with blue circular ring details, COG center emblem, small blue shoulder lights and the exact blue backpack plate with central vertical vent. Pale sand undershirt, broad utilitarian belt with brown pouches and metal buckle, fitted dusty brown trousers, a side holster on her ANATOMICAL RIGHT thigh, correct side pouches/straps, knee guards and knee-high dark brown boots with multiple metal-buckled straps. Brown fingerless gloves and narrow wrist wraps. Match all visible asymmetries, materials and equipment placements, do not swap left/right, invent badges or add clothing.\nPose: calm neutral fighting guard, knees slightly flexed, body mostly in side view with a small front three-quarter angle, facing screen RIGHT. Keep the character's tattoo on her LEFT arm even if partly obscured from this right-facing camera. Both hands empty and held apart from the torso, no firearm or attack.\nDetailed realistic Gears skin, fabric and worn metal, crisp hand-painted 2D sprite rendering with neutral light and readable silhouette.\nComposition: one complete figure from hair to boot soles, including both hands. Figure occupies only 75% of canvas height, with at least 10% clean transparent padding on every side.\nActual transparent alpha background, opaque character with antialiased edges. No floor, environment, shadows outside the silhouette, fog, halo, gradient, title, letters, watermark, UI, second subject, turnaround or sprite sheet. One static pose only.",
+      "prompt_sha256": "2ef968f05a4e3846c7ee4f8870783e514d2efc5360eaea9a410aa1c9ad29fb93",
+      "reference_inputs": [
+        {
+          "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+          "source_type": "first_party_art_director_production_turnaround",
+          "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+          "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1077
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "1f4c018c-022d-4421-a146-0068e5434d72",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1f4c018c-022d-4421-a146-0068e5434d72.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "other"
+    ],
+    "request_id": "1f4c018c-022d-4421-a146-0068e5434d72",
+    "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1f4c018c-022d-4421-a146-0068e5434d72.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  "source_urls": [
+    "https://mediumrare.artstation.com/projects/OyVRz8",
+    "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+    ]
+  }
+}

@@ -1,8 +1,39 @@
 # Gears of War Combats
 
-Corpus de conception, prototype et références visuelles consolidés le **27 novembre 2026** pour Darknigthmare.
+Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V15 — nouvelles tentatives et revue visuelle
+## État courant — passe V16 — références fixes et raccordement des boss
+
+**4 nouveaux PNG actifs**, **2 premières versions archivées après correction**, **8 refus de génération** et **16 entrées documentées sans génération faute de référence complète suffisante**. Les 28 manquants de départ ont tous un journal V16.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 55 | 57 | 2 |
+| Costumes | 70 | 85 | 15 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**168 PNG actifs uniques + 20 archives**, **219 entrées de catalogue**, **24 sans référence attribuée**. **0 fidélité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Nouveaux candidats : Benjamin Carmine Gears 2, Kantus Gears Tactics, Shock Grenade Gears 4, Tai E-Day d’après concept.** Les limites de chaque fichier restent affichées dans la galerie et les journaux : notamment les zones extrapolées de Benjamin et les tatouages de Tai encore à corriger.
+
+**Prototype : Berserker et King Raven disposent désormais de leurs illustrations existantes**, avec option d’affichage, rendu de secours et indicateurs de faiblesse. Le HTML autonome embarque les cinq images nécessaires. Les comportements et collisions de combat sont conservés ; les images restent des poses fixes.
+
+La **[Bible V16](livrables/Gears_of_War_Combats_Bible_v16.md)** rassemble neuf chapitres sources, les trois guides originaux, les 68 rubriques et les 40 cas d’acceptation conservés. Les extensions restent conçues ; leurs cas ne sont pas déclarés exécutés.
+
+- [Prototype autonome](prototype/Gears_Combats_Prototype.html) et [fonctions réellement disponibles](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html).
+- [Images, dimensions, sources et réserves V16](docs/production/LISTING_V16.md).
+- [Manquants et motifs précis](docs/production/REPRISE_V16.md).
+- [Audit des 28 entrées](docs/production/GAPS_AUDIT_V16.json).
+- [Revue visuelle indépendante](docs/production/VISUAL_QA_V16.json).
+- [Validation technique](docs/production/VALIDATION_V16.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V16.json).
+
+Les compteurs mesurent les références attribuées, pas le nombre de combattants jouables ni la conformité finale.
+
+## Historique — passe V15 — nouvelles tentatives et revue visuelle
 
 **5 nouveaux PNG actifs**, **1 nouvelle image archivée après revue**, **13 refus renouvelés** et **1 alias Keegan sans génération**. Les **19 sujets précédemment refusés** ont chacun fait l’objet d’un nouvel appel explicitement demandé par l’utilisateur ; 19 appels au total dans cette passe.
 
@@ -274,7 +305,7 @@ Contribution historique fusionnée dans la **[PR #1](https://github.com/darknigt
 
 Trois rencontres sont disponibles : **Marcus contre RAAM**, **Berserker** et **King Raven** en simulation. Le prototype comprend déplacement, deux coups de corps à corps, tir, garde, esquive, recharge active, spécial, IA, phases de boss, pause et résultats.
 
-La nouvelle image de **RAAM est intégrée au duel**, avec la pose existante de Marcus et le décor Ephyra. L’option d’illustration concerne les deux combattants. Ces dessins restent des poses neutres déplacées par le moteur ; ils ne possèdent pas encore de dessins d’attaque ou de locomotion. Berserker et King Raven gardent leurs représentations de jeu provisoires. Les autres personnages du catalogue ne deviennent pas jouables du seul fait que leur PNG est présent.
+**Marcus et RAAM sont illustrés dans le duel ; Berserker et King Raven le sont dans leurs rencontres de boss.** L’option Illustrations s’applique aux quatre sujets, avec retour aux formes simplifiées si une image est absente ou désactivée. Ces dessins restent des poses fixes déplacées par le moteur, sans dessins d’attaque, de locomotion ni animation de rotor. Les autres personnages du catalogue ne deviennent pas jouables du seul fait que leur PNG est présent.
 
 La campagne, le tournoi, les exécutions finales, le roster jouable complet, les animations dessinées, le multijoueur local et le réseau demeurent spécifiés dans la bible et non implémentés.
 

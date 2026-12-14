@@ -1,22 +1,22 @@
 {
   "schema_version": "1.3",
   "project": "Gears of War Combats",
-  "snapshot_date": "2026-11-27",
+  "snapshot_date": "2026-12-14",
   "generator": "src/consolidate_inventory.py",
   "counts": {
     "roster_characters": 36,
     "characters_with_reference": 36,
     "characters_missing": 0,
     "production_character_entries": 21,
-    "production_characters_with_reference": 18,
+    "production_characters_with_reference": 19,
     "character_catalog_entries": 57,
-    "catalog_characters_with_reference": 54,
-    "catalog_characters_missing": 3,
-    "character_png_files": 63,
+    "catalog_characters_with_reference": 55,
+    "catalog_characters_missing": 2,
+    "character_png_files": 64,
     "costume_catalog_entries": 85,
-    "costumes_with_reference": 68,
-    "costumes_without_explicit_reference": 17,
-    "costume_png_files": 31,
+    "costumes_with_reference": 70,
+    "costumes_without_explicit_reference": 15,
+    "costume_png_files": 33,
     "costume_reference_aliases": 2,
     "reused_character_pngs_for_costumes": 35,
     "boss_catalog_entries": 34,
@@ -26,13 +26,13 @@
     "stages_with_reference": 34,
     "stage_png_files": 35,
     "projectile_catalog_entries": 9,
-    "projectiles_with_reference": 5,
-    "projectiles_missing": 4,
-    "projectile_png_files": 5,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
     "additional_reference_groups": 1,
-    "active_png_files": 164,
-    "unique_active_png_sha256": 164,
-    "archived_png_files": 18,
+    "active_png_files": 168,
+    "unique_active_png_sha256": 168,
+    "archived_png_files": 20,
     "canonical_fidelity_validated": 0,
     "completed_animation_sets": 0
   },
@@ -1164,7 +1164,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/bosses_v6/matriarch_gears5_fullbody.png",
@@ -1500,7 +1500,7 @@
       "production_ready": false,
       "animation_status": "not_produced",
       "selection_status": "selected_reference",
-      "prototype_integration": "not_integrated"
+      "prototype_integration": "static_reference"
     },
     {
       "path": "assets/bosses_v9/dr1_gears4_fullbody.png",
@@ -3043,6 +3043,66 @@
           106,
           254,
           82
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/characters_v16/benjamin_carmine.png",
+      "subject_id": "benjamin_carmine",
+      "category": "character",
+      "name": "Benjamin Carmine",
+      "source_variant": "Gears of War 2",
+      "purpose": "reference_fullbody",
+      "character_id": "benjamin_carmine",
+      "costume_id": null,
+      "origin_batch": "generation_v16_2026-12-14",
+      "metadata_records": [
+        "data/generation_v16/benjamin_carmine_record.json"
+      ],
+      "source_urls": [
+        "https://ptgmedia.pearsoncmg.com/images/9780744009644/samplepages/0964-4_gearsofwar2.pdf"
+      ],
+      "qa_notes": [
+        "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+        "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+        "Avant-bras, mains, taille, jambes et bottes ne sont pas documentés par ce portrait et restent extrapolés.",
+        "Portrait de guide, pas une vue orthographique ni un modèle complet.",
+        "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+        "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 46,
+      "asset_id": "assets_characters_v16_benjamin_carmine_png",
+      "sha256": "50631dfa41a49c76e49a6176296f5fe3c2de4a7ac90484f6dd473c4f95aefbfa",
+      "size_bytes": 2100689,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.616475,
+        "near_opaque_fraction_alpha_ge_240": 0.361254,
+        "subject_bbox_alpha_ge_128": [
+          160,
+          40,
+          831,
+          1513
+        ],
+        "subject_margins_ltrb_px": [
+          160,
+          40,
+          193,
+          23
         ]
       },
       "has_transparency": true,
@@ -7858,6 +7918,130 @@
       "prototype_integration": "not_integrated"
     },
     {
+      "path": "assets/costumes_v16/kantus_skin_02.png",
+      "subject_id": "kantus_skin_02",
+      "category": "costume",
+      "name": "Kantus — Kantus Gears Tactics",
+      "source_variant": "Kantus — modèle final Gears Tactics publié par Ji Ruan",
+      "purpose": "reference_fullbody",
+      "character_id": "kantus",
+      "costume_id": "kantus_skin_02",
+      "origin_batch": "generation_v16_2026-12-14",
+      "metadata_records": [
+        "data/generation_v16/kantus_skin_02_record.json"
+      ],
+      "source_urls": [
+        "https://darkmummy.artstation.com/projects/xza2QW",
+        "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+        "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+        "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844"
+      ],
+      "qa_notes": [
+        "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+        "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+        "Les creux noirs des panneaux restent à surveiller en pose transformée.",
+        "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+        "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 46,
+      "asset_id": "assets_costumes_v16_kantus_skin_02_png",
+      "sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+      "size_bytes": 2144342,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.651746,
+        "near_opaque_fraction_alpha_ge_240": 0.320606,
+        "subject_bbox_alpha_ge_128": [
+          199,
+          128,
+          859,
+          1431
+        ],
+        "subject_margins_ltrb_px": [
+          199,
+          128,
+          165,
+          105
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/costumes_v16/tai_skin_02.png",
+      "subject_id": "tai_skin_02",
+      "category": "costume",
+      "name": "Tai Kaliso — E-Day sur références officielles",
+      "source_variant": "Gears of War: E-Day — concept officiel Regin Wellander / Laurine Tournois; modèle final non établi",
+      "purpose": "reference_fullbody",
+      "character_id": "tai",
+      "costume_id": "tai_skin_02",
+      "origin_batch": "generation_v16_2026-12-14",
+      "metadata_records": [
+        "data/generation_v16/tai_skin_02_record.json"
+      ],
+      "source_urls": [
+        "https://www.artstation.com/artwork/ayy8E2",
+        "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783"
+      ],
+      "qa_notes": [
+        "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+        "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+        "Cette image est explicitement concept art, même si détaillée et complète.",
+        "Aucune preuve que chaque couture/tatouage/couleur est identique au modèle final E-Day.",
+        "Tatouages du visage et des bras toujours réinterprétés après correction; tracé exact non validé, correction requise.",
+        "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+        "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+      ],
+      "quality_state": "correction_required",
+      "variant_relation": "concept_reference",
+      "selection_priority": 46,
+      "asset_id": "assets_costumes_v16_tai_skin_02_png",
+      "sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+      "size_bytes": 1927576,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.688123,
+        "near_opaque_fraction_alpha_ge_240": 0.291974,
+        "subject_bbox_alpha_ge_128": [
+          212,
+          180,
+          825,
+          1391
+        ],
+        "subject_margins_ltrb_px": [
+          212,
+          180,
+          199,
+          145
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
       "path": "assets/costumes_v6/mac_mechanic_gears5_fullbody.png",
       "subject_id": "mac_skin_02",
       "category": "costume",
@@ -8567,6 +8751,66 @@
           129,
           50,
           84
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "animation_status": "not_produced",
+      "selection_status": "selected_reference",
+      "prototype_integration": "not_integrated"
+    },
+    {
+      "path": "assets/projectiles_v16/projectile_shock_grenade_g4.png",
+      "subject_id": "projectile_shock_grenade_g4",
+      "category": "projectile",
+      "name": "Grenade Shock",
+      "source_variant": "Gears of War 4 — modèle extérieur Shock Grenade vérifié dans le guide officiel",
+      "purpose": "projectile_static",
+      "character_id": null,
+      "costume_id": null,
+      "origin_batch": "generation_v16_2026-12-14",
+      "metadata_records": [
+        "data/generation_v16/projectile_shock_grenade_g4_record.json"
+      ],
+      "source_urls": [
+        "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+        "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/38028.jpg"
+      ],
+      "qa_notes": [
+        "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+        "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+        "One external view only; back of head partially hidden by perspective.",
+        "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+        "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+      ],
+      "quality_state": "manual_validation_required",
+      "variant_relation": "target_version_candidate",
+      "selection_priority": 46,
+      "asset_id": "assets_projectiles_v16_projectile_shock_grenade_g4_png",
+      "sha256": "550a40e40ea952177d66ea8908d12a562be4e56225f6486b7f207921f21fb6ba",
+      "size_bytes": 624892,
+      "width": 2051,
+      "height": 767,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.867304,
+        "near_opaque_fraction_alpha_ge_240": 0.108662,
+        "subject_bbox_alpha_ge_128": [
+          443,
+          91,
+          1634,
+          674
+        ],
+        "subject_margins_ltrb_px": [
+          443,
+          91,
+          417,
+          93
         ]
       },
       "has_transparency": true,
@@ -10862,6 +11106,68 @@
           6,
           218,
           10
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/costumes_v16/kantus_skin_02_initial.png",
+      "status": "archived_not_active",
+      "reason": "Première sortie V16 conservée hors sélection active après correction de cadrage.",
+      "sha256": "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594",
+      "size_bytes": 2385000,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.559036,
+        "near_opaque_fraction_alpha_ge_240": 0.41292,
+        "subject_bbox_alpha_ge_128": [
+          150,
+          11,
+          900,
+          1531
+        ],
+        "subject_margins_ltrb_px": [
+          150,
+          11,
+          124,
+          5
+        ]
+      },
+      "has_transparency": true,
+      "technical_status": "image_decoded_and_alpha_measured"
+    },
+    {
+      "path": "rejected_candidates/costumes_v16/tai_skin_02_initial.png",
+      "status": "archived_not_active",
+      "reason": "Première sortie V16 conservée hors sélection active après correction de cadrage et des tatouages.",
+      "sha256": "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+      "size_bytes": 2234772,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.583684,
+        "near_opaque_fraction_alpha_ge_240": 0.392968,
+        "subject_bbox_alpha_ge_128": [
+          170,
+          64,
+          872,
+          1486
+        ],
+        "subject_margins_ltrb_px": [
+          170,
+          64,
+          152,
+          50
         ]
       },
       "has_transparency": true,
