@@ -5454,3 +5454,8 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 ## Critères
 
 188 candidats cible, 16 alternatives, 19 absences. 132 calques manquants sur 204 spécifiés. Séparer identité, édition, costume, arme, projectile, monture, phase, animation et intégration. Les sources externes et la fidélité 1:1 restent à vérifier. Aucun changement au moteur ni aux compteurs V22.
+
+
+## Extension de franchise V23 — index par opus
+
+[Registre complémentaire : 69 cibles ennemis et 161 cartes par édition](../docs/production/FRANCHISE_INDEX_V23.md). Les entrées sont des cibles de rapprochement, non des assets manquants confirmés. Les compteurs de production V22 restent inchangés.
