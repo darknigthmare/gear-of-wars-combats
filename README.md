@@ -2,7 +2,9 @@
 
 Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## Annexe de conception V23 — audit du catalogue
+## Bible de conception V23 — audit du catalogue
+
+[Bible V23 consolidée](livrables/Gears_of_War_Combats_Bible_v23.md) : contenu V22 préservé et annexe V23 intégrée.
 
 [Inventaire exhaustif des 223 fiches V22 et pistes d’extension](livrables/Gears_of_War_Combats_Annexe_Audit_V23.md). 188 candidats d’édition cible, 16 références alternatives, 19 absences ; 132 calques de stage restent à produire. Cette annexe documentaire ne change ni le moteur V22, ni les assets, ni la certification artistique. L’exhaustivité canonique de la franchise reste à établir.
 
