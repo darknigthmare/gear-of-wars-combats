@@ -5553,3 +5553,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Recherche de candidats pour les références absentes](../docs/production/MISSING_REFERENCE_PATH_SEARCH_V23.md) : 19 fiches, 12 avec pistes lexicales ; aucune promotion automatique.
+
+
+[Recherche de remplacement des références alternatives](../docs/production/ALTERNATIVE_REFERENCE_PATH_SEARCH_V23.md) : 16 fiches, 11 avec pistes nominales supplémentaires. Aucun statut promu.
