@@ -5482,3 +5482,11 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 - [Matrice de préparation au combat des 61 identités](../docs/production/COMBAT_READINESS_V23.md).
 
 767 lignes documentaires brutes (223 historiques + 544 cibles complémentaires), avant déduplication. La matrice réutilise les identités existantes et ne gonfle pas ce total. Aucun ensemble d’animations complet attesté. Les exigences de production restent des propositions à valider selon le rôle.
+
+
+## Extension V23 — matrices complètes et file de reprise
+
+- [Boss, stages et projectiles : 77 fiches](../docs/production/ENCOUNTER_READINESS_V23.md).
+- [Costumes : 85 fiches et file de reprise](../docs/production/COSTUME_READINESS_V23.md).
+
+Avec les 61 identités de la matrice précédente, les 223 fiches historiques sont suivies. La file de reprise comporte 35 références à compléter ou contrôler et 132 calques manquants. Ces matrices ne créent pas de nouveaux assets et ne changent pas les 767 lignes documentaires brutes. Les extensions restent à corroborer.
