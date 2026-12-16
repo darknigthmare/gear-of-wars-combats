@@ -5459,3 +5459,8 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 ## Extension de franchise V23 — index par opus
 
 [Registre complémentaire : 69 cibles ennemis et 161 cartes par édition](../docs/production/FRANCHISE_INDEX_V23.md). Les entrées sont des cibles de rapprochement, non des assets manquants confirmés. Les compteurs de production V22 restent inchangés.
+
+
+## Extension V23 — armement, véhicules et identités
+
+[Registre complémentaire de 113 cibles](../docs/production/FRANCHISE_EQUIPMENT_V23.md). Ce registre de recherche ne constitue pas une preuve d’absence d’asset. Les 223 fiches historiques et les 343 lignes complémentaires totalisent 566 lignes documentaires avant déduplication. Les compteurs de production restent V22.
