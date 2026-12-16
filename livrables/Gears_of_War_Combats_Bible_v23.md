@@ -5550,3 +5550,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Backlog consolidé historique](../docs/production/CONSOLIDATED_BACKLOG_V23.md) : 101 P0, 21 P1, 101 P2 ; une ligne par fiche, priorités proposées.
+
+
+[Recherche de candidats pour les références absentes](../docs/production/MISSING_REFERENCE_PATH_SEARCH_V23.md) : 19 fiches, 12 avec pistes lexicales ; aucune promotion automatique.
