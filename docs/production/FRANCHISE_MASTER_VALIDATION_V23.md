@@ -4,70 +4,70 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 
 | ID recherche | Groupe | Cible | Correspondance nominale V22 | Statut canonique | Statut asset cible |
 |---|---|---|---|---|---|
-| research_001 | Locust — castes | Bolter | — | À corroborer individuellement | Indéterminé |
-| research_002 | Locust — castes | Cyclops | — | À corroborer individuellement | Indéterminé |
-| research_003 | Locust — castes | Hybrid | — | À corroborer individuellement | Indéterminé |
-| research_004 | Locust — castes | Grenadier Elite | — | À corroborer individuellement | Indéterminé |
-| research_005 | Locust — castes | Flame Grenadier | — | À corroborer individuellement | Indéterminé |
-| research_006 | Locust — castes | Theron Sentinel | — | À corroborer individuellement | Indéterminé |
-| research_007 | Locust — castes | Theron Elite | — | À corroborer individuellement | Indéterminé |
-| research_008 | Locust — castes | Palace Guard | — | À corroborer individuellement | Indéterminé |
+| research_001 | Locust — castes | Bolter | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_002 | Locust — castes | Cyclops | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_003 | Locust — castes | Hybrid | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_004 | Locust — castes | Grenadier Elite | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_005 | Locust — castes | Flame Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_006 | Locust — castes | Theron Sentinel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_007 | Locust — castes | Theron Elite | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_008 | Locust — castes | Palace Guard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_009 | Locust — castes | Savage Drone | — | À corroborer individuellement | Indéterminé |
 | research_010 | Locust — castes | Savage Theron | — | À corroborer individuellement | Indéterminé |
-| research_011 | Locust — castes | Grinder | — | À corroborer individuellement | Indéterminé |
-| research_012 | Locust — castes | Mauler | — | À corroborer individuellement | Indéterminé |
-| research_013 | Locust — castes | Butcher | — | À corroborer individuellement | Indéterminé |
-| research_014 | Locust — castes | Armored Kantus | — | À corroborer individuellement | Indéterminé |
-| research_015 | Lambent | Former | — | À corroborer individuellement | Indéterminé |
-| research_016 | Lambent | Lambent Drone | — | À corroborer individuellement | Indéterminé |
-| research_017 | Lambent | Lambent Drudge | — | À corroborer individuellement | Indéterminé |
-| research_018 | Lambent | Lambent Grenadier | — | À corroborer individuellement | Indéterminé |
-| research_019 | Lambent | Lambent Theron | — | À corroborer individuellement | Indéterminé |
+| research_011 | Locust — castes | Grinder | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_012 | Locust — castes | Mauler | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_013 | Locust — castes | Butcher | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_014 | Locust — castes | Armored Kantus | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_015 | Lambent | Former | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_016 | Lambent | Lambent Drone | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_017 | Lambent | Lambent Drudge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_018 | Lambent | Lambent Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_019 | Lambent | Lambent Theron | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_020 | Lambent | Lambent Gunker | — | À corroborer individuellement | Indéterminé |
 | research_021 | Lambent | Lambent Polyp | — | À corroborer individuellement | Indéterminé |
 | research_022 | Lambent | Lambent Stalk | — | À corroborer individuellement | Indéterminé |
-| research_023 | Lambent | Lambent Wretch | — | À corroborer individuellement | Indéterminé |
+| research_023 | Lambent | Lambent Wretch | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_024 | Lambent | Lambent Bull | — | À corroborer individuellement | Indéterminé |
 | research_025 | Lambent | Lambent Dog | — | À corroborer individuellement | Indéterminé |
-| research_026 | Swarm | Imago | — | À corroborer individuellement | Indéterminé |
-| research_027 | Swarm | Elite Drone | — | À corroborer individuellement | Indéterminé |
-| research_028 | Swarm | Grenadier | — | À corroborer individuellement | Indéterminé |
-| research_029 | Swarm | Elite Grenadier | — | À corroborer individuellement | Indéterminé |
-| research_030 | Swarm | Sniper | — | À corroborer individuellement | Indéterminé |
-| research_031 | Swarm | Elite Sniper | — | À corroborer individuellement | Indéterminé |
-| research_032 | Swarm | Hunter | — | À corroborer individuellement | Indéterminé |
-| research_033 | Swarm | Elite Hunter | — | À corroborer individuellement | Indéterminé |
-| research_034 | Swarm | Heavy Scion | — | À corroborer individuellement | Indéterminé |
-| research_035 | Swarm | Mulcher Scion | — | À corroborer individuellement | Indéterminé |
-| research_036 | Swarm | Buzzkill Scion | — | À corroborer individuellement | Indéterminé |
-| research_037 | Swarm | Armored Scion | — | À corroborer individuellement | Indéterminé |
-| research_038 | Swarm | Scion Elite | — | À corroborer individuellement | Indéterminé |
-| research_039 | Swarm | Ice Scion | — | À corroborer individuellement | Indéterminé |
-| research_040 | Swarm | Juvie | — | À corroborer individuellement | Indéterminé |
-| research_041 | Swarm | Popper | — | À corroborer individuellement | Indéterminé |
+| research_026 | Swarm | Imago | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_027 | Swarm | Elite Drone | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_028 | Swarm | Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_029 | Swarm | Elite Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_030 | Swarm | Sniper | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_031 | Swarm | Elite Sniper | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_032 | Swarm | Hunter | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_033 | Swarm | Elite Hunter | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_034 | Swarm | Heavy Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_035 | Swarm | Mulcher Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_036 | Swarm | Buzzkill Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_037 | Swarm | Armored Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_038 | Swarm | Scion Elite | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_039 | Swarm | Ice Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_040 | Swarm | Juvie | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_041 | Swarm | Popper | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_042 | Swarm | Screamer | — | À corroborer individuellement | Indéterminé |
-| research_043 | Swarm | Reject | — | À corroborer individuellement | Indéterminé |
-| research_044 | Swarm | Bastion | — | À corroborer individuellement | Indéterminé |
-| research_045 | Swarm | Stump | — | À corroborer individuellement | Indéterminé |
-| research_046 | DeeBee | Deadeye | — | À corroborer individuellement | Indéterminé |
-| research_047 | DeeBee | Tracker | — | À corroborer individuellement | Indéterminé |
-| research_048 | DeeBee | Shock Tracker | — | À corroborer individuellement | Indéterminé |
-| research_049 | DeeBee | DR-1 Devastator | — | À corroborer individuellement | Indéterminé |
-| research_050 | DeeBee | DR-1 Oppressor | — | À corroborer individuellement | Indéterminé |
-| research_051 | DeeBee | DR-1 Protector | — | À corroborer individuellement | Indéterminé |
-| research_052 | DeeBee | Watcher | — | À corroborer individuellement | Indéterminé |
-| research_053 | DeeBee | Sentinel | — | À corroborer individuellement | Indéterminé |
-| research_054 | Faune et montures | Bloodmount | — | À corroborer individuellement | Indéterminé |
+| research_043 | Swarm | Reject | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_044 | Swarm | Bastion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_045 | Swarm | Stump | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_046 | DeeBee | Deadeye | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_047 | DeeBee | Tracker | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_048 | DeeBee | Shock Tracker | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_049 | DeeBee | DR-1 Devastator | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_050 | DeeBee | DR-1 Oppressor | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_051 | DeeBee | DR-1 Protector | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_052 | DeeBee | Watcher | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_053 | DeeBee | Sentinel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
+| research_054 | Faune et montures | Bloodmount | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_055 | Faune et montures | Digger | — | À corroborer individuellement | Indéterminé |
 | research_056 | Faune et montures | Heart Leech | — | À corroborer individuellement | Indéterminé |
-| research_057 | Faune et montures | Kryll | — | À corroborer individuellement | Indéterminé |
+| research_057 | Faune et montures | Kryll | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_058 | Faune et montures | Mangler | — | À corroborer individuellement | Indéterminé |
-| research_059 | Faune et montures | Nemacyst | — | À corroborer individuellement | Indéterminé |
-| research_060 | Faune et montures | Nemacyte | — | À corroborer individuellement | Indéterminé |
+| research_059 | Faune et montures | Nemacyst | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_060 | Faune et montures | Nemacyte | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_061 | Faune et montures | Rockworm | — | À corroborer individuellement | Indéterminé |
 | research_062 | Faune et montures | Rock Shrew | — | À corroborer individuellement | Indéterminé |
-| research_063 | Faune et montures | Seeder | — | À corroborer individuellement | Indéterminé |
-| research_064 | Faune et montures | Serapede | — | À corroborer individuellement | Indéterminé |
+| research_063 | Faune et montures | Seeder | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
+| research_064 | Faune et montures | Serapede | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_065 | Faune et montures | Siegebeast | — | À corroborer individuellement | Indéterminé |
 | research_066 | Faune et montures | Feral Wretch | — | À corroborer individuellement | Indéterminé |
 | research_067 | Faune et montures | Gas Barge | — | À corroborer individuellement | Indéterminé |
@@ -552,3 +552,8 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 ## Résultat
 
 544 lignes de recherche, 57 concordances nominales strictes, 487 sans concordance stricte. Les doublons et alias restent à résoudre. Les 223 fiches historiques ne sont pas modifiées.
+
+
+## Suivi des preuves ennemis
+
+51 lignes reliées aux rapports de preuves secondaires 01 et 02. Les sources originales ne sont pas revérifiées dans cette passe ; aucun statut asset n’est promu.
