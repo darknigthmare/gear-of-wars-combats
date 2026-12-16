@@ -5464,3 +5464,13 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 ## Extension V23 — armement, véhicules et identités
 
 [Registre complémentaire de 113 cibles](../docs/production/FRANCHISE_EQUIPMENT_V23.md). Ce registre de recherche ne constitue pas une preuve d’absence d’asset. Les 223 fiches historiques et les 343 lignes complémentaires totalisent 566 lignes documentaires avant déduplication. Les compteurs de production restent V22.
+
+
+## Extension V23 — rapprochements, campagnes et médias
+
+- [FRANCHISE_RECONCILIATION_V23.md](../docs/production/FRANCHISE_RECONCILIATION_V23.md)
+- [FRANCHISE_ALIASES_V23.md](../docs/production/FRANCHISE_ALIASES_V23.md)
+- [FRANCHISE_CAMPAIGNS_V23.md](../docs/production/FRANCHISE_CAMPAIGNS_V23.md)
+- [FRANCHISE_EXTENDED_V23.md](../docs/production/FRANCHISE_EXTENDED_V23.md)
+
+679 lignes documentaires brutes (223 historiques + 456 cibles complémentaires), avant déduplication. Les rapports de rapprochement ne sont pas ajoutés à ce total. Les sources individuelles, éditions et absences d’assets restent à vérifier ; aucun changement moteur ou graphique.
