@@ -5520,3 +5520,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Plan de production des calques](../docs/production/STAGE_LAYER_BACKLOG_V23.md) : 22 stages incomplets, 132 calques de déficit déclaré. Rôles proposés à vérifier avant génération.
+
+
+[Spécification des animations personnages](../docs/production/CHARACTER_ANIMATION_SPEC_V23.md) : 61 fiches, socle fonctionnel proposé et extensions conditionnelles. Inventaire réel requis avant génération.
