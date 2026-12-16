@@ -5512,3 +5512,8 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Tri des 53 groupes d’homonymes](../docs/production/FRANCHISE_DUPLICATE_TRIAGE_V23.md) : conservation des éditions et rôles, aucune fusion sans preuve.
+
+
+## Contrôle des références historiques
+
+[File QA des 223 fiches](../docs/production/HISTORICAL_REFERENCE_QA_V23.md) : priorité aux références absentes, alternatives puis certification des candidats. Aucun statut modifié.
