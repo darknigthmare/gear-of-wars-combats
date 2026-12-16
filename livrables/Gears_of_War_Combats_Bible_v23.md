@@ -5526,3 +5526,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Spécification boss et projectiles](../docs/production/BOSS_PROJECTILE_SPEC_V23.md) : 34 rencontres et 9 projectiles, exigences fonctionnelles proposées, contrôle réel requis avant génération.
+
+
+[Spécification modulaire équipements et véhicules](../docs/production/EQUIPMENT_VEHICLE_SPEC_V23.md) : 80 cibles, types et composants proposés, sans promotion de statut canonique ou asset.
