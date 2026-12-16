@@ -5523,3 +5523,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Spécification des animations personnages](../docs/production/CHARACTER_ANIMATION_SPEC_V23.md) : 61 fiches, socle fonctionnel proposé et extensions conditionnelles. Inventaire réel requis avant génération.
+
+
+[Spécification boss et projectiles](../docs/production/BOSS_PROJECTILE_SPEC_V23.md) : 34 rencontres et 9 projectiles, exigences fonctionnelles proposées, contrôle réel requis avant génération.
