@@ -5559,3 +5559,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Audit du manifeste prototype](../docs/production/PROTOTYPE_MANIFEST_AUDIT_V23.md) : 89/89 chemins présents ; contrôle statique, sans test navigateur.
+
+
+[Écart catalogue / prototype](../docs/production/CATALOG_PROTOTYPE_GAP_V23.md) : 223 fiches comparées au manifeste, sans déduire la jouabilité.
