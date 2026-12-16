@@ -5556,3 +5556,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Recherche de remplacement des références alternatives](../docs/production/ALTERNATIVE_REFERENCE_PATH_SEARCH_V23.md) : 16 fiches, 11 avec pistes nominales supplémentaires. Aucun statut promu.
+
+
+[Audit du manifeste prototype](../docs/production/PROTOTYPE_MANIFEST_AUDIT_V23.md) : 89/89 chemins présents ; contrôle statique, sans test navigateur.
