@@ -5509,3 +5509,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 ## Contrôle des homonymes
 
 [Registre des doublons potentiels](../docs/production/FRANCHISE_DUPLICATE_REVIEW_V23.md) : 53 groupes, 125 lignes concernées. Aucun identifiant fusionné ; le nom seul ne suffit pas à établir l’équivalence.
+
+
+[Tri des 53 groupes d’homonymes](../docs/production/FRANCHISE_DUPLICATE_TRIAGE_V23.md) : conservation des éditions et rôles, aucune fusion sans preuve.
