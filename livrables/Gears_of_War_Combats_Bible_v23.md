@@ -5490,3 +5490,8 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 - [Costumes : 85 fiches et file de reprise](../docs/production/COSTUME_READINESS_V23.md).
 
 Avec les 61 identités de la matrice précédente, les 223 fiches historiques sont suivies. La file de reprise comporte 35 références à compléter ou contrôler et 132 calques manquants. Ces matrices ne créent pas de nouveaux assets et ne changent pas les 767 lignes documentaires brutes. Les extensions restent à corroborer.
+
+
+## Registre maître de validation V23 — rectification
+
+[544 cibles individuelles](../docs/production/FRANCHISE_MASTER_VALIDATION_V23.md), dont 57 concordances nominales et 487 sans concordance stricte. Ce registre prévaut sur les affirmations de corroboration non étayées du rapport historique FRANCHISE_SOURCE_CHECK_V23.md. Aucun des 199 rapprochements précédemment annoncés ne vaut preuve individuelle sans source précise. Les statuts d’assets des extensions restent indéterminés.
