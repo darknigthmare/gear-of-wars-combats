@@ -5562,3 +5562,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Écart catalogue / prototype](../docs/production/CATALOG_PROTOTYPE_GAP_V23.md) : 223 fiches comparées au manifeste, sans déduire la jouabilité.
+
+
+[File d’intégration des candidats cibles](../docs/production/TARGET_CANDIDATE_INTEGRATION_QUEUE_V23.md) : candidats déclarés hors manifeste, QA préalable obligatoire.
