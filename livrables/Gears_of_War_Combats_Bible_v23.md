@@ -5565,3 +5565,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [File d’intégration des candidats cibles](../docs/production/TARGET_CANDIDATE_INTEGRATION_QUEUE_V23.md) : candidats déclarés hors manifeste, QA préalable obligatoire.
+
+
+[Lots physiques d’intégration](../docs/production/TARGET_INTEGRATION_PHYSICAL_BATCHES_V23.md) : 138 chemins distincts pour les candidats hors manifeste ; 34 mutualisés, 32 divergences d’édition internes.
