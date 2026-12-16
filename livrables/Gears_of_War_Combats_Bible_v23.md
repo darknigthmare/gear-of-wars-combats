@@ -5568,3 +5568,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Lots physiques d’intégration](../docs/production/TARGET_INTEGRATION_PHYSICAL_BATCHES_V23.md) : 138 chemins distincts pour les candidats hors manifeste ; 34 mutualisés, 32 divergences d’édition internes.
+
+
+[Registre JSON des candidats d’intégration](../production/integration_candidates_v23.json) : 138 ressources, 172 fiches, SHA et tailles Git, QA en attente et chargement désactivé. Ce fichier n’est pas le manifeste runtime.
