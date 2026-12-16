@@ -5495,3 +5495,12 @@ Avec les 61 identités de la matrice précédente, les 223 fiches historiques so
 ## Registre maître de validation V23 — rectification
 
 [544 cibles individuelles](../docs/production/FRANCHISE_MASTER_VALIDATION_V23.md), dont 57 concordances nominales et 487 sans concordance stricte. Ce registre prévaut sur les affirmations de corroboration non étayées du rapport historique FRANCHISE_SOURCE_CHECK_V23.md. Aucun des 199 rapprochements précédemment annoncés ne vaut preuve individuelle sans source précise. Les statuts d’assets des extensions restent indéterminés.
+
+
+## Rapprochements complémentaires — 556 cibles
+
+Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes supplémentaires), soit 779 lignes documentaires brutes avec les 223 fiches historiques. Les rapprochements ne prouvent pas les absences ni la fidélité.
+
+- [Cartes](../docs/production/FRANCHISE_MAP_RECONCILIATION_V23.md)
+- [Équipements et identités](../docs/production/FRANCHISE_EQUIPMENT_RECONCILIATION_V23.md)
+- [Campagnes, univers étendu et costumes](../docs/production/FRANCHISE_REMAINING_RECONCILIATION_V23.md)
