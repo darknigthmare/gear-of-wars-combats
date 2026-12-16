@@ -549,6 +549,19 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_543 | Éditions et promotions — à isoler | Batista skins | — | À corroborer individuellement | Indéterminé |
 | research_544 | Éditions et promotions — à isoler | New Day skins | — | À corroborer individuellement | Indéterminé |
 
+| research_545 | Gears 1 PC | Courtyard | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_546 | Gears 1 PC | Gold Rush | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_547 | Gears 1 PC | Sanctuary | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_548 | Gears 5 FFA | Core | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_549 | Gears 5 FFA | Nethercutt | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_550 | Gears 5 FFA | Pit | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_551 | Gears 5 FFA | War Room | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_552 | Gears 5 2v2 | Annex | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_553 | Gears 5 2v2 | Arena | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_554 | Gears 5 2v2 | Boxes | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_555 | Gears 5 2v2 | Mercy 2v2 | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_556 | Gears 5 2v2 | Mid | — | Source secondaire proposée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+
 ## Résultat
 
 544 lignes de recherche, 57 concordances nominales strictes, 487 sans concordance stricte. Les doublons et alias restent à résoudre. Les 223 fiches historiques ne sont pas modifiées.
@@ -563,3 +576,6 @@ Lot 03 : 18 entrées supplémentaires reliées. Les 69 cibles initiales ont dés
 
 
 Cartes : 161 lignes reliées au tableau Maps consulté. 12 omissions documentées séparément ; aucun statut asset promu.
+
+
+Extension du registre : 12 cibles cartes supplémentaires, IDs 545–556. Total courant 556 ; les bilans historiques à 544 restent des instantanés. Sources non revérifiées dans cette passe.
