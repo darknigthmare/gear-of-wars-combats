@@ -1,0 +1,337 @@
+{
+  "id": "stage_jacinto_mid",
+  "subject_id": "stage_jacinto",
+  "name": "Jacinto — mid",
+  "category": "stage",
+  "source_game": "Gears of War 2 — Tenuous Footing",
+  "variant": "Campagne Gears of War 2, Jacinto au bord de la chute — calque mid",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continuer les personnages, costumes et stages manquants avec une fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V10 est déjà une adaptation frontale de la campagne Tenuous Footing. La géométrie des collisions et le point de vue du jeu original ne sont pas reproduits à 1:1.",
+    "La capture Prima de 673×379 masque le sol avec le joueur et le titre. Les deux captures supplémentaires de 1024×575 restent secondaires, avec filigrane et angles différents ; aucun modèle HD complet n’est certifié.",
+    "Le ciel final est plus orangé et les fumées changent de densité ; les détails des façades, de la grue et des poutres sont réinterprétés.",
+    "Les corrections des fondations restaurent la continuité sous la terrasse et la grue, avec des parties auparavant cachées reconstruites ; les surfaces ne sont pas une extraction pixel-identique du master.",
+    "Le sol corrigé conserve la bande de combat, mais certaines fissures et textures fines sont lissées. Les grandes dalles des coins sont portées uniquement par foreground.",
+    "Les PNG natifs présentent de faibles résidus alpha ; aucun détourage, recadrage, redimensionnement ou nettoyage des pixels de production par script.",
+    "Cadre logique 1200×675, sol physique y545. Les dimensions natives varient de 1670 à 1672 pixels de large et 941 à 942 de haut ; seule la mise à l’échelle de rendu les normalise.",
+    "La revue couvre les composites Canvas aux décalages de caméra −10, 0 et +10. Intégration dans le prototype, acteurs, navigateur et contrôleurs restent à vérifier par la passe commune.",
+    "Aucune fidélité canonique 1:1, animation complète ou disponibilité finale en production certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v10/stage_jacinto_record.json",
+    "record_sha256": "6d7814345cd5e291dd76de5ad375367953f8c042c84cf62f43696d6ad9cd9aab"
+  },
+  "notes": [
+    "Dix appels natifs confirmés pour ce pack, six images actives et quatre révisions archivées.",
+    "Aucun pixel de production modifié par script ; les images de revue Canvas sont des dérivés de contrôle séparés."
+  ],
+  "layer_id": "stage_jacinto_mid",
+  "layer_role": "mid",
+  "asset_path": "assets/stage_layers_v22/stage_jacinto/mid.png",
+  "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+  "z": 4,
+  "parallax_x": 0.65,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "render_opacity": 1,
+  "width": 1672,
+  "height": 941,
+  "composition_id": "stage_jacinto_v22",
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+  "source_review": "docs/references/stage_jacinto_review_v22.json",
+  "qa_selected_output_sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "jacinto_mid_1",
+      "role": "mid",
+      "prompt": "Use case: precise-object-edit. Asset type: one native raster layer of a 2D fighting-game stage. Subject: JACINTO ON THE EDGE OF COLLAPSE, specifically original GEARS OF WAR 2 (2008), campaign Act V Tenuous Footing. Image 1 is the existing frontal registration master. Preserve its FULL landscape 16:9 canvas (approximately 1672 by 941), camera, object positions, scale, silhouettes, warm dusty orange lighting, soot-grey smoke, beige civic stone and blackened iron. Image 2 is the real original-game capture from the licensed Prima guide: use it only to corroborate the scene and materials, not to change image 1's framing. Every object must stay exactly where it appears in image 1. Keep empty margins; never crop, zoom, recenter, rotate, mirror or make a sprite sheet. Generate exactly one detailed raster layer only, at the same full frame. Do not introduce the soldier, weapon, chapter text, interface, labels, watermarks or border from image 2. No new props or new architecture. MID LAYER, genuine transparent background. Extract only the LOW BROKEN RUBBLE STRIP immediately behind the open fighting floor in image 1: the small broken stone slabs at left, the jagged low masonry stump near the middle (roughly x39–55 percent), a few short broken iron posts along this strip, and the low cracked masonry stump on the right (roughly x78–91 percent), with connecting loose small stones. Preserve their original positions in the narrow band approximately y61–75 percent of the canvas. Remove all sky, smoke, flames, buildings, crane, large terraces, descending iron walkway, large background upright columns, the broad ground surface and bottom-corner foreground stones. Do not enlarge or move the rubble towards the centre; do not make a new long continuous stone wall. Keep the rest of the full 16:9 frame transparent, including the large empty upper area and everything below 76 percent height.",
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-140a8e71-2fd2-449e-8f09-817e6dc32737.png",
+      "requested_at_utc": "2026-12-14T21:35:52.021573+00:00",
+      "native_output_sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+      "repository_output": "assets/stage_layers_v22/stage_jacinto/mid.png",
+      "metadata": {
+        "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+        "size_bytes": 386308,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_pixels": 1442642,
+          "fully_opaque_pixels": 282,
+          "nonzero_bbox": [
+            0,
+            137,
+            1672,
+            922
+          ],
+          "threshold_128_bbox": [
+            7,
+            564,
+            1670,
+            698
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      },
+      "reference_inputs": [
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_gears2_collapse_master_v10.png",
+          "repository_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+          "sha256": "0e92959dcf4623e39b706198e2f0d4b9d2f4a05eed7ef888cbe448d0dab25c98",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "dimensions": [
+            1672,
+            941
+          ],
+          "bytes": 2778291,
+          "source_type": "previous_generated_registration_master",
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "preserved_native_reference": true,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "licensed_guide_gameplay_capture",
+          "source_type": "licensed_guide_gameplay_capture",
+          "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+          "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_prima_a5c4e01.jpg",
+          "repository_path": "production/reference_inputs/v22/jacinto_prima_a5c4e01.jpg",
+          "sha256": "42d16e0f3c4bc0c11fbcb9688cc8f26ad5a877259995b50115fe31a1f1ffb88f",
+          "bytes": 53721,
+          "dimensions": [
+            673,
+            379
+          ],
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "used_for_generation": true,
+          "source_pixels_modified": false,
+          "preserved_native_reference": true,
+          "accessed_date": "2026-12-14",
+          "limitations": [
+            "Capture de Gears of War 2, Acte V Tenuous Footing, entrée du gouffre avec grue à droite.",
+            "Source déjà citée dans le journal V10, téléchargée à nouveau ; les octets CDN actuels diffèrent du SHA historique 136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121.",
+            "673×379 pixels ; joueur et titre masquent une partie du premier plan, détails des façades insuffisants pour un contrôle 1:1."
+          ]
+        }
+      ],
+      "prompt_sha256": "ce337b56a81647b1ac9d2788a85ddf07a66f628ab126599da1b3c8a5525b739f",
+      "transparent_background_requested": true,
+      "blocking_error": null,
+      "output_visually_inspected": true,
+      "native_pixels_modified": false
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Asset type: one native raster layer of a 2D fighting-game stage. Subject: JACINTO ON THE EDGE OF COLLAPSE, specifically original GEARS OF WAR 2 (2008), campaign Act V Tenuous Footing. Image 1 is the existing frontal registration master. Preserve its FULL landscape 16:9 canvas (approximately 1672 by 941), camera, object positions, scale, silhouettes, warm dusty orange lighting, soot-grey smoke, beige civic stone and blackened iron. Image 2 is the real original-game capture from the licensed Prima guide: use it only to corroborate the scene and materials, not to change image 1's framing. Every object must stay exactly where it appears in image 1. Keep empty margins; never crop, zoom, recenter, rotate, mirror or make a sprite sheet. Generate exactly one detailed raster layer only, at the same full frame. Do not introduce the soldier, weapon, chapter text, interface, labels, watermarks or border from image 2. No new props or new architecture. MID LAYER, genuine transparent background. Extract only the LOW BROKEN RUBBLE STRIP immediately behind the open fighting floor in image 1: the small broken stone slabs at left, the jagged low masonry stump near the middle (roughly x39–55 percent), a few short broken iron posts along this strip, and the low cracked masonry stump on the right (roughly x78–91 percent), with connecting loose small stones. Preserve their original positions in the narrow band approximately y61–75 percent of the canvas. Remove all sky, smoke, flames, buildings, crane, large terraces, descending iron walkway, large background upright columns, the broad ground surface and bottom-corner foreground stones. Do not enlarge or move the rubble towards the centre; do not make a new long continuous stone wall. Keep the rest of the full 16:9 frame transparent, including the large empty upper area and everything below 76 percent height.",
+  "prompt_sha256": "ce337b56a81647b1ac9d2788a85ddf07a66f628ab126599da1b3c8a5525b739f",
+  "sources": [
+    {
+      "role": "licensed_guide_gameplay_capture",
+      "source_type": "licensed_guide_gameplay_capture",
+      "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+      "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_prima_a5c4e01.jpg",
+      "repository_path": "production/reference_inputs/v22/jacinto_prima_a5c4e01.jpg",
+      "sha256": "42d16e0f3c4bc0c11fbcb9688cc8f26ad5a877259995b50115fe31a1f1ffb88f",
+      "bytes": 53721,
+      "dimensions": [
+        673,
+        379
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "used_for_generation": true,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de Gears of War 2, Acte V Tenuous Footing, entrée du gouffre avec grue à droite.",
+        "Source déjà citée dans le journal V10, téléchargée à nouveau ; les octets CDN actuels diffèrent du SHA historique 136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121.",
+        "673×379 pixels ; joueur et titre masquent une partie du premier plan, détails des façades insuffisants pour un contrôle 1:1."
+      ]
+    },
+    {
+      "role": "secondary_hosted_gameplay_capture_same_chapter",
+      "source_type": "secondary_hosted_gameplay_capture_same_chapter",
+      "page_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+      "image_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0686-medium.webp",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_portforward_0686.webp",
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0686.webp",
+      "sha256": "8a9a9060f213923fa89d9f25c67b075f0463bf3940aa345f3b8ad622db90c485",
+      "bytes": 64614,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "used_for_generation": false,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de jeu 1024×575 du même début de chapitre, cadrage plus à gauche.",
+        "Joueur, titre et filigrane PortForward visibles dans le fichier source conservé intact.",
+        "Confirme le gouffre, la grue droite et une autre grue à gauche absente du cadrage du master frontal ; non transmise au générateur."
+      ]
+    },
+    {
+      "role": "secondary_hosted_gameplay_capture_alternate_camera",
+      "source_type": "secondary_hosted_gameplay_capture_alternate_camera",
+      "page_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+      "image_url": "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0688-medium.webp",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_portforward_0688.webp",
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0688.webp",
+      "sha256": "51dce25308fd4b27a3d1fd2514db1192a3320edc8ff404f384ce27dafdfa05e5",
+      "bytes": 71862,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "used_for_generation": false,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de jeu 1024×575 depuis la grue, avec façades fracturées et poutres.",
+        "Camera différente et filigrane ; corrobore les matériaux et la structure, sans fixer la composition frontale.",
+        "Consultée pour comparaison seulement ; non transmise au générateur."
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+    "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing"
+  ],
+  "reference_inputs": [
+    {
+      "role": "registration_master",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_gears2_collapse_master_v10.png",
+      "repository_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+      "sha256": "0e92959dcf4623e39b706198e2f0d4b9d2f4a05eed7ef888cbe448d0dab25c98",
+      "visually_inspected": true,
+      "generated_reference": true,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2778291,
+      "source_type": "previous_generated_registration_master",
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14"
+    },
+    {
+      "role": "licensed_guide_gameplay_capture",
+      "source_type": "licensed_guide_gameplay_capture",
+      "page_url": "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+      "image_url": "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/stages/jacinto_prima_a5c4e01.jpg",
+      "repository_path": "production/reference_inputs/v22/jacinto_prima_a5c4e01.jpg",
+      "sha256": "42d16e0f3c4bc0c11fbcb9688cc8f26ad5a877259995b50115fe31a1f1ffb88f",
+      "bytes": 53721,
+      "dimensions": [
+        673,
+        379
+      ],
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "used_for_generation": true,
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "accessed_date": "2026-12-14",
+      "limitations": [
+        "Capture de Gears of War 2, Acte V Tenuous Footing, entrée du gouffre avec grue à droite.",
+        "Source déjà citée dans le journal V10, téléchargée à nouveau ; les octets CDN actuels diffèrent du SHA historique 136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121.",
+        "673×379 pixels ; joueur et titre masquent une partie du premier plan, détails des façades insuffisants pour un contrôle 1:1."
+      ]
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-140a8e71-2fd2-449e-8f09-817e6dc32737.png",
+  "byte_size": 386308,
+  "image_metadata": {
+    "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+    "size_bytes": 386308,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_pixels": 1442642,
+      "fully_opaque_pixels": 282,
+      "nonzero_bbox": [
+        0,
+        137,
+        1672,
+        922
+      ],
+      "threshold_128_bbox": [
+        7,
+        564,
+        1670,
+        698
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": [],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "v22_stage_pack_manual_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Les six rôles sont présents sur le même cadre ; les repères principaux restent la ville en haut à gauche, le gouffre fumant, la passerelle effondrée et la grande grue à droite.",
+      "Le premier composite révélait un vide clair sous les structures ; l’horizon assombri et prolongé et les fondations restaurées suppriment ce vide visible.",
+      "Les deux souches de muret et poteaux courts ont été retirés de la version finale architecture pour être portés par mid ; les dalles des coins ont été retirées de floor pour être portées par foreground.",
+      "Les trois composites finaux aux décalages −10, 0 et +10 ne montrent pas de dédoublement majeur des gravats ni de trou opaque dans le cadre. Le sol reste fixe.",
+      "Couverture du sol seul continue à alpha≥240 à partir de y493,52 logique ; la ligne y545 est couverte sur toute la largeur, alpha minimum252.",
+      "Les trois composites finaux sont entièrement opaques grâce au fond far, alpha minimum255 ; cela ne constitue pas une preuve de conformité canonique."
+    ],
+    "remaining_checks": [
+      "Le master V10 est déjà une adaptation frontale de la campagne Tenuous Footing. La géométrie des collisions et le point de vue du jeu original ne sont pas reproduits à 1:1.",
+      "La capture Prima de 673×379 masque le sol avec le joueur et le titre. Les deux captures supplémentaires de 1024×575 restent secondaires, avec filigrane et angles différents ; aucun modèle HD complet n’est certifié.",
+      "Le ciel final est plus orangé et les fumées changent de densité ; les détails des façades, de la grue et des poutres sont réinterprétés.",
+      "Les corrections des fondations restaurent la continuité sous la terrasse et la grue, avec des parties auparavant cachées reconstruites ; les surfaces ne sont pas une extraction pixel-identique du master.",
+      "Le sol corrigé conserve la bande de combat, mais certaines fissures et textures fines sont lissées. Les grandes dalles des coins sont portées uniquement par foreground.",
+      "Les PNG natifs présentent de faibles résidus alpha ; aucun détourage, recadrage, redimensionnement ou nettoyage des pixels de production par script.",
+      "Cadre logique 1200×675, sol physique y545. Les dimensions natives varient de 1670 à 1672 pixels de large et 941 à 942 de haut ; seule la mise à l’échelle de rendu les normalise.",
+      "La revue couvre les composites Canvas aux décalages de caméra −10, 0 et +10. Intégration dans le prototype, acteurs, navigateur et contrôleurs restent à vérifier par la passe commune.",
+      "Aucune fidélité canonique 1:1, animation complète ou disponibilité finale en production certifiée."
+    ]
+  }
+}

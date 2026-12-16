@@ -1,0 +1,154 @@
+{
+  "id": "fahz_hivebuster_g5",
+  "subject_id": "fahz_hivebuster_g5",
+  "name": "Fahz Chutani — Hivebuster Fahz",
+  "category": "costume",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 — Operation 6",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+    "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+    "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/fahz_hivebuster_g5_record.json",
+    "record_sha256": "ca551f502b3320d103ff63fb1a34628be62bd64263927ac483898d5e2581d439",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "fahz",
+  "costume_id": "fahz_hivebuster_g5",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "sources": [
+    {
+      "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+      "image_url": "https://clan.akamai.steamstatic.com/images/35210771/f8676389b44d26696c93a3a7f128e59b293c653d.png",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Annonce officielle Gears 5 Operation 6 du 1 mars 2021 ; skin Hivebuster Fahz nommé et illustré dans la carte Sergeant de la planche Tour of Duty. Le portrait montre surtout le torse.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_0.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bytes": 3274189,
+      "sha256": "493be3d97a2424317ab74be2561cf5c0344588a733b0a6426f2a0279892b4e32",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/operation6_tour_of_duty_official.png",
+        "reference_sha256": "493be3d97a2424317ab74be2561cf5c0344588a733b0a6426f2a0279892b4e32",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=53GczcfTpH0",
+      "image_url": "https://i.ytimg.com/vi/53GczcfTpH0/maxresdefault.jpg",
+      "source_type": "secondary_in_game_capture_thumbnail",
+      "scope": "Vignette de SASxSH4DOWZ, vidéo Hivebuster Fahz du 5 mars 2021 : modèle du costume en gros plan, torse et tête. Vidéo non visionnée intégralement, seule la vignette a été inspectée.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_1.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "bytes": 146534,
+      "sha256": "5f827cba8b452c20aa2f3f006e4946aebf7e4c34dd27b32c9ed489bb4e4eb0b7",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/fahz_gameplay_thumbnail.jpg",
+        "reference_sha256": "5f827cba8b452c20aa2f3f006e4946aebf7e4c34dd27b32c9ed489bb4e4eb0b7",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://kend.artstation.com/projects/e0rE5D",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/020/582/718/large/kenneth-doyle-fahz.jpg?1568335553",
+      "source_type": "first_party_character_artist",
+      "scope": "Rendu en pied de Fahz par Kenneth Doyle, artiste du corps/textures. Modèle standard Gears 5 utilisé seulement pour identité, proportions et jambe droite prothétique, pas comme preuve de la tenue Hivebuster.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_2.jpg",
+      "dimensions": [
+        1920,
+        2538
+      ],
+      "bytes": 517645,
+      "sha256": "ec7139ea7e60dcb74c9e01571b26cc9490639139165bd53191998a8a7fd45b37",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/fahz_model_official.jpg",
+        "reference_sha256": "ec7139ea7e60dcb74c9e01571b26cc9490639139165bd53191998a8a7fd45b37",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "name": "fahz_prosthesis_ben_day.jpg",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/020/582/837/large/ben-day-daybenjamin-fahzfoot-ingame.jpg?1568336095",
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_prosthesis_ben_day.jpg",
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "sha256": "4a806dd1466ef3877eee0887adf00de6ba8544ce09b92af54010a04cc18a13f5",
+      "bytes": 276671,
+      "ok": true,
+      "id": "fahz_hivebuster_g5",
+      "page_url": "https://jdgmntday.artstation.com/projects/2xzwlg",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/582/837/large/ben-day-daybenjamin-fahzfoot-ingame.jpg?1568336095",
+      "source_type": "first_party_production_component_standard_fahz",
+      "source_author": "Ben Day / Kenneth Doyle — The Coalition",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "scope": "Prothèse standardGears5, détail géométrie/textures. Ne prouve pas le pantalon/bas du costumeHivebuster."
+    }
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+    "https://clan.akamai.steamstatic.com/images/35210771/f8676389b44d26696c93a3a7f128e59b293c653d.png",
+    "https://www.youtube.com/watch?v=53GczcfTpH0",
+    "https://i.ytimg.com/vi/53GczcfTpH0/maxresdefault.jpg",
+    "https://kend.artstation.com/projects/e0rE5D",
+    "https://cdna.artstation.com/p/assets/images/images/020/582/718/large/kenneth-doyle-fahz.jpg?1568335553",
+    "https://cdnb.artstation.com/p/assets/images/images/020/582/837/large/ben-day-daybenjamin-fahzfoot-ingame.jpg?1568336095",
+    "https://jdgmntday.artstation.com/projects/2xzwlg"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+      "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+      "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés."
+    ]
+  }
+}

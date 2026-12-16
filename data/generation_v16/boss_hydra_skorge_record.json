@@ -1,0 +1,93 @@
+{
+  "id": "boss_hydra_skorge",
+  "subject_id": "boss_hydra_skorge",
+  "name": "Hydra de Skorge",
+  "category": "boss",
+  "character_id": null,
+  "source_game": "Gears of War 2",
+  "catalog_target_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Intact complete coloured final G2 creature with all appendages, armor, turret, attachments and rider station.",
+    "Reliable rear/underside views; damaged exploded technical illustration does not supply all intact surfaces."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/boss_hydra_skorge_record.json",
+    "record_sha256": "34e6310798d48b6680e18326ddfe9dce1cdaefbd86abef73ba9afe159d703f0f",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://de45xmedrsdbp.cloudfront.net/Resources/files/GDC09_Smedberg_RenderingTechniques-1415210295.pdf",
+      "source_type": "first_party_technical_presentation",
+      "author": "Niklas Smedberg and Daniel Wright / Epic Games",
+      "current_access": "search_result_text",
+      "web_ref": "turn361031629search38",
+      "scope": "Page 12 indexes an Uber Reaver gore mesh, model Kevin Lanning, texture Chris Perna and Mike Buck. Not inspected as new image in V16. Historical V13 notes describe separated damaged pieces."
+    },
+    {
+      "page_url": "https://hawkprey.artstation.com/projects/Zex3m",
+      "source_type": "production_artist_concept",
+      "current_access": "historical_V13_record_only",
+      "scope": "Uber Reaver concept, not established as complete final G2 mount."
+    },
+    {
+      "page_url": "https://gearsofwar.fandom.com/wiki/Hydra",
+      "source_type": "community_wiki",
+      "current_access": "web_open_unavailable",
+      "web_ref": "turn870474049view3",
+      "scope": "Page search text distinguishes Ukkon and Skorge variants but no current image inspected."
+    },
+    {
+      "page_url": "https://gearsofwar.fandom.com/es/wiki/Hydra",
+      "source_type": "community_wiki_index_lead",
+      "current_access": "search_result_text",
+      "web_ref": "turn664681399search6",
+      "scope": "Text labels a Gears 2 model; no image recovered or inspected."
+    }
+  ],
+  "reference_availability": "reference_research_pending",
+  "source_urls": [
+    "https://de45xmedrsdbp.cloudfront.net/Resources/files/GDC09_Smedberg_RenderingTechniques-1415210295.pdf",
+    "https://hawkprey.artstation.com/projects/Zex3m",
+    "https://gearsofwar.fandom.com/wiki/Hydra",
+    "https://gearsofwar.fandom.com/es/wiki/Hydra"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": false,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Intact complete coloured final G2 creature with all appendages, armor, turret, attachments and rider station.",
+      "Reliable rear/underside views; damaged exploded technical illustration does not supply all intact surfaces."
+    ]
+  }
+}

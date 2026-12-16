@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.0",
+  "pass": "V17",
+  "review_date": "2026-12-14",
+  "reviewer": "references_creatures",
+  "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+  "catalog_snapshot": {
+    "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/coverage.json",
+    "sha256": "d01bacc4a31f0ac126aa74e8705d938ec12aec3aab539116d1fbe3744365aace",
+    "character_count": 57,
+    "ids": [
+      "marcus",
+      "dom",
+      "baird",
+      "cole",
+      "anya",
+      "kait",
+      "raam",
+      "skorge",
+      "myrrah",
+      "locust_drone",
+      "kantus",
+      "theron",
+      "jd",
+      "del",
+      "fahz",
+      "clayton",
+      "lizzie",
+      "hoffman",
+      "tai",
+      "dizzy",
+      "sam",
+      "paduk",
+      "sofia",
+      "gabe",
+      "sid",
+      "mikayla",
+      "reyna",
+      "lahni",
+      "keegan",
+      "mac",
+      "jack",
+      "deebee",
+      "warden",
+      "swarm_drone",
+      "ukkon",
+      "grenadier",
+      "anthony_carmine",
+      "benjamin_carmine",
+      "jace_stratton",
+      "michael_barrick",
+      "alicia_valera",
+      "minh_young_kim",
+      "ezra_loomis",
+      "bernadette_mataki",
+      "ketor_vrol",
+      "oscar_diaz",
+      "prescott",
+      "hana_cole",
+      "aaron_griffin",
+      "locust_disciple",
+      "locust_zealot",
+      "locust_sniper",
+      "boomer_tactics",
+      "adam_fenix",
+      "alex_brand",
+      "karn",
+      "mina_jinn_g4"
+    ],
+    "already_present_examples": [
+      "alicia_valera",
+      "michael_barrick",
+      "sofia",
+      "alex_brand",
+      "karn"
+    ],
+    "existing_missing_not_duplicated": [
+      "prescott",
+      "mina_jinn_g4"
+    ]
+  },
+  "summary": {
+    "new_identity_candidates": 5,
+    "ready_with_fullbody_primary_production_reference": 2,
+    "official_but_incomplete_or_low_resolution": 2,
+    "complete_primary_concept_only": 1,
+    "canonical_1to1_certified": 0,
+    "downloaded_and_visually_inspected_files": 18
+  },
+  "method": {
+    "source_pages_opened": true,
+    "download_method": "Public portfolio / publisher pages opened in cloud browser; displayed image links downloaded with downloadMedia. Bytes copied unchanged to scratch. Direct HTTP attempts returned 403; no proxy, fingerprint or access-control alteration.",
+    "image_review": "Local view_image for each downloaded source. No source pixels modified.",
+    "limitations": "Readiness means enough primary reference coverage for a faithful attempt, not a 1:1 certification of any generated image. Production renders and game screenshots are distinguished from concepts."
+  },
+  "candidates": [
+    {
+      "proposed_id": "lucas_reyes",
+      "name": "Lucas Reyes",
+      "source_game": "Gears of War: E-Day",
+      "catalog_absent": true,
+      "status": "ready_primary_production_fullbody",
+      "source_type": "production_artist_character_model_renders",
+      "source_page": "https://vincerizzi.artstation.com/projects/o00XxB",
+      "source_author": "Vince Rizzi",
+      "source_page_opened": true,
+      "primary_production_attribution": "Author credits his high-poly body and head, textures and materials; colleagues at The Coalition for weapons/rigging, Airship for hair, Mindwalk for low-poly/UVs/baking, Aryan Hanbeck art direction.",
+      "identity_confirmation_url": "https://news.xbox.com/en-us/2026/06/07/gears-of-war-eday-direct-xbox-games-showcase-2026/",
+      "identity_confirmation": "Official Xbox article names Lucas Reyes as a new E-Day playable character, cadet/communications officer.",
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_003.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/189/035/large/vince-rizzi-lucas-003.webp?1791912712",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/acdf8999-e9d2-4d20-ae1d-d98b7d2e90af",
+          "bytes": 243504,
+          "dimensions": [
+            1920,
+            1831
+          ],
+          "sha256": "4544de1583e24703b36079839cb3540bdd7499a5b1a4a1ec5fcfe7bf679074f1",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Front three-quarter aiming stance",
+          "coverage": "Complete cap/antenna-to-boots silhouette; weapon obscures some chest.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_002.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/188/722/large/vince-rizzi-lucas-002.webp?1791912013",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/aa278213-2c10-4c66-bc04-9f4b7b63b7f7",
+          "bytes": 213534,
+          "dimensions": [
+            1920,
+            1623
+          ],
+          "sha256": "e96e70eebe8891c1ef45b73f34cf87b5cc64cdaea27e62a232895ff321830c83",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Front upperbody",
+          "coverage": "Face, cap, chest/shoulder arrangement; legs absent.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/lucas_rizzi_006.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/189/594/large/vince-rizzi-lucas-006.webp?1791913750",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/b061cdd1-a6e8-427c-a57b-8b6fac5fc533",
+          "bytes": 263218,
+          "dimensions": [
+            1920,
+            2079
+          ],
+          "sha256": "55c3d5e5747d15e93e132b6df4a1a7eaa7462af12edbdc5a07639f0ca7441c28",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Three-quarter upperbody",
+          "coverage": "Head, cap, radio/bracer, armor color/materials; knees and feet absent.",
+          "primary_source": true
+        }
+      ],
+      "preferred_generation_references": [
+        "lucas_rizzi_003.webp",
+        "lucas_rizzi_002.webp",
+        "lucas_rizzi_006.webp"
+      ],
+      "design_invariants": [
+        "Young clean-shaven medium-brown face under olive military cap with circular badge; preserve source facial proportions.",
+        "Compact radio/headset and tall thin antenna behind head; source asymmetry is required.",
+        "Heavy blue/gunmetal COG chest and shoulder armor, white central COG skull/cog; two circular chest fittings, ribbed dark undersuit.",
+        "Electronic rectangular screen and keypad on ANATOMICAL RIGHT forearm; do not mirror it to the left.",
+        "Olive-brown lower uniform, round central belt buckle with large side pouches; source-specific asymmetric thigh plates/straps.",
+        "Bulky knee pads and blue/gunmetal armored boots with multiple straps and low orange/yellow marking; complete soles visible in 003.",
+        "003 weapon has a LONG SOLID BAYONET blade, not a chainsaw. Preserve that exact weapon geometry if retained."
+      ],
+      "limits": [
+        "No back view inspected.",
+        "Exact chest surface partly hidden by weapon in fullbody source; use upperbody renders only for covered source-compatible details.",
+        "E-Day identity and production renders are verified; no universal or final-release 1:1 certification follows from portfolio availability.",
+        "Do not import haircut or clothes from early Kev Chu concept into the capped production model."
+      ],
+      "recommended_prompt": "Use lucas_rizzi_003 as the primary exact pose and silhouette guide for Lucas Reyes from Gears of War: E-Day. Reproduce the complete figure including olive cap, radio antenna, blue/gunmetal COG armor, brown olive uniform, asymmetric thigh gear, very heavy armored boots and the exact bayonet rifle in this render. Preserve the character face using 002 and 006; preserve the communications screen on his anatomical RIGHT forearm. Keep the complete figure within the canvas with clear transparent margins above antenna and below soles; remove surrounding stage and branding while preserving the subject. Do not invent rear equipment, replace the bayonet with a chainsaw, mirror asymmetry or blend concept costumes. Treat the result as a candidate for visual QA, not as certified 1:1."
+    },
+    {
+      "proposed_id": "mags_carter",
+      "name": "Mags Carter",
+      "source_game": "Gears of War: E-Day",
+      "catalog_absent": true,
+      "status": "ready_primary_production_fullbody",
+      "source_type": "production_artist_character_model_renders_and_game_screenshots",
+      "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+      "source_author": "Vinicius Favero",
+      "source_page_opened": true,
+      "primary_production_attribution": "Author credits modeling and textures for Mags Carter; Aryan Hanbeck art direction, Pierre-Olivier Levesque character lead and Marco Menco head base.",
+      "identity_confirmation_url": "https://news.xbox.com/en-us/2026/06/07/gears-of-war-eday-direct-xbox-games-showcase-2026/",
+      "identity_confirmation": "Official Xbox article names Mags Carter as a new E-Day playable character and former Gear from Kalona.",
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_005.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 199260,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "bafae6df324922223002d55624d4c7394b1220fc72b009f1f10ef1c8aad1a5c3",
+          "visually_inspected": true,
+          "view": "Front fullbody aiming stance",
+          "coverage": "Complete hair-to-boots with margins; weapon obscures some face/chest.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_006.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/505/large/vinicius-favero-mags006.webp?1792657848",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 198214,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "6b72aa9965312ad631111634b7abf183832fe1617219c542e545d9a35edd807b",
+          "visually_inspected": true,
+          "view": "Back fullbody aiming stance",
+          "coverage": "Complete rear armor, pouches, trousers, legs and boots.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/fe24a64e-f5ce-4fac-9441-1d38103149e7",
+          "bytes": 300018,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Front three-quarter upperbody without raised weapon",
+          "coverage": "Clear face, short hair, chest tally marks, shoulder construction.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_001.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/490/large/vinicius-favero-mags001.webp?1792657818",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/56dad579-cb52-4006-86d3-14980a3ee4f1",
+          "bytes": 315548,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "cfea8f06bb815aeeddc6a7ca09bc4f482b272299c6644b95c85ac2e275a414c7",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Front upperbody holding weapon",
+          "coverage": "Face and chest; hands appear bare in this pose, unlike gloved aiming 004/005.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_003.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/497/large/vinicius-favero-mags003.webp?1792657829",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/c72166a7-1b1c-4356-998d-d9edbf696ad1",
+          "bytes": 290722,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "d2a3654c7884e6fd898d4a2b6a4abe57e7e85b15107516af0c1c45d4c6a9c8de",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Rear three-quarter upperbody",
+          "coverage": "Back construction and weapon side; legs absent.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_004.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/498/large/vinicius-favero-mags004.webp?1792657837",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 306540,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "d634ffba5a950eef837786f23b40c018e37e71e3ac26ec914f036071d9cea9c7",
+          "visually_inspected": true,
+          "view": "Front aiming upperbody",
+          "coverage": "Exact weapon and gloved hands for 005; legs absent.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_007.webp",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/508/large/vinicius-favero-mags007.webp?1792657854",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 163186,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "600e928eb51d34e69d0fc68652fa1765f20a0e01c0e25f5357ba472d32936495",
+          "visually_inspected": true,
+          "view": "Cinematic MIRROR image",
+          "coverage": "Facial corroboration only; chest side placement reversed by reflection. Exclude from generation set.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_008.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/509/large/vinicius-favero-mags008.webp?1792657859",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 179314,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "3dd40dc4a46ff03cf37e589a86b06326bf4866436992a01be76f51eb053c6f18",
+          "visually_inspected": true,
+          "view": "Cinematic front upperbody",
+          "coverage": "Corroborates chest markings and material wear; legs absent.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_009.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/511/large/vinicius-favero-mags009.webp?1792657865",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 153602,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "62406f3f834cf6551b0212a22715e23f318e0664c5d2eaea8ef2ba4338117bb6",
+          "visually_inspected": true,
+          "view": "Cinematic rear upperbody",
+          "coverage": "Corroborates back blue lights; legs absent.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_010.webp",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/515/large/vinicius-favero-mags010.webp?1792657871",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 209350,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "a767dbfc960d726e9bfaa21770386058f144bbad95483bebf00453e566cb8a55",
+          "visually_inspected": true,
+          "view": "Cinematic front upperbody",
+          "coverage": "Corroborates face/chest and side placement; legs absent.",
+          "primary_source": true
+        }
+      ],
+      "preferred_generation_references": [
+        "mags_favero_005.webp",
+        "mags_favero_002.webp",
+        "mags_favero_006.webp"
+      ],
+      "design_invariants": [
+        "Short close-cropped dark brown hair with lighter tips, broad eyebrows, brown-green eyes and freckled textured complexion; preserve source facial geometry.",
+        "Battered off-white/silver heavy armor over tan-brown uniform with short rolled sleeves and exposed muscular forearms.",
+        "Two large dark circular chest covers: yellow chevron/cog emblem on ANATOMICAL RIGHT, scratched tally groups on ANATOMICAL LEFT. Preserve source strokes and placement.",
+        "Central small skull/cog at lower sternum, curved hoses along lower chest, compact shoulder plates and high back collar.",
+        "Round silver belt center, brown leather/canvas pouches around waist and thighs, brown quilted/tight-woven trousers.",
+        "Off-white knee protection and tall heavy off-white armored boots with side buckles and dark brown soles, complete in 005/006.",
+        "Back has central vertical blue light and paired clusters of three small blue lights; precise rear pouch/canister arrangement shown in 006.",
+        "Aiming 005 carries the distinctive chainsaw-equipped rifle shown in 004, with curved lower saw and metal housings."
+      ],
+      "limits": [
+        "007 is a mirror reflection, unsuitable as left/right reference.",
+        "Hand covering varies across artist renders: 001 bare fingers, 004/005 gloves. Choose 005 gloved aiming configuration consistently.",
+        "Do not use unused Kev Chu grenadier concepts or early casual designs as final model details.",
+        "Complete front and back exist, but no orthographic turntable or final in-engine 360 was reviewed; fidelity remains to be visually assessed per output."
+      ],
+      "recommended_prompt": "Create Mags Carter from Gears of War: E-Day using Favero 005 as the exact fullbody aiming pose, proportions, off-white worn armor, brown uniform, gloved hands and chainsaw rifle. Use 002 only to preserve the face, short hair and unobstructed chest design, and 006 for rear details that remain visible. Maintain yellow chevron/cog on anatomical RIGHT chest circle and tally scratches on anatomical LEFT; do not mirror. Preserve the broad armored boots and all soles, with clear transparent margins above head and below feet. Do not use mirrored frame 007, merge unused concept armor, embellish insignia or invent skin details. Candidate requires visual QA; do not claim certified 1:1."
+    },
+    {
+      "proposed_id": "gary_carmine",
+      "name": "Gary Carmine",
+      "source_game": "Gears of War 4",
+      "catalog_absent": true,
+      "status": "research_only_primary_partial_low_resolution",
+      "source_type": "official_publisher_promotional_render",
+      "source_page": "https://news.xbox.com/en-us/2016/11/04/celebrating-10-years-of-gears/amp/",
+      "source_author": "Liam Ashley, Community Manager, The Coalition / Xbox Wire",
+      "source_page_opened": true,
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/gary_official_anniversary.jpg",
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/10YOG_Wire_300-small-1.jpg",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 88499,
+          "dimensions": [
+            300,
+            300
+          ],
+          "sha256": "3feffc38db4fa47060b41fa61989eed13858ce3b93753d840bc8804a2880e149",
+          "visually_inspected": true,
+          "view": "Anniversary pack promotional composite",
+          "coverage": "300×300: head, upper torso and arms; lower body hidden by box/branding.",
+          "primary_source": true
+        }
+      ],
+      "design_invariants_observed": [
+        "Tall brown trapper hat/ear flaps, bright blue goggles and lower-face mask.",
+        "Sleeveless blue-gray long vest over dark shirt; bare upper arms, dark upper-arm band and wrist/hand gear.",
+        "Diagonal light-blue strap detail; weapon and pack obscure waist/lower body."
+      ],
+      "limits": [
+        "No complete primary reference found in this pass.",
+        "Do not infer trousers, knees, boots, tattoos or vest back from this small promotional crop.",
+        "Gears 5 rerelease must be tracked separately if used; no silent G4/G5 substitution.",
+        "Fan drawings, GTA/Workshop ports, custom miniatures and COG fan variants excluded as primary references."
+      ],
+      "recommended_prompt": null,
+      "next_action": "Obtain a fullbody official G4 render or readable official capture plus rear/tattoo details before attempting faithful fullbody production."
+    },
+    {
+      "proposed_id": "jermad",
+      "name": "Krav Jermad",
+      "source_game": "Gears 5",
+      "catalog_absent": true,
+      "status": "research_only_primary_incomplete_low_subject_resolution",
+      "source_type": "official_publisher_character_card_and_gameplay_promotional_screenshot",
+      "source_page": "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+      "additional_source_page": "https://store.steampowered.com/news/posts/?enddate=1575941893&feed=steam_community_announcements",
+      "source_author": "The Coalition / Xbox Wire; official Gears 5 Steam news, Operation 2: Free For All, 9 December 2019, signed TC",
+      "source_page_opened": true,
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/jermad_official_lineup.png",
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2019/12/Gears5_12-19_Ops2_CharacterLineUp_Cards_V2.png",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 678129,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "sha256": "7197a25e1e776033d7e371e979b862fa0607f5d15ceb3b08a4171c10a8382170",
+          "visually_inspected": true,
+          "view": "Character lineup card",
+          "coverage": "1920×1080 overall, Jermad only one small head/torso card; no legs.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/jermad_steam_official.jpg",
+          "url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "bytes": 396890,
+          "dimensions": [
+            1024,
+            576
+          ],
+          "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+          "visually_inspected": true,
+          "view": "Gameplay promotional scene beside Locust Drone",
+          "coverage": "1024×576 overall; Jermad near full silhouette but ~200×330 subject, feet partly obscured by foreground ledge; shadowed and weapon-occluded.",
+          "primary_source": true
+        }
+      ],
+      "design_invariants_observed": [
+        "Gray armored headgear with large bright red circular monocle, exposed toothed Locust mouth.",
+        "Brown-gray cloth wrapping around neck and hanging over chest/side.",
+        "Segmented dark metal armor with red horizontal lights on upper arms and red belt lights; gray scaled skin visible between plates.",
+        "Steam screenshot shows hanging segmented waist strips, thigh/knee protection and lower-leg armor, but details and feet are not resolved."
+      ],
+      "limits": [
+        "Both sources are canonical Gears 5 base Jermad, but no clean complete high-resolution production reference found.",
+        "No inference of concealed soles, back cloth or armor plate layout.",
+        "Do not replace base outfit with Chrome Steel paid skin or comic interpretation."
+      ],
+      "recommended_prompt": null,
+      "next_action": "Obtain clean fullbody final-model reference or higher-resolution official frame before generation."
+    },
+    {
+      "proposed_id": "niles_samson_robot_g5",
+      "name": "Niles Samson — robot incarnation",
+      "source_game": "Gears 5",
+      "catalog_absent": true,
+      "status": "documented_primary_concept_only_not_final_model",
+      "source_type": "production_artist_concept_design",
+      "source_page": "https://facosta.artstation.com/projects/YaZWRq",
+      "source_author": "Fernando Acosta",
+      "source_page_opened": true,
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/niles_robot_concept_01.jpg",
+          "url": "https://cdna.artstation.com/p/assets/images/images/020/489/182/large/fernando-acosta-gears-5-char-facosta-nilesrobot-01.jpg?1567981642",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/128b30e5-1c96-416d-86d8-9e74ae40b4b5",
+          "bytes": 320601,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "sha256": "2c36392f4b92db9c0605b7067fc2ad9ebd3d60fbcc507e31bdc6598d84c97031",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Detailed concept with color hero, front/side and arm mechanism",
+          "coverage": "Complete robot design, wheels and appendages.",
+          "primary_source": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/niles_robot_concept_02.jpg",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/020/489/181/large/fernando-acosta-gears-5-char-facosta-nilesrobot-02.jpg?1567981640",
+          "downloaded": true,
+          "download_method": "public_browser_media_download",
+          "download_path": "/opt/codex/downloads/4ad9c192-4ed0-4db1-a0ad-ebb9c2d5a10f/9b69a163-98f0-49de-b89c-c6582ad3ee43",
+          "bytes": 351415,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "sha256": "3787902777c079401853f496a5744984a78873d5e3b63e631cf625c287bcb4de",
+          "previous_direct_http_error": "HTTP Error 403: Forbidden",
+          "visually_inspected": true,
+          "view": "Early silhouettes A–J",
+          "coverage": "Ten distinct explorations; do not combine or treat as final variants.",
+          "primary_source": true
+        }
+      ],
+      "design_invariants_observed": [
+        "Specific robot/terminal body, not the human Niles: tall cabinet with CRT face screen and three small upper protrusions.",
+        "Color concept 01 is dark olive with copper/brown framing, panel seams, exposed hinges and small side lamps.",
+        "Front arm tray slides from cabinet and holds folded jointed tool arms; wheel struts articulate beneath body.",
+        "02 contains radically different treaded/cylindrical/monitor-on-stalk proposals; 01 refines design C."
+      ],
+      "limits": [
+        "Primary concept is complete, but final in-game model match has not been verified.",
+        "No permission to certify concept fidelity as canonical final design.",
+        "Outside current priority once Lucas/Mags final character references are available."
+      ],
+      "recommended_prompt": null,
+      "next_action": "Retain research only; require primary final screenshot/model comparison before production."
+    }
+  ],
+  "benjamin_g2_review": {
+    "status": "no_better_complete_primary_found",
+    "existing_reference": "V16 official guide page 35 head/torso remains the established G2 source.",
+    "excluded_candidate": "https://waveofdoom.artstation.com/projects/Z5X4ww",
+    "excluded_reason": "Personal helmet study / fan work, not primary production. No substitution with Gears 5."
+  },
+  "excluded_concept_usage": [
+    {
+      "url": "https://bananachu.artstation.com/projects/ayygyL",
+      "reason": "Kev Chu Mags development concepts include explicitly unused grenadier armor and early casual sketches; do not merge into Favero model."
+    },
+    {
+      "url": "https://bananachu.artstation.com/projects/zzz5z2",
+      "reason": "Lucas early concept may corroborate development history; Rizzi cap/radio production target takes precedence."
+    }
+  ],
+  "repo_edits": false,
+  "images_generated": false
+}

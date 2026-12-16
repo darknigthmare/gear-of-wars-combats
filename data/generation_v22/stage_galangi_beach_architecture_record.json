@@ -1,0 +1,225 @@
+{
+  "id": "stage_galangi_beach_architecture",
+  "subject_id": "stage_galangi_beach",
+  "name": "Galangi — plage · architecture",
+  "category": "stage",
+  "source_game": "Gears 5 — Hivebusters",
+  "variant": "Galangi plage — calque architecture",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continuer les personnages, costumes et stages manquants avec une fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+    "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+    "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+    "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+    "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+    "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+    "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+    "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v11/stage_galangi_beach_record.json",
+    "record_sha256": "076688f394ebff870d2613bb26d2ca8148b72fb300899baf0a43d90f1648b1eb"
+  },
+  "layer_id": "stage_galangi_beach_architecture",
+  "layer_role": "architecture",
+  "composition_id": "stage_galangi_beach_v22",
+  "z": 3,
+  "parallax_x": 0.36,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "render_opacity": 1,
+  "source_master_path": "assets/stages_v11/stage_galangi_beach.png",
+  "source_review": "docs/references/stage_galangi_beach_review_v22.json",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "galangi_architecture_1",
+      "prompt": "Use case: precise-object-edit. Asset type: one independently registered layer for the 2D fighting-game stage Galangi beach, Gears 5 Hivebusters.\nInput image 1 is the existing stage master: authoritative composition, camera, scale and object positions. Input image 2 is the inspected production cinematic screenshot by Bruno Afonseca: corroborates coastal rock, beige sand, jungle palm species, charred stumps and the muted lighting; do not copy its oblique camera, characters, green venom, credits or logo.\nPreserve the exact wide 16:9 master framing. Think in fixed logical coordinates 1200x675 mapped to the whole image. No crop, zoom, recentering, new perspective, collage or sprite sheet. Realistic detailed game environment materials matching the master. No characters, weapons, HUD, writing, borders or watermark. This is a layer extraction/reconstruction of the existing lateral adaptation, not a new composition.\nProduce ONLY the ARCHITECTURE layer of natural landmarks on true transparent background. Extract the master's distinctive large curved palm at left including its canopy exiting the top edge (trunk base around x260,y265), the massive dark coastal basalt ledges below it from left through x600 at y260-435, the recognisable tall front palm cluster along the right x870-1199 from top to about y430, and the medium curved palm around x710,y280 with its roots and small adjacent mossy rocks. Preserve all exact silhouettes, scale, lighting and registration. The word architecture here means these natural rock/palm landmarks, not any buildings. Remove the distant sky and dense distant jungle backdrop, ocean water, all burning stumps, the fallen foreground log, all sand and fine foreground leaf debris. The region below logical y455 must be fully transparent. Preserve open spaces between trunks and palm fronds as alpha, not painted gray, black or green. No new palms, no extra boulders, no architecture.",
+      "prompt_sha256": "3130dd3cf43c6c8dfe1cb67567883ba77fc3829ba3ebc057a450b32f60133dbc",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+          "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+          "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "primary_production_cinematic_screenshot",
+          "page_url": "https://bruno.artstation.com/projects/L3BZev",
+          "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+          "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+          "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+          "bytes": 79759,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14",
+          "preserved_native_reference": true,
+          "historical_reference_rearchived": true,
+          "limitations": [
+            "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+          ]
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-20a70b8e-a8f5-43ed-b4cb-b2262f5ebf63.png",
+      "native_output_sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+      "repository_output": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Asset type: one independently registered layer for the 2D fighting-game stage Galangi beach, Gears 5 Hivebusters.\nInput image 1 is the existing stage master: authoritative composition, camera, scale and object positions. Input image 2 is the inspected production cinematic screenshot by Bruno Afonseca: corroborates coastal rock, beige sand, jungle palm species, charred stumps and the muted lighting; do not copy its oblique camera, characters, green venom, credits or logo.\nPreserve the exact wide 16:9 master framing. Think in fixed logical coordinates 1200x675 mapped to the whole image. No crop, zoom, recentering, new perspective, collage or sprite sheet. Realistic detailed game environment materials matching the master. No characters, weapons, HUD, writing, borders or watermark. This is a layer extraction/reconstruction of the existing lateral adaptation, not a new composition.\nProduce ONLY the ARCHITECTURE layer of natural landmarks on true transparent background. Extract the master's distinctive large curved palm at left including its canopy exiting the top edge (trunk base around x260,y265), the massive dark coastal basalt ledges below it from left through x600 at y260-435, the recognisable tall front palm cluster along the right x870-1199 from top to about y430, and the medium curved palm around x710,y280 with its roots and small adjacent mossy rocks. Preserve all exact silhouettes, scale, lighting and registration. The word architecture here means these natural rock/palm landmarks, not any buildings. Remove the distant sky and dense distant jungle backdrop, ocean water, all burning stumps, the fallen foreground log, all sand and fine foreground leaf debris. The region below logical y455 must be fully transparent. Preserve open spaces between trunks and palm fronds as alpha, not painted gray, black or green. No new palms, no extra boulders, no architecture.",
+  "prompt_sha256": "3130dd3cf43c6c8dfe1cb67567883ba77fc3829ba3ebc057a450b32f60133dbc",
+  "sources": [
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "page_url": "https://bruno.artstation.com/projects/L3BZev",
+      "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+      "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+      "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "preserved_native_reference": true,
+      "historical_reference_rearchived": true,
+      "limitations": [
+        "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://bruno.artstation.com/projects/L3BZev"
+  ],
+  "reference_inputs": [
+    {
+      "role": "registration_master",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+      "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+      "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+      "visually_inspected": true,
+      "generated_reference": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14"
+    },
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "page_url": "https://bruno.artstation.com/projects/L3BZev",
+      "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+      "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+      "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "preserved_native_reference": true,
+      "historical_reference_rearchived": true,
+      "limitations": [
+        "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+      ]
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-20a70b8e-a8f5-43ed-b4cb-b2262f5ebf63.png",
+  "qa_selected_output_sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+  "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 1563370,
+  "image_metadata": {
+    "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+    "size_bytes": 1563370,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.5901618597173386,
+      "near_opaque_fraction_alpha_ge_240": 0.3049132828503489,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        0,
+        1671,
+        601
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": [],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Les deux souches, le palmier courbe gauche, les rochers côtiers et les palmiers droits restent présents.",
+      "Le raccord arrière du sable est fermé dans le composite final.",
+      "Le palmier moyen du centre droit n’est plus dupliqué dans horizon."
+    ],
+    "remaining_checks": [
+      "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+      "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+      "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+      "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+      "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+      "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+      "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+      "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+    ],
+    "independent_review": {
+      "path": "docs/qa_v22/galangi_independent_review.json",
+      "sha256": "6cf46fd2e937e6c2bf9b58111090229c74ca7e85b00ffada0bcdbd61bd9803d2",
+      "reviewer": "v22_characters"
+    }
+  }
+}

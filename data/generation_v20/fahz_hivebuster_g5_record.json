@@ -1,0 +1,81 @@
+{
+  "id": "fahz_hivebuster_g5",
+  "subject_id": "fahz_hivebuster_g5",
+  "name": "Fahz Chutani — Hivebuster Fahz",
+  "category": "costume",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 — Operation 6",
+  "variant_relation": "target_version_unconfirmed",
+  "purpose": "costume_reference_fullbody",
+  "character_id": "fahz",
+  "costume_id": "fahz_hivebuster_g5",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "source_review": "docs/references/costumes_review_v20.json",
+  "user_request": "Continue — personnages, costumes et stages manquants avec fidélité 1:1 visée",
+  "previous_attempt": {
+    "record": "data/generation_v18/fahz_hivebuster_g5_record.json",
+    "record_sha256": "6c99ddc1923882fb822c35ed139750d7b64ebc345a95eb5168bfccfe3532e890",
+    "status": "reference_research_pending"
+  },
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+    "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+    "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+    "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération."
+  ],
+  "sources": [
+    {
+      "id": "fahz_hivebuster_g5",
+      "source_type": "search_of_exact_costume_and_official_announcement",
+      "page_url": "https://store.steampowered.com/news/posts/?appgroupname=Gears+5&appids=1097840&enddate=1617721047&feed=steam_community_announcements",
+      "web_source_refs": [
+        "turn494043313search2",
+        "turn962777343youtube37"
+      ],
+      "known_video_url": "https://www.youtube.com/watch?v=53GczcfTpH0",
+      "video_opened_this_pass": false,
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération."
+    }
+  ],
+  "reference_inputs": [],
+  "reference_images": [],
+  "new_evidence": [],
+  "research_leads": [
+    {
+      "id": "fahz_hivebuster_g5",
+      "source_type": "search_of_exact_costume_and_official_announcement",
+      "page_url": "https://store.steampowered.com/news/posts/?appgroupname=Gears+5&appids=1097840&enddate=1617721047&feed=steam_community_announcements",
+      "web_source_refs": [
+        "turn494043313search2",
+        "turn962777343youtube37"
+      ],
+      "known_video_url": "https://www.youtube.com/watch?v=53GczcfTpH0",
+      "video_opened_this_pass": false,
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération."
+    }
+  ],
+  "notes": [
+    "Recherche V20 effectuée, sans nouvelle preuve visuelle complète qualifiante.",
+    "Les sources antérieures restent dans les journaux précédents ; aucune réinspection visuelle implicite de ces images en V20.",
+    "Aucun appel de génération, aucun PNG attribué et aucune substitution d’édition."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false
+}

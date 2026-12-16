@@ -1,0 +1,145 @@
+{
+  "id": "prescott",
+  "subject_id": "prescott",
+  "name": "Chairman Prescott",
+  "category": "character",
+  "character_id": "prescott",
+  "source_game": "Gears 5 — Armored Prescott",
+  "catalog_target_game": "Gears 5 — Armored Prescott",
+  "variant": "Gears 5 — Armored Prescott Operation 6",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "blocked_generator_refusal",
+  "generation_status": "blocked_generator_refusal",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "blocked_generator_refusal",
+  "reference_limitations": [
+    "Variante Armored Prescott Gears 5 explicitement conservée; ne prouve pas sa tenue civile des épisodes antérieurs.",
+    "Référence partielle : bas du corps non observé."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/prescott_record.json",
+    "record_sha256": "59cc357c720893b970c3f9c0815f19eba5e24bd5ab11a964700b5fa1d818a09d",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": null,
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Refus du seul essai initial V16; aucune reformulation ni changement de moteur après ce refus dans cette passe."
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE fixed full-body character sprite for a 2D fighting game, not an animation.\nPrimary request: Richard Prescott, specifically ARMORED PRESCOTT from Gears 5 Operation 6. Use the supplied official Gears 5 image as the visual identity reference: match his older narrow aristocratic face, receding short dark hair graying at temples, prominent long nose, stern expression, small dark chin beard, and his armor rather than Marcus or Baird.\nSubject: one human male in the official slate gray and dark blue Armored Prescott COG armor, asymmetrical detailed metal chest plate, blue illuminated panels, dark gray collared undershirt with sleeves rolled to elbow, muscular forearms, armored gloves, utilitarian tan-gray pants, pouch belt, kneepads and heavy armored boots. Carry the Longshot rifle visible in the official image at low ready with both hands; preserve recognizable gun geometry.\nPose: calm, planted combat-ready guard, three-quarter SIDE view facing screen RIGHT. Entire head, boots and rifle inside image. One pose only.\nFraming: portrait full-body with at least EIGHT PERCENT EMPTY TRANSPARENT MARGIN above the head and below the boots and on either side. Do not let any part approach the canvas edge. Character occupies no more than 84% of image height.\nStyle: detailed realistic Gears materials translated into high-end hand-painted 2D game cutout, crisp textures and readable silhouette, neutral studio light.\nBackground: genuinely transparent alpha, no ground plane, no shadow cast outside the silhouette, no smoky aura, no haze, no vignette, no frame, no text. Fully opaque human and equipment except edge antialiasing.\nConstraints: exact version cues from reference; no generic replacement soldier, no helmet, no bandanna, no duplicate, no animation, no spritesheet, no collage, no extra people, no effects. Single intact character.",
+  "prompt_sha256": "dd6d3407ede82136aa1f4826de512a3e4abf28f965e2eef8ea98b8ad3da227f7",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/characters/prescott_g5_official.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": true,
+  "reference_inputs": [
+    {
+      "page_url": "https://secam_station.artstation.com/projects/q9ydPz",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "source_type": "first_party_rigging_artist",
+      "scope": "Armored Prescott Gears 5, présentation du rig par Sébastien Camrrubi. Torse/bras et arme visibles, jambes hors champ.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/characters/prescott_g5_official.jpg",
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://secam_station.artstation.com/projects/q9ydPz",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "source_type": "first_party_rigging_artist",
+      "scope": "Armored Prescott Gears 5, présentation du rig par Sébastien Camrrubi. Torse/bras et arme visibles, jambes hors champ.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/characters/prescott_g5_official.jpg",
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE fixed full-body character sprite for a 2D fighting game, not an animation.\nPrimary request: Richard Prescott, specifically ARMORED PRESCOTT from Gears 5 Operation 6. Use the supplied official Gears 5 image as the visual identity reference: match his older narrow aristocratic face, receding short dark hair graying at temples, prominent long nose, stern expression, small dark chin beard, and his armor rather than Marcus or Baird.\nSubject: one human male in the official slate gray and dark blue Armored Prescott COG armor, asymmetrical detailed metal chest plate, blue illuminated panels, dark gray collared undershirt with sleeves rolled to elbow, muscular forearms, armored gloves, utilitarian tan-gray pants, pouch belt, kneepads and heavy armored boots. Carry the Longshot rifle visible in the official image at low ready with both hands; preserve recognizable gun geometry.\nPose: calm, planted combat-ready guard, three-quarter SIDE view facing screen RIGHT. Entire head, boots and rifle inside image. One pose only.\nFraming: portrait full-body with at least EIGHT PERCENT EMPTY TRANSPARENT MARGIN above the head and below the boots and on either side. Do not let any part approach the canvas edge. Character occupies no more than 84% of image height.\nStyle: detailed realistic Gears materials translated into high-end hand-painted 2D game cutout, crisp textures and readable silhouette, neutral studio light.\nBackground: genuinely transparent alpha, no ground plane, no shadow cast outside the silhouette, no smoky aura, no haze, no vignette, no frame, no text. Fully opaque human and equipment except edge antialiasing.\nConstraints: exact version cues from reference; no generic replacement soldier, no helmet, no bandanna, no duplicate, no animation, no spritesheet, no collage, no extra people, no effects. Single intact character.",
+      "prompt_sha256": "dd6d3407ede82136aa1f4826de512a3e4abf28f965e2eef8ea98b8ad3da227f7",
+      "reference_inputs": [
+        {
+          "page_url": "https://secam_station.artstation.com/projects/q9ydPz",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+          "source_type": "first_party_rigging_artist",
+          "scope": "Armored Prescott Gears 5, présentation du rig par Sébastien Camrrubi. Torse/bras et arme visibles, jambes hors champ.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/characters/prescott_g5_official.jpg",
+          "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "1c073df0-b52d-447a-9b01-08dd3c27d237",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1c073df0-b52d-447a-9b01-08dd3c27d237.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "other"
+    ],
+    "request_id": "1c073df0-b52d-447a-9b01-08dd3c27d237",
+    "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1c073df0-b52d-447a-9b01-08dd3c27d237.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  "source_urls": [
+    "https://secam_station.artstation.com/projects/q9ydPz",
+    "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Variante Armored Prescott Gears 5 explicitement conservée; ne prouve pas sa tenue civile des épisodes antérieurs.",
+      "Référence partielle : bas du corps non observé."
+    ]
+  }
+}

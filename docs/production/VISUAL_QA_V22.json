@@ -1,0 +1,690 @@
+{
+  "schema_version": 2,
+  "pass": "V22",
+  "date": "2026-12-14",
+  "status": "reviewed_static_candidates_with_documented_fidelity_limits",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "new_active_images": 13,
+  "new_archived_revisions": 8,
+  "native_source_pixels_modified": false,
+  "reports_sha256": {
+    "docs/references/characters_review_v22.json": "1fed6909a28a8cbbecf4652842782800f88650c02e073083cabce234a54adc63",
+    "docs/references/costumes_review_v22.json": "2da0a78cccabd0c9b11a9c512aa563da9fcce5f36394cf9caf17c631e34c9c5d",
+    "docs/references/stage_jacinto_review_v22.json": "3d815b40f209aec75d454155c25b442b81d27aed34048cc0ef0c0dc8e1a4db55",
+    "docs/references/stage_galangi_beach_review_v22.json": "1d6be1c6958cf70c4288a2ae6ad3b7a94e71945c6e54ec917a2bd846cb5a48c9",
+    "docs/qa_v22/galangi_independent_review.json": "6cf46fd2e937e6c2bf9b58111090229c74ca7e85b00ffada0bcdbd61bd9803d2",
+    "docs/qa_v22/jacinto_render_report.json": "e9ae2c7b4aafc4685bd080763a580b42b08a3396155d5a5ec1df9f2a1423447f",
+    "docs/qa_v22/jacinto_floor_metrics.json": "818944c75665ba6f90e4aed5b6dc58cd079e90e6295d1e813dc9afd3527a18f8",
+    "docs/qa_v22/render-report-v22.json": "b5e79db725e69b5f867dad0a669a7e972144909f5be557286c173b655a1ae075",
+    "docs/qa_v22/build-report-v22.json": "c71d1c98ff5d878c8e202835fdc196fd2dc5844a97a9bd2179f26a99a532cf1c",
+    "docs/qa_v22/runtime_visual_review.json": "b8bc2bb45d3ef4ae826cd69035022879ad954d084b0171b29fc63e7a804a83f5",
+    "docs/qa_v22/root_runtime_review.json": "26488f386c0f4df1f02407acf2a5fe1d228bd91322dafe1ddedbbb33e9699cf0",
+    "docs/qa_v22/native_output_accounting.json": "3557240d9769eed8e148546e0c616cf80ead9b0dab52384d767622d5a79f5121",
+    "docs/qa_v22/tests-summary-v22.json": "a60b97af05970317ae14e96a934d82c0bc25aed73c7ec38b900a3569bfe7c1fb",
+    "docs/qa_v22/standalone_cleanup_v22.json": "0151d21379c6473762413673025ea51a3ced0011f71c972b529bd2bb2cf6a772"
+  },
+  "runtime_capture_count": 24,
+  "runtime_unique_captures_visually_inspected": 13,
+  "root_captures_visually_inspected": 3,
+  "root_captures_are_subset_of_thirteen": true,
+  "historical_stage_captures_automatically_checked_not_visually_reviewed_this_pass": 11,
+  "runtime_native_images": 89,
+  "decoded_png_count": 89,
+  "runtime_check_groups": 19,
+  "prototype_tests": 17,
+  "python_tests": 35,
+  "prototype_stages": 13,
+  "previous_v21_png_bytes_preserved": 75,
+  "source_engine_unchanged_from_v21": true,
+  "browser_css_responsive_validation": false,
+  "real_file_browser_validation": false,
+  "physical_gamepad_validation": false,
+  "real_touch_validation": false,
+  "actual_browser_memory_profiled": false,
+  "image_metrics": [
+    {
+      "path": "assets/characters_v22/gary_carmine.png",
+      "sha256": "5058d8c65e16416dc1edad4e87889b2ebaf2069cab2724023b0cb6521b857b54",
+      "size_bytes": 1565518,
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.777693,
+        "near_opaque_fraction_alpha_ge_240": 0.20797,
+        "subject_bbox_alpha_ge_128": [
+          263,
+          171,
+          737,
+          1416
+        ],
+        "subject_margins_ltrb_px": [
+          263,
+          171,
+          287,
+          120
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+      "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+      "size_bytes": 1563370,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.590162,
+        "near_opaque_fraction_alpha_ge_240": 0.304913,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1671,
+          601
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          340
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/far.png",
+      "sha256": "1487bf880592282ea85d14fb151ca41a2182cb7027f8b39b49e5f0a6686199ef",
+      "size_bytes": 1771889,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/floor.png",
+      "sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+      "size_bytes": 1502186,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.501014,
+        "near_opaque_fraction_alpha_ge_240": 0.465669,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          488,
+          1671,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          488,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/foreground.png",
+      "sha256": "fcc29865169f224296e70cdd7289cae4dedf07b1847b0d1eca98f6df1ffc94a9",
+      "size_bytes": 66283,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.996447,
+        "near_opaque_fraction_alpha_ge_240": 0.000165,
+        "subject_bbox_alpha_ge_128": [
+          36,
+          812,
+          1616,
+          907
+        ],
+        "subject_margins_ltrb_px": [
+          36,
+          812,
+          56,
+          34
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+      "sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+      "size_bytes": 1545172,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.45814,
+        "near_opaque_fraction_alpha_ge_240": 0.502205,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1671,
+          559
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          382
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_galangi_beach/mid.png",
+      "sha256": "aa06403f912f37877b1bfb68880da0efa7329115e877fdbc6336f23febafaab1",
+      "size_bytes": 288805,
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.934302,
+        "near_opaque_fraction_alpha_ge_240": 0.032058,
+        "subject_bbox_alpha_ge_128": [
+          372,
+          415,
+          1505,
+          620
+        ],
+        "subject_margins_ltrb_px": [
+          372,
+          415,
+          166,
+          321
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/architecture.png",
+      "sha256": "e3d88297c053eada302fb3b7edfff9dac6c6c9d4888f063b64554a13cc4eed31",
+      "size_bytes": 1142491,
+      "width": 1670,
+      "height": 942,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.657863,
+        "near_opaque_fraction_alpha_ge_240": 0.314851,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          702
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          240
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/far.png",
+      "sha256": "d3536f17cd166ad95bf3052832f33e329632b4137954dcfea0bd310cdc438ef2",
+      "size_bytes": 1558116,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "format": "PNG",
+      "alpha": null,
+      "has_transparency": false
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/floor.png",
+      "sha256": "fef8086e7a40193f54d83e92b3304e839d7345f8bd44e6d7786f1eb6471ba6d1",
+      "size_bytes": 909393,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.71971,
+        "near_opaque_fraction_alpha_ge_240": 0.272652,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          682,
+          1670,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          682,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/foreground.png",
+      "sha256": "fd4e0a35c1e0e724daa29ea278c32f3797e88a5fb3611b6fcdd3d37caea11f64",
+      "size_bytes": 163612,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.971305,
+        "near_opaque_fraction_alpha_ge_240": 0.022097,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          846,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          846,
+          0,
+          0
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/horizon.png",
+      "sha256": "2194653d9ef45b009ab860f3b7d58a31433b7487695793855f6531a402777103",
+      "size_bytes": 1739581,
+      "width": 1670,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.304071,
+        "near_opaque_fraction_alpha_ge_240": 0.631944,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1670,
+          733
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          208
+        ]
+      },
+      "has_transparency": true
+    },
+    {
+      "path": "assets/stage_layers_v22/stage_jacinto/mid.png",
+      "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+      "size_bytes": 386308,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "format": "PNG",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.916923,
+        "near_opaque_fraction_alpha_ge_240": 0.066581,
+        "subject_bbox_alpha_ge_128": [
+          7,
+          564,
+          1670,
+          698
+        ],
+        "subject_margins_ltrb_px": [
+          7,
+          564,
+          2,
+          243
+        ]
+      },
+      "has_transparency": true
+    }
+  ],
+  "root_runtime_review": "docs/qa_v22/root_runtime_review.json",
+  "runtime_review": "docs/qa_v22/runtime_visual_review.json",
+  "runtime_captures": [
+    {
+      "file": "canvas-jacinto-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4795645b9ffa67a8178d61de68beeda2bae6f7542823acb9f1bf054293a1ea9c"
+    },
+    {
+      "file": "canvas-jacinto-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2246b739b6eb85e56f630a27a18a33b91906413c45196e1a5b852847aa6447a2"
+    },
+    {
+      "file": "canvas-jacinto-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d87bb2a51ce177cfd6b9b86590372e810a96ef410fbb6a0837094837ab5ad78c"
+    },
+    {
+      "file": "canvas-jacinto-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b7943c7b4a836c34776d3e8ff7f3e790778776c6a0a8a0998cce307395ff9b28"
+    },
+    {
+      "file": "canvas-jacinto-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ef42f421b8073b3e53d8caf5526cd11a35a4937bc97033e1ce41b759f350b513"
+    },
+    {
+      "file": "canvas-jacinto-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d53bf62f30df1a3c7f2c025194d7f84831360a3118ff3540f9a022af1d6d904e"
+    },
+    {
+      "file": "canvas-galangi-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "294282fbda03e59648560df57b6114f400df13326baffb4dc565568bc45db81b"
+    },
+    {
+      "file": "canvas-galangi-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b65891d893e5f63e56831ac8cdc60549fe0fe80aacd64d50448d9bf10568c2eb"
+    },
+    {
+      "file": "canvas-galangi-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "db49b0ea735570f453c4c60e33f9623cf02d238efe9e47dc1003ee7016aa8833"
+    },
+    {
+      "file": "canvas-galangi-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "68d71e4736c63a77e6d82e9945e66d67d56e747fdc6bb9742da45efacc823f6b"
+    },
+    {
+      "file": "canvas-galangi-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ec64da616cb203bd2e308f90622591eb4c52a6d9cf8a4ee599089d91dd044b23"
+    },
+    {
+      "file": "canvas-galangi-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "493c056b6cc0493c3bd8c531095d4e7968cf0e2efda3ace982b2b64c9b744929"
+    },
+    {
+      "file": "canvas-existing-stage_ephyra-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "f334d890a72ac324784f9859012d604242adf9451898158b64cbf4bf7bdc146a"
+    },
+    {
+      "file": "canvas-existing-stage_gridlock_gow4-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "6c7a0c1bc7697d9ff0690483be8e504dca632dbd52704a59fcaa332aa1b7ce4f"
+    },
+    {
+      "file": "canvas-existing-stage_regency_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3fd5036bc42bc0bb5dcd93ea955a406d617740efc1d9eef48da9d19a4d6e2dea"
+    },
+    {
+      "file": "canvas-existing-stage_nexus_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1c938886171f24e50c32741effc3363afde4c9bf392877df78d255c9efc4ce58"
+    },
+    {
+      "file": "canvas-existing-stage_vasgar_airport-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "57450a6583c7ae26fd1f61345d5aab93dabe24bc8097fe6bb7b899512d0a71bb"
+    },
+    {
+      "file": "canvas-existing-stage_river_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c0b8d4a91ce579a5678f803594b7a4a057326d387128186c3b4f9998e7036911"
+    },
+    {
+      "file": "canvas-existing-stage_tomb_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1d02a908710295fab4db78e457708aa22ebdc3532ec7edeea4e9750d51c21132"
+    },
+    {
+      "file": "canvas-existing-stage_village_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c36da979c3a4b8f147225e5989a914ca0fdf5007e1aab67a53a686d31d303568"
+    },
+    {
+      "file": "canvas-existing-stage_dawn_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0b2e51c57098a211966e653833fe261856a27ad6cacade1eecf1d4b1e679ece3"
+    },
+    {
+      "file": "canvas-existing-stage_ritual_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10"
+    },
+    {
+      "file": "canvas-existing-stage_clocktower_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9"
+    },
+    {
+      "file": "canvas-galangi-square-layout.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "29f5e4d065d148e74efc60277731224414461737d10db8176a19c5114311f7f6"
+    }
+  ],
+  "build_summary": {
+    "standard_path": "prototype/Gears_Combats_Prototype.html",
+    "standard_bytes": 66732,
+    "standard_sha256": "21139d6339f011b07701441332607027241dfe022efc8e6e072d0d492f264afe",
+    "requires_native_assets_tree": true,
+    "native_pngs_verified": 89,
+    "standalone_bytes_verified": 160488345,
+    "standalone_sha256_verified": "aff29816335ba5b15d4661bc297d943bc7dfcf41f7835f6385892bee73f4126d",
+    "standalone_retained_locally": false,
+    "cleanup_report": "docs/qa_v22/standalone_cleanup_v22.json"
+  },
+  "limits": [
+    "Gary : silhouette complète, identité et tenue source reconnues ; coutures, revers, bottes, visage masqué et texture fine restent interprétés.",
+    "Jacinto : la source de campagne est de résolution limitée ; le cadrage latéral et la piste de combat adaptent les volumes originaux.",
+    "Galangi : la source cinématique est oblique ; la bande de sable, le sous-bois et les volumes cachés sont recomposés. Une fine limite de quelques pixels reste au bord droit à l’extrême de parallaxe.",
+    "Les masters de secours sont fonctionnels mais plus sombres ; la ligne de sol et les aplats du chemin historique restent visibles.",
+    "Les détails de fumée, feuillage, fissures et teintes varient ; le contrôle des captures 800 pixels ne certifie pas les contours natifs.",
+    "Les trente-quatre masters ne signifient pas trente-quatre décors jouables en six plans.",
+    "Aucune animation complète, conformité canonique 1:1, topologie de collision originale ou validation de périphérique physique n’est attestée."
+  ]
+}

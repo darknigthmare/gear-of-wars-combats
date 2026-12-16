@@ -1,0 +1,325 @@
+{
+  "id": "stage_village_g5_architecture",
+  "subject_id": "stage_village_g5",
+  "name": "Village — architecture",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 8 Drop 2",
+  "variant": "Gears 5 — Village — intérieur cérémoniel — calque architecture",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "composition_id": "stage_village_g5_v20",
+  "layer_id": "stage_village_g5_architecture",
+  "layer_role": "architecture",
+  "z": 3,
+  "parallax_x": 0.36,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v7/village_gears5_master.png",
+  "source_review": "docs/references/stage_village_g5_review_v20.json",
+  "previous_attempt": {
+    "record": "data/generation_v7/village_record.json",
+    "record_sha256": "97ffc8434c159a3613fecdd8aaf2307f45bd7da25d9c00481d4ab2d670f0328b",
+    "status": "generated_reference_pending_validation"
+  },
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "village_v20_architecture_1",
+      "prompt": "Use case: precise-object-edit / background-extraction.\nAsset type: ONE separately usable native PNG scenery layer for Village, specifically Gears 5 Operation 8 Drop 2, adapted as a 2D fighting stage.\nImage 1 is the EXISTING PROJECT REGISTRATION MASTER V7. Image 2 is the real official Gears 5 screenshot of this same ceremonial interior. Image 1 fixes the exact full 16:9 canvas framing, scale and screen positions; image 2 verifies the architectural identity, carved wood, warm candles/lanterns and blue jungle atmosphere. Keep the same camera, scale and positions as image 1. Do not zoom, crop, rotate, mirror or recenter the subject. Logical coordinates refer to a 1200 by 675 canvas; never draw coordinates or labels.\nDetailed grounded Gears 5 raster surfaces and lighting, no redesign, no new decorative symbols, no generic fantasy reinterpretation. Produce only the requested layer, not a finished composite. No characters, weapons, HUD, title, labels, watermark, signature or border.\nRequested layer ARCHITECTURE: isolate the four massive carved wooden columns, their original roof beams/rafters and sloping roof structure, side timber wall panels and railings, lateral platforms and side steps, attached orange spherical woven lanterns, small candles on the side shelves and vegetation attached to these architectural surfaces. Keep all silhouettes, proportions, carved patterns and screen positions of image 1. Cut out the rear openings to true alpha; do not fill them with blue sky or fog. Exclude the central narrow totem, its palm crown and rear central stepped candle platform; those belong to another layer. Also exclude the single low foreground altar and its circular bronze disc, both low square braziers and their flames, and the continuous flat foreground walking floor. Retain only the finite side-step/platform surfaces attached to the columns and walls. Exclude the very nearest thin dangling vine fringes at the outer upper corners, which will be a separate foreground layer. Preserve genuine transparent holes between beams and under the side structures. Do not add columns, duplicate the totem, or draw an opaque rectangular background.",
+      "prompt_sha256": "e572ce4443e0942bb42274b2bb21763edbf0233f64053dd05dd30b49f9fd8c2c",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/village_gears5_master.png",
+          "repository_path": "assets/stages_v7/village_gears5_master.png",
+          "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "stage_id": "stage_village_g5",
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_official_op8.jpg",
+          "bytes": 89072,
+          "sha256": "abd5cafbd952a57aa2a4cd0ff92965a124b418c85384e03d90859794c8a41fb7",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "accessed_date": "2026-12-14",
+          "source_pixels_modified": false,
+          "visually_inspected": true,
+          "repository_path": "production/reference_inputs/v20/village_official_op8.jpg",
+          "visual_reference_used": true,
+          "preserved_native_reference": true,
+          "format": "JPEG"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-db90f753-f693-4e75-afd1-963ea6f69b04.png",
+      "native_output_sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+      "repository_output": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+      "native_tool_output_hint": "Generated images are saved to /workspace/scratch/75cc2432ca95/generated_images as /workspace/scratch/75cc2432ca95/generated_images/exec-db90f753-f693-4e75-afd1-963ea6f69b04.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "blocking_error": null
+    },
+    {
+      "call_id": "village_v20_architecture_2",
+      "kind": "native_targeted_revision",
+      "prompt": "Use case: precise-object-edit.\nAsset type: ONE corrected native transparent ARCHITECTURE layer for Village, specifically Gears 5 Operation 8 Drop 2.\nImage 1 is the EDIT TARGET: the isolated architectural layer. Image 2 is the existing full-scene REGISTRATION MASTER V7, and image 3 is the official final-game screenshot. Keep the full 16:9 canvas, camera, scale and exact registration of image 1.\nCorrect only the missing observed architectural elements and attached vegetation. Restore the dark solid wooden sloping roof panels visible between the rafters in image 2; retain the genuine gaps and rear opening, but do not turn solid roof boards into large transparent holes. Restore the short dark horizontal rail/slat fragments and structural braces visible at the rear on either side of the central totem location in image 2, at their observed small distant scale. Restore the dense thin hanging vines and moss attached along the roof near the top middle and beside the columns, including the strands descending into the upper part of the central opening. These details belong to the same fixed architecture, not extra foreground objects.\nKeep unchanged the four principal carved columns, their original widths and positions, the roof silhouette, side panels, side platforms and stairs, existing railings, lanterns, candle shelves, attached vegetation, material and warm lighting of image 1. Do not recenter, rotate, mirror or change the camera. Preserve the observed geometry of the reference rather than inventing additional roof extensions or new columns.\nThe central narrow totem, its leaf crown and its rear stepped candle platform are EXCLUDED because they are a separate layer. The low foreground altar, its bronze disc, the two braziers, floor and blue jungle backdrop are also EXCLUDED. Keep genuine alpha in every rear opening and everywhere outside the architectural and attached-vine shapes, with no blue background painted into holes and no broad glow haze. No characters, weapons, HUD, text, labels, coordinates, border or watermark.",
+      "prompt_sha256": "58b5069d11f3d82ed17ac5ef6ab4f2031db7850859e908cbca3edd0f37ec967f",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-db90f753-f693-4e75-afd1-963ea6f69b04.png",
+          "repository_path": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+          "sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+          "source_type": "previous_native_generated_layer_edit_target",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "format": "PNG",
+          "visually_inspected": true,
+          "visual_reference_used": true
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/village_gears5_master.png",
+          "repository_path": "assets/stages_v7/village_gears5_master.png",
+          "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "stage_id": "stage_village_g5",
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_official_op8.jpg",
+          "bytes": 89072,
+          "sha256": "abd5cafbd952a57aa2a4cd0ff92965a124b418c85384e03d90859794c8a41fb7",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "accessed_date": "2026-12-14",
+          "source_pixels_modified": false,
+          "visually_inspected": true,
+          "repository_path": "production/reference_inputs/v20/village_official_op8.jpg",
+          "visual_reference_used": true,
+          "preserved_native_reference": true,
+          "format": "JPEG"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-59b70e54-5c97-4e1c-b5bf-9278085e661a.png",
+      "native_output_sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+      "repository_output": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+      "native_tool_output_hint": "Generated images are saved to /workspace/scratch/75cc2432ca95/generated_images as /workspace/scratch/75cc2432ca95/generated_images/exec-59b70e54-5c97-4e1c-b5bf-9278085e661a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "quality_state": "static_candidate_reviewed_with_limits",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v20/stage_village_g5/architecture.png",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/village_gears5_master.png",
+      "repository_path": "assets/stages_v7/village_gears5_master.png",
+      "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "accessed_date": "2026-12-14"
+    },
+    {
+      "stage_id": "stage_village_g5",
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_official_op8.jpg",
+      "bytes": 89072,
+      "sha256": "abd5cafbd952a57aa2a4cd0ff92965a124b418c85384e03d90859794c8a41fb7",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "accessed_date": "2026-12-14",
+      "source_pixels_modified": false,
+      "visually_inspected": true,
+      "repository_path": "production/reference_inputs/v20/village_official_op8.jpg",
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "format": "JPEG"
+    }
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-db90f753-f693-4e75-afd1-963ea6f69b04.png",
+      "repository_path": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+      "sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+      "source_type": "previous_native_generated_layer_edit_target",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "format": "PNG",
+      "visually_inspected": true,
+      "visual_reference_used": true
+    },
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/village_gears5_master.png",
+      "repository_path": "assets/stages_v7/village_gears5_master.png",
+      "sha256": "cc1d5eef4b703eb52dc4d6e669cd2a195e87bd78a0bd9833e889b2ad5dd62b76",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "accessed_date": "2026-12-14"
+    },
+    {
+      "stage_id": "stage_village_g5",
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/village_official_op8.jpg",
+      "bytes": 89072,
+      "sha256": "abd5cafbd952a57aa2a4cd0ff92965a124b418c85384e03d90859794c8a41fb7",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "accessed_date": "2026-12-14",
+      "source_pixels_modified": false,
+      "visually_inspected": true,
+      "repository_path": "production/reference_inputs/v20/village_official_op8.jpg",
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "format": "JPEG"
+    }
+  ],
+  "source_urls": [
+    "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+    "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-village-69cb1e547c3ab.jpg"
+  ],
+  "prompt": "Use case: precise-object-edit.\nAsset type: ONE corrected native transparent ARCHITECTURE layer for Village, specifically Gears 5 Operation 8 Drop 2.\nImage 1 is the EDIT TARGET: the isolated architectural layer. Image 2 is the existing full-scene REGISTRATION MASTER V7, and image 3 is the official final-game screenshot. Keep the full 16:9 canvas, camera, scale and exact registration of image 1.\nCorrect only the missing observed architectural elements and attached vegetation. Restore the dark solid wooden sloping roof panels visible between the rafters in image 2; retain the genuine gaps and rear opening, but do not turn solid roof boards into large transparent holes. Restore the short dark horizontal rail/slat fragments and structural braces visible at the rear on either side of the central totem location in image 2, at their observed small distant scale. Restore the dense thin hanging vines and moss attached along the roof near the top middle and beside the columns, including the strands descending into the upper part of the central opening. These details belong to the same fixed architecture, not extra foreground objects.\nKeep unchanged the four principal carved columns, their original widths and positions, the roof silhouette, side panels, side platforms and stairs, existing railings, lanterns, candle shelves, attached vegetation, material and warm lighting of image 1. Do not recenter, rotate, mirror or change the camera. Preserve the observed geometry of the reference rather than inventing additional roof extensions or new columns.\nThe central narrow totem, its leaf crown and its rear stepped candle platform are EXCLUDED because they are a separate layer. The low foreground altar, its bronze disc, the two braziers, floor and blue jungle backdrop are also EXCLUDED. Keep genuine alpha in every rear opening and everywhere outside the architectural and attached-vine shapes, with no blue background painted into holes and no broad glow haze. No characters, weapons, HUD, text, labels, coordinates, border or watermark.",
+  "prompt_sha256": "58b5069d11f3d82ed17ac5ef6ab4f2031db7850859e908cbca3edd0f37ec967f",
+  "transparent_background_requested": true,
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-59b70e54-5c97-4e1c-b5bf-9278085e661a.png",
+  "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+  "qa_selected_output_sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+  "width": 1670,
+  "height": 941,
+  "byte_size": 2736682,
+  "image_metadata": {
+    "sha256": "0e677a268da8815bedd0f38d30324c03faa916c7d15c248b397c0bdf4ee7ea68",
+    "size_bytes": 2736682,
+    "width": 1670,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "minimum": 0,
+      "maximum": 255,
+      "fully_transparent_fraction": 0.2847537655825437,
+      "near_opaque_fraction_alpha_ge_240": 0.6318116158755814,
+      "bbox_alpha_ge_128": [
+        0,
+        0,
+        1670,
+        799
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "native_image_decoded_and_alpha_measured"
+  },
+  "reference_limitations": [
+    "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+    "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+    "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+    "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+    "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+    "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+    "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+    "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+  ],
+  "notes": [
+    "PNG natif conservé par lien physique, sans retouche des pixels ni rééchantillonnage par script.",
+    "L’échelle 1200×675 est réservée au rendu du prototype ; les fichiers gardent leurs dimensions natives.",
+    "Les captures sources officielles et le master V7 restent inchangés."
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composite_review_status": "accepted_static_candidate_with_documented_limits",
+    "observations": [
+      "Quatre colonnes principales, toit, lanternes et escaliers latéraux ; aucun totem, autel ou brasero dupliqué.",
+      "La correction restaure les traverses arrière, les lianes centrales et les parties opaques du toit omises dans la première extraction.",
+      "Les motifs sculptés, le nombre exact de brins et certaines teintes plus jaunes de végétation restent interprétés."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "all_revisions_visually_inspected": true,
+    "static_composite_review": "docs/references/stage_village_g5_review_v20.json",
+    "independent_review_status": "pending",
+    "runtime_review_status": "pending",
+    "remaining_checks": [
+      "La capture officielle de 1024×576 fournit une seule vue ; détails sculptés, textures et surfaces masquées restent insuffisants pour une certification 1:1.",
+      "Le master V7 agrandit la bande horizontale du sol et révèle une base d’autel partiellement coupée dans la capture ; cette adaptation 2D reste conservée.",
+      "Le totem corrigé reste légèrement plus grand et plus haut que la cible du master, avec une réduction native observée de 24,4 % en hauteur plutôt que les 35 % approximativement demandés.",
+      "Les sculptures, les petites flammes, la densité des bougies, les brins de végétation et leurs teintes sont des reconstructions générées.",
+      "Le brasero gauche présente un léger déplacement ; aucune modification d’ancrage arbitraire n’a été introduite dans les données de composition.",
+      "Le plancher commence vers y462 logique plutôt que y420 demandé. La bande de combat y545 est continue ; les ouvertures de fond plus hautes sont documentées.",
+      "De très faibles valeurs alpha peuvent subsister hors des silhouettes. Le contrôle Canvas ne certifie pas un détourage pixel-parfait.",
+      "Aucune géométrie de collision originale, animation complète, conformité canonique ou validation navigateur/manette n’est déclarée par cette production statique."
+    ]
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_village_g5/architecture_initial_missing_details.png",
+      "sha256": "cafaaa79a2e36631719b836c7bd2831de7f1e49375e90e184441014bd8caa43e",
+      "call_id": "village_v20_architecture_1",
+      "reason": "Le premier composite révélait des panneaux de toit, traverses arrière et lianes centrales manquants ; ces détails observés sont restaurés par une correction native.",
+      "bytes": 2412646
+    }
+  ]
+}

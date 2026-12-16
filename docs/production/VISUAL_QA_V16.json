@@ -1,0 +1,1146 @@
+{
+  "schema": "visual-qa-v16",
+  "reviewer": "references_creatures",
+  "scope": "Revue indépendante des sorties V16, premières versions et corrections distinctes; aucune certification 1:1.",
+  "review_date": "2026-12-14",
+  "certified_one_to_one_count": 0,
+  "items": [
+    {
+      "asset": "kantus_skin_02",
+      "review_version": "V16",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594"
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+          "dimensions": [
+            1920,
+            1137
+          ],
+          "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+          "usage": "full_body_three_views",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+          "dimensions": [
+            1920,
+            2027
+          ],
+          "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+          "usage": "side_profile_details",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+          "dimensions": [
+            1920,
+            1166
+          ],
+          "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+          "usage": "helmet_face_closeups",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        }
+      ],
+      "status": "targeted_framing_correction_recommended",
+      "one_to_one_certified": false,
+      "summary_fr": "Le modèle généré conserve les principaux invariants du Kantus de Ji Ruan : heaume haut bordeaux et laiton, mâchoire dentée, épaules organiques, double anneau pectoral, robe segmentée bordée de laiton, bandelettes et pieds griffus. La marge verticale est insuffisante. Les pièces bordeaux/dorées au haut des tibias sont présentes dans les références et ne doivent pas être supprimées comme ajouts inventés. Le rendu ne peut pas être certifié 1:1 pour les petites formes et détails de surface.",
+      "observations": [
+        {
+          "area": "anatomie",
+          "severity": "informational",
+          "finding_fr": "Silhouette haute, peau grise plissée, épaules saillantes organiques, avant-bras bandés, mains griffues et pieds massifs : aucune divergence anatomique majeure détectée sur cette vue. La pose générée ramène les avant-bras et les mains plus près du corps que la vue 3/4 de la planche complète.",
+          "confidence": "high"
+        },
+        {
+          "area": "heaume_visage",
+          "severity": "informational",
+          "finding_fr": "Cimier allongé et incliné, laiton vieilli, panneaux bordeaux, emblème frontal, disques latéraux, mentonnière et dentition dense repris. La micro-géométrie des dents, rivets et motif frontal reste une interprétation, non une reproduction démontrée pixel à pixel.",
+          "confidence": "high"
+        },
+        {
+          "area": "armure_torse",
+          "severity": "informational",
+          "finding_fr": "Grand col relevé, deux anneaux pectoraux métalliques, petit emblème central, sangles/boucles de taille, ventre découvert et losange bas du plastron cohérents avec les sources. Les volumes dominants et les matières sont conservés.",
+          "confidence": "high"
+        },
+        {
+          "area": "protections_genoux_tibias",
+          "severity": "important",
+          "finding_fr": "Les plaques bordeaux à rebords anguleux et le petit élément doré strié au haut des protections de tibia sont visibles dans la planche _0, surtout au centre et en 3/4. La pièce très visible sur la jambe gauche anatomique du candidat possède donc un ancrage dans le modèle source. Ne pas demander une suppression totale des protections. La lumière du candidat les fait ressortir davantage.",
+          "confidence": "high",
+          "correction": "Conserver leur silhouette basse et leur position sous le genou; éviter de les agrandir en genouillères hautes."
+        },
+        {
+          "area": "robe",
+          "severity": "informational",
+          "finding_fr": "Architecture à trois grands niveaux de panneaux, bordures laiton courbes, ouverture centrale, pointe de tablier et bandes textiles déchirées reprises. Le dessin exact des déchirures, les coutures et petites gravures ne sont pas identiques. Ne pas remplacer les longues bandes effrangées par une jupe continue.",
+          "confidence": "high"
+        },
+        {
+          "area": "proportions_pose",
+          "severity": "minor",
+          "finding_fr": "Proportions globales proches de la source en vue 3/4. Le torse parait un peu plus étroit et la pose des bras plus resserrée; la comparaison est sensible à la perspective et à l’éclairage. Aucune mesure de modèle 3D ne permet de certifier une échelle 1:1.",
+          "confidence": "medium"
+        },
+        {
+          "area": "cadrage",
+          "severity": "must_fix",
+          "finding_fr": "Le corps quasi opaque occupe 1520 px sur 1536 de hauteur (98,96 %). Il ne reste que 11 px au sommet du heaume et 5 px sous les griffes. Les éléments essentiels ne paraissent pas coupés à alpha >=128, mais la marge est beaucoup trop faible pour un sprite stable.",
+          "confidence": "high",
+          "correction": "Réduire le sujet et centrer sur un canevas transparent; conserver environ 90 à 120 px en haut et en bas à cette résolution, sans modifier l’anatomie ni la tenue."
+        }
+      ],
+      "alpha_analysis": {
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "pixels_total": 1572864,
+        "fully_transparent_pixels": 879287,
+        "fully_transparent_fraction": 0.5590356190999349,
+        "nonzero_pixels": 693577,
+        "alpha_atleast128_pixels": 657032,
+        "alpha_atleast250_pixels": 633841,
+        "bbox_alpha1": [
+          0,
+          8,
+          1006,
+          1536
+        ],
+        "bbox_alpha128": [
+          150,
+          11,
+          900,
+          1531
+        ],
+        "bbox_by_threshold": {
+          "2": [
+            148,
+            8,
+            903,
+            1536
+          ],
+          "4": [
+            148,
+            10,
+            901,
+            1536
+          ],
+          "8": [
+            150,
+            10,
+            901,
+            1532
+          ],
+          "16": [
+            150,
+            10,
+            901,
+            1531
+          ],
+          "32": [
+            150,
+            10,
+            901,
+            1531
+          ],
+          "64": [
+            150,
+            11,
+            901,
+            1531
+          ],
+          "250": [
+            152,
+            12,
+            899,
+            1530
+          ]
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 4,
+          "left": 1,
+          "right": 0
+        },
+        "interpretation_fr": "Transparence réelle confirmée. Le fond sombre/coloré visible dans un aperçu qui ignore l’alpha n’est pas un fond opaque : les échantillons de fond contrôlés ont alpha=0. Des résidus extrêmement faibles atteignent les bords gauche (alpha 1) et bas (alpha 4); ils ne constituent pas une silhouette coupée et ne doivent pas être confondus avec un fond conservé. Le maximum 254 est quasi opaque et ne justifie pas à lui seul un rejet."
+      },
+      "correction_prompt_en": "Edit the supplied Kantus candidate using the three Ji Ruan reference sheets as immutable design guides. Keep this exact Kantus identity, burgundy and aged brass helmet, crest, face, organic shoulders, paired chest rings, segmented brass-edged robe, wraps, hands and feet. Preserve the existing burgundy shin guards with the small ribbed brass upper accents: those pieces are present in the reference, so do not remove them and do not enlarge them into high kneepads. The required correction is framing: scale the entire intact character down to about 84 to 86 percent of the canvas height and center it, leaving ample fully transparent margin above the crest and below every toe and ragged cloth tip, approximately 90 to 120 pixels at 1024 by 1536. Keep the same three-quarter pose, perspective and proportions. Do not redesign or add geometry. Maintain a clean transparent alpha channel, with no background, floor, cast shadow, border or text. The character, robe, crest, fingers and claws must all be fully inside the image.",
+      "source_files_modified": false,
+      "candidate_modified": false,
+      "limitations": [
+        "Review is visual and source-relative, not access to the original 3D mesh or texture maps.",
+        "Fine surface details cannot be certified identical from rendered sheets.",
+        "Alpha data analyzed directly; RGB under alpha zero is intentionally excluded from opaque-background judgments."
+      ],
+      "source_page": "https://darkmummy.artstation.com/projects/xza2QW",
+      "source_type": "production_artist_final_model"
+    },
+    {
+      "asset": "projectile_shock_grenade_g4",
+      "review_version": "V16",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-807592fd-3926-40fe-aa53-5ed78f415e55.png",
+        "dimensions": [
+          2051,
+          767
+        ],
+        "mode": "RGBA",
+        "sha256": "550a40e40ea952177d66ea8908d12a562be4e56225f6486b7f207921f21fb6ba",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "pixels_total": 1573117,
+        "fully_transparent_pixels": 1364370,
+        "fully_transparent_fraction": 0.8673035762756363,
+        "alpha_atleast128": 174926,
+        "alpha_atleast250": 163165,
+        "bbox_alpha1": [
+          0,
+          15,
+          2050,
+          767
+        ],
+        "bbox_alpha8": [
+          442,
+          89,
+          1635,
+          675
+        ],
+        "bbox_alpha128": [
+          443,
+          91,
+          1634,
+          674
+        ],
+        "margins_alpha128": {
+          "left": 443,
+          "top": 91,
+          "right": 417,
+          "bottom": 93
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "corner_samples": {
+          "0,0": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,0": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "0,766": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,766": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "0,383": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,383": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg",
+          "dimensions": [
+            1950,
+            729
+          ],
+          "sha256": "85935966af4ad885d4c4eff2daeebd73c94d35b2ecde01707237d252a8619770",
+          "source_type": "official_licensed_guide_complete_object_render",
+          "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades"
+        }
+      ],
+      "status": "acceptable_reference_candidate",
+      "one_to_one_certified": false,
+      "mandatory_correction": false,
+      "summary_fr": "Candidat cohérent avec la référence complète de la Shock Grenade G4. La tête aplatie striée noire/laiton, la tige rigide coudée, la poignée moletée annelée et l’embout anguleux sont repris, avec la bonne orientation générale. Aucun défaut visuel sévère relevé; le cadrage est confortable et la transparence réelle.",
+      "observations": [
+        {
+          "area": "silhouette_orientation",
+          "severity": "informational",
+          "finding_fr": "Tête circulaire aplatie en bas à gauche, tige métallique montant vers un coude, poignée diagonale descendant vers la droite; l’orientation et l’architecture correspondent à la référence.",
+          "confidence": "high"
+        },
+        {
+          "area": "geometry",
+          "severity": "informational",
+          "finding_fr": "La liaison est bien une tige métallique rigide, sans chaîne. Plusieurs anneaux concentriques sombres et bandes laiton de la tête, collerettes de poignée et embout terminal élargi sont repris.",
+          "confidence": "high"
+        },
+        {
+          "area": "color_material",
+          "severity": "informational",
+          "finding_fr": "Métal gris patiné, éléments sombres moletés et laiton; aucune cellule bleue ni éclair électrique ajouté. Les liserés dorés sont plus lumineux que sur la petite source, sans constituer un effet externe.",
+          "confidence": "high"
+        },
+        {
+          "area": "detail_limit",
+          "severity": "minor",
+          "finding_fr": "La source présente l’objet sur environ 515 px de largeur utile; la gravure, les rayures et de petits raccords de la sortie agrandie sont nécessairement interprétés. La fidélité de la micro-géométrie et du revers non montré n’est pas certifiable.",
+          "confidence": "high"
+        },
+        {
+          "area": "framing_alpha",
+          "severity": "informational",
+          "finding_fr": "Silhouette alpha >=128 à 91 px du haut et 93 px du bas sur 2051 x 767. Environ 86,7 % des pixels totalement transparents. Les quelques résidus atteignant les bords gauche et bas sont alpha 1 seulement. Aucun découpage opaque à un bord.",
+          "confidence": "high"
+        }
+      ],
+      "correction_prompt_en": null,
+      "candidate_modified": false
+    },
+    {
+      "asset": "benjamin_carmine_g2",
+      "asset_id_note": "Descriptive QA label; parent should map to its authoritative catalog ID.",
+      "review_version": "V16",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a5fb794-0e0f-468e-b136-d50249689ca3.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "50631dfa41a49c76e49a6176296f5fe3c2de4a7ac90484f6dd473c4f95aefbfa",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "pixels_total": 1572864,
+        "fully_transparent_pixels": 969631,
+        "fully_transparent_fraction": 0.6164747873942057,
+        "alpha_atleast128": 574473,
+        "alpha_atleast250": 555207,
+        "bbox_alpha1": [
+          0,
+          32,
+          1002,
+          1520
+        ],
+        "bbox_alpha8": [
+          159,
+          39,
+          832,
+          1515
+        ],
+        "bbox_alpha128": [
+          160,
+          40,
+          831,
+          1513
+        ],
+        "margins_alpha128": {
+          "left": 160,
+          "top": 40,
+          "right": 193,
+          "bottom": 23
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 0,
+          "left": 1,
+          "right": 0
+        },
+        "corner_samples": {
+          "0,0": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "1023,0": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "0,1535": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "1023,1535": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "0,768": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "1023,768": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/characters/benjamin_official_page35.png",
+          "dimensions": [
+            1041,
+            1333
+          ],
+          "sha256": "ee9ea01f0b66bbb97a41209bcef6fda7a02e21dd9d7be210b2921ed976316a69",
+          "source_type": "official_game_guide_page_partial_character_portrait"
+        }
+      ],
+      "source_region": "Lower-left Benjamin Carmine portrait, helmet and upper torso; the held Lancer obscures lower chest/arms and no legs or boots are shown.",
+      "status": "acceptable_partial_reference_candidate",
+      "one_to_one_certified": false,
+      "mandatory_correction": false,
+      "reference_coverage": "partial_upper_body_only",
+      "extrapolated_regions": [
+        "lower_chest_where_hidden_by_lancer",
+        "forearms_and_hands",
+        "belt_and_pouches",
+        "pelvis_and_thighs",
+        "kneepads",
+        "shin_guards",
+        "boots"
+      ],
+      "summary_fr": "Casque fermé, deux optiques bleues, cou et haut d’armure COG cohérents avec le portrait identifié Benjamin Carmine du guide G2. La source ne montre pas un corps entier : les accessoires à la taille, les bras masqués, les jambes et les bottes du candidat sont des extrapolations. Le corps généré est complet et sans défaut anatomique sévère visible, mais il ne constitue pas une référence intégralement validée 1:1.",
+      "observations": [
+        {
+          "area": "identity_helmet",
+          "severity": "informational",
+          "finding_fr": "Casque fermé gris/brun à panneaux, deux lentilles bleues séparées, partie faciale anguleuse et cou découvert : les invariants lisibles du portrait sont présents. Les disques latéraux, petits raccords et panneaux de dos ne peuvent pas être tous vérifiés sur ce petit portrait frontal.",
+          "confidence": "high"
+        },
+        {
+          "area": "upper_armor",
+          "severity": "informational",
+          "finding_fr": "Tonalités bleu usé et métal sombre, épaules COG arrondies et armure pectorale cohérentes. Le Lancer et le cadrage de la source masquent une grande partie de la poitrine et des bras : les deux grands disques, le centre du plastron et les manchettes du candidat ne sont pas tous suffisamment lisibles dans cette seule référence pour une validation exacte.",
+          "confidence": "high"
+        },
+        {
+          "area": "unreferenced_lower_body",
+          "severity": "important",
+          "finding_fr": "Ceinture, poches, étui de cuisse, sangles, genouillères, protections de tibia et bottes ne figurent pas dans le portrait source. Les conserver uniquement comme interprétation générative explicitement marquée. Ne pas les décrire comme des détails authentifiés G2.",
+          "confidence": "high"
+        },
+        {
+          "area": "anatomy_pose",
+          "severity": "informational",
+          "finding_fr": "Deux bras et deux jambes cohérents, mains séparées, casque et deux semelles entièrement visibles. Pas de doublon manifeste, membre fusionné ou accessoire flottant repéré. La posture debout mains vides est nouvelle par rapport au portrait tenant le Lancer.",
+          "confidence": "high"
+        },
+        {
+          "area": "framing_alpha",
+          "severity": "minor",
+          "finding_fr": "Marges alpha >=128 : 40 px en haut et 23 px en bas sur 1024 x 1536. Cadrage serré mais sujet entier; pas de correction obligatoire en l’absence de coupe. Transparence réelle : 61,65 % totalement transparent, bord haut/bas alpha 0, résidus alpha 1 au bord gauche. Le halo apparent en RGB ne doit pas être interprété comme fond opaque.",
+          "confidence": "high"
+        }
+      ],
+      "correction_prompt_en": null,
+      "candidate_modified": false
+    },
+    {
+      "asset": "kantus_skin_02",
+      "review_version": "V16",
+      "candidate_revision": "padding_correction",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "pixels_total": 1572864,
+        "fully_transparent_pixels": 1025108,
+        "fully_transparent_fraction": 0.6517461140950521,
+        "alpha_atleast128": 511027,
+        "alpha_atleast250": 490947,
+        "bbox_alpha1": [
+          0,
+          55,
+          1008,
+          1536
+        ],
+        "bbox_alpha8": [
+          199,
+          127,
+          860,
+          1432
+        ],
+        "bbox_alpha128": [
+          199,
+          128,
+          859,
+          1431
+        ],
+        "margins_alpha128": {
+          "left": 199,
+          "top": 128,
+          "right": 165,
+          "bottom": 105
+        },
+        "subject_height_fraction_alpha128": 0.8483072916666666,
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "corner_samples": {
+          "0,0": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "1023,0": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "0,1535": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "1023,1535": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "0,768": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "1023,768": [
+            9,
+            7,
+            6,
+            0
+          ],
+          "512,40": [
+            16,
+            13,
+            8,
+            0
+          ],
+          "512,1496": [
+            18,
+            17,
+            17,
+            0
+          ]
+        }
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+          "dimensions": [
+            1920,
+            1137
+          ],
+          "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+          "usage": "full_body_three_views",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+          "dimensions": [
+            1920,
+            2027
+          ],
+          "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+          "usage": "side_profile_details",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+          "dimensions": [
+            1920,
+            1166
+          ],
+          "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+          "usage": "helmet_face_closeups",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        }
+      ],
+      "compared_to_candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594"
+      },
+      "source_page": "https://darkmummy.artstation.com/projects/xza2QW",
+      "source_type": "production_artist_final_model",
+      "status": "preferred_reference_candidate",
+      "one_to_one_certified": false,
+      "mandatory_correction": false,
+      "selection": {
+        "retain": "corrected",
+        "selected_candidate_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+        "selected_candidate_sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+        "replaces_for_selection_only": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+        "reason_fr": "La correction conserve les invariants visuels de la version initiale et résout le manque de marges verticales. La première revue est conservée comme entrée historique distincte."
+      },
+      "summary_fr": "Retenir le Kantus corrigé. Les principales formes du heaume, du visage, des épaules organiques, des anneaux pectoraux, de la robe, des protections tibiales et des pieds sont conservées. Le sujet occupe maintenant 84,83 % de la hauteur avec 128 px au-dessus et 105 px en dessous au seuil alpha >=128. Aucune nouvelle dérive majeure observée. La retouche a réinterprété de petits reliefs et textures; elle ne constitue pas un simple redimensionnement pixel-identique et ne prouve pas une fidélité 1:1.",
+      "observations": [
+        {
+          "area": "preservation",
+          "severity": "informational",
+          "finding_fr": "Même vue 3/4, même architecture du heaume, même palette bordeaux/laiton, mêmes deux anneaux pectoraux et même ouverture centrale de la robe. Les griffes, longues bandes effrangées et petites protections bordeaux/dorées au haut des tibias restent présentes. Pas de suppression d’un élément source majeur détectée.",
+          "confidence": "high"
+        },
+        {
+          "area": "minor_changes",
+          "severity": "minor",
+          "finding_fr": "Petits reliefs des épaules, irrégularités des dents, coutures et usure des panneaux ont été légèrement réinterprétés; le contraste et le laiton sont un peu plus présents. Ce sont des limites de fidélité fine déjà applicables au candidat initial, sans changement majeur d’identité ou de tenue.",
+          "confidence": "high"
+        },
+        {
+          "area": "framing",
+          "severity": "resolved",
+          "finding_fr": "BBox alpha >=128 : (199,128,859,1431), soit marges gauche/haut/droite/bas 199/128/165/105 px. Hauteur du sujet 1303 px (84,83 %) contre 1520 px (98,96 %) précédemment. Aucun élément essentiel coupé.",
+          "confidence": "high"
+        },
+        {
+          "area": "transparency",
+          "severity": "informational",
+          "finding_fr": "Transparence réelle confirmée : 65,17 % des pixels totalement transparents. Le seuil alpha >=8 donne encore des marges 127 px en haut et 104 px en bas. Les résidus aux bords gauche et bas sont alpha 1 seulement. Le fond apparent de l’aperçu RGB n’est pas un fond opaque.",
+          "confidence": "high"
+        }
+      ],
+      "candidate_modified": false,
+      "source_files_modified": false,
+      "repository_modified": false,
+      "correction_prompt_en": null
+    },
+    {
+      "schema_version": "1.0",
+      "pass_name": "V16",
+      "review_date": "2026-12-14",
+      "id": "tai_skin_02",
+      "review_type": "independent_visual_and_alpha_qa",
+      "reviewer": "references_costumes",
+      "output": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0aa18c50-efd0-469b-91f6-ef7cd2d4155a.png",
+        "mode": "RGBA",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "bytes": 2234772,
+        "sha256": "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_fraction": 0.5836836496988932,
+        "fully_opaque_fraction": 0.0,
+        "edge_alpha_gt8_count": 0,
+        "bboxes_by_alpha_threshold": {
+          "0": {
+            "bbox": [
+              0,
+              21,
+              986,
+              1536
+            ],
+            "margins_ltrb_px": [
+              0,
+              21,
+              38,
+              0
+            ],
+            "height_fraction": 0.9863
+          },
+          "8": {
+            "bbox": [
+              169,
+              63,
+              873,
+              1487
+            ],
+            "margins_ltrb_px": [
+              169,
+              63,
+              151,
+              49
+            ],
+            "height_fraction": 0.9271
+          },
+          "32": {
+            "bbox": [
+              170,
+              63,
+              872,
+              1486
+            ],
+            "margins_ltrb_px": [
+              170,
+              63,
+              152,
+              50
+            ],
+            "height_fraction": 0.9264
+          },
+          "128": {
+            "bbox": [
+              170,
+              64,
+              872,
+              1486
+            ],
+            "margins_ltrb_px": [
+              170,
+              64,
+              152,
+              50
+            ],
+            "height_fraction": 0.9258
+          },
+          "250": {
+            "bbox": [
+              171,
+              78,
+              866,
+              1485
+            ],
+            "margins_ltrb_px": [
+              171,
+              78,
+              158,
+              51
+            ],
+            "height_fraction": 0.916
+          }
+        }
+      },
+      "reference": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+        "page_url": "https://www.artstation.com/artwork/ayy8E2",
+        "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+        "source_type": "first_party_production_concept_not_final_model",
+        "dimensions": [
+          1920,
+          1476
+        ],
+        "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+        "visually_inspected": true
+      },
+      "verdict": "retain_for_concept_review_requires_padding_and_alpha_cleanup",
+      "image_usable_for_review": true,
+      "reference_relation": "concept_based_candidate",
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "accepted_as_final_edition_model": false,
+      "checks": {
+        "single_character": true,
+        "full_body_visible": true,
+        "both_feet_visible": true,
+        "both_hands_visible": true,
+        "major_anatomical_error_observed": false,
+        "right_left_asymmetry_preserved": true,
+        "faces_screen_right": true,
+        "pose_static": true,
+        "true_alpha_present": true,
+        "no_opaque_background": true,
+        "required_ten_percent_padding_met": false,
+        "required_seventy_five_percent_subject_height_met": false,
+        "exact_tattoos_preserved": false,
+        "unseen_back_validated": false
+      },
+      "visual_observations": [
+        {
+          "area": "Asymétrie",
+          "result": "conforme au concept visible",
+          "detail": "La très grande épaulière haute est sur la droite anatomique du personnage (gauche de l’image), la petite épaulière et la lumière bleue du col sur sa gauche. Holster à la cuisse droite; manchette/bracelet et brassard opposés gardent leur répartition."
+        },
+        {
+          "area": "Anatomie et pose",
+          "result": "utilisable pour étude",
+          "detail": "Un seul homme entier, deux bras et deux jambes sans fusion évidente, mains au repos, tête et pieds orientés légèrement à droite. Les doigts repliés ne permettent pas de certifier chaque articulation, mais aucune anomalie majeure visible."
+        },
+        {
+          "area": "Silhouette et matériaux",
+          "result": "proches du concept",
+          "detail": "Volumes musclés, armure olive usée bordée de métal argent, doubles sangles de cuir brun diagonales, disques/ceinture, protections des cuisses et grosses bottes conservés. Le visage, certaines proportions de plaques, sangles et microdétails restent interprétés."
+        },
+        {
+          "area": "Tatouages",
+          "result": "écart de fidélité",
+          "detail": "Les tatouages sont placés sur la moitié droite du visage et les bras comme dans le concept, mais leur tracé est réinventé: le visage et l’avant-bras droit portent des boucles plus nombreuses et plus arrondies. Il ne s’agit pas d’un report exact du motif de la référence."
+        },
+        {
+          "area": "Cadrage",
+          "result": "marges insuffisantes",
+          "detail": "Le corps et les semelles sont entiers. Au seuil alpha>128, bbox [170,64,872,1486], hauteur 92,58 %; marges gauche 170 px, haut 64 px, droite 152 px, bas 50 px. Les marges verticales sont environ 4,17 % et 3,26 %, loin des 10 % demandés."
+        },
+        {
+          "area": "Alpha",
+          "result": "présent mais nettoyage nécessaire",
+          "detail": "RGBA 1024 × 1536; alpha 0–254, 58,37 % de pixels totalement transparents. Aucun pixel alpha>8 sur les bords. De très faibles résidus alpha ≤ 8 atteignent néanmoins le bord gauche et le bas; le noyau n’atteint jamais 255. Le halo clair visible dans la présentation ne correspond pas à un fond opaque, mais une inspection sur fonds clairs/sombres et nettoyage de frange sont nécessaires pour intégration."
+        },
+        {
+          "area": "Édition",
+          "result": "concept seulement",
+          "detail": "La référence est explicitement une planche de concept E-Day. La sortie ne prouve aucun modèle final publié. Le dos du candidat n’est pas montré, donc non validé même si la référence inclut un dos."
+        }
+      ],
+      "recommended_next_steps": [
+        "Conserver ce PNG natif comme candidat concept avec sa provenance et son empreinte.",
+        "Avant utilisation comme détourage de production, réduire la figure et la centrer pour atteindre 75 % de hauteur et au moins 10 % de marge sur chaque côté; nettoyer les faibles résidus d’alpha en préservant les contours.",
+        "Si une fidélité 1:1 au concept est exigée, corriger les tatouages à partir du tracé de la référence, puis comparer à nouveau. Aucun statut final E-Day ni validation 1:1 ne doit être déduit de cette sortie."
+      ],
+      "limits": [
+        "Inspection visuelle d’une vue seulement; pas de reconstruction3D ni contrôle du dos généré.",
+        "Les champs alpha décrivent le fichier natif, sans modification ou normalisation effectuée par cet agent.",
+        "Le rendu est un candidat d’étude d’après concept, pas un modèle officiel ni une copie géométrique vérifiée."
+      ],
+      "image_edits_performed": 0,
+      "image_generations_performed": 0,
+      "repository_files_modified": 0
+    },
+    {
+      "schema_version": "1.0",
+      "pass_name": "V16",
+      "review_date": "2026-12-14",
+      "id": "tai_skin_02",
+      "review_type": "refinement_comparison_visual_and_alpha",
+      "previous_qa": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v16/tai_qa.json",
+        "sha256": "d8ba8bb6f4a2988bb2161b99263016840c55ae865809d21c2d3063c4d702e9c6",
+        "modified": false
+      },
+      "initial_output": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0aa18c50-efd0-469b-91f6-ef7cd2d4155a.png",
+        "sha256": "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+        "framing": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            170,
+            64,
+            872,
+            1486
+          ],
+          "margins_ltrb_px": [
+            170,
+            64,
+            152,
+            50
+          ],
+          "margins_ltrb_percent": [
+            16.602,
+            4.167,
+            14.844,
+            3.255
+          ],
+          "subject_height_percent": 92.578
+        }
+      },
+      "refined_output": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+        "mode": "RGBA",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "bytes": 1927576,
+        "sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_fraction": 0.6881230672200521,
+        "fully_opaque_fraction": 0.0,
+        "edge_alpha_gt8_count": 0,
+        "bboxes_by_alpha_threshold": {
+          "0": {
+            "bbox": [
+              41,
+              27,
+              1002,
+              1520
+            ],
+            "margins_ltrb_px": [
+              41,
+              27,
+              22,
+              16
+            ],
+            "height_fraction": 0.972005
+          },
+          "8": {
+            "bbox": [
+              211,
+              177,
+              826,
+              1392
+            ],
+            "margins_ltrb_px": [
+              211,
+              177,
+              198,
+              144
+            ],
+            "height_fraction": 0.791016
+          },
+          "32": {
+            "bbox": [
+              212,
+              178,
+              826,
+              1392
+            ],
+            "margins_ltrb_px": [
+              212,
+              178,
+              198,
+              144
+            ],
+            "height_fraction": 0.790365
+          },
+          "128": {
+            "bbox": [
+              212,
+              180,
+              825,
+              1391
+            ],
+            "margins_ltrb_px": [
+              212,
+              180,
+              199,
+              145
+            ],
+            "height_fraction": 0.788411
+          },
+          "250": {
+            "bbox": [
+              213,
+              190,
+              822,
+              1390
+            ],
+            "margins_ltrb_px": [
+              213,
+              190,
+              202,
+              146
+            ],
+            "height_fraction": 0.78125
+          }
+        }
+      },
+      "reference": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+        "page_url": "https://www.artstation.com/artwork/ayy8E2",
+        "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+        "source_type": "first_party_production_concept_not_final_model",
+        "dimensions": [
+          1920,
+          1476
+        ],
+        "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+        "visually_inspected": true
+      },
+      "choice": "keep_refined_as_concept_candidate_archive_initial",
+      "preferred_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+      "preferred_sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+      "reason": "Le cadrage est sensiblement amélioré, sans inversion de la grande épaulière ou régression majeure d’armure/anatomie. Le gain ne permet pas de valider les tatouages 1:1.",
+      "framing_comparison": {
+        "initial": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            170,
+            64,
+            872,
+            1486
+          ],
+          "margins_ltrb_px": [
+            170,
+            64,
+            152,
+            50
+          ],
+          "margins_ltrb_percent": [
+            16.602,
+            4.167,
+            14.844,
+            3.255
+          ],
+          "subject_height_percent": 92.578
+        },
+        "refined": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            212,
+            180,
+            825,
+            1391
+          ],
+          "margins_ltrb_px": [
+            212,
+            180,
+            199,
+            145
+          ],
+          "margins_ltrb_percent": [
+            20.703,
+            11.719,
+            19.434,
+            9.44
+          ],
+          "subject_height_percent": 78.841
+        },
+        "improved": true,
+        "strict_ten_percent_padding_all_sides_met": false,
+        "remaining_gap": "Au seuil alpha > 128, marge basse de 145 px = 9,440 % : il manque environ 9 px pour 10 %. La figure occupe 78,841 % de la hauteur ; le prompt de correction visait environ 76 %.",
+        "requested_initial_maximum_height_percent": 78,
+        "requested_refinement_approximate_height_percent": 76,
+        "refined_height_delta_from_target_percentage_points": 2.841
+      },
+      "visual_comparison": [
+        {
+          "area": "Asymétrie",
+          "result": "préservée",
+          "detail": "Grande épaulière haute sur la droite anatomique, holster cuisse droite, petite épaulière/lumière bleue et brassard opposés du bon côté. Aucun miroir détecté."
+        },
+        {
+          "area": "Armure et anatomie",
+          "result": "pas de régression majeure observée",
+          "detail": "Les volumes, sangles diagonales, matériaux olive/argent/cuir brun, ceinture et bottes restent cohérents avec le candidat initial et le concept. Un seul corps entier, deux bras/deux jambes, mains visibles; pas d’anomalie majeure constatée. De petits détails de plaques/sangles/visage varient entre les deux rendus."
+        },
+        {
+          "area": "Tatouages",
+          "result": "toujours interprétés, amélioration de fidélité non démontrée",
+          "detail": "La correction conserve de larges boucles très marquées sur le visage et le bras droit. Leur topologie, épaisseur et couverture ne reproduisent pas exactement le concept, dont les motifs de bras sont plus irréguliers et anguleux. Le visage reste plus densément orné. Ne pas déclarer les tatouages corrigés 1:1."
+        },
+        {
+          "area": "Cadrage",
+          "result": "amélioration nette mais cible stricte incomplète",
+          "detail": "Hauteur apparente réduite de 92,578 % à 78,841 %; marges verticales passées de 64/50 px à 180/145 px. Toutes les extrémités sont entières. Le seuil des 10 % est dépassé en haut mais légèrement manqué en bas."
+        },
+        {
+          "area": "Alpha",
+          "result": "transparence conservée",
+          "detail": "RGBA 1024 × 1536, alpha 0–254. 68,812 % de pixels entièrement transparents contre 58,368 % initialement. Aucun pixel alpha>8 sur les bords. Des résidus très faibles ≤ 8 restent autour du sujet; aucun canal alpha à 255, comme sur l’initial. Ces limites ne constituent pas une preuve de fond opaque."
+        }
+      ],
+      "checks": {
+        "all_three_images_visually_inspected": true,
+        "full_body_visible": true,
+        "right_shoulder_asymmetry_preserved": true,
+        "major_anatomical_regression_observed": false,
+        "tattoo_exactness_validated": false,
+        "framing_improved": true,
+        "alpha_present": true,
+        "source_is_concept_only": true
+      },
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "accepted_as_final_edition_model": false,
+      "production_ready": false,
+      "image_usable_for_concept_review": true,
+      "recommendation": "Garder la correction comme candidat concept retenu et conserver le premier PNG en archive. Documenter les tatouages interprétés et les marges encore légèrement sous la consigne stricte; aucune nouvelle génération nécessaire pour cette décision de sélection.",
+      "image_generations_performed_by_reviewer": 0,
+      "image_edits_performed_by_reviewer": 0,
+      "repository_files_modified_by_reviewer": 0,
+      "prompt_target_correction_note": "Le premier rapport recommandait 75 % sur la base du prompt préparatoire. Les textes réellement envoyés demandent au maximum 78 % initialement, puis environ 76 % pour la correction. La première revue est conservée; les mesures restent inchangées."
+    }
+  ],
+  "summary": {
+    "targeted_correction_needed": [
+      "tai_skin_02: tatouages du visage et des bras différents du concept; contrôle des contours encore nécessaire."
+    ],
+    "no_mandatory_correction": [
+      "projectile_shock_grenade_g4",
+      "benjamin_carmine_g2"
+    ],
+    "partial_source_warning": [
+      "benjamin_carmine_g2: source is helmet/upper-torso portrait only"
+    ],
+    "notes": [
+      "Kantus shin guards exist in the source; do not remove them.",
+      "RGB data beneath alpha zero is excluded from all opaque-background judgments.",
+      "Corrected Kantus reviewed in a distinct entry; retain corrected output, preserve initial evaluation as history.",
+      "Tai reste un concept à corriger. La QA de correction précise les cibles réellement envoyées : 78 % maximum initialement, puis environ 76 %. La première QA conserve sa recommandation préparatoire de 75 %."
+    ],
+    "selected_kantus_candidate": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+    "resolved_corrections": [
+      "kantus_skin_02: corrected candidate has 128/105 px top/bottom margins at alpha >=128 and preserves major design features."
+    ],
+    "selected_tai_candidate": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png"
+  }
+}

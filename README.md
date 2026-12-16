@@ -1,8 +1,241 @@
 # Gears of War Combats
 
-Corpus de conception, prototype et références visuelles consolidés le **27 novembre 2026** pour Darknigthmare.
+Corpus de conception, prototype et références visuelles consolidés le **14 décembre 2026** pour Darknigthmare.
 
-## État courant — passe V15 — nouvelles tentatives et revue visuelle
+## Bible de conception V23 — audit du catalogue
+
+[Bible V23 consolidée](livrables/Gears_of_War_Combats_Bible_v23.md) : contenu V22 préservé et annexe V23 intégrée.
+
+[Inventaire exhaustif des 223 fiches V22 et pistes d’extension](livrables/Gears_of_War_Combats_Annexe_Audit_V23.md). 188 candidats d’édition cible, 16 références alternatives, 19 absences ; 132 calques de stage restent à produire. Cette annexe documentaire ne change ni le moteur V22, ni les assets, ni la certification artistique. L’exhaustivité canonique de la franchise reste à établir.
+
+## État courant — passe V22 — Gary, Jacinto et Galangi
+
+**13 nouveaux PNG actifs** : **Gary Carmine en pied** et **12 calques indépendants** pour Jacinto et Galangi Beach. **8 révisions archivées**, **2 refus confirmés** et **aucun appel indéterminé** dans cette passe.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | ---: | ---: | ---: |
+| Personnages | 59 | 61 | 2 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**250 PNG actifs uniques**, **55 archives**, **223 entrées de catalogue** et **19 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Gary complète la galerie avec une candidate statique Gears of War 4 ; les détails des bottes, des revers et du bas du pantalon restent partiellement interprétés. Jacinto — campagne Gears of War 2, Tenuous Footing — et Galangi Beach — Gears 5, Hivebusters — disposent chacun de six calques séparés. Les quatre corrections de Jacinto et les trois corrections de Galangi sont conservées dans les journaux et les archives. Une fine limite périphérique de Galangi reste à surveiller aux extrêmes de parallaxe.
+
+**12 arènes sur 34** possèdent les six calques candidats ; **22 ensembles** restent à produire. Les masters antérieurs sont conservés.
+
+Le prototype propose **13 stages**, utilise **89 PNG natifs** et conserve ses **3 rencontres**. Ses 75 images précédentes et son moteur sont identiques à V21. Les 14 images nouvellement référencées sont les 12 calques et les 2 masters antérieurs ; Gary reste une référence de galerie. Les contrôles exécutés comprennent **35 tests Python**, **17 tests du moteur** et **19 groupes de QA Canvas**. Les **24 captures** comprennent **13 vues inspectées**. Les périmètres et résultats sont détaillés dans la [validation V22](docs/production/VALIDATION_V22.json) et le [rapport de rendu](docs/qa_v22/render-report-v22.json).
+
+Le paquet standard comprend `prototype/Gears_Combats_Prototype.html` (**66 732 octets**) et la hiérarchie native `assets/` utilisée par ses 89 images. Le [contrôle de construction](docs/qa_v22/build-report-v22.json) vérifie les sources et leur identité. `node prototype/build.mjs --standalone` permet de reconstruire un HTML autonome de **160 488 345 octets** ; sa comparaison exacte a été vérifiée dans un fichier temporaire. Ce monofichier de contrôle ne fait pas partie du paquet standard. Le retrait du temporaire est suivi dans le [journal de nettoyage](docs/qa_v22/standalone_cleanup_v22.json).
+
+**23 appels confirmés = 10 Jacinto + 9 Galangi + 2 Gary + 2 costumes**. Les **21 PNG retournés** sont tous conservés, soit **13 actifs et 8 archives**. Les refus V22 concernent Anthony Black Steel Gears 5 et RAAM’s Shadow, avec un seul appel par sujet et aucune relance après refus. Les **22 journaux** comprennent aussi **7 recherches sans appel**. Les sources et les surfaces non vérifiées restent détaillées dans la revue V22.
+
+La **[Bible V22](livrables/Gears_of_War_Combats_Bible_v22.md)** ajoute le chapitre Gary, Jacinto et Galangi et conserve les trois guides originaux, les **68 rubriques** et les **40 cas d’acceptation de conception**. Ces 40 cas restent **non exécutés** et ne sont pas inclus dans les tests techniques annoncés ci-dessus.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V22](livrables/Gears_of_War_Combats_Bible_v22.md).
+- [Listing](docs/production/LISTING_V22.md), [manquants](docs/production/REPRISE_V22.md) et [revue des références](docs/production/REFERENCE_REVIEW_V22.md).
+- [Audit](docs/production/GAPS_AUDIT_V22.json), [QA visuelle](docs/production/VISUAL_QA_V22.json), [validation](docs/production/VALIDATION_V22.json) et [construction de la bible](docs/production/BIBLE_BUILD_V22.json).
+
+Les résultats Canvas ne remplacent pas une validation du navigateur, du tactile ou d’une manette physique. Les compteurs mesurent la présence de références et de fichiers ; ils ne certifient ni la fidélité canonique ni un nouveau combattant jouable. L’historique V21 et les passes précédentes sont conservés ci-dessous.
+
+## Historique — passe V21 — Jermad, Ritual et Clocktower
+
+**13 nouveaux PNG actifs** : **Jermad en pied** et **12 calques indépendants** pour Ritual et Clocktower. **5 révisions archivées**, **1 refus confirmé**, **3 intentions d’appel au statut indéterminé** séparées des appels confirmés.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 58 | 61 | 3 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**237 PNG actifs uniques**, **47 archives**, **223 entrées de catalogue** et **20 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Jermad complète la galerie avec une pose en pied. Ritual et Clocktower disposent chacun de six calques séparés intégrés au sélecteur. Les corrections de Ritual restaurent le cadrage, le sol, l’arbre droit et les proportions du groupe central ; les PNG remplacés restent archivés.
+
+**10 arènes sur 34** possèdent les six calques candidats ; **24 ensembles** restent à produire.
+
+Le prototype propose **11 stages**, utilise **75 PNG natifs** et conserve ses **3 rencontres**. Les 61 images précédentes et le moteur sont identiques à V20. Les 14 images nouvellement référencées sont les 12 calques et les 2 masters antérieurs ; Jermad reste une référence statique de la galerie. Les **17 tests** passent ; la QA Canvas couvre **17 groupes et 22 captures**.
+
+Le paquet standard comprend `prototype/Gears_Combats_Prototype.html` (**65,033 octets**) et la hiérarchie native `assets/` utilisée par ses 75 images. Les **17 anciens scripts de données dérivés** ont été vérifiés puis retirés (**110,422,832 octets**), sans supprimer de PNG. `node prototype/build.mjs --standalone` reconstruit un HTML autonome de **136,298,941 octets**. Sa comparaison exacte a été effectuée dans un fichier temporaire, retiré après succès ; le monofichier n’est pas livré localement dans cette passe. SHA256 vérifié : `a6b3b6f333d67ce2fdd49abf62a6839183eee571e0f8a7d18cfbf1a6482867c7`.
+
+Les écarts de sources, proportions, matériaux, alpha et petits détails restent explicités. La fidélité 1:1 demeure l’objectif ; aucune certification canonique, animation complète ou nouveau combattant jouable n’est ajoutée.
+
+**19 appels confirmés = 10 Ritual + 6 Clocktower + 2 Jermad + 1 Kait Désert**. Les **18 PNG retournés** sont tous conservés, soit **13 actifs et 5 archives**. L’unique refus V21 concerne Kait Désert ; aucune image ni reformulation après ce refus. Les trois intentions Ritual d’une cellule rompue restent séparées : aucune réponse outil ni aucun identifiant de requête ne permet de confirmer leur exécution.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V21](livrables/Gears_of_War_Combats_Bible_v21.md).
+- [Listing](docs/production/LISTING_V21.md), [manquants](docs/production/REPRISE_V21.md) et [revue des références](docs/production/REFERENCE_REVIEW_V21.md).
+- [Audit](docs/production/GAPS_AUDIT_V21.json), [QA visuelle](docs/production/VISUAL_QA_V21.json) et [validation](docs/production/VALIDATION_V21.json).
+
+Les résultats Canvas ne remplacent pas une validation du navigateur, du tactile ou d’une manette physique. Les compteurs mesurent la présence de références et de fichiers, pas le nombre de combattants jouables.
+
+## Historique — passe V20 — Myrrah, DeeBee, Dawn et Village
+
+**14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour Dawn et Village. **6 révisions archivées**, **1 refus de génération**, **aucune sortie perdue**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | ---: | ---: | ---: |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 75 | 85 | 10 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**224 PNG actifs uniques**, **42 archives**, **223 entrées de catalogue** et **21 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Myrrah et DeeBee dans leurs apparences multijoueurs de Gears 5 complètent la galerie de costumes. Dawn et Village de Gears 5 Operation 8 Drop 2 disposent chacun de six calques indépendants intégrés au sélecteur du prototype. Leurs masters V7 sont conservés. Les corrections ont rétabli les matières des épaules et des mains de DeeBee, les détails omis de Dawn et Village et les rails de Dawn.
+
+**8 arènes sur 34** possèdent les six calques candidats ; **26 arènes** restent à séparer. Le prototype propose **9 stages**, **61 PNG embarqués** et ses **3 rencontres conservées**. Les 47 PNG de V19 et le moteur sont identiques. Les 14 images nouvellement embarquées sont les 12 calques V20 et les 2 masters V7 ; les costumes restent des références de galerie, sans nouveau combattant jouable.
+
+Les **17 tests** passent. La QA Canvas couvre **15 groupes de vérification** et **13 captures inspectées** ; le paquet hors ligne de **17 scripts locaux** et son monofichier reconstruit ont été vérifiés. La QA ne valide pas une ouverture réelle du HTML dans un navigateur, le CSS responsive, le tactile réel, la manette physique ni la mémoire réelle du navigateur. [Rapport runtime](docs/qa_v20/runtime_visual_review.json) et [construction](docs/qa_v20/build-report-v20.json).
+
+Les deux costumes et les deux compositions sont acceptés comme candidats statiques avec réserves. Les visages, microdétails, marges et couleurs non directement attestées restent à revoir ; les stages adaptent la perspective des sources à une bande de combat. Aucune fidélité 1:1 n’est certifiée.
+
+Les **21 appels réels** ont donné **20 PNG natifs conservés** et **1 refus Lucas Reyes V20**, sans relance après ce refus. Les six recherches sans appel restent tracées dans les 21 journaux de la passe. Les refus Kait V19, Scion V16 et grenade incendiaire V16 restent historiques, sans nouvel appel V20.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [instructions de reconstruction](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html) et [Bible V20](livrables/Gears_of_War_Combats_Bible_v20.md).
+- [Listing V20](docs/production/LISTING_V20.md) et [manquants à reprendre](docs/production/REPRISE_V20.md).
+- [Sources et décisions visuelles](docs/production/REFERENCE_REVIEW_V20.md).
+- [Audit](docs/production/GAPS_AUDIT_V20.json), [QA visuelle](docs/production/VISUAL_QA_V20.json), [validation](docs/production/VALIDATION_V20.json) et [construction de la bible](docs/production/BIBLE_BUILD_V20.json).
+
+Les compteurs mesurent les fichiers et les références attribuées, sans certification canonique ni décompte de combattants jouables. L’historique des passes précédentes reste conservé ci-dessous.
+
+## Historique — passe V19 — Cole, Dom, River et Tomb
+
+**14 nouveaux PNG actifs** : **2 costumes** et **12 calques indépendants** pour River et Tomb. **2 révisions archivées**, **1 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 73 | 85 | 12 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — image principale | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**210 PNG actifs uniques**, **36 archives**, **223 entrées de catalogue** et **23 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+Cole en tenue de la Kilo Squad dans Judgment et Dom en tenue de campagne dans Gears of War 2 complètent la galerie de costumes. River de Gears 5 Operation 5 et Tomb de Gears 5 Operation 6 disposent chacun de six calques indépendants, intégrés au sélecteur du prototype. Les images principales précédentes sont conservées.
+
+**6 arènes sur 34** disposent des six calques candidats ; **28 arènes** restent à séparer. Le prototype propose **7 stages** et **47 images embarquées**, tout en conservant ses trois rencontres. Les costumes sont des références fixes ; aucun nouveau combattant jouable n’est ajouté.
+
+Les contrôles Canvas portent sur 13 captures et 13 groupes de vérification ; les 17 tests du moteur et du prototype passent. Les 33 images embarquées en V18 et le moteur sont identiques. Cette QA ne valide pas l’ouverture réelle du HTML dans un navigateur ni le rendu CSS responsive. [Rapports applicatifs](docs/qa_v19/runtime_visual_review.json).
+
+La fidélité 1:1 reste à valider. Les sources de Dom limitent le contrôle des détails du visage ; Cole a reçu une correction de cadrage ; les décors adaptent la perspective à une bande de combat. Kait Désert n’a pas de PNG après le refus de son unique appel V19. Deux sorties de Tomb non sauvegardées sont exclues des livrables et remplacées par de nouvelles sorties complètes vérifiées.
+
+- [Prototype hors ligne](prototype/Gears_Combats_Prototype.html) et [reconstruction du monofichier](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html).
+- [Bible V19](livrables/Gears_of_War_Combats_Bible_v19.md).
+- [Listing V19](docs/production/LISTING_V19.md) et [manquants](docs/production/REPRISE_V19.md).
+- [Sources et décisions](docs/production/REFERENCE_REVIEW_V19.md).
+- [Audit](docs/production/GAPS_AUDIT_V19.json), [revue visuelle](docs/production/VISUAL_QA_V19.json) et [validation](docs/production/VALIDATION_V19.json).
+
+Les compteurs mesurent les fichiers et références attribuées, sans certification canonique ni décompte de combattants jouables.
+
+## Historique — passe V18 — Mina, Sam, Nexus et Vasgar
+
+**15 nouveaux PNG actifs** : 1 référence de personnage, 1 costume, 1 master de décor et **12 calques indépendants**. **9 versions archivées**, **1 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 57 | 61 | 4 |
+| Costumes | 71 | 85 | 14 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — master | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**196 PNG actifs uniques**, **34 archives**, **223 entrées de catalogue** et **25 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Mina Jinn et Sam vétéran Gears of War 4** disposent de références en pied fondées sur leurs modèles de production. **Nexus et Vasgar Gears 5** gagnent chacun une composition de décor en couches ; Vasgar dispose aussi d’un nouveau master fondé sur une seule vue précise du hall.
+
+**4 / 34 arènes** disposent d’un ensemble complet de 6 rôles candidats ; **30 arènes** restent à décomposer. Les **36 fichiers master inventoriés** et les **24 calques actifs** sont comptés séparément. Ephyra demeure une référence complémentaire hors des fiches de stages du catalogue ; le master historique de Vasgar est conservé à côté de la nouvelle sélection.
+
+**Les détails 1:1 restent à valider.** Sam conserve volontairement sa pose vers la gauche pour préserver les asymétries anatomiques. Nexus retient son plan intermédiaire initial après rejet de deux corrections moins fidèles. Les corrections et les raccords de Vasgar restent tracés. DeeBee G5 n’a pas de PNG après son refus de sortie V18.
+
+Ces fichiers complètent les références du catalogue et les décors du prototype ; aucun nouveau combattant jouable n’est ajouté.
+
+Le rendu applicatif a été contrôlé dans Canvas natif : **11 groupes de vérification** et **13 captures**. Le paquet hors ligne vérifie **33 PNG embarqués identiques aux sources**. L’enveloppe HTML/CSS responsive et une véritable ouverture file:// dans le navigateur ne sont pas revalidées dans cette passe ; voir les [rapports d’exécution](docs/qa_v18/runtime_visual_review.json).
+
+- [Prototype en paquet hors ligne](prototype/Gears_Combats_Prototype.html) et [fonctions disponibles / reconstruction du monofichier](prototype/README.md).
+- [Galerie complète et couches des stages](Galerie_Personnages.html).
+- [Bible V18](livrables/Gears_of_War_Combats_Bible_v18.md).
+- [Listing des PNG V18](docs/production/LISTING_V18.md).
+- [État des manquants](docs/production/REPRISE_V18.md).
+- [Sources et décisions visuelles](docs/production/REFERENCE_REVIEW_V18.md).
+- [Audit des fichiers](docs/production/GAPS_AUDIT_V18.json).
+- [Revue visuelle](docs/production/VISUAL_QA_V18.json).
+- [Validation technique](docs/production/VALIDATION_V18.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V18.json).
+
+Les compteurs mesurent les références attribuées et les fichiers présents. Ils ne mesurent pas le nombre de combattants jouables ni une conformité finale.
+
+## Historique — passe V17 — personnages et décors en couches
+
+**13 nouveaux PNG actifs** : 1 référence(s) de personnage, 0 costume(s) et **12 calques indépendants** pour Gridlock et Regency. **5 premières versions archivées après correction**, **3 refus de génération**.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 56 | 61 | 5 |
+| Costumes | 70 | 85 | 15 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages — master | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**181 PNG actifs uniques**, **25 archives**, **223 entrées de catalogue** et **27 sans référence attribuée**. **0 conformité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Mags Carter E-Day** dispose d’un sprite en pied corrigé sur les vues de production. **Gridlock Gears 4 et Regency Gears 5** disposent chacun de six calques séparés, affichés dans le prototype avec choix du décor et mouvement réduit. Les nouvelles identités recensées restent distinctes des combattants jouables.
+
+**Les détails 1:1 restent à valider** : références partielles, zones reconstruites, sources de concepts et refus de génération sont conservés dans les journaux. Lucas, Myrrah G5 et Dom Gears 2 n’ont pas de PNG après leurs refus V17.
+
+- [Prototype en paquet hors ligne](prototype/Gears_Combats_Prototype.html) et [fonctions disponibles / reconstruction du monofichier](prototype/README.md).
+- [Galerie complète et couches des stages](Galerie_Personnages.html).
+- [Bible V17](livrables/Gears_of_War_Combats_Bible_v17.md).
+- [Listing des PNG V17](docs/production/LISTING_V17.md).
+- [État des manquants](docs/production/REPRISE_V17.md).
+- [Audit des fichiers](docs/production/GAPS_AUDIT_V17.json).
+- [Revue visuelle](docs/production/VISUAL_QA_V17.json).
+- [Validation technique](docs/production/VALIDATION_V17.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V17.json).
+
+Les compteurs mesurent les références attribuées et les fichiers présents. Ils ne mesurent pas le nombre de combattants jouables ni une conformité finale.
+
+## Historique — passe V16 — références fixes et raccordement des boss
+
+**4 nouveaux PNG actifs**, **2 premières versions archivées après correction**, **8 refus de génération** et **16 entrées documentées sans génération faute de référence complète suffisante**. Les 28 manquants de départ ont tous un journal V16.
+
+| Catégorie | Avec référence | Catalogue | Sans référence |
+| --- | --- | --- | --- |
+| Personnages | 55 | 57 | 2 |
+| Costumes | 70 | 85 | 15 |
+| Boss, créatures et machines | 30 | 34 | 4 |
+| Stages | 34 | 34 | 0 |
+| Projectiles | 6 | 9 | 3 |
+
+**168 PNG actifs uniques + 20 archives**, **219 entrées de catalogue**, **24 sans référence attribuée**. **0 fidélité 1:1 certifiée ; 0 ensemble d’animations complet.**
+
+**Nouveaux candidats : Benjamin Carmine Gears 2, Kantus Gears Tactics, Shock Grenade Gears 4, Tai E-Day d’après concept.** Les limites de chaque fichier restent affichées dans la galerie et les journaux : notamment les zones extrapolées de Benjamin et les tatouages de Tai encore à corriger.
+
+**Prototype : Berserker et King Raven disposent désormais de leurs illustrations existantes**, avec option d’affichage, rendu de secours et indicateurs de faiblesse. Le HTML autonome embarque les cinq images nécessaires. Les comportements et collisions de combat sont conservés ; les images restent des poses fixes.
+
+La **[Bible V16](livrables/Gears_of_War_Combats_Bible_v16.md)** rassemble neuf chapitres sources, les trois guides originaux, les 68 rubriques et les 40 cas d’acceptation conservés. Les extensions restent conçues ; leurs cas ne sont pas déclarés exécutés.
+
+- [Prototype autonome](prototype/Gears_Combats_Prototype.html) et [fonctions réellement disponibles](prototype/README.md).
+- [Galerie complète](Galerie_Personnages.html).
+- [Images, dimensions, sources et réserves V16](docs/production/LISTING_V16.md).
+- [Manquants et motifs précis](docs/production/REPRISE_V16.md).
+- [Audit des 28 entrées](docs/production/GAPS_AUDIT_V16.json).
+- [Revue visuelle indépendante](docs/production/VISUAL_QA_V16.json).
+- [Validation technique](docs/production/VALIDATION_V16.json).
+- [Manifeste de construction de la bible](docs/production/BIBLE_BUILD_V16.json).
+
+Les compteurs mesurent les références attribuées, pas le nombre de combattants jouables ni la conformité finale.
+
+## Historique — passe V15 — nouvelles tentatives et revue visuelle
 
 **5 nouveaux PNG actifs**, **1 nouvelle image archivée après revue**, **13 refus renouvelés** et **1 alias Keegan sans génération**. Les **19 sujets précédemment refusés** ont chacun fait l’objet d’un nouvel appel explicitement demandé par l’utilisateur ; 19 appels au total dans cette passe.
 
@@ -274,7 +507,7 @@ Contribution historique fusionnée dans la **[PR #1](https://github.com/darknigt
 
 Trois rencontres sont disponibles : **Marcus contre RAAM**, **Berserker** et **King Raven** en simulation. Le prototype comprend déplacement, deux coups de corps à corps, tir, garde, esquive, recharge active, spécial, IA, phases de boss, pause et résultats.
 
-La nouvelle image de **RAAM est intégrée au duel**, avec la pose existante de Marcus et le décor Ephyra. L’option d’illustration concerne les deux combattants. Ces dessins restent des poses neutres déplacées par le moteur ; ils ne possèdent pas encore de dessins d’attaque ou de locomotion. Berserker et King Raven gardent leurs représentations de jeu provisoires. Les autres personnages du catalogue ne deviennent pas jouables du seul fait que leur PNG est présent.
+**Marcus et RAAM sont illustrés dans le duel ; Berserker et King Raven le sont dans leurs rencontres de boss.** L’option Illustrations s’applique aux quatre sujets, avec retour aux formes simplifiées si une image est absente ou désactivée. Ces dessins restent des poses fixes déplacées par le moteur, sans dessins d’attaque, de locomotion ni animation de rotor. Les autres personnages du catalogue ne deviennent pas jouables du seul fait que leur PNG est présent.
 
 La campagne, le tournoi, les exécutions finales, le roster jouable complet, les animations dessinées, le multijoueur local et le réseau demeurent spécifiés dans la bible et non implémentés.
 

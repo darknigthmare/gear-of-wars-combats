@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "source_app_sha256": "ae8a868354d00bdc1cf7803cd398718d049de19c426773a4165ea35ac54ee998",
+  "renderer": "@napi-rs/canvas",
+  "dimensions": [
+    1200,
+    675
+  ],
+  "loaded_assets": [
+    "berserker",
+    "king_raven",
+    "marcus",
+    "raam",
+    "stage"
+  ],
+  "checks": [
+    {
+      "mode": "berserker",
+      "asset": "berserker",
+      "illustrated": "pass",
+      "option_disabled": "pass",
+      "image_absent": "pass",
+      "weakness_label": "pass",
+      "weakness_anchor": {
+        "illustrated_label_baseline_y": 261,
+        "illustration_canvas_top_y": 281,
+        "clear_gap_px": 20,
+        "fallback_label_baseline_y": 299
+      }
+    },
+    {
+      "mode": "raven",
+      "asset": "king_raven",
+      "illustrated": "pass",
+      "option_disabled": "pass",
+      "image_absent": "pass",
+      "weakness_label": "pass"
+    }
+  ],
+  "duel_images": "pass",
+  "charge_telegraph": "pass",
+  "browser_css_responsive_validation": "not_run",
+  "historical_qa_files_modified": false
+}

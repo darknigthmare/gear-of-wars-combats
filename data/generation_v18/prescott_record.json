@@ -1,0 +1,118 @@
+{
+  "id": "prescott",
+  "subject_id": "prescott",
+  "name": "Chairman Prescott",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "The actual catalog target is Gears 5 Armored Prescott, not a G4 or G3 appearance. This edition correction is explicit; no target substitution.",
+    "New 1024x576 reveal image duplicates the prior 1920x1080 rigging composition and is not an additional angle.",
+    "New 1664x524 official store strip improves face/front chest, but Prescott occupies one approximately 300px-wide card and lower body is hidden by the card caption.",
+    "Lower legs, boots, side and back remain unresolved. No complete faithful fullbody candidate is authorized by these source views alone."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/prescott_record.json",
+    "record_sha256": "44d158d4fe23b6f38763f37f1ae64d3a6c6486ef8030aea15bad82591775c8be",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel : les vues partielles documentent la recherche sans fabriquer les détails cachés."
+  ],
+  "character_id": "prescott",
+  "source_review": "docs/references/characters_review_v18.json",
+  "source_urls": [
+    "https://secam_station.artstation.com/projects/q9ydPz"
+  ],
+  "reference_availability": "research_pending_legs_and_boots",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "The actual catalog target is Gears 5 Armored Prescott, not a G4 or G3 appearance. This edition correction is explicit; no target substitution.",
+      "New 1024x576 reveal image duplicates the prior 1920x1080 rigging composition and is not an additional angle.",
+      "New 1664x524 official store strip improves face/front chest, but Prescott occupies one approximately 300px-wide card and lower body is hidden by the card caption.",
+      "Lower legs, boots, side and back remain unresolved. No complete faithful fullbody candidate is authorized by these source views alone."
+    ]
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_artist_rigging.jpg",
+      "file_name": "prescott_g5_artist_rigging.jpg",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "source_type": "primary_production_rigging_showcase",
+      "retrieval_date": "2026-12-14",
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "bytes": 406471,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "1920x1080 gameplay-like render, profile head and torso with Longshot; lower legs outside frame",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": true,
+      "url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384"
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_official_reveal.jpg",
+      "file_name": "prescott_g5_official_reveal.jpg",
+      "image_url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg",
+      "source_type": "primary_publisher_reveal",
+      "retrieval_date": "2026-12-14",
+      "sha256": "92f72bc9d3b93e5d5ff6a3ae34318c106bbfe775d33cd5392db718ed451b8b51",
+      "bytes": 67193,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "1024x576 version of same composition as the artist rigging still; not a new angle",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg"
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_official_store.png",
+      "file_name": "prescott_g5_official_store.png",
+      "image_url": "https://clan.fastly.steamstatic.com/images/35210771/3768afa5eb1c59bcb438fef0e82ecdc4355b6d59.png",
+      "source_type": "primary_publisher_store_presentation",
+      "retrieval_date": "2026-12-14",
+      "sha256": "d8ddcaeb3d38a4e52bc91c7705506cb4e9effad879d2bec5a120c48947dfb202",
+      "bytes": 1099050,
+      "dimensions": [
+        1664,
+        524
+      ],
+      "mode": "RGBA",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Left card shows unobstructed face, front chest and hands; below thighs hidden by title card. Other cards are not Prescott references",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/3768afa5eb1c59bcb438fef0e82ecdc4355b6d59.png"
+    }
+  ]
+}

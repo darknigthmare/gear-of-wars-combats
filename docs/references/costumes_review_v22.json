@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "pass": "V22",
+  "date": "2026-12-14",
+  "category": "costumes",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "scope": "Recherche des costumes manquants de l’édition exacte, conservation des références et deux tentatives natives transparentes. Aucun PNG généré accepté dans cette passe.",
+  "summary": {
+    "records_written": 8,
+    "generation_calls": 2,
+    "generator_refusals": 2,
+    "accepted_images": 0,
+    "candidate_images": 0,
+    "native_storyboard_source_manifests": 6,
+    "canonical_fidelity_certifications": 0,
+    "preserved_native_reference_images": 16
+  },
+  "records": [
+    {
+      "id": "anthony_black_steel_g5",
+      "record": "data/generation_v22/anthony_black_steel_g5_record.json",
+      "record_sha256": "baeb36df39501d3dc5348bf075235af7e0557e74d2c7ccf427a091c2833c9cca",
+      "status": "blocked_generator_refusal",
+      "generation_attempt_count_this_pass": 1,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": true,
+      "finding": "Une unique génération utilisant le rendu officiel, la capture MVP et le menu JediYT a été refusée à la sortie ; aucun PNG et aucune relance."
+    },
+    {
+      "id": "raam_skin_02",
+      "record": "data/generation_v22/raam_skin_02_record.json",
+      "record_sha256": "f07bb639c46a4ddc9fb398b416707550a701f19db23d19b715b89e6def6d83dc",
+      "status": "blocked_generator_refusal",
+      "generation_attempt_count_this_pass": 1,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": true,
+      "finding": "Une unique génération sur ces nouvelles références a été bloquée automatiquement. Aucun PNG produit et aucune relance."
+    },
+    {
+      "id": "anya_skin_01",
+      "record": "data/generation_v22/anya_skin_01_record.json",
+      "record_sha256": "a27e9f69ea8a873278221f38e025ee2074c63fba64eaffd5c8a7b8e0bf9c39e2",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya."
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "record": "data/generation_v22/fahz_hivebuster_g5_record.json",
+      "record_sha256": "d8951d919a74c78043e8231c5567c350b008f3be4cce160818f608d5f8facd55",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : Menu exact Hivebuster Fahz, premières secondes de la vidéo du 5 mars2021. Une vue en pied très réduite apporte la silhouette générale ; tuiles 160×90, personnage ~80 pixels de haut, coupe fine du pantalon, équipements et pied gauche non résolus. Aucun appel de génération V22 ; refus historiques V15/V16 conservés."
+    },
+    {
+      "id": "gabe_skin_02",
+      "record": "data/generation_v22/gabe_skin_02_record.json",
+      "record_sha256": "41cab186c14f00ac1808d48fb28803a856525c002a37c42b4ee508238a71e7b9",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : Menu exact Armored Gabe Diaz Gears5 au lancement de novembre2020. Corps en pied à ~80 pixels de haut, proportions globales visibles ; texture et détails des jambes/bottes non lisibles. Ne prouve pas la révision du modèle annoncée au TU12.0.1 de février2021."
+    },
+    {
+      "id": "theron_skin_02",
+      "record": "data/generation_v22/theron_skin_02_record.json",
+      "record_sha256": "d682e4553dbc92552f514a89fc0ffea5d03b19c5611bea953ac09a345bacbc21",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : Planche couvrant 125 à245 secondes de All Enemy Intros Gears Tactics. Theron observé vers170–180 secondes, tête et torse seulement ; aucune cheville ni botte dans les cases Theron effectivement inspectées."
+    },
+    {
+      "id": "baird_skin_02",
+      "record": "data/generation_v22/baird_skin_02_record.json",
+      "record_sha256": "a9b4921712512b1941e2b9fba11bc11f2f36acc642cc69828fd5324348422e9d",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : page communautaire Baird PC2007 consultée, sans image obtenue. Aperçu HTTP403 avec défi Cloudflare explicite ; arrêt de cette piste. Ce port ne confirme pas le modèle final Xbox3602006. La capture de prépublication juin2006 ne devient pas une preuve du modèle final."
+    },
+    {
+      "id": "grenadier_skin_02",
+      "record": "data/generation_v22/grenadier_skin_02_record.json",
+      "record_sha256": "9ddc9525849ce523a5d43ce3e053441b70288bf62699621df7e4e1eb07885057",
+      "status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "new_qualifying_visual_evidence": false,
+      "finding": "V22 : métadonnées des modèles communautaires PC2007 Hunter (290799) et Grunt (290793) lues ; aucun aperçu obtenu et aucune preuve Xbox3602006. Les deux appellations et éditions ne sont pas assimilées au Grenadier final2006."
+    }
+  ],
+  "preserved_files": [
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_black_steel_jedi_storyboard_source.json",
+      "sha256": "22f6a9988df91a1dd8bb05057c9d22a64286731d2f2c5023715aa2034380eeb5",
+      "bytes": 1965
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_black_steel_showcase_storyboard_L2_M0.jpg",
+      "sha256": "e4884ff30b7bd5d0545645a4c94ad6224746694dc0a93ec9f99f7da803e72981",
+      "bytes": 49066
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_black_steel_showcase_storyboard_source.json",
+      "sha256": "867c81ab6ee1038b0f8e599a0f409cce71130fda31d1a15277919b44019e98cd",
+      "bytes": 1914
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_jedi_storyboard_L2_M0.jpg",
+      "sha256": "a845b31c1e62fdcfd2bf59a114c8dbc22450b3a4ac29273bca1ecc7771b9ff89",
+      "bytes": 50841
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_pride_mvp.jpg",
+      "sha256": "cd87141534e268e09eddab0879b3f50bd30be330cab99d19057ef07329df0ee3",
+      "bytes": 262645
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anthony_xbox_1920.jpg",
+      "sha256": "049df89ef2caeab23ee9b29569cc4e980687999978743ea5bbb79b54fb7d77a4",
+      "bytes": 526416
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M0.jpg",
+      "sha256": "f1716dd1636d8b488c1aba31606b8483e82be8d4389d0197c7bb40bac900798e",
+      "bytes": 54892
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M1.jpg",
+      "sha256": "2ee210294c356a912fececb07bb6a9c54f138e3190421bc3a4b05588f10f0276",
+      "bytes": 66450
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M2.jpg",
+      "sha256": "9c88d54a0b1bb2404a0cc7e382a43f92a9e1274eed87ec517d3a4ffcc39336b0",
+      "bytes": 54635
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M3.jpg",
+      "sha256": "923cfcb50fafe5beefb8cbdfefd0c7a98136157e167695dbd7bccfed93a5f05d",
+      "bytes": 63259
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M4.jpg",
+      "sha256": "cd682684b62db5e3ad2cf97b6e3f6140810d2e975c6047d657cf94a36f8b19df",
+      "bytes": 50688
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M5.jpg",
+      "sha256": "b5be5f1315b323b4b51c6c6cf6023b53b312250d42e16eb137ed077ab7eacb99",
+      "bytes": 51015
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M6.jpg",
+      "sha256": "6a341de257f6b3cfe812290d5937891745e1243f8a777fa4210212707203ebc8",
+      "bytes": 47966
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "sha256": "543a024f325b06ed3e21b5b8dbce8880c6f2f67836b68972ee67a825da0a742a",
+      "bytes": 5999
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_L2_M0.jpg",
+      "sha256": "828e8c0d1f4dd722925802e66907ce21709571c45e7e1fcf388ce01355cf8f4d",
+      "bytes": 79013
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_source.json",
+      "sha256": "a4b980a69d8779af60c8007f5939d415ed81afe39eee384058d5d2313a8b889c",
+      "bytes": 1974
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_L2_M0.jpg",
+      "sha256": "22a58085df5f13b69e66df48601f4ee1a7093deacbcc94890ae515872dbbfa0d",
+      "bytes": 55398
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_source.json",
+      "sha256": "cff40c6d87fa14c304406899a493f6af0e5e1d5bca64e69113ef6c3abb8cf232",
+      "bytes": 1960
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+      "sha256": "c1cfaaf350b77e9da38e6346639271a0b91de4b9935225bab1b3b5f992a0dabb",
+      "bytes": 65543
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_raam_shadow_press.jpg",
+      "sha256": "91563fa7b13aecd5ef5d2b0f649ce81a7697338f2df51ee85a07aaef28896482",
+      "bytes": 52115
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_theron_intro_storyboard_L2_M1.jpg",
+      "sha256": "c6e318b3a335e8d4b5706d2e06976888aa67f4855b8b782a73afbf0070638c45",
+      "bytes": 44589
+    },
+    {
+      "path": "production/reference_inputs/v22/costumes_theron_intro_storyboard_source.json",
+      "sha256": "7b9d20d0c58fda1e0d5bd5ece74d341f55f3b29c1c6b1ff38ea1b382e5e8b70f",
+      "bytes": 1834
+    }
+  ],
+  "not_retried": [
+    {
+      "id": "kait_skin_03",
+      "reason": "RefusV21 respecté, pas de recherche de contournement ni nouvelle génération."
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "reason": "RefusV15/V16 respectés ; nouveau storyboard conservé pour recherche seulement."
+    }
+  ],
+  "not_claimed_as_new_review": [
+    {
+      "id": "theron_skin_01",
+      "reason": "Aucune nouvelle preuve visuelle dédiée au Theron final2006 ; record V21 conservé par le catalogue."
+    }
+  ],
+  "method": [
+    "Les images sources ont été inspectées visuellement une par une ; les storyboards restent des aperçus échantillonnés et non des vidéos entièrement visionnées.",
+    "Tous les JPEG de référence sont copiés à l’identique ; aucune reconstruction, mise à l’échelle ou suppression de filigrane.",
+    "Photobucket fournit une copie du rendu Epic2011 avec son propre texte en surimpression. Le fichier et les crédits demeurent intacts.",
+    "Aucun accès contourné après HTTP403 ou défi anti-bot. Aucun nouvel essai du même sujet après les refus imagegen V22.",
+    "Aucun fichier catalogue, build, ancien record ou asset existant modifié par ce lot."
+  ]
+}

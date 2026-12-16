@@ -1,0 +1,274 @@
+{
+  "id": "stage_dawn_g5_architecture",
+  "subject_id": "stage_dawn_g5",
+  "name": "Dawn — architecture",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 8 Drop 2",
+  "variant": "Gears 5 Operation 8 — calque architecture",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "user_request": "Continue tous les manquants personnages, costumes et stages avec fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+    "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+    "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+    "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+    "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+    "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+    "Aucune conformité 1:1 ni animation complète n’est certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v7/dawn_record.json",
+    "record_sha256": "b2d03079cb37e927762bcdd92e2a03fa1e2d949a3db975e78718cf2369b86f45",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natifs conservés avec leurs octets et chemins originaux ; liens physiques utilisés pour éviter une duplication de stockage.",
+    "Trois omissions identifiées dans le composite initial ont été corrigées par imagegen ; les trois versions initiales sont archivées."
+  ],
+  "layer_id": "stage_dawn_g5_architecture",
+  "layer_role": "architecture",
+  "composition_id": "stage_dawn_g5_v20",
+  "z": 3,
+  "parallax_x": 0.36,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v7/dawn_gears5_master.png",
+  "source_review": "docs/references/stage_dawn_g5_review_v20.json",
+  "qa_selected_output_sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "dawn_architecture_1",
+      "prompt": "Use case: stylized-concept. Asset type: one native raster layer of a 2D fighting-game stage. Subject: DAWN, specifically GEARS 5 OPERATION 8 DROP 2. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object positions, scale, material language and lighting. Image 2 is the official final-game screenshot and is the visual authority for identity, materials, machinery and canyon forms. The master has already adapted the oblique source view to a frontal fighting stage; do not introduce a second camera or a different edition. Produce only the single requested layer, full 16:9 canvas with exactly the same framing as Image 1. Do not zoom, crop, mirror, recenter objects or create an asset sheet. Detailed realistic raster game art with the existing warm sunlight, dusty earth, pale canyon cliffs, weathered timber and rusty turquoise/bronze metal. No characters, weapons, HUD, labels, extra lettering, watermark or invented large structures. This is one layer only; do not bake another role into it. LAYER ARCHITECTURE / transparent. Keep the giant rusty ribbed vertical machine clipped at the left edge; the huge curved rusty bronze-and-turquoise industrial housing at center-right and its connected rounded rear conduits; the tall industrial edge building at right; the main timber hut immediately in front of the center-right machine; and the observed right timber porch/building. Preserve their exact arrangement, framing, silhouettes, scales and lit surfaces from Image 1, with the industrial materials corroborated by Image 2. Exclude all sky/cliffs and distant settlement, yellow distant pennants, the freestanding small central-left wooden well/shelter, the small cyan cylindrical tank, low carts, low retaining-wall strips, detached foreground props, dirt ground and close weeds. All excluded areas and all gaps between retained structures must be genuinely transparent. Keep structure bases in their existing positions, with support edges behind the later floor; no elevated floating slabs, no new structures and no repeated building silhouettes.",
+      "prompt_sha256": "f70d32d57ec707e146c0f45d6b5fa830c7438e3eeb5d7307f2b7b6ffa33f7a75",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+          "source_author": "The Coalition / official Gears of War publication",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 104511,
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-daa20e57-4674-4a2b-bb8d-f213807d8c72.png",
+      "native_output_sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+      "repository_output": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+      "blocking_error": null
+    },
+    {
+      "call_id": "dawn_architecture_2",
+      "prompt": "Use case: precise-object-edit. Correct the existing transparent DAWN Gears 5 Operation 8 ARCHITECTURE layer in Image 1. Image 2 is the unchanged frontal registration master; Image 3 is the official final-game source. Change only TWO omitted features visible in the master: restore the worn yellow vertical hanging banner at the upper-left inner opening (its long strip begins at the top edge, just right of the large left machine), and restore the mossy stone retaining/support structure at the extreme lower-left edge beneath and beside that large machine. Match their exact positions, scale, materials and silhouettes in Image 2; use the official source to confirm their identity. The support occupies only the left edge, ending before the first small mining cart area. Keep all existing machinery, connected pipes, timber huts, lamps and right edge architecture exactly in place and unchanged. Preserve full canvas, camera, scale, orientation, colors, alpha and every opening; do not zoom, recenter or enlarge the retained objects. No sky, cliffs, distant village, carts, well, cyan tank, continuous earth floor, figures or extra props. Leave all excluded regions genuinely transparent. Restore the observed banner design only; no invented lettering or new insignia. Deliver one corrected full-frame transparent raster layer with the same framing as Image 1.",
+      "prompt_sha256": "d540aa5aaacdb086277db92ac6fe5d7eb47bd292803d8209bd038e08b689d5a1",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-daa20e57-4674-4a2b-bb8d-f213807d8c72.png",
+          "requested_local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+          "repository_path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+          "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_targeted_correction"
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+          "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+          "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+          "source_author": "The Coalition / official Gears of War publication",
+          "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+          "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+          "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+          "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 104511,
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-d015ac3b-da02-462d-8a44-28326163a38e.png",
+      "native_output_sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+      "repository_output": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Correct the existing transparent DAWN Gears 5 Operation 8 ARCHITECTURE layer in Image 1. Image 2 is the unchanged frontal registration master; Image 3 is the official final-game source. Change only TWO omitted features visible in the master: restore the worn yellow vertical hanging banner at the upper-left inner opening (its long strip begins at the top edge, just right of the large left machine), and restore the mossy stone retaining/support structure at the extreme lower-left edge beneath and beside that large machine. Match their exact positions, scale, materials and silhouettes in Image 2; use the official source to confirm their identity. The support occupies only the left edge, ending before the first small mining cart area. Keep all existing machinery, connected pipes, timber huts, lamps and right edge architecture exactly in place and unchanged. Preserve full canvas, camera, scale, orientation, colors, alpha and every opening; do not zoom, recenter or enlarge the retained objects. No sky, cliffs, distant village, carts, well, cyan tank, continuous earth floor, figures or extra props. Leave all excluded regions genuinely transparent. Restore the observed banner design only; no invented lettering or new insignia. Deliver one corrected full-frame transparent raster layer with the same framing as Image 1.",
+  "prompt_sha256": "d540aa5aaacdb086277db92ac6fe5d7eb47bd292803d8209bd038e08b689d5a1",
+  "sources": [
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+      "source_author": "The Coalition / official Gears of War publication",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+      "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+      "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 104511,
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+    "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg"
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-daa20e57-4674-4a2b-bb8d-f213807d8c72.png",
+      "requested_local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "repository_path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+      "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "previous_native_generated_candidate_for_targeted_correction"
+    },
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v7/dawn_gears5_master.png",
+      "repository_path": "assets/stages_v7/dawn_gears5_master.png",
+      "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "existing_project_registration_master"
+    },
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+      "source_author": "The Coalition / official Gears of War publication",
+      "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+      "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+      "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+      "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 104511,
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d015ac3b-da02-462d-8a44-28326163a38e.png",
+  "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+  "width": 1670,
+  "height": 941,
+  "byte_size": 1674693,
+  "image_metadata": {
+    "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+    "size_bytes": 1674693,
+    "width": 1670,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.515603,
+      "near_opaque_fraction_alpha_ge_240": 0.405546,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        0,
+        1670,
+        765
+      ],
+      "subject_margins_ltrb_px": [
+        0,
+        0,
+        0,
+        176
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Bannière, soutien en pierre, échafaudages et rails rétablis dans les couches correspondantes.",
+      "Puits, réservoir cyan, deux wagonnets et grands volumes industriels lisibles ; sol continu à la ligne physique des pieds."
+    ],
+    "remaining_checks": [
+      "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+      "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+      "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+      "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+      "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+      "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+      "Aucune conformité 1:1 ni animation complète n’est certifiée."
+    ]
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v20/stage_dawn_g5/architecture_initial.png",
+      "sha256": "2a548220d3d6376e92bf814282a0b96b5339c6275781136c6caece2b9b28cee9",
+      "call_id": "dawn_architecture_1",
+      "reason": "Bannière jaune haute et muret de soutien à gauche omis ; remplacé par la correction native ciblée."
+    }
+  ]
+}

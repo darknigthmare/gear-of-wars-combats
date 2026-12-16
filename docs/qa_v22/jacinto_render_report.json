@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "subject_id": "stage_jacinto",
+  "pass": "V22",
+  "method": "Native Canvas composition only; production PNGs are read without modification.",
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "render_order": [
+    "far",
+    "horizon",
+    "floor",
+    "architecture",
+    "mid",
+    "foreground"
+  ],
+  "parallax_x": {
+    "far": 0.04,
+    "horizon": 0.15,
+    "architecture": 0.36,
+    "mid": 0.65,
+    "floor": 0,
+    "foreground": 1.12
+  },
+  "parallax_y": 0,
+  "floor_anchor_y": 545,
+  "foreground_opacity": 1,
+  "far_render_bounds": [
+    -2,
+    -2,
+    1204,
+    679
+  ],
+  "artifacts": [
+    {
+      "path": "docs/qa_v22/jacinto_parallax_left.png",
+      "sha256": "5f72d822b57111f9734f530972c2c0d7107109ea293585bde15e435a1d16de8b",
+      "bytes": 1473443,
+      "canvas": [
+        1200,
+        675
+      ],
+      "camera_offset": -10,
+      "alpha_min": 255
+    },
+    {
+      "path": "docs/qa_v22/jacinto_static_composite.png",
+      "sha256": "1b6f22eb4b5b81ce781b7e78fc7c1c46143993729c72075ce0f5f70648db996a",
+      "bytes": 1473388,
+      "canvas": [
+        1200,
+        675
+      ],
+      "camera_offset": 0,
+      "alpha_min": 255
+    },
+    {
+      "path": "docs/qa_v22/jacinto_parallax_right.png",
+      "sha256": "67da89cf5c58b77b964487786f4b791d47d8bdcd0ff5ea1731613c23b6a8bcdf",
+      "bytes": 1472469,
+      "canvas": [
+        1200,
+        675
+      ],
+      "camera_offset": 10,
+      "alpha_min": 255
+    },
+    {
+      "path": "docs/qa_v22/jacinto_master_comparison.png",
+      "sha256": "7ca13e19c8e8f44fec88337671be3691045bacf73dc6726e9a2cb1e519038bd0",
+      "bytes": 2954416,
+      "canvas": [
+        1200,
+        1350
+      ],
+      "layout": "master above / six-layer candidate below"
+    }
+  ],
+  "visual_inspection_status": "completed_for_final_three_positions_and_master_comparison",
+  "observations": [
+    "Les six rôles sont présents sur le même cadre ; les repères principaux restent la ville en haut à gauche, le gouffre fumant, la passerelle effondrée et la grande grue à droite.",
+    "Le premier composite révélait un vide clair sous les structures ; l’horizon assombri et prolongé et les fondations restaurées suppriment ce vide visible.",
+    "Les deux souches de muret et poteaux courts ont été retirés de la version finale architecture pour être portés par mid ; les dalles des coins ont été retirées de floor pour être portées par foreground.",
+    "Les trois composites finaux aux décalages −10, 0 et +10 ne montrent pas de dédoublement majeur des gravats ni de trou opaque dans le cadre. Le sol reste fixe.",
+    "Couverture du sol seul continue à alpha≥240 à partir de y493,52 logique ; la ligne y545 est couverte sur toute la largeur, alpha minimum252.",
+    "Les trois composites finaux sont entièrement opaques grâce au fond far, alpha minimum255 ; cela ne constitue pas une preuve de conformité canonique."
+  ]
+}

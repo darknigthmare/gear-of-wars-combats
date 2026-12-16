@@ -1,0 +1,66 @@
+{
+  "id": "baird_skin_02",
+  "subject_id": "baird_skin_02",
+  "name": "Damon Baird — Campagne Gears of War 2006",
+  "category": "costume",
+  "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+  "variant": "Gears of War (2006) — capture promotionnelle de prépublication",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Capture de prépublication juin2006; non preuve de chaque détail final.",
+    "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+    "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/baird_skin_02_record.json",
+    "record_sha256": "e46490dcbcda5e9c2a9e0108e4b9537e7f26a2cf010721c4863fce9a9000820b",
+    "status": "reference_research_pending"
+  },
+  "research_leads": [
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+      "download_url": "https://models.spriters-resource.com/media/assets/299/302625.zip?updated=1755500901",
+      "source_type": "secondary_extracted_original_xbox360_game_model_listing",
+      "result": "Catalogue web du modèle final original identifié et liste des fichiers lisible ; téléchargement local de la page et du zip HTTP403. Navigateur arrêté sur vérification Cloudflare puis rendu de page planté. Aucun modèle ou aperçu téléchargé ni visuellement inspecté.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://models.spriters-resource.com/pc_computer/gearsofwar/asset/290790/",
+      "result": "Piste d’aperçu PC2007 trouvée en recherche ; exclue comme preuve exacte Xbox3602006. Non téléchargée et non inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://stevivor.com/news/screenshots-gears-4s-protagonists-ultimate-editions-baird/",
+      "result": "Article ouvert : Ultimate Edition2015, édition différente. Exclu des références de costume2006.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_visual_evidence": [],
+  "historical_references_reinspected_in_v19": false,
+  "character_id": "baird",
+  "costume_id": "baird_skin_02"
+}

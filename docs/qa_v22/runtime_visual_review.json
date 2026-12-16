@@ -1,0 +1,514 @@
+{
+  "pass": "V22",
+  "date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "reviewer": "/root/v22_stage_pack",
+  "reviewer_role": "Jacinto asset implementer and V22 Canvas/bundle QA author; not an independent review.",
+  "method": "Direct view_image inspection of the thirteen existing Jacinto and Galangi native Canvas captures, in batches of one or two. No production image was edited and no additional review image was created.",
+  "result": "pass_with_documented_reservations",
+  "acceptance_scope": "The two new six-layer runtime compositions, combat readability, floor placement, sampled parallax extremes and selected-master fallback are accepted within the stated native Canvas scope. Canonical 1:1 fidelity is not certified.",
+  "runtime_stage_count": 13,
+  "native_png_count": 89,
+  "native_png_bytes": 120318203,
+  "captures_generated": 24,
+  "captures_visually_reviewed": 13,
+  "captures_reviewed": [
+    {
+      "file": "canvas-jacinto-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4795645b9ffa67a8178d61de68beeda2bae6f7542823acb9f1bf054293a1ea9c",
+      "visually_inspected": true,
+      "observation_group": "jacinto_duel_bosses"
+    },
+    {
+      "file": "canvas-jacinto-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2246b739b6eb85e56f630a27a18a33b91906413c45196e1a5b852847aa6447a2",
+      "visually_inspected": true,
+      "observation_group": "jacinto_duel_bosses"
+    },
+    {
+      "file": "canvas-jacinto-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d87bb2a51ce177cfd6b9b86590372e810a96ef410fbb6a0837094837ab5ad78c",
+      "visually_inspected": true,
+      "observation_group": "jacinto_duel_bosses"
+    },
+    {
+      "file": "canvas-jacinto-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b7943c7b4a836c34776d3e8ff7f3e790778776c6a0a8a0998cce307395ff9b28",
+      "visually_inspected": true,
+      "observation_group": "jacinto_fallback"
+    },
+    {
+      "file": "canvas-jacinto-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ef42f421b8073b3e53d8caf5526cd11a35a4937bc97033e1ce41b759f350b513",
+      "visually_inspected": true,
+      "observation_group": "jacinto_parallax"
+    },
+    {
+      "file": "canvas-jacinto-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d53bf62f30df1a3c7f2c025194d7f84831360a3118ff3540f9a022af1d6d904e",
+      "visually_inspected": true,
+      "observation_group": "jacinto_parallax"
+    },
+    {
+      "file": "canvas-galangi-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "294282fbda03e59648560df57b6114f400df13326baffb4dc565568bc45db81b",
+      "visually_inspected": true,
+      "observation_group": "galangi_duel_bosses"
+    },
+    {
+      "file": "canvas-galangi-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b65891d893e5f63e56831ac8cdc60549fe0fe80aacd64d50448d9bf10568c2eb",
+      "visually_inspected": true,
+      "observation_group": "galangi_duel_bosses"
+    },
+    {
+      "file": "canvas-galangi-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "db49b0ea735570f453c4c60e33f9623cf02d238efe9e47dc1003ee7016aa8833",
+      "visually_inspected": true,
+      "observation_group": "galangi_duel_bosses"
+    },
+    {
+      "file": "canvas-galangi-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "68d71e4736c63a77e6d82e9945e66d67d56e747fdc6bb9742da45efacc823f6b",
+      "visually_inspected": true,
+      "observation_group": "galangi_fallback"
+    },
+    {
+      "file": "canvas-galangi-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ec64da616cb203bd2e308f90622591eb4c52a6d9cf8a4ee599089d91dd044b23",
+      "visually_inspected": true,
+      "observation_group": "galangi_parallax"
+    },
+    {
+      "file": "canvas-galangi-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "493c056b6cc0493c3bd8c531095d4e7968cf0e2efda3ace982b2b64c9b744929",
+      "visually_inspected": true,
+      "observation_group": "galangi_parallax"
+    },
+    {
+      "file": "canvas-galangi-square-layout.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "29f5e4d065d148e74efc60277731224414461737d10db8176a19c5114311f7f6",
+      "visually_inspected": true,
+      "observation_group": "square"
+    }
+  ],
+  "captures_not_visually_reviewed": [
+    {
+      "file": "canvas-existing-stage_ephyra-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "f334d890a72ac324784f9859012d604242adf9451898158b64cbf4bf7bdc146a",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_gridlock_gow4-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "6c7a0c1bc7697d9ff0690483be8e504dca632dbd52704a59fcaa332aa1b7ce4f",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_regency_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3fd5036bc42bc0bb5dcd93ea955a406d617740efc1d9eef48da9d19a4d6e2dea",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_nexus_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1c938886171f24e50c32741effc3363afde4c9bf392877df78d255c9efc4ce58",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_vasgar_airport-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "57450a6583c7ae26fd1f61345d5aab93dabe24bc8097fe6bb7b899512d0a71bb",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_river_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c0b8d4a91ce579a5678f803594b7a4a057326d387128186c3b4f9998e7036911",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_tomb_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1d02a908710295fab4db78e457708aa22ebdc3532ec7edeea4e9750d51c21132",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_village_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c36da979c3a4b8f147225e5989a914ca0fdf5007e1aab67a53a686d31d303568",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_dawn_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0b2e51c57098a211966e653833fe261856a27ad6cacade1eecf1d4b1e679ece3",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_ritual_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    },
+    {
+      "file": "canvas-existing-stage_clocktower_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9",
+      "visually_inspected": false,
+      "coverage": "Automated native Canvas render and source-byte preservation checks only in this review."
+    }
+  ],
+  "observations": {
+    "jacinto_duel_bosses": "Le gouffre enfumé, la grue droite, les ruines lointaines et les murs brisés restent présents. Les combattants se détachent du sol continu ; leurs pieds et leurs ombres restent sur la piste. Le repère doré de Berserker, le moteur exposé de Raven et sa zone orange annoncée restent visibles au-dessus du décor. Le premier plan ne recouvre pas le bandeau d’instruction. À cette résolution de revue, aucun grand vide ni fond rectangulaire opaque de calque n’est visible.",
+    "jacinto_parallax": "Aux positions de joueur x100 et x1100, la scène reste remplie jusqu’aux bords ; aucune coupure large ni duplication manifeste de grue ou de mur n’est visible. Le sol reste continu et les pieds des acteurs y restent ancrés. Cette observation porte sur les deux captures extrêmes, sans observation d’un mouvement temporel complet.",
+    "jacinto_fallback": "Le master Jacinto sélectionné remplace l’ensemble des six plans. Il apparaît plus sombre et son chemin historique de secours dessine une ligne horizontale de sol ainsi que des aplats sombres en bas. Les combattants et l’instruction restent lisibles. Ce secours fonctionnel n’est pas présenté comme visuellement équivalent au pack de six plans.",
+    "galangi_duel_bosses": "La plage de sable reste libre sous les personnages ; les rochers, palmiers et deux foyers se concentrent derrière la piste. Les figures, leurs ombres, la faiblesse dorée de Berserker et le moteur de Raven restent distincts. La zone orange de Raven reste lisible sur le sable. Aucun trou large, rectangle opaque parasite ou palmier central manifestement doublé n’est visible dans ces captures.",
+    "galangi_parallax": "Les deux extrêmes conservent une plage continue sans ouverture visible entre le sable et le fond. Les palmiers et les rochers restent cohérents à l’échelle de revue ; aucun large contour opaque ni tronc nettement doublé n’apparaît. Les petits écarts de feuilles et la précision des contours natifs ne sont pas certifiés par ces captures réduites.",
+    "galangi_fallback": "Le master Galangi propre au stage remplace les six plans, avec un éclairage plus sombre et une mer plus présente que la composition séparée. La ligne horizontale et les aplats du secours historique restent visibles. Les figures gardent leur position et les indications restent lisibles ; aucune substitution par Ephyra n’est visible.",
+    "square": "Le cadre de jeu 16:9 est centré dans le Canvas carré, avec des bandes au-dessus et en dessous. Les personnages, les foyers, la piste et le bandeau d’instruction restent à l’intérieur. Ceci établit le centrage du Canvas natif et ne valide pas le responsive HTML/CSS dans un navigateur."
+  },
+  "stage_overrides": {
+    "stage_jacinto": {
+      "backgroundLayerOrder": [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      "foregroundOpacity": 1,
+      "registrationOffsetY": {}
+    },
+    "stage_galangi_beach": {
+      "backgroundLayerOrder": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "foregroundOpacity": 1,
+      "registrationOffsetY": {}
+    }
+  },
+  "physical_floor_y": 545,
+  "vertical_parallax": false,
+  "new_stage_registration_offsets": 0,
+  "parallax_sample": {
+    "player_x": [
+      100,
+      1100
+    ],
+    "logical_stage_offset": [
+      -10,
+      10
+    ],
+    "architecture_draw_x": [
+      3.5999999999999996,
+      -3.5999999999999996
+    ],
+    "floor_draw_x": [
+      0,
+      0
+    ],
+    "temporal_browser_animation_reviewed": false
+  },
+  "previous_seventy_five_pngs_byte_identical": true,
+  "engine_byte_identical_to_v21": true,
+  "automated_evidence": {
+    "canvas_check_groups_passed": 19,
+    "canvas_result": "pass",
+    "canvas_group_count_reason": "Same gate types as V21: eight groups for the two newest stages plus eleven preserved-stage checks, giving nineteen groups after the stage count increases from eleven to thirteen.",
+    "bundle_result": "pass",
+    "all_mapped_pngs_decoded": 89,
+    "standalone_native_png_hashes_verified": 89,
+    "standalone_reconstructed_identically": true,
+    "all_six_missing_layer_cases_tested_for_each_new_stage": true,
+    "missing_master_blockout_tested_for_each_new_stage": true,
+    "reduced_motion_tested_for_each_new_stage": true,
+    "complete_combat_state_preserved_by_stage_choice": true,
+    "fighter_illustration_toggle_independent_of_stage": true,
+    "engine_and_python_test_reports": "Owned and reported separately by /root; not inferred from Canvas checks."
+  },
+  "delivery": {
+    "standard_file": "prototype/Gears_Combats_Prototype.html",
+    "standard_bytes": 66732,
+    "standard_sha256": "21139d6339f011b07701441332607027241dfe022efc8e6e072d0d492f264afe",
+    "standard_requires_native_assets_tree": true,
+    "standalone_verification_file": "/workspace/scratch/75cc2432ca95/references_v22/prototype_v22_standalone.html",
+    "standalone_bytes_verified": 160488345,
+    "standalone_sha256_verified": "aff29816335ba5b15d4661bc297d943bc7dfcf41f7835f6385892bee73f4126d",
+    "standalone_retained_locally_at_review": true,
+    "standalone_removed_by_this_review": false,
+    "standalone_rebuild_command": "node prototype/build.mjs --standalone",
+    "raw_native_build_report_preserved_as": "docs/qa_v22/native-build-source-v22.json"
+  },
+  "evidence_reports": [
+    {
+      "file": "docs/qa_v22/render-report-v22.json",
+      "sha256": "b5e79db725e69b5f867dad0a669a7e972144909f5be557286c173b655a1ae075"
+    },
+    {
+      "file": "docs/qa_v22/build-report-v22.json",
+      "sha256": "c71d1c98ff5d878c8e202835fdc196fd2dc5844a97a9bd2179f26a99a532cf1c"
+    },
+    {
+      "file": "docs/qa_v22/native-build-source-v22.json",
+      "sha256": "3cfc37a96eca98da1b5101e41cc984dd0d8e32daa0f5b067e0b438032cfaa77c"
+    },
+    {
+      "file": "docs/qa_v22/standalone-build-report-v22.json",
+      "sha256": "0e63da048520866e41fe0764df23b885b843e3eab90e0dd5d67cbb3d48dfbc03"
+    },
+    {
+      "file": "docs/qa_v22/jacinto_floor_metrics.json",
+      "sha256": "818944c75665ba6f90e4aed5b6dc58cd079e90e6295d1e813dc9afd3527a18f8"
+    },
+    {
+      "file": "docs/references/stage_jacinto_review_v22.json",
+      "sha256": "3d815b40f209aec75d454155c25b442b81d27aed34048cc0ef0c0dc8e1a4db55"
+    },
+    {
+      "file": "docs/references/stage_galangi_beach_review_v22.json",
+      "sha256": "1d6be1c6958cf70c4288a2ae6ad3b7a94e71945c6e54ec917a2bd846cb5a48c9"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "prototype/app.js",
+      "sha256": "f91920f3d9ad9eeba478f8e2563e4d9d092036a0b5b1eed73a6f33d02a50d884"
+    },
+    {
+      "file": "prototype/index.html",
+      "sha256": "3c80a7d51c660813540af16996af3023ac212a20123fc5f3f930cdcf860101b6"
+    },
+    {
+      "file": "prototype/asset-map.json",
+      "sha256": "1d1166425496c0f88c1517cdb70836804befdc8c16cf5a1a0520d7a074aeec96"
+    },
+    {
+      "file": "prototype/engine.js",
+      "sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6"
+    },
+    {
+      "file": "prototype/build.mjs",
+      "sha256": "de92288b81acaa4e87f459529707431ff1e48b7736162be634a8f3119088d800"
+    },
+    {
+      "file": "prototype/qa-v22-render.cjs",
+      "sha256": "bacedf368821337e759f2608fc80c5d5648d9addf218f88bc64c460b887b230d"
+    },
+    {
+      "file": "prototype/qa-v22-bundle.cjs",
+      "sha256": "5cea76c0ecbdc98693f72be08b8cd5bc6e7e3b77aaccfb4e236977d09e63ed3c"
+    }
+  ],
+  "reservations": [
+    "La ligne des pieds y545 est une adaptation de combat 2D ; le décor peint ne définit pas la topologie de collision de la carte originale.",
+    "Les treize images examinées sont des captures Canvas natif exécutées dans une VM. Les onze captures des stages antérieurs ont été générées et contrôlées automatiquement mais n’ont pas été revues visuellement dans ce rapport.",
+    "Les captures de revue 800 pixels ne certifient pas des contours parfaits à la résolution native. La génération laisse des variations de fumée, feuillage, fissures et autres détails, consignées dans les revues de source.",
+    "Les images master de secours et les six plans diffèrent visuellement. La ligne de sol et les aplats historiques restent visibles dans les deux secours ; la validation porte sur leur fonctionnement et la conservation du stage choisi.",
+    "Aucune ouverture réelle du HTML, validation responsive CSS, mesure mémoire réelle du navigateur, commande tactile, manette physique ou animation complète des sprites n’est revendiquée.",
+    "Le rotor de Raven et les éléments peints de décor sont fixes dans les illustrations ; cette revue de compositions ne constitue pas une preuve d’animation ni de fidélité canonique 1:1."
+  ],
+  "canonical_fidelity_validated": false,
+  "real_browser_opened": false,
+  "browser_css_responsive_validation": "not_run",
+  "production_png_pixels_modified": false,
+  "historical_qa_files_modified_by_this_review": false,
+  "additional_large_artifacts_created_for_review": false
+}

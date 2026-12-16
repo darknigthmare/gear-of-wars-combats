@@ -1,0 +1,285 @@
+{
+  "id": "stage_galangi_beach_horizon",
+  "subject_id": "stage_galangi_beach",
+  "name": "Galangi — plage · horizon",
+  "category": "stage",
+  "source_game": "Gears 5 — Hivebusters",
+  "variant": "Galangi plage — calque horizon",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continuer les personnages, costumes et stages manquants avec une fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+    "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+    "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+    "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+    "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+    "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+    "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+    "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v11/stage_galangi_beach_record.json",
+    "record_sha256": "076688f394ebff870d2613bb26d2ca8148b72fb300899baf0a43d90f1648b1eb"
+  },
+  "layer_id": "stage_galangi_beach_horizon",
+  "layer_role": "horizon",
+  "composition_id": "stage_galangi_beach_v22",
+  "z": 2,
+  "parallax_x": 0.15,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "render_opacity": 1,
+  "source_master_path": "assets/stages_v11/stage_galangi_beach.png",
+  "source_review": "docs/references/stage_galangi_beach_review_v22.json",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 3,
+  "generation_steps": [
+    {
+      "call_id": "galangi_horizon_1",
+      "prompt": "Use case: precise-object-edit. Asset type: one independently registered layer for the 2D fighting-game stage Galangi beach, Gears 5 Hivebusters.\nInput image 1 is the existing stage master: authoritative composition, camera, scale and object positions. Input image 2 is the inspected production cinematic screenshot by Bruno Afonseca: corroborates coastal rock, beige sand, jungle palm species, charred stumps and the muted lighting; do not copy its oblique camera, characters, green venom, credits or logo.\nPreserve the exact wide 16:9 master framing. Think in fixed logical coordinates 1200x675 mapped to the whole image. No crop, zoom, recentering, new perspective, collage or sprite sheet. Realistic detailed game environment materials matching the master. No characters, weapons, HUD, writing, borders or watermark. This is a layer extraction/reconstruction of the existing lateral adaptation, not a new composition.\nProduce ONLY the HORIZON layer on true transparent background. Preserve the dense distant and middle-distance tropical jungle treeline and foliage canopy from the master at their existing scale and coordinates, with tall slim background trunks and the misted deep foliage behind the recognizable foreground palms. Keep small dark blue-green ocean and low white foam at the extreme left around logical y340-445, as seen in the master. Remove the large curved foreground palm at left, the tall distinct front palm cluster on the right, all large foreground basalt rock ledges, burning stumps, fallen logs, playable sand and debris. Those are assigned to other layers. Keep the distant natural jungle irregular silhouette; upper sky gaps remain transparent. Everything below logical y455 must be fully transparent, with no sand or opaque rectangular fill. Keep all retained foliage in its original master position; do not fill the space where removed close trees stood with newly large trees.",
+      "prompt_sha256": "29eaa117882db4745711431c2280fb50d17460eb30199a869c3ef4ab292e7e5f",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+          "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+          "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "primary_production_cinematic_screenshot",
+          "page_url": "https://bruno.artstation.com/projects/L3BZev",
+          "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+          "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+          "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+          "bytes": 79759,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14",
+          "preserved_native_reference": true,
+          "historical_reference_rearchived": true,
+          "limitations": [
+            "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+          ]
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-db0fad6a-54bf-4148-ad83-7096fbe71129.png",
+      "native_output_sha256": "447ddcd93f953c5ae3dc01cbcf04dddb0f2ef679dcc890ddc4c49a81e2f9e2f7",
+      "repository_output": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    },
+    {
+      "call_id": "galangi_horizon_2",
+      "prompt": "Use case: precise-object-edit. Correct ONE horizon layer for a 2D game. Image1 is the edit target, the transparent jungle horizon. Image2 is a separate architecture/palm layer that is already retained unchanged. Image3 is registration context. Keep image1's full wide16:9 canvas, alpha outline, distant canopy, coast/foam at the left, color, lighting, and original registration. Change ONLY this duplicate: REMOVE the recognisable medium coconut palm centered around logical x720, with fronds across x625-810 near y180-260 and trunk reaching down toward y380, because that particular palm is already present in image2. Replace its area inside the distant forest band with small-scale adjacent deep jungle leaves and hazy distant thin trunks, consistent with the immediate surroundings. Do not add a different large palm or create a transparent palm-shaped hole within the forest. Other distant palms stay unchanged. Preserve all transparent upper sky gaps and everything below the existing natural lower alpha edge; do not add a floor, sand, stumps, front rocks, logs, new background sky or any objects. No crop, zoom, recentering, text or watermark. Output only the corrected horizon PNG with genuine transparency.",
+      "prompt_sha256": "b49ebf3fea7af4326856220197f275f427fd29c5376202ff220541d7462fe8e2",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "edit_target",
+          "repository_path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+          "sha256": "447ddcd93f953c5ae3dc01cbcf04dddb0f2ef679dcc890ddc4c49a81e2f9e2f7",
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "registration_context_layer",
+          "repository_path": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+          "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+          "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+          "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-3cf539c4-9ecc-4090-aa00-f175508fab2e.png",
+      "native_output_sha256": "cff09bd594d5507ca52b2f0c5ad03645d9992ab7936513d1f8640c9ef02f8602",
+      "repository_output": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_second_wrong_palm.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    },
+    {
+      "call_id": "galangi_horizon_3",
+      "prompt": "Use case: precise-object-edit. Make one precise removal in this transparent jungle layer. The input is a1672x941 full-frame image. REMOVE EXACTLY the MEDIUM PALM JUST RIGHT OF CENTER: its straight vertical trunk is at approximately pixel x1005 running from y365 down to the lower foliage edge near y530, and its distinctive two-tiered palm-frond crown spreads approximately x890to1125 at y230to400. Remove this single tree completely, both crown and trunk. Reconstruct the small-leaf deep jungle vegetation immediately behind it, using the adjacent forest appearance. Do not remove the leaning palm near x460 or the taller palm near x620; they must remain unchanged. Preserve ALL other image contents, ocean foam at far left, canopy silhouette, lighting, colors, and exact original full-canvas registration. Preserve the existing true alpha outside the forest: upper sky openings and entire lower transparent region. No new palm, no palm-shaped transparent hole inside the jungle, no crop, zoom, recentering, restyling, text or watermark. Output the corrected single transparent PNG at the same wide16:9framing. Only the medium palm around x1005 is removed.",
+      "prompt_sha256": "a403ba82c8b7a4ac7f25c692fc0d12fc2b3998a9d9de35800e6c6c4ee0d9d59a",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "edit_target",
+          "repository_path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+          "sha256": "447ddcd93f953c5ae3dc01cbcf04dddb0f2ef679dcc890ddc4c49a81e2f9e2f7",
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-5b7b814a-e8c6-4e56-948d-cfa10184d437.png",
+      "native_output_sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+      "repository_output": "assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Make one precise removal in this transparent jungle layer. The input is a1672x941 full-frame image. REMOVE EXACTLY the MEDIUM PALM JUST RIGHT OF CENTER: its straight vertical trunk is at approximately pixel x1005 running from y365 down to the lower foliage edge near y530, and its distinctive two-tiered palm-frond crown spreads approximately x890to1125 at y230to400. Remove this single tree completely, both crown and trunk. Reconstruct the small-leaf deep jungle vegetation immediately behind it, using the adjacent forest appearance. Do not remove the leaning palm near x460 or the taller palm near x620; they must remain unchanged. Preserve ALL other image contents, ocean foam at far left, canopy silhouette, lighting, colors, and exact original full-canvas registration. Preserve the existing true alpha outside the forest: upper sky openings and entire lower transparent region. No new palm, no palm-shaped transparent hole inside the jungle, no crop, zoom, recentering, restyling, text or watermark. Output the corrected single transparent PNG at the same wide16:9framing. Only the medium palm around x1005 is removed.",
+  "prompt_sha256": "a403ba82c8b7a4ac7f25c692fc0d12fc2b3998a9d9de35800e6c6c4ee0d9d59a",
+  "sources": [
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "page_url": "https://bruno.artstation.com/projects/L3BZev",
+      "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+      "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+      "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "preserved_native_reference": true,
+      "historical_reference_rearchived": true,
+      "limitations": [
+        "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://bruno.artstation.com/projects/L3BZev"
+  ],
+  "reference_inputs": [
+    {
+      "role": "edit_target",
+      "repository_path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+      "sha256": "447ddcd93f953c5ae3dc01cbcf04dddb0f2ef679dcc890ddc4c49a81e2f9e2f7",
+      "generated_reference": true,
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14"
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-5b7b814a-e8c6-4e56-948d-cfa10184d437.png",
+  "qa_selected_output_sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+  "sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 1545172,
+  "image_metadata": {
+    "sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+    "size_bytes": 1545172,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.45814039713535454,
+      "near_opaque_fraction_alpha_ge_240": 0.5022045762844447,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        0,
+        1671,
+        559
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_initial_duplicate_palm.png",
+      "sha256": "447ddcd93f953c5ae3dc01cbcf04dddb0f2ef679dcc890ddc4c49a81e2f9e2f7",
+      "reason": "Le palmier moyen du centre droit était présent aussi dans architecture."
+    },
+    {
+      "path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/horizon_second_wrong_palm.png",
+      "sha256": "cff09bd594d5507ca52b2f0c5ad03645d9992ab7936513d1f8640c9ef02f8602",
+      "reason": "La première correction retirait un autre palmier et conservait le doublon ciblé."
+    }
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Les deux souches, le palmier courbe gauche, les rochers côtiers et les palmiers droits restent présents.",
+      "Le raccord arrière du sable est fermé dans le composite final.",
+      "Le palmier moyen du centre droit n’est plus dupliqué dans horizon."
+    ],
+    "remaining_checks": [
+      "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+      "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+      "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+      "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+      "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+      "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+      "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+      "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+    ],
+    "independent_review": {
+      "path": "docs/qa_v22/galangi_independent_review.json",
+      "sha256": "6cf46fd2e937e6c2bf9b58111090229c74ca7e85b00ffada0bcdbd61bd9803d2",
+      "reviewer": "v22_characters"
+    }
+  }
+}

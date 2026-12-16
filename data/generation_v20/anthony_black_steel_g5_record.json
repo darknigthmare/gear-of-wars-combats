@@ -1,0 +1,123 @@
+{
+  "id": "anthony_black_steel_g5",
+  "subject_id": "anthony_black_steel_g5",
+  "name": "Anthony Carmine — Black Steel Anthony Carmine",
+  "category": "costume",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_unconfirmed",
+  "purpose": "costume_reference_fullbody",
+  "character_id": "anthony_carmine",
+  "costume_id": "anthony_black_steel_g5",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "source_review": "docs/references/costumes_review_v20.json",
+  "user_request": "Continue — personnages, costumes et stages manquants avec fidélité 1:1 visée",
+  "previous_attempt": {
+    "record": "data/generation_v18/anthony_black_steel_g5_record.json",
+    "record_sha256": "2379a31386288a5e398755391909f5de905a013f1a04e7ab2928cefb3e5eac3e",
+    "status": "reference_research_pending"
+  },
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Les deux rendus artiste restent coupés aux cuisses. La capture MVP V17 documente les genoux et les jambières, mais masque les pieds ; le dos et les matériaux sous l’effet doré restent non vérifiés.",
+    "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète.",
+    "Nouvelle capture : pieds occultes par un corps au premier plan, haut du corps contamine par un effet dore, vue dorsale absente. La silhouette des jambes gagne en preuve mais ne ferme pas la couverture integrale.",
+    "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération."
+  ],
+  "sources": [
+    {
+      "id": "anthony_black_steel_g5",
+      "page_url": "https://secam_station.artstation.com/projects/d8XBGe",
+      "source_author": "Sebastien Camrrubi — Character Artist / Rigging TD, The Coalition",
+      "source_type": "first_party_rigger_portfolio_with_linked_player_gameplay",
+      "web_source_refs": [
+        "turn494043313view0",
+        "turn763356240view0"
+      ],
+      "portfolio_retrieval": "Page primaire ouverte : elle attribue le rig Black Steel Anthony de Gears 5 à l’artiste et cite la séquence de jeu MantisHD.",
+      "linked_video_url": "https://www.youtube.com/watch?v=2OY-Pv-hhr4",
+      "video_author": "MantisHD",
+      "video_title": "GEARS 5 - BLACK STEEL ANTHONY CARMINE GAMEPLAY! (Execution 2.0)",
+      "video_duration_seconds": 501,
+      "browser_observations": {
+        "embedded_player_url": "https://www.youtube-nocookie.com/embed/2OY-Pv-hhr4?feature=oembed&rel=0&start=14",
+        "embedded_player_error": "Video player configuration error Error 153",
+        "embedded_player_browsing_issue_id": "88e101f2-4b35-4282-8509-078c2239b4c7",
+        "watch_page_opened_via_visible_link": true,
+        "watch_page_title_and_description_match": true,
+        "player_visible": "black with loading spinner",
+        "read_before_and_after_one_reload": true,
+        "current_time_seconds": 0,
+        "ready_state": 0,
+        "video_width": 0,
+        "video_height": 0,
+        "media_error": null,
+        "browsing_issue_id": "6338695b-5ef9-4918-bf45-d1f078e5b094",
+        "bot_block_claimed": false,
+        "access_control_bypassed": false
+      },
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération."
+    }
+  ],
+  "reference_inputs": [],
+  "reference_images": [],
+  "new_evidence": [],
+  "research_leads": [
+    {
+      "id": "anthony_black_steel_g5",
+      "page_url": "https://secam_station.artstation.com/projects/d8XBGe",
+      "source_author": "Sebastien Camrrubi — Character Artist / Rigging TD, The Coalition",
+      "source_type": "first_party_rigger_portfolio_with_linked_player_gameplay",
+      "web_source_refs": [
+        "turn494043313view0",
+        "turn763356240view0"
+      ],
+      "portfolio_retrieval": "Page primaire ouverte : elle attribue le rig Black Steel Anthony de Gears 5 à l’artiste et cite la séquence de jeu MantisHD.",
+      "linked_video_url": "https://www.youtube.com/watch?v=2OY-Pv-hhr4",
+      "video_author": "MantisHD",
+      "video_title": "GEARS 5 - BLACK STEEL ANTHONY CARMINE GAMEPLAY! (Execution 2.0)",
+      "video_duration_seconds": 501,
+      "browser_observations": {
+        "embedded_player_url": "https://www.youtube-nocookie.com/embed/2OY-Pv-hhr4?feature=oembed&rel=0&start=14",
+        "embedded_player_error": "Video player configuration error Error 153",
+        "embedded_player_browsing_issue_id": "88e101f2-4b35-4282-8509-078c2239b4c7",
+        "watch_page_opened_via_visible_link": true,
+        "watch_page_title_and_description_match": true,
+        "player_visible": "black with loading spinner",
+        "read_before_and_after_one_reload": true,
+        "current_time_seconds": 0,
+        "ready_state": 0,
+        "video_width": 0,
+        "video_height": 0,
+        "media_error": null,
+        "browsing_issue_id": "6338695b-5ef9-4918-bf45-d1f078e5b094",
+        "bot_block_claimed": false,
+        "access_control_bypassed": false
+      },
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération."
+    }
+  ],
+  "notes": [
+    "Recherche V20 effectuée, sans nouvelle preuve visuelle complète qualifiante.",
+    "Les sources antérieures restent dans les journaux précédents ; aucune réinspection visuelle implicite de ces images en V20.",
+    "Aucun appel de génération, aucun PNG attribué et aucune substitution d’édition."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false
+}

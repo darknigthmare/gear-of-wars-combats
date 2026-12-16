@@ -1,0 +1,115 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_candidate",
+  "purpose": "costume_reference_fullbody",
+  "character_id": "anya",
+  "costume_id": "anya_skin_01",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "source_review": "docs/references/costumes_review_v20.json",
+  "user_request": "Continue — personnages, costumes et stages manquants avec fidélité 1:1 visée",
+  "previous_attempt": {
+    "record": "data/generation_v19/anya_skin_01_record.json",
+    "record_sha256": "e8986fe8fdad23ad8e65bf2332b2b4ffdc453c42013f78920352ba2d7ce5ec4b",
+    "status": "reference_research_pending"
+  },
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+    "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures."
+  ],
+  "sources": [
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-1-2-desperation-anya-a-lead-on-jane-doe-dom-hospital-tai-introduction-cutscene-2",
+      "source_author": "jasonsvideogamessource.com",
+      "source_type": "secondary_player_capture_of_original_final_game_metadata_only_this_pass",
+      "publication_date": "2025-06-16",
+      "web_source_refs": [
+        "turn134275640view0"
+      ],
+      "title": "Gears of War 2 - 1-2 Desperation: Anya “A Lead On Jane Doe” Dom Hospital | Tai Introduction Cutscene",
+      "page_opened_by_web_tool": true,
+      "transcript_identifies_anya_dialogue_seconds": [
+        6,
+        22
+      ],
+      "native_page_fetch": {
+        "method": "urllib.request.urlopen",
+        "http_status": 403,
+        "retries": 0,
+        "html_saved": false
+      },
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+      "additional_index_checked": {
+        "url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/?source=genre",
+        "web_source_ref": "turn494043313search0",
+        "result": "Le résultat de recherche de l’index recense Cole, Dom, Marcus et Kim ; aucune entrée Anya n’a été identifiée dans cet extrait. Ce constat ne prouve pas l’absence du modèle ailleurs."
+      }
+    }
+  ],
+  "reference_inputs": [],
+  "reference_images": [],
+  "new_evidence": [],
+  "research_leads": [
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-1-2-desperation-anya-a-lead-on-jane-doe-dom-hospital-tai-introduction-cutscene-2",
+      "source_author": "jasonsvideogamessource.com",
+      "source_type": "secondary_player_capture_of_original_final_game_metadata_only_this_pass",
+      "publication_date": "2025-06-16",
+      "web_source_refs": [
+        "turn134275640view0"
+      ],
+      "title": "Gears of War 2 - 1-2 Desperation: Anya “A Lead On Jane Doe” Dom Hospital | Tai Introduction Cutscene",
+      "page_opened_by_web_tool": true,
+      "transcript_identifies_anya_dialogue_seconds": [
+        6,
+        22
+      ],
+      "native_page_fetch": {
+        "method": "urllib.request.urlopen",
+        "http_status": 403,
+        "retries": 0,
+        "html_saved": false
+      },
+      "video_downloaded": false,
+      "frames_observed": 0,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+      "additional_index_checked": {
+        "url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/?source=genre",
+        "web_source_ref": "turn494043313search0",
+        "result": "Le résultat de recherche de l’index recense Cole, Dom, Marcus et Kim ; aucune entrée Anya n’a été identifiée dans cet extrait. Ce constat ne prouve pas l’absence du modèle ailleurs."
+      }
+    }
+  ],
+  "notes": [
+    "Recherche V20 effectuée, sans nouvelle preuve visuelle complète qualifiante.",
+    "Les sources antérieures restent dans les journaux précédents ; aucune réinspection visuelle implicite de ces images en V20.",
+    "Aucun appel de génération, aucun PNG attribué et aucune substitution d’édition."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false
+}

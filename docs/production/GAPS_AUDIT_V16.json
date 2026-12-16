@@ -1,0 +1,465 @@
+{
+  "version": "V16",
+  "date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "baseline_missing_entries": 28,
+  "reviewed_entries": 28,
+  "initial_subjects_attempted": 12,
+  "image_generation_calls": 14,
+  "new_active_pngs": 4,
+  "new_archived_pngs": 2,
+  "initial_subject_refusals": 8,
+  "reference_research_without_generation": 16,
+  "remaining_missing_entries": 24,
+  "canonical_fidelity_validated": 0,
+  "completed_animation_sets": 0,
+  "items": [
+    {
+      "id": "benjamin_carmine",
+      "name": "Benjamin Carmine",
+      "category": "character",
+      "status": "generated_reference_pending_validation",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/benjamin_carmine_record.json",
+      "asset_path": "assets/characters_v16/benjamin_carmine.png",
+      "source_variant": "Gears of War 2",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Avant-bras, mains, taille, jambes et bottes ne sont pas documentés par ce portrait et restent extrapolés.",
+        "Portrait de guide, pas une vue orthographique ni un modèle complet."
+      ]
+    },
+    {
+      "id": "prescott",
+      "name": "Chairman Prescott",
+      "category": "character",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/prescott_record.json",
+      "asset_path": null,
+      "source_variant": "Gears 5 — Armored Prescott Operation 6",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Variante Armored Prescott Gears 5 explicitement conservée; ne prouve pas sa tenue civile des épisodes antérieurs.",
+        "Référence partielle : bas du corps non observé."
+      ]
+    },
+    {
+      "id": "mina_jinn_g4",
+      "name": "Mina Jinn — Gears of War 4",
+      "category": "character",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/mina_jinn_g4_record.json",
+      "asset_path": null,
+      "source_variant": "Mina Jinn — tenue officielle, modèle final Gears of War 4",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "La source complète établit le design; la génération a été refusée et aucun résultat visuel ne peut être évalué."
+      ]
+    },
+    {
+      "id": "dom_skin_03",
+      "name": "Dominic Santiago — Campagne Gears of War 2",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/dom_skin_03_record.json",
+      "asset_path": null,
+      "source_variant": "Tenue de campagne C.O.G. Armor",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "Avant/arrière entier du modèle Xbox360 conservé en provenance V15 mais téléchargement V16 HTTP403.",
+        "Capture finale Gears2 vérifiée, mais visage petit, ceinture/bras partiellement masqués par le Lancer, jambes basses/pieds et dos hors champ."
+      ]
+    },
+    {
+      "id": "baird_skin_02",
+      "name": "Damon Baird — Campagne Gears of War 2006",
+      "category": "costume",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/baird_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 2006 — capture de prépublication juin 2006",
+      "variant_relation": "prerelease_reference",
+      "limitations": [
+        "Capture de prépublication juin2006; non preuve de chaque détail final.",
+        "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+        "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+      ]
+    },
+    {
+      "id": "cole_skin_01",
+      "name": "Augustus Cole — Kilo Squad Judgment",
+      "category": "costume",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/cole_skin_01_record.json",
+      "asset_path": null,
+      "source_variant": "Jeune Cole — modèle original Judgment",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+        "Visage et petits détails limités par résolution et lumière sombre."
+      ]
+    },
+    {
+      "id": "anya_skin_01",
+      "name": "Anya Stroud — Contrôle Gears of War 2",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/anya_skin_01_record.json",
+      "asset_path": null,
+      "source_variant": "Contrôle Gears 2 — édition choisie dans la cible G1/G2",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Aucune vue des jambes/chaussures ou du dos Gears2; petit texte de poitrine non lisible.",
+        "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3."
+      ]
+    },
+    {
+      "id": "kait_skin_03",
+      "name": "Kait Diaz — Désert Gears 5",
+      "category": "costume",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/kait_skin_03_record.json",
+      "asset_path": null,
+      "source_variant": "Desert Armor Kait — Gears 5",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+      ]
+    },
+    {
+      "id": "raam_skin_02",
+      "name": "Général RAAM — RAAM’s Shadow à documenter séparément",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/raam_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "RAAM du DLC RAAM’s Shadow (2011)",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+        "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod."
+      ]
+    },
+    {
+      "id": "myrrah_skin_02",
+      "name": "Reine Myrrah — Apparence multijoueur Gears 5",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/myrrah_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Modèle multijoueur standard introduit avec l’Opération 3",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Visuel officiel coupé à la taille et main incomplète; dos, bas du costume, jambes et pieds non vérifiés.",
+        "Vignette GOWSeriesVideos ne complète pas le bas. Lecture navigateur du showcase essayée: flux resté readyState0/videoWidth0 après un rechargement; aucune frame vidéo inspectée."
+      ]
+    },
+    {
+      "id": "kantus_skin_02",
+      "name": "Kantus — Kantus Gears Tactics",
+      "category": "costume",
+      "status": "generated_reference_pending_validation",
+      "generation_attempted": true,
+      "generation_calls": 2,
+      "record": "data/generation_v16/kantus_skin_02_record.json",
+      "asset_path": "assets/costumes_v16/kantus_skin_02.png",
+      "source_variant": "Kantus — modèle final Gears Tactics publié par Ji Ruan",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Les creux noirs des panneaux restent à surveiller en pose transformée."
+      ]
+    },
+    {
+      "id": "theron_skin_01",
+      "name": "Garde Theron — Garde Theron Gears of War 2006",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/theron_skin_01_record.json",
+      "asset_path": null,
+      "source_variant": "Garde Theron 2006 demandé ; casque et armure obtenus non conformes",
+      "variant_relation": "edition_unverified",
+      "limitations": [
+        "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+        "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+        "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+        "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé."
+      ]
+    },
+    {
+      "id": "theron_skin_02",
+      "name": "Garde Theron — Garde Theron Gears Tactics",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/theron_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Theron de Gears Tactics, distinct du garde casqué 2006",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+        "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard."
+      ]
+    },
+    {
+      "id": "tai_skin_02",
+      "name": "Tai Kaliso — E-Day sur références officielles",
+      "category": "costume",
+      "status": "generated_reference_pending_validation",
+      "generation_attempted": true,
+      "generation_calls": 2,
+      "record": "data/generation_v16/tai_skin_02_record.json",
+      "asset_path": "assets/costumes_v16/tai_skin_02.png",
+      "source_variant": "Gears of War: E-Day — concept officiel Regin Wellander / Laurine Tournois; modèle final non établi",
+      "variant_relation": "concept_reference",
+      "limitations": [
+        "Cette image est explicitement concept art, même si détaillée et complète.",
+        "Aucune preuve que chaque couture/tatouage/couleur est identique au modèle final E-Day.",
+        "Tatouages du visage et des bras toujours réinterprétés après correction; tracé exact non validé, correction requise."
+      ]
+    },
+    {
+      "id": "sam_skin_02",
+      "name": "Samantha Byrne — Vétérane Gears of War 4 à documenter",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/sam_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Sam vétérane/pilote — campagne Gears 4",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Aucune source finale complète ou partielle de la tenue vétérane/piloteGears4 téléchargée et inspectée dans cette passe.",
+        "SamGears3 deMauryMountain et skinsBlackSteel/V-DayGears4 sont exclus: autres tenues.",
+        "La présence deSam dansGears4 ne permet pas de déduire le corps/pantalon de cette tenue."
+      ]
+    },
+    {
+      "id": "gabe_skin_02",
+      "name": "Gabe Diaz — Gabe Gears 5",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/gabe_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Armored Gabe Diaz, variante officielle disponible en novembre 2020",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+        "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+      ]
+    },
+    {
+      "id": "deebee_skin_02",
+      "name": "DeeBee — DeeBee multijoueur Gears 5",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/deebee_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Shepherd DeeBee Gears 5, variante multijoueur standard",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "Vignette secondaire montée pourYouTube, vidéo non visionnée; palette/contraste peuvent être accentués.",
+        "Bas du torse, bassin, jambes/pieds et dos non documentés.",
+        "Ne pas ajouter carton, nœud papillon Nutcracker, rouille Reject ou infection Swarm."
+      ]
+    },
+    {
+      "id": "grenadier_skin_02",
+      "name": "Grenadier locuste — Grenadier Gears of War 2006 à documenter",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/grenadier_skin_02_record.json",
+      "asset_path": null,
+      "source_variant": "Grenadier standard original 2006, distinct du Grenadier Elite et des révisions ultérieures",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "HunterPC2007 connu enV15, mais aucune corroboration du maillage finalXbox3602006.",
+        "Aucune nouvelle imageV16 inspectée; Grunt, HunterPC et modèleUE non substitués."
+      ]
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "name": "Anthony Carmine — Black Steel Anthony Carmine",
+      "category": "costume",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/anthony_black_steel_g5_record.json",
+      "asset_path": null,
+      "source_variant": "Black Steel Anthony Carmine — Gears 5, édition confirmée",
+      "variant_relation": "target_version_unconfirmed",
+      "limitations": [
+        "Rendu coupe aux cuisses; genoux, bottes, arrière et rendu des matériaux du bas absents.",
+        "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète."
+      ]
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "name": "Fahz Chutani — Hivebuster Fahz",
+      "category": "costume",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/fahz_hivebuster_g5_record.json",
+      "asset_path": null,
+      "source_variant": "Hivebuster Fahz — skin multijoueur Operation 6",
+      "variant_relation": "target_version_requested",
+      "limitations": [
+        "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+        "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+        "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés."
+      ]
+    },
+    {
+      "id": "boss_hydra_skorge",
+      "name": "Hydra de Skorge",
+      "category": "boss",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/boss_hydra_skorge_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 2",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Intact complete coloured final G2 creature with all appendages, armor, turret, attachments and rider station.",
+        "Reliable rear/underside views; damaged exploded technical illustration does not supply all intact surfaces."
+      ]
+    },
+    {
+      "id": "boss_wakaatu",
+      "name": "Wakaatu",
+      "category": "boss",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/boss_wakaatu_record.json",
+      "asset_path": null,
+      "source_variant": "Gears 5: Hivebusters",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Verified final-game colour and feather pattern across wings, abdomen, tails and back.",
+        "Final intact fullbody model or a set of sufficiently readable gameplay views establishing correspondence with the concept."
+      ]
+    },
+    {
+      "id": "boss_scion_g4",
+      "name": "Scion",
+      "category": "boss",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/boss_scion_g4_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 4 — Scion avec Dropshot, pose fixe",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Back and rear surfaces are not visible; reference supports this exact front three-quarter view only."
+      ]
+    },
+    {
+      "id": "boss_sire_g5",
+      "name": "Sire — épreuve de capture",
+      "category": "boss",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/boss_sire_g5_record.json",
+      "asset_path": null,
+      "source_variant": "Sire Gears 5 — anatomie complète à documenter",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Complete G5 body isolated without a captured soldier, including hands, feet, face, back protrusions and restraints.",
+        "Reference geometry and skin materials unaffected by a modder resculpt/rig."
+      ]
+    },
+    {
+      "id": "projectile_torque_bow_bolt_g3",
+      "name": "Torque Bow — carreau",
+      "category": "projectile",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/projectile_torque_bow_bolt_g3_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 3 — carreau Torque Bow ; géométrie complète non vérifiée",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Complete detached G3 bolt silhouette with nose, body and base visible; no extrapolation from launcher."
+      ]
+    },
+    {
+      "id": "projectile_shock_grenade_g4",
+      "name": "Grenade Shock",
+      "category": "projectile",
+      "status": "generated_reference_pending_validation",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/projectile_shock_grenade_g4_record.json",
+      "asset_path": "assets/projectiles_v16/projectile_shock_grenade_g4.png",
+      "source_variant": "Gears of War 4 — modèle extérieur Shock Grenade vérifié dans le guide officiel",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "One external view only; back of head partially hidden by perspective."
+      ]
+    },
+    {
+      "id": "projectile_incendiary_grenade_g4",
+      "name": "Grenade incendiaire",
+      "category": "projectile",
+      "status": "blocked_generator_refusal",
+      "generation_attempted": true,
+      "generation_calls": 1,
+      "record": "data/generation_v16/projectile_incendiary_grenade_g4_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 4 — grenade incendiaire, modèle extérieur isolé",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "One external view only; underside and rear surfaces partially hidden."
+      ]
+    },
+    {
+      "id": "projectile_boomshot_shell_g4",
+      "name": "Boomshot — munition",
+      "category": "projectile",
+      "status": "reference_research_pending",
+      "generation_attempted": false,
+      "generation_calls": 0,
+      "record": "data/generation_v16/projectile_boomshot_shell_g4_record.json",
+      "asset_path": null,
+      "source_variant": "Gears of War 4",
+      "variant_relation": "target_version_candidate",
+      "limitations": [
+        "Complete G4 projectile exterior showing both ends and body with target-edition provenance."
+      ]
+    }
+  ]
+}

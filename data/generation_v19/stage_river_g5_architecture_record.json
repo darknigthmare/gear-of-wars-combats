@@ -1,0 +1,243 @@
+{
+  "subject_id": "stage_river_g5",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "composition_id": "stage_river_g5_v19",
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v9/river_gears5_tavern_master.png",
+  "source_review": "docs/references/stage_stage_river_g5_review_v19.json",
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "quality_state": "manual_validation_required",
+  "registration_offset_y": 0,
+  "parallax_y": 0,
+  "previous_attempt": {
+    "record": "data/generation_v9/stage_river_g5_record.json",
+    "record_sha256": "b60682c67ee03eadd26570818921d559f01d3daa3e4edb0752ef4fb1df14f707",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "La normalisation en 1200×675 appartient uniquement au rendu Canvas du prototype ; les fichiers source gardent leurs dimensions natives.",
+    "Un décor candidat ne certifie pas la géométrie ni les collisions originales, ni une conformité 1:1."
+  ],
+  "reference_limitations": [
+    "Le master V9 redresse la perspective et étend le plancher pour le combat 2D ; le cadrage du screenshot de production n'est pas reproduit au pixel près.",
+    "La source de production montre une seule vue. Les petits raccords sous les éléments masqués ne sont pas directement observés.",
+    "Les affiches/écritures murales source avaient été omises du master V9 ; les calques conservent ce choix sans certification de reproduction intégrale.",
+    "La patte pétrifiée et la carcasse mécanique sont des éléments fixes de ce décor, pas des personnages ou ennemis jouables.",
+    "Rendu Canvas et contrôles d'alpha ne certifient pas la fidélité géométrique ou les collisions du niveau d'origine.",
+    "Le sol natif commence vers y450 et est pleinement opaque à partir de y455, au lieu de y420 demandé. La superposition des autres calques ferme néanmoins les lignes testées y420–450 ; le sol de combat y545 est continu.",
+    "Le plancher adapté traverse les ouvertures au premier plan ; la transition avec la cour extérieure diffère légèrement du screenshot et du master V9.",
+    "De très faibles valeurs alpha subsistent hors des silhouettes. Le composite n’affiche pas de halo marqué, mais le détourage n’est pas certifié pixel-parfait.",
+    "Le nuage, la géométrie des petits débris, les motifs de pierre et les contours de la patte pétrifiée restent des reconstructions générées ; aucun statut de conformité 1:1."
+  ],
+  "id": "stage_river_g5_architecture",
+  "name": "River — architecture",
+  "variant": "Gears 5 — Operation 5 — intérieur de taverne — calque architecture",
+  "layer_id": "stage_river_g5_architecture",
+  "layer_role": "architecture",
+  "z": 3,
+  "parallax_x": 0.36,
+  "qa_selected_output_sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+  "prompt": "Use case: precise-object-edit / background-extraction.\nAsset type: ONE separately usable native PNG scenery layer for River, Gears 5 Operation 5, in a 2D fighting-stage adaptation.\nImage 1 is the EXISTING PROJECT REGISTRATION MASTER. Image 2 is the real final-game production screenshot by Julius Peters; it verifies the same tavern, materials and exterior landmarks. Match image 1's exact 16:9 canvas framing, scale and screen positions. Do not zoom, crop, rotate or change camera. Logical coordinates refer to a 1200 by 675 canvas; never draw coordinates or labels.\nReproduce the grounded realistic Gears 5 surfaces and lighting of the input. Render only the requested layer, not a finished composite. No characters, weapons, HUD, title, source footer, logos, credits, signature, caption, poster writing or border.\nRequested layer ARCHITECTURE: isolate ONLY the tavern's structural enclosure, at the exact master locations: entire weathered burgundy/maroon plaster wall with flaking ochre patches, the two large pale stone arches at left x35–375 and right x835–1180, the two smaller arched windows between them with their green trim, broken dark wooden mullions and only the glass fragments actually present in the master, the green bands at arch bases, the central weathered wooden support, the broken wooden ceiling beams/planks, and the same small torn red triangular bunting. Keep every large opening and both small window openings completely TRUE transparent so other layers can appear behind them. The sky opening in the broken ceiling is also fully transparent. Preserve the master's precise sill heights, column positions, worn texture, dark timber roof and warm edge lighting.\nRemove EVERYTHING outside these structural walls: no sky, outside building, roof, petrified limb, barricade, sandbag, exterior wooden pole, crate, mechanical wreck, or outdoor ground. Remove the complete wooden floor and puddles. Architecture reaches its original ground contact at logical y535 to545; all pixels beneath y548 are fully transparent, with no shadow or floor shelf. No new posters, writing, lamps or props. Transparent background, opaque physical wall and timber, clean boundaries. Keep the whole wide frame, not separate collaged pieces.",
+  "prompt_sha256": "e32bb1951bf36eb39eb7c58f472e91c2267c8aec0b14cd9bbc8abe3a5620e2ad",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/river_gears5_tavern_master.png",
+      "repository_path": "assets/stages_v9/river_gears5_tavern_master.png",
+      "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true
+    },
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/julius_peters_gears5_river_08.jpg",
+      "repository_path": "production/reference_inputs/v19/julius_peters_gears5_river_08.jpg",
+      "sha256": "f0213217fb05fe1cadd22567ccacb25d18aaa0d9eb128d0a60bb55dca6b6b872",
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+      "source_author": "Julius Peters, Splash Damage",
+      "source_type": "primary_production_artist_final_game_environment_screenshot",
+      "scope": "Vue 08, intérieur de la taverne River Gears5 ; seule vue source utilisée, mêmes arches/fenêtres/extérieur. Ni concept ni autre édition.",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/river_gears5_tavern_master.png",
+      "repository_path": "assets/stages_v9/river_gears5_tavern_master.png",
+      "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+      "source_type": "existing_project_registration_master",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true
+    },
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/julius_peters_gears5_river_08.jpg",
+      "repository_path": "production/reference_inputs/v19/julius_peters_gears5_river_08.jpg",
+      "sha256": "f0213217fb05fe1cadd22567ccacb25d18aaa0d9eb128d0a60bb55dca6b6b872",
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+      "source_author": "Julius Peters, Splash Damage",
+      "source_type": "primary_production_artist_final_game_environment_screenshot",
+      "scope": "Vue 08, intérieur de la taverne River Gears5 ; seule vue source utilisée, mêmes arches/fenêtres/extérieur. Ni concept ni autre édition.",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://dvids.artstation.com/projects/3dmRZA",
+    "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+    "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d8caadbb-a8be-4ffc-b423-3776626300b6.png",
+  "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 2003885,
+  "generation_steps": [
+    {
+      "call_id": "river_v19_architecture_1",
+      "prompt": "Use case: precise-object-edit / background-extraction.\nAsset type: ONE separately usable native PNG scenery layer for River, Gears 5 Operation 5, in a 2D fighting-stage adaptation.\nImage 1 is the EXISTING PROJECT REGISTRATION MASTER. Image 2 is the real final-game production screenshot by Julius Peters; it verifies the same tavern, materials and exterior landmarks. Match image 1's exact 16:9 canvas framing, scale and screen positions. Do not zoom, crop, rotate or change camera. Logical coordinates refer to a 1200 by 675 canvas; never draw coordinates or labels.\nReproduce the grounded realistic Gears 5 surfaces and lighting of the input. Render only the requested layer, not a finished composite. No characters, weapons, HUD, title, source footer, logos, credits, signature, caption, poster writing or border.\nRequested layer ARCHITECTURE: isolate ONLY the tavern's structural enclosure, at the exact master locations: entire weathered burgundy/maroon plaster wall with flaking ochre patches, the two large pale stone arches at left x35–375 and right x835–1180, the two smaller arched windows between them with their green trim, broken dark wooden mullions and only the glass fragments actually present in the master, the green bands at arch bases, the central weathered wooden support, the broken wooden ceiling beams/planks, and the same small torn red triangular bunting. Keep every large opening and both small window openings completely TRUE transparent so other layers can appear behind them. The sky opening in the broken ceiling is also fully transparent. Preserve the master's precise sill heights, column positions, worn texture, dark timber roof and warm edge lighting.\nRemove EVERYTHING outside these structural walls: no sky, outside building, roof, petrified limb, barricade, sandbag, exterior wooden pole, crate, mechanical wreck, or outdoor ground. Remove the complete wooden floor and puddles. Architecture reaches its original ground contact at logical y535 to545; all pixels beneath y548 are fully transparent, with no shadow or floor shelf. No new posters, writing, lamps or props. Transparent background, opaque physical wall and timber, clean boundaries. Keep the whole wide frame, not separate collaged pieces.",
+      "prompt_sha256": "e32bb1951bf36eb39eb7c58f472e91c2267c8aec0b14cd9bbc8abe3a5620e2ad",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/river_gears5_tavern_master.png",
+          "repository_path": "assets/stages_v9/river_gears5_tavern_master.png",
+          "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+          "source_type": "existing_project_registration_master",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/julius_peters_gears5_river_08.jpg",
+          "repository_path": "production/reference_inputs/v19/julius_peters_gears5_river_08.jpg",
+          "sha256": "f0213217fb05fe1cadd22567ccacb25d18aaa0d9eb128d0a60bb55dca6b6b872",
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "format": "JPEG",
+          "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+          "source_author": "Julius Peters, Splash Damage",
+          "source_type": "primary_production_artist_final_game_environment_screenshot",
+          "scope": "Vue 08, intérieur de la taverne River Gears5 ; seule vue source utilisée, mêmes arches/fenêtres/extérieur. Ni concept ni autre édition.",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-d8caadbb-a8be-4ffc-b423-3776626300b6.png",
+      "native_output_sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "blocking_error": null
+    }
+  ],
+  "image_metadata": {
+    "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+    "size_bytes": 2003885,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 624135,
+      "pixels_alpha_1_15": 66270,
+      "pixels_alpha_16_127": 5653,
+      "pixels_alpha_128": 876353,
+      "bbox_alpha128": [
+        0,
+        0,
+        1671,
+        759
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "static_composite_review": "docs/references/stage_stage_river_g5_review_v19.json",
+    "independent_review": {
+      "reviewer": "root",
+      "status": "accepted_with_documented_limits",
+      "scope": "Master V9, source Julius Peters08 et composite River inspectés par ROOT, annoncé dans message de délégation. Pas une inspection ROOT de chaque PNG ni une certification1:1.",
+      "observations": [
+        "Bonne cohérence générale de la scène.",
+        "Conserver les adaptations de perspective, l’absence des enseignes et la patte légèrement modifiée comme réserves de fidélité."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false
+    },
+    "remaining_checks": [
+      "Le master V9 redresse la perspective et étend le plancher pour le combat 2D ; le cadrage du screenshot de production n'est pas reproduit au pixel près.",
+      "La source de production montre une seule vue. Les petits raccords sous les éléments masqués ne sont pas directement observés.",
+      "Les affiches/écritures murales source avaient été omises du master V9 ; les calques conservent ce choix sans certification de reproduction intégrale.",
+      "La patte pétrifiée et la carcasse mécanique sont des éléments fixes de ce décor, pas des personnages ou ennemis jouables.",
+      "Rendu Canvas et contrôles d'alpha ne certifient pas la fidélité géométrique ou les collisions du niveau d'origine.",
+      "Le sol natif commence vers y450 et est pleinement opaque à partir de y455, au lieu de y420 demandé. La superposition des autres calques ferme néanmoins les lignes testées y420–450 ; le sol de combat y545 est continu.",
+      "Le plancher adapté traverse les ouvertures au premier plan ; la transition avec la cour extérieure diffère légèrement du screenshot et du master V9.",
+      "De très faibles valeurs alpha subsistent hors des silhouettes. Le composite n’affiche pas de halo marqué, mais le détourage n’est pas certifié pixel-parfait.",
+      "Le nuage, la géométrie des petits débris, les motifs de pierre et les contours de la patte pétrifiée restent des reconstructions générées ; aucun statut de conformité 1:1."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "runtime_review": "docs/qa_v19/runtime_visual_review.json"
+  }
+}

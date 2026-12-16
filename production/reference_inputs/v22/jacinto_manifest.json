@@ -1,0 +1,113 @@
+{
+  "schema_version": 2,
+  "pass": "V22",
+  "date": "2026-12-14",
+  "subject_id": "stage_jacinto",
+  "native_reference_files": 3,
+  "new_reference_files_used_for_generation": 1,
+  "new_reference_files_for_research_only": 2,
+  "reference_files": [
+    {
+      "repository_path": "production/reference_inputs/v22/jacinto_prima_a5c4e01.jpg",
+      "sha256": "42d16e0f3c4bc0c11fbcb9688cc8f26ad5a877259995b50115fe31a1f1ffb88f",
+      "bytes": 53721,
+      "dimensions": [
+        673,
+        379
+      ],
+      "used_for_generation": true,
+      "new_snapshot_in_v22": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v22/stage_jacinto_far_record.json",
+        "data/generation_v22/stage_jacinto_horizon_record.json",
+        "data/generation_v22/stage_jacinto_architecture_record.json",
+        "data/generation_v22/stage_jacinto_mid_record.json",
+        "data/generation_v22/stage_jacinto_floor_record.json",
+        "data/generation_v22/stage_jacinto_foreground_record.json",
+        "docs/references/stage_jacinto_review_v22.json"
+      ],
+      "source_urls": [
+        "https://primagames.com/eguides/gears-war-2-eguide/act-v-aftermath/chapter-4-tenuous-footing",
+        "https://primagames.com/eguides/media/_w/700/files/eguide_assets/gears-war-2-eguide/092-189_act_03-05-web-resources/image/A5C4E01.jpg"
+      ],
+      "source_types": [
+        "licensed_guide_gameplay_capture"
+      ],
+      "qualification_notes": [
+        "Capture de Gears of War 2, Acte V Tenuous Footing, entrée du gouffre avec grue à droite.",
+        "Source déjà citée dans le journal V10, téléchargée à nouveau ; les octets CDN actuels diffèrent du SHA historique 136fc64b026d5b3ad2b1f90048bd23a3f9c49ac56361f9b35b11479f986e6121.",
+        "673×379 pixels ; joueur et titre masquent une partie du premier plan, détails des façades insuffisants pour un contrôle 1:1."
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0686.webp",
+      "sha256": "8a9a9060f213923fa89d9f25c67b075f0463bf3940aa345f3b8ad622db90c485",
+      "bytes": 64614,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "used_for_generation": false,
+      "new_snapshot_in_v22": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v22/stage_jacinto_far_record.json",
+        "data/generation_v22/stage_jacinto_horizon_record.json",
+        "data/generation_v22/stage_jacinto_architecture_record.json",
+        "data/generation_v22/stage_jacinto_mid_record.json",
+        "data/generation_v22/stage_jacinto_floor_record.json",
+        "data/generation_v22/stage_jacinto_foreground_record.json",
+        "docs/references/stage_jacinto_review_v22.json"
+      ],
+      "source_urls": [
+        "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+        "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0686-medium.webp"
+      ],
+      "source_types": [
+        "secondary_hosted_gameplay_capture_same_chapter"
+      ],
+      "qualification_notes": [
+        "Capture de jeu 1024×575 du même début de chapitre, cadrage plus à gauche.",
+        "Joueur, titre et filigrane PortForward visibles dans le fichier source conservé intact.",
+        "Confirme le gouffre, la grue droite et une autre grue à gauche absente du cadrage du master frontal ; non transmise au générateur."
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v22/jacinto_portforward_0688.webp",
+      "sha256": "51dce25308fd4b27a3d1fd2514db1192a3320edc8ff404f384ce27dafdfa05e5",
+      "bytes": 71862,
+      "dimensions": [
+        1024,
+        575
+      ],
+      "used_for_generation": false,
+      "new_snapshot_in_v22": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v22/stage_jacinto_far_record.json",
+        "data/generation_v22/stage_jacinto_horizon_record.json",
+        "data/generation_v22/stage_jacinto_architecture_record.json",
+        "data/generation_v22/stage_jacinto_mid_record.json",
+        "data/generation_v22/stage_jacinto_floor_record.json",
+        "data/generation_v22/stage_jacinto_foreground_record.json",
+        "docs/references/stage_jacinto_review_v22.json"
+      ],
+      "source_urls": [
+        "https://portforward.com/games/walkthroughs/Gears-of-War-2/Aftermath-Tenuous-Footing.htm",
+        "https://portforward.com/games/walkthroughs/Gears-of-War-2/gears-of-war-2-0688-medium.webp"
+      ],
+      "source_types": [
+        "secondary_hosted_gameplay_capture_alternate_camera"
+      ],
+      "qualification_notes": [
+        "Capture de jeu 1024×575 depuis la grue, avec façades fracturées et poutres.",
+        "Camera différente et filigrane ; corrobore les matériaux et la structure, sans fixer la composition frontale.",
+        "Consultée pour comparaison seulement ; non transmise au générateur."
+      ]
+    }
+  ]
+}

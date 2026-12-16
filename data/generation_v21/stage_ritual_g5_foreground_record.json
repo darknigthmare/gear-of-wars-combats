@@ -1,0 +1,348 @@
+{
+  "id": "stage_ritual_g5_foreground",
+  "subject_id": "stage_ritual_g5",
+  "name": "Ritual — foreground",
+  "category": "stage",
+  "source_game": "Gears 5",
+  "variant": "Gears 5 — Ritual, calque foreground",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue tous les manquants personnages, costumes et stages avec fidélité1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V10 adapte une capture élevée et oblique en scène frontale de combat : caméra, distances et géométrie ne sont pas 1:1.",
+    "Les proportions de la couronne et du piédestal, les reliefs du monument et les racines avaient déjà été réinterprétés dans le master V10.",
+    "Une seule vue de la cour ne prouve pas les surfaces cachées ni tous les détails des sculptures ; les autres angles du portfolio n’ont pas servi d’entrées visuelles dans cette passe.",
+    "Les portions de jungle et de temples masquées dans le master sont reconstruites ; leur contenu caché ne peut être comparé pixel à pixel.",
+    "La dernière correction réduit la hauteur du groupe central, mais le sommet alpha≥128 du poteau reste vers y378,75 contre une lecture visuelle du master vers y390–400 ; les pointes sont un peu plus épaisses.",
+    "Quelques petites fougères au pied des arches restent moins nombreuses que dans le master ; les deux touffes des coins sont rétablies par l’opacité runtime 1.",
+    "Le sol demandé continu dès y430 atteint une couverture alpha≥240 à partir de y437 dans le rendu Canvas ; y545 est couvert sur toute sa largeur.",
+    "L’extension du pavage vers l’arrière est une adaptation de jeu ; certaines dalles et traces se répètent et ne sont pas géométriquement identiques au master.",
+    "De très faibles franges alpha et des couleurs RGB hors alpha subsistent dans les natifs ; aucun grand halo opaque n’est observé sur le composite retenu.",
+    "Les PNG natifs varient de 1670 à 1672 px de large pour 941 px de haut ; ils sont conservés sans recadrage ni rééchantillonnage et affichés sur le canevas 1200×675.",
+    "Aucune fidélité 1:1, animation complète ou aptitude à la production n’est certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v10/stage_ritual_g5_record.json",
+    "record_sha256": "be95e2f783b308d28ae7c1e44f91d6444f4ed454454c3cdbaabc98a6b35ae326",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natifs conservés sans modification des octets ; liens physiques utilisés.",
+    "Les demandes de cellule rompue sont séparées des appels dont la réponse imagegen est confirmée."
+  ],
+  "layer_id": "stage_ritual_g5_foreground",
+  "layer_role": "foreground",
+  "composition_id": "stage_ritual_g5_v21",
+  "z": 5,
+  "parallax_x": 1.12,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "opacity": 1,
+  "source_master_path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+  "source_master_sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+  "source_review": "docs/references/stage_ritual_g5_review_v21.json",
+  "qa_selected_output_sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_attempt_count_definition": "Confirmed imagegen responses only; indeterminate dispatches are listed separately.",
+  "generation_steps": [
+    {
+      "call_id": "ritual_foreground_1",
+      "prompt": "CANVAS LOCK: full 16:9 landscape canvas, approximately 1672 by 941 pixels, matching Image 1. Preserve all transparent margins; never crop or fit the small plant silhouettes to a strip. The plants occupy only the bottom 8 percent of the full-height image. Use case: stylized-concept. Asset type: one native raster layer for a 2D fighting-game stage. Subject: RITUAL courtyard, specifically GEARS 5. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object locations, scale, silhouettes, lighting and 16:9 canvas. Image 2 is the final-game courtyard screenshot from lead level artist Boyd McKenzie: use it as the authority for the place, bark, stone carvings, idol colors and yellow-olive atmosphere, but do not switch to its elevated oblique camera or include its portfolio footer. Produce only the single requested layer in a full landscape 16:9 canvas matching Image 1; never crop, zoom, recenter, mirror, arrange a sheet or enlarge an isolated object. Detailed grounded raster game art with weathered carved mossy stone, gnarled dark red-streaked bark, tarnished green/red/gold temple ornament and humid backlit yellow jungle haze. No people, creatures, weapons, loot, UI, text, logo, credit, frame or watermark. The winged beaked idol is a fixed stone-and-metal monument, not a living creature. No new major structure or invented decorative motif. Preserve only the specified role; all excluded objects belong to separate layers. LAYER FOREGROUND: only the very sparse low fern fronds and tiny mossy edge vegetation already visible in the extreme bottom-left and bottom-right corners of Image 1. Keep these native corner details at the same small scale and location, entirely within the lowest roughly 8 percent of the full canvas. The central 85 percent, the entire sky and every region near the fighters' foot line at logical y=545 must be fully transparent. Exclude all continuous paving, ground strip, pedestal, root, tree, temple, wall and midground plants. Do not add a full-width foliage border, tall new fronds, debris pile or shadow rectangle. Genuine transparent alpha everywhere else.",
+      "prompt_sha256": "7cc1a28ff2ec8aa69a15c7bb774851fa2b4a5b6e37ced7d69194713d55dd49e5",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+          "repository_path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+          "sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "bytes": 3074298,
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "pixels_modified": false,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://dakkon.artstation.com/projects/kD55Jn",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg",
+          "source_type": "production_artist_portfolio_final_game_capture",
+          "source_author": "Boyd McKenzie, lead level artist on Ritual",
+          "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+          "bytes": 612083,
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "visually_inspected": true,
+          "source_page_read": true,
+          "pixels_modified": false,
+          "repository_path": "production/reference_inputs/v21/ritual_boyd_courtyard.jpg",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "preserved_native_reference": true,
+          "scope": "Ritual courtyard in Gears 5; final-game production-artist portfolio screenshot."
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-62ef4ddd-836a-4e03-8dda-2809f31eded2.png",
+      "native_output_sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+      "repository_output": "assets/stage_layers_v21/stage_ritual_g5/foreground.png",
+      "selection_status": "active_static_candidate",
+      "output_visually_inspected": true,
+      "image_metadata": {
+        "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+        "size_bytes": 118275,
+        "width": 1671,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.9836264182837693,
+          "near_opaque_fraction_alpha_ge_240": 0.007877075395682172,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            854,
+            1671,
+            941
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "430": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "440": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "450": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "545": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "570": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "600": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "674": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.2357869539198085
+          }
+        }
+      },
+      "blocking_error": null
+    }
+  ],
+  "archived_outputs": [],
+  "indeterminate_dispatch_intention_count": 0,
+  "indeterminate_dispatch_intentions": [],
+  "transport_incident_id": null,
+  "transport_incident_document": null,
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v21/stage_ritual_g5/foreground.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "CANVAS LOCK: full 16:9 landscape canvas, approximately 1672 by 941 pixels, matching Image 1. Preserve all transparent margins; never crop or fit the small plant silhouettes to a strip. The plants occupy only the bottom 8 percent of the full-height image. Use case: stylized-concept. Asset type: one native raster layer for a 2D fighting-game stage. Subject: RITUAL courtyard, specifically GEARS 5. Image 1 is the existing frontal registration master: preserve its exact full-frame camera, object locations, scale, silhouettes, lighting and 16:9 canvas. Image 2 is the final-game courtyard screenshot from lead level artist Boyd McKenzie: use it as the authority for the place, bark, stone carvings, idol colors and yellow-olive atmosphere, but do not switch to its elevated oblique camera or include its portfolio footer. Produce only the single requested layer in a full landscape 16:9 canvas matching Image 1; never crop, zoom, recenter, mirror, arrange a sheet or enlarge an isolated object. Detailed grounded raster game art with weathered carved mossy stone, gnarled dark red-streaked bark, tarnished green/red/gold temple ornament and humid backlit yellow jungle haze. No people, creatures, weapons, loot, UI, text, logo, credit, frame or watermark. The winged beaked idol is a fixed stone-and-metal monument, not a living creature. No new major structure or invented decorative motif. Preserve only the specified role; all excluded objects belong to separate layers. LAYER FOREGROUND: only the very sparse low fern fronds and tiny mossy edge vegetation already visible in the extreme bottom-left and bottom-right corners of Image 1. Keep these native corner details at the same small scale and location, entirely within the lowest roughly 8 percent of the full canvas. The central 85 percent, the entire sky and every region near the fighters' foot line at logical y=545 must be fully transparent. Exclude all continuous paving, ground strip, pedestal, root, tree, temple, wall and midground plants. Do not add a full-width foliage border, tall new fronds, debris pile or shadow rectangle. Genuine transparent alpha everywhere else.",
+  "prompt_sha256": "7cc1a28ff2ec8aa69a15c7bb774851fa2b4a5b6e37ced7d69194713d55dd49e5",
+  "sources": [
+    {
+      "page_url": "https://dakkon.artstation.com/projects/kD55Jn",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg",
+      "source_type": "production_artist_portfolio_final_game_capture",
+      "source_author": "Boyd McKenzie, lead level artist on Ritual",
+      "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+      "bytes": 612083,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "visually_inspected": true,
+      "source_page_read": true,
+      "pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/ritual_boyd_courtyard.jpg",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "scope": "Ritual courtyard in Gears 5; final-game production-artist portfolio screenshot."
+    }
+  ],
+  "source_urls": [
+    "https://dakkon.artstation.com/projects/kD55Jn",
+    "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213"
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+      "repository_path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+      "sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3074298,
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "pixels_modified": false,
+      "source_type": "existing_project_registration_master"
+    },
+    {
+      "page_url": "https://dakkon.artstation.com/projects/kD55Jn",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg",
+      "source_type": "production_artist_portfolio_final_game_capture",
+      "source_author": "Boyd McKenzie, lead level artist on Ritual",
+      "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+      "bytes": 612083,
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "visually_inspected": true,
+      "source_page_read": true,
+      "pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/ritual_boyd_courtyard.jpg",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "scope": "Ritual courtyard in Gears 5; final-game production-artist portfolio screenshot."
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-62ef4ddd-836a-4e03-8dda-2809f31eded2.png",
+  "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 118275,
+  "image_metadata": {
+    "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+    "size_bytes": 118275,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "technical_status": "image_decoded_and_alpha_measured",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.9836264182837693,
+      "near_opaque_fraction_alpha_ge_240": 0.007877075395682172,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        854,
+        1671,
+        941
+      ]
+    },
+    "has_transparency": true,
+    "alpha_row_samples": {
+      "420": {
+        "min": 0,
+        "max": 0,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "430": {
+        "min": 0,
+        "max": 0,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "440": {
+        "min": 0,
+        "max": 1,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "450": {
+        "min": 0,
+        "max": 0,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "545": {
+        "min": 0,
+        "max": 1,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "570": {
+        "min": 0,
+        "max": 1,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "600": {
+        "min": 0,
+        "max": 0,
+        "fraction_alpha_ge_240": 0.0
+      },
+      "674": {
+        "min": 0,
+        "max": 254,
+        "fraction_alpha_ge_240": 0.2357869539198085
+      }
+    }
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "v21_ritual_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "La capture primaire Boyd McKenzie et le master V10 ont été téléchargés/lus et inspectés visuellement avant génération ; une page textuelle seule n’a pas servi de preuve visuelle.",
+      "L’arbre géant, le monument ailé, les tours du temple, le petit arbre droit et les flammes visibles sont présents dans le composite retenu.",
+      "Le sol est rendu avant horizon pour préserver les flammes basses et le brasier droit ; architecture et mid restent devant le sol.",
+      "L’opacité foreground 1 préserve les petites fougères des coins sans toucher la ligne physique y545 ni fermer la piste centrale.",
+      "Les premières versions du sol et du mid ainsi que l’architecture sans arbre droit sont archivées ; chaque modification d’image a été effectuée par imagegen intégré.",
+      "Les productions natives, le master et la source sont conservés avec SHA vérifiés ; les composites Canvas servent uniquement à la revue."
+    ],
+    "remaining_checks": [
+      "Le master V10 adapte une capture élevée et oblique en scène frontale de combat : caméra, distances et géométrie ne sont pas 1:1.",
+      "Les proportions de la couronne et du piédestal, les reliefs du monument et les racines avaient déjà été réinterprétés dans le master V10.",
+      "Une seule vue de la cour ne prouve pas les surfaces cachées ni tous les détails des sculptures ; les autres angles du portfolio n’ont pas servi d’entrées visuelles dans cette passe.",
+      "Les portions de jungle et de temples masquées dans le master sont reconstruites ; leur contenu caché ne peut être comparé pixel à pixel.",
+      "La dernière correction réduit la hauteur du groupe central, mais le sommet alpha≥128 du poteau reste vers y378,75 contre une lecture visuelle du master vers y390–400 ; les pointes sont un peu plus épaisses.",
+      "Quelques petites fougères au pied des arches restent moins nombreuses que dans le master ; les deux touffes des coins sont rétablies par l’opacité runtime 1.",
+      "Le sol demandé continu dès y430 atteint une couverture alpha≥240 à partir de y437 dans le rendu Canvas ; y545 est couvert sur toute sa largeur.",
+      "L’extension du pavage vers l’arrière est une adaptation de jeu ; certaines dalles et traces se répètent et ne sont pas géométriquement identiques au master.",
+      "De très faibles franges alpha et des couleurs RGB hors alpha subsistent dans les natifs ; aucun grand halo opaque n’est observé sur le composite retenu.",
+      "Les PNG natifs varient de 1670 à 1672 px de large pour 941 px de haut ; ils sont conservés sans recadrage ni rééchantillonnage et affichés sur le canevas 1200×675.",
+      "Aucune fidélité 1:1, animation complète ou aptitude à la production n’est certifiée."
+    ]
+  }
+}

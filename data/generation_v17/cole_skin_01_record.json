@@ -1,0 +1,104 @@
+{
+  "id": "cole_skin_01",
+  "subject_id": "cole_skin_01",
+  "name": "Augustus Cole — Kilo Squad Judgment",
+  "category": "costume",
+  "source_game": "Gears of War: Judgment (2013) — Xbox 360",
+  "variant": "Gears of War: Judgment (2013) — Xbox 360",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+    "Visage et petits détails limités par résolution et lumière sombre."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/cole_skin_01_record.json",
+    "record_sha256": "6ee6889c5bceb6b7c18af35f6d0b3baad872b366cda697a55e90477fec0838ed",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "cole",
+  "costume_id": "cole_skin_01",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "suffisante",
+  "sources": [
+    {
+      "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+      "source_type": "first_party_ui_artist_original_game_capture",
+      "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+      "dimensions": [
+        1400,
+        784
+      ],
+      "bytes": 173787,
+      "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/cole_judgment_ui.jpg",
+        "reference_sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+      "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+      "source_type": "secondary_original_promotional_render_rehosted",
+      "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+      "dimensions": [
+        1280,
+        1024
+      ],
+      "bytes": 584710,
+      "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/cole_judgment_wp.jpg",
+        "reference_sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    }
+  ],
+  "source_urls": [
+    "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+    "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+    "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+    "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+      "Visage et petits détails limités par résolution et lumière sombre."
+    ]
+  }
+}

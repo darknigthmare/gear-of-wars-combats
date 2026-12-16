@@ -1,0 +1,143 @@
+{
+  "id": "boss_scion_g4",
+  "subject_id": "boss_scion_g4",
+  "name": "Scion",
+  "category": "boss",
+  "character_id": null,
+  "source_game": "Gears of War 4",
+  "catalog_target_game": "Gears of War 4",
+  "variant": "Gears of War 4 — Scion avec Dropshot, pose fixe",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "blocked_generator_refusal",
+  "generation_status": "blocked_generator_refusal",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "blocked_generator_refusal",
+  "reference_limitations": [
+    "Back and rear surfaces are not visible; reference supports this exact front three-quarter view only."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/boss_scion_g4_record.json",
+    "record_sha256": "8dcfe15b043e5e309fcec5d5110efcc7c3199fbe5fc8c1516871f63642c83b0d",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Refus du seul essai initial V16; aucune reformulation ni changement de moteur après ce refus dans cette passe."
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: a single detailed static full-body sprite for a 2D Gears of War fighting-game bestiary. Create exactly ONE Scion from Gears of War 4, matching the attached official artbook model render in anatomy, silhouette, original materials, colors and equipment. The attached image is the visual reference. Preserve its bald small head, broad pale grey leathery face and ridged jaw, very heavy muscular torso, rough cracked pale skin, amber crystalline patches around its exposed right shoulder, the dark leather cross-body strap, asymmetrical blackened steel and dark burgundy-red armor plates, engraved belt, coarse red-brown loin panels, broad thigh wraps, shin armor and thick three-toed feet. Keep its original yellow industrial Dropshot held lowered in its LEFT hand as shown, with its bulky black ribbing and circular front: the weapon is part of this one character, not a second object on a display stand. Keep the exact original armor coverage and asymmetry; do not turn this into a Warden, a helmeted heavy Scion, a Gears 5 skin, or a generic ogre. Pose: stationary neutral ready stance, full body at a shallow three-quarter angle facing screen-right, both feet grounded, no firing, no attack motion. Rotate the subject in space rather than flipping the reference; left/right equipment must stay anatomically correct. Crisp high-detail realistic game rendering that reads as a 2D raster sprite, soft neutral lighting showing the surface detail, no painterly sketch. True transparent alpha background, no backdrop, gradient, visible checkerboard, floor, glow halo or cast shadow. Complete figure and weapon isolated, camera pulled back so all extremities occupy at most 75 percent of canvas height and width with generous clear transparent margins on all sides. One subject only, one pose, no animation strip, no collage, no alternate view, no text, no logo, no watermark, no other characters, no blood or injuries.",
+  "prompt_sha256": "946946db3038042c6640b1e8c4ba213f4ec510e786acab8120a8ec29921acf2a",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/creatures/scion_g4_artbook_final.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": true,
+  "reference_inputs": [
+    {
+      "page_url": "https://haiweihou.artstation.com/projects/WrZXJ",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/003/791/807/large/haiwei-hou-artbook-swarmscion-l.jpg?1477517544",
+      "source_type": "production_artist_final_artbook_render",
+      "source_author": "Haiwei Hou / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/scion_g4_artbook_final.jpg",
+      "sha256": "1518911b5c566d4ec7fefa73409b1ca8179af9557cd3696504f41c377ffd82d5",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1208,
+        2000
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://haiweihou.artstation.com/projects/WrZXJ",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/003/791/807/large/haiwei-hou-artbook-swarmscion-l.jpg?1477517544",
+      "source_type": "production_artist_final_artbook_render",
+      "source_author": "Haiwei Hou / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/scion_g4_artbook_final.jpg",
+      "sha256": "1518911b5c566d4ec7fefa73409b1ca8179af9557cd3696504f41c377ffd82d5",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1208,
+        2000
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept. Asset type: a single detailed static full-body sprite for a 2D Gears of War fighting-game bestiary. Create exactly ONE Scion from Gears of War 4, matching the attached official artbook model render in anatomy, silhouette, original materials, colors and equipment. The attached image is the visual reference. Preserve its bald small head, broad pale grey leathery face and ridged jaw, very heavy muscular torso, rough cracked pale skin, amber crystalline patches around its exposed right shoulder, the dark leather cross-body strap, asymmetrical blackened steel and dark burgundy-red armor plates, engraved belt, coarse red-brown loin panels, broad thigh wraps, shin armor and thick three-toed feet. Keep its original yellow industrial Dropshot held lowered in its LEFT hand as shown, with its bulky black ribbing and circular front: the weapon is part of this one character, not a second object on a display stand. Keep the exact original armor coverage and asymmetry; do not turn this into a Warden, a helmeted heavy Scion, a Gears 5 skin, or a generic ogre. Pose: stationary neutral ready stance, full body at a shallow three-quarter angle facing screen-right, both feet grounded, no firing, no attack motion. Rotate the subject in space rather than flipping the reference; left/right equipment must stay anatomically correct. Crisp high-detail realistic game rendering that reads as a 2D raster sprite, soft neutral lighting showing the surface detail, no painterly sketch. True transparent alpha background, no backdrop, gradient, visible checkerboard, floor, glow halo or cast shadow. Complete figure and weapon isolated, camera pulled back so all extremities occupy at most 75 percent of canvas height and width with generous clear transparent margins on all sides. One subject only, one pose, no animation strip, no collage, no alternate view, no text, no logo, no watermark, no other characters, no blood or injuries.",
+      "prompt_sha256": "946946db3038042c6640b1e8c4ba213f4ec510e786acab8120a8ec29921acf2a",
+      "reference_inputs": [
+        {
+          "page_url": "https://haiweihou.artstation.com/projects/WrZXJ",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/003/791/807/large/haiwei-hou-artbook-swarmscion-l.jpg?1477517544",
+          "source_type": "production_artist_final_artbook_render",
+          "source_author": "Haiwei Hou / The Coalition",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/scion_g4_artbook_final.jpg",
+          "sha256": "1518911b5c566d4ec7fefa73409b1ca8179af9557cd3696504f41c377ffd82d5",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1208,
+            2000
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "1cd812e7-7cb0-4c0b-9190-e85f302ed9c2",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1cd812e7-7cb0-4c0b-9190-e85f302ed9c2.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "other"
+    ],
+    "request_id": "1cd812e7-7cb0-4c0b-9190-e85f302ed9c2",
+    "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1cd812e7-7cb0-4c0b-9190-e85f302ed9c2.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  "source_urls": [
+    "https://haiweihou.artstation.com/projects/WrZXJ",
+    "https://cdnb.artstation.com/p/assets/images/images/003/791/807/large/haiwei-hou-artbook-swarmscion-l.jpg?1477517544"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Back and rear surfaces are not visible; reference supports this exact front three-quarter view only."
+    ]
+  }
+}

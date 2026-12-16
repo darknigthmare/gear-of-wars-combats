@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "pass": "V22",
+  "reviewer": "/root",
+  "method": "Direct view_image inspection of the three named existing native Canvas captures.",
+  "captures": [
+    {
+      "file": "docs/qa_v22/canvas-jacinto-duel.png",
+      "sha256": "4795645b9ffa67a8178d61de68beeda2bae6f7542823acb9f1bf054293a1ea9c",
+      "visually_inspected": true,
+      "observation": "La piste est continue sous les deux personnages. Gouffre, fumées, flammes, ruines et grue restent identifiables. Les silhouettes et le bandeau inférieur se détachent du décor ; pas de doublage manifeste ni grande ouverture dans cette capture."
+    },
+    {
+      "file": "docs/qa_v22/canvas-galangi-duel.png",
+      "sha256": "294282fbda03e59648560df57b6114f400df13326baffb4dc565568bc45db81b",
+      "visually_inspected": true,
+      "observation": "Les deux combattants gardent les pieds sur le sable. Les feux, rochers et palmiers sont derrière la piste. Le palmier central droit ne présente pas le doublage initial ; aucune grande lacune de sol n’est visible."
+    },
+    {
+      "file": "docs/qa_v22/canvas-galangi-parallax-right.png",
+      "sha256": "493c056b6cc0493c3bd8c531095d4e7968cf0e2efda3ace982b2b64c9b744929",
+      "visually_inspected": true,
+      "observation": "Le personnage déplacé à droite reste ancré sur la plage. La continuité centrale est conservée. La fine limite verticale périphérique à droite reste visible : elle est conservée comme réserve, sans correction déclarée."
+    }
+  ],
+  "additional_runtime_captures_visually_inspected_by_root_in_this_report": 0,
+  "agent_review": "docs/qa_v22/runtime_visual_review.json",
+  "agent_review_sha256": "b8bc2bb45d3ef4ae826cd69035022879ad954d084b0171b29fc63e7a804a83f5",
+  "agent_unique_runtime_captures_visually_inspected": 13,
+  "combined_unique_runtime_captures_visually_inspected": 13,
+  "combined_count_note": "The three root captures are included in the thirteen inspected by the stage reviewer; they are not added a second time.",
+  "real_browser_opened": false,
+  "canonical_fidelity_validated": false,
+  "production_pixels_modified": false,
+  "result": "accepted_static_candidates_with_documented_reservations"
+}

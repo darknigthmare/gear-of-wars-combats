@@ -1,0 +1,1536 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-14",
+  "project": "Gears of War Combats",
+  "repository": "darknigthmare/gear-of-wars-combats",
+  "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+  "baseline": {
+    "date": "2026-12-14",
+    "method": "ordinary_public_git_fetch_then_guarded_local_update_ref",
+    "previous_head": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+    "head": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+    "tree": "bdf32cef4c0842542051b283be7a883535c3f364",
+    "origin_tracking_sha": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+    "index_bytes_unchanged": true,
+    "index_sha256": "e8dabff107421d268ca83daeff1760a3bb4d00c5b7fcf20ceb3cc018ca01d52e",
+    "staged_diff_empty": true,
+    "unstaged_diff_empty": true,
+    "remote_mutations": false,
+    "approximate_reconstruction": false
+  },
+  "pr": {
+    "number": 8,
+    "url": "https://github.com/darknigthmare/gear-of-wars-combats/pull/8",
+    "head_sha": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+    "open": true,
+    "draft": true,
+    "merged": false,
+    "verified_before_audit": true
+  },
+  "summary": {
+    "catalog_stages": 34,
+    "catalog_masters_present": 34,
+    "extra_ephyra_master": 1,
+    "complete_six_layer_packs": 2,
+    "completed_stage_ids": [
+      "stage_gridlock_gow4",
+      "stage_regency_g5"
+    ],
+    "remaining_catalog_stage_packs": 32,
+    "desired_role_files": 204,
+    "present_complete_pack_role_files": 12,
+    "missing_role_files": 192,
+    "selected_v18_stage_ids": [
+      "stage_nexus_g5",
+      "stage_vasgar_airport"
+    ],
+    "new_master_required_for_selected": 1,
+    "primary_images_downloaded_and_visually_inspected": 7,
+    "primary_images_proposed_as_generation_inputs": 3,
+    "actual_image_generation_performed": false,
+    "canonical_fidelity_certifications": 0
+  },
+  "prior_audit": {
+    "scratch_path": "/workspace/scratch/75cc2432ca95/references_v17/stages_review.json",
+    "published_path": "docs/references/stages_review_v17.json",
+    "method": "Reuse the full 34-stage documentary audit; recheck current V17 six-role pack presence and newly selected master/source bytes and visuals."
+  },
+  "stage_audit": [
+    {
+      "subject_id": "stage_sovereigns",
+      "name": "House of Sovereigns",
+      "target_game": "Gears of War 2006",
+      "master_path": "assets/stages_v9/house_of_sovereigns_gow2006_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "La page source porte Ultimate Edition, mais le journal cite explicitement la capture Before du jeu 2006 : ne pas classer à tort comme mauvais opus. Une vue unique ne verrouille pas les ornements."
+      ]
+    },
+    {
+      "subject_id": "stage_fenix_estate",
+      "name": "Haldane Hall et domaine Fenix",
+      "target_game": "Gears of War 2006",
+      "master_path": "assets/stages_v9/fenix_estate_gow2006_garden_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Le master couvre le jardin et les marches ; façade complète du manoir non documentée dans ce cadrage."
+      ]
+    },
+    {
+      "subject_id": "stage_tyro_pillar",
+      "name": "Tyro Pillar",
+      "target_game": "Gears of War 2006",
+      "master_path": "assets/stages_v9/tyro_pillar_gow2006_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Pont de fret documenté ; locomotive complète et géométrie exacte du train non couvertes."
+      ]
+    },
+    {
+      "subject_id": "stage_hollow",
+      "name": "Les profondeurs",
+      "target_game": "Gears of War 2",
+      "master_path": "assets/stage_hollow.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Master initial sans URL de référence dans le manifeste : preuve visuelle primaire à établir avant fidélité stricte."
+      ]
+    },
+    {
+      "subject_id": "stage_hollow_lake",
+      "name": "Lac des profondeurs",
+      "target_game": "Gears of War 2",
+      "master_path": "assets/stages_v10/hollow_lake_gears2_boat_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Support livré : pont du bateau locuste ; la fiche décrit un pont stable générique. Deux chapitres sont combinés, moment à verrouiller."
+      ]
+    },
+    {
+      "subject_id": "stage_stromson",
+      "name": "Forêt de Stromson",
+      "target_game": "Gears of War 2",
+      "master_path": "assets/stages_v10/stromson_forest_gears2_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Route avec derrick de Rolling Thunder ; proportions fines du véhicule extrapolées de captures limitées."
+      ]
+    },
+    {
+      "subject_id": "stage_jacinto",
+      "name": "Jacinto au bord de la chute",
+      "target_game": "Gears of War 2",
+      "master_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Une capture du gouffre/collapse seulement ; panorama urbain et profondeurs cachées recomposés."
+      ]
+    },
+    {
+      "subject_id": "stage_anvil_gate",
+      "name": "Anvil Gate",
+      "target_game": "Gears of War 3",
+      "master_path": "assets/stages_v9/anvil_gate_gears3_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Cour de la porte 02 uniquement ; ne couvre pas toute la forteresse ni tous les angles de la rencontre."
+      ]
+    },
+    {
+      "subject_id": "stage_sovereign_deck",
+      "name": "Pont du Sovereign",
+      "target_game": "Gears of War 3",
+      "master_path": "assets/stages_v10/sovereign_deck_gears3_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Pont extérieur jardiné ; la coque complète et les autres états du navire ne sont pas représentés."
+      ]
+    },
+    {
+      "subject_id": "stage_azura_tower",
+      "name": "Azura et la tour",
+      "target_game": "Gears of War 3",
+      "master_path": "assets/stages_v10/azura_tower_gears3_terrace_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Terrasse et fontaines de Threshold : sommet entier de Pinnacle Tower et océan absents des références retenues, pourtant requis par le schéma initial. Ne pas substituer cette terrasse au sommet du combat final."
+      ]
+    },
+    {
+      "subject_id": "stage_halvo_plaza",
+      "name": "Place de Halvo Bay",
+      "target_game": "Gears of War Judgment",
+      "master_path": "assets/stages_v11/halvo_plaza_judgment_courthouse_night_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Références finales secondaires, petites et occultées ; éclairage nocturne diffère de la direction diurne initiale, sans erreur d’opus constatée."
+      ]
+    },
+    {
+      "subject_id": "stage_tactics_depot",
+      "name": "Cour de ravitaillement",
+      "target_game": "Gears Tactics",
+      "master_path": "assets/stages_v11/tactics_depot_cog_industrial_courtyard_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Composition originale de cour logistique inspirée du biome COG Industrial ; pas un dépôt canonique nommé."
+      ]
+    },
+    {
+      "subject_id": "stage_tactics_lab",
+      "name": "Laboratoire d’Ukkon",
+      "target_game": "Gears Tactics",
+      "master_path": "assets/stages_v11/stage_tactics_lab.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Concept primaire Act3 Finale, non capture finale du jeu ; correspondance au laboratoire final restant à confirmer."
+      ]
+    },
+    {
+      "subject_id": "stage_settlement5",
+      "name": "Settlement 5",
+      "target_game": "Gears of War 4",
+      "master_path": "assets/stages_v11/settlement5_gears4_security_gate_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Deux angles finaux de Raid fusionnés ; tour, portail et grue rapprochés, géométrie exacte non attestée."
+      ]
+    },
+    {
+      "subject_id": "stage_swarm_hive",
+      "name": "Ruche de l’Essaim",
+      "target_game": "Gears of War 4",
+      "master_path": "assets/stages_v11/swarm_hive_gears4_infested_chamber_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Type de chambre infestée et matériaux finaux, pas une salle canonique nommée ; nombre de voûtes/cocons recomposé."
+      ]
+    },
+    {
+      "subject_id": "stage_tollen_dam",
+      "name": "Tollen Dam",
+      "target_game": "Gears of War 4",
+      "master_path": "assets/stages_v11/tollen_dam_gears4_entrance_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Master de la cour d’entrée du barrage ; ne couvre pas le cœur infesté ni tous les volumes de la rencontre Hive Beast."
+      ]
+    },
+    {
+      "subject_id": "stage_new_hope",
+      "name": "New Hope",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v10/new_hope_gears5_corridor_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Couloir gelé précis ; distribution des travées et brèche recomposées, heure nocturne non attestée."
+      ]
+    },
+    {
+      "subject_id": "stage_kadar_lab",
+      "name": "Laboratoire sous le mont Kadar",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v11/kadar_lab_gears5_containment_chamber_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Chambre de confinement à cuve sphérique ; ne prouve pas une restitution complète de l’arène de la Matriarche."
+      ]
+    },
+    {
+      "subject_id": "stage_vasgar_airport",
+      "name": "Aéroport de Vasgar",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v11/vasgar_airport_gears5_terminal_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": true,
+      "prior_audit_notes": [
+        "Terminal de la carte multijoueur Vasgar ; ne pas le présenter comme reproduction de tout l’aéroport de campagne."
+      ]
+    },
+    {
+      "subject_id": "stage_new_ephyra",
+      "name": "Rempart de New Ephyra",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v11/new_ephyra_gears5_final_battlement_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Sources finales secondaires en 720 px, ville largement occultée par le Kraken ; panorama reconstruit."
+      ]
+    },
+    {
+      "subject_id": "stage_galangi_beach",
+      "name": "Plage de Galangi",
+      "target_game": "Gears 5 Hivebusters",
+      "master_path": "assets/stages_v11/stage_galangi_beach.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Une affiche de montage cinématique, pas plusieurs vues finales de la plage ; implantation et lumière adaptées."
+      ]
+    },
+    {
+      "subject_id": "stage_galangi_volcano",
+      "name": "Intérieur volcanique de Galangi",
+      "target_game": "Gears 5 Hivebusters",
+      "master_path": "assets/stages_v11/stage_galangi_volcano.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Grotte documentée, mais feuillage vert latéral emprunté à une référence extérieure : mélange de sous-zones à contrôler."
+      ]
+    },
+    {
+      "subject_id": "stage_training_hangar",
+      "name": "Hangar de simulation CGU",
+      "target_game": "Création pour Gears of War Combats",
+      "master_path": "assets/stages_v11/stage_training_hangar.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Création du projet ; Training Grounds est une référence de matériaux uniquement, aucune fidélité à un lieu canonique revendiquée."
+      ]
+    },
+    {
+      "subject_id": "stage_training_range",
+      "name": "Terrain de simulation CGU",
+      "target_game": "Création pour Gears of War Combats",
+      "master_path": "assets/stages_v11/stage_training_range.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Création du projet ; piste et implantation originales, à évaluer en lisibilité et cohérence de style."
+      ]
+    },
+    {
+      "subject_id": "stage_gridlock_gow4",
+      "name": "Gridlock",
+      "target_game": "Gears of War 4",
+      "master_path": "assets/stages_v6/gridlock_gow4_master.png",
+      "v17_pack_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "six_layer_pack_complete": true,
+      "missing_roles": [],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Version Gears 4 confirmée par artiste de production ; master frontal adapté, positions de véhicules et proportions non métriques."
+      ]
+    },
+    {
+      "subject_id": "stage_ritual_g5",
+      "name": "Ritual",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Le catalogue V6 parle de concepts ; le journal V10 utilise désormais une capture finale de Boyd McKenzie. Détails du monument et racines encore non validés."
+      ]
+    },
+    {
+      "subject_id": "stage_tomb_g5",
+      "name": "Tomb",
+      "target_game": "Gears 5",
+      "master_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Capture finale Gears 5 Operation 6 ; ne pas confondre avec Tomb of the Unknown de Gears 1. Une vue ne verrouille pas les sculptures."
+      ]
+    },
+    {
+      "subject_id": "stage_village_g5",
+      "name": "Village",
+      "target_game": "Gears 5 — Operation 8 Drop 2",
+      "master_path": "assets/stages_v7/village_gears5_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Master de l’intérieur cérémoniel ; le quai et les huttes décrits au catalogue ne sont pas couverts par ce cadrage."
+      ]
+    },
+    {
+      "subject_id": "stage_dawn_g5",
+      "name": "Dawn",
+      "target_game": "Gears 5 — Operation 8 Drop 2",
+      "master_path": "assets/stages_v7/dawn_gears5_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Capture officielle Gears 5 Operation 8 unique ; ne pas remplacer par Dawn Gears 4. Machines/cabanes recomposées."
+      ]
+    },
+    {
+      "subject_id": "stage_river_g5",
+      "name": "River",
+      "target_game": "Gears 5 — Operation 5",
+      "master_path": "assets/stages_v9/river_gears5_tavern_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Intérieur de taverne uniquement ; géométrie globale du niveau et extérieurs non couverts."
+      ]
+    },
+    {
+      "subject_id": "stage_clocktower_g5",
+      "name": "Clocktower",
+      "target_game": "Gears 5 — Operation 5",
+      "master_path": "assets/stages_v9/clocktower_gears5_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Version Gears 5 documentée via vue tactique avec interface ; ce n’est pas Gridlock. Proportions architecturales restent à contrôler."
+      ]
+    },
+    {
+      "subject_id": "stage_nexus_g5",
+      "name": "Nexus",
+      "target_game": "Gears 5 — Operation 5",
+      "master_path": "assets/stages_v8/nexus_gears5_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": true,
+      "prior_audit_notes": [
+        "Galerie précise documentée par deux captures finales, pas la totalité de Nexus ; capsule et racines à comparer."
+      ]
+    },
+    {
+      "subject_id": "stage_regency_g5",
+      "name": "Regency",
+      "target_game": "Gears 5 — Operation 5",
+      "master_path": "assets/stages_v8/regency_gears5_master.png",
+      "v17_pack_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "six_layer_pack_complete": true,
+      "missing_roles": [],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Terrasse de l’aigle documentée ; ne pas insérer la façade opposée du palais dans le même cadrage. Ornamental exact non certifié."
+      ]
+    },
+    {
+      "subject_id": "stage_ilima_raams_shadow",
+      "name": "Ilima — évacuation de Zeta",
+      "target_game": "Gears of War 3 — RAAM's Shadow",
+      "master_path": "assets/stages_v11/ilima_raams_shadow_evacuation_square_master.png",
+      "v17_pack_roles": [],
+      "six_layer_pack_complete": false,
+      "missing_roles": [
+        "far",
+        "horizon",
+        "architecture",
+        "mid",
+        "floor",
+        "foreground"
+      ],
+      "selected_v18": false,
+      "prior_audit_notes": [
+        "Sources visuelles secondaires de 600 px ; ville du DLC avant engloutissement, ne pas mélanger avec Ilima Gears 2."
+      ]
+    }
+  ],
+  "primary_references": [
+    {
+      "id": "nexus_05",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+      "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+      "bytes": 562117,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "primary_spatial_reference",
+      "observations": [
+        "Galerie humide complète : formations poreuses éclairées jaune-vert à gauche, architecture locuste lointaine à torches orange, piliers/racines sombres, banquettes calcaires turquoise à droite.",
+        "Une capsule métallique bleue à droite, porte ouverte sur son côté gauche et grille intérieure jaune ; sol humide noir.",
+        "Bande de crédits en bas ; ne pas l’intégrer à une nouvelle illustration."
+      ],
+      "proposed_generation_input": true
+    },
+    {
+      "id": "nexus_02",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+      "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+      "bytes": 486017,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "secondary_detail_reference_same_chamber",
+      "observations": [
+        "Angle rapproché du même côté droit : capsule, porte ouverte, grille, gradins calcaires humides et lumière bleue.",
+        "Confirme les matières et le volume de la capsule, pas un deuxième objet à ajouter à la vue 05."
+      ],
+      "proposed_generation_input": true
+    },
+    {
+      "id": "nexus_03",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_03.jpg",
+      "sha256": "354c9cbf930fe890fdb4563dff8b8e37ef9a4190927d01bcbbd297cf6311acf7",
+      "bytes": 563076,
+      "width": 1920,
+      "height": 1013,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/165/large/adam-bodden-gears-5-hollows-03.jpg?1606507313",
+      "page_url": "https://abodden.artstation.com/projects/xJekrm",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "inspection_only_different_viewpoint",
+      "observations": [
+        "Angle de corridor différent avec plusieurs capsules et racines/tissus fibreux, puits lumineux bleu au fond.",
+        "Ne pas fusionner ces capsules supplémentaires ni cette autre ouverture avec la composition principale 05."
+      ],
+      "proposed_generation_input": false
+    },
+    {
+      "id": "vasgar_01",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_01.jpg",
+      "sha256": "5b4a0b535e87c18b83ea1e60ff1a52f7d3cc89f4e3da12780f50b79f80a72c91",
+      "bytes": 647363,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/893/large/william-taylor-parker-mp-vasgar-1.jpg?1600881263",
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "inspection_only_reject_old_composite",
+      "observations": [
+        "Vue plongeante du contrôle de sécurité : trois montants pour deux passages, scanners, comptoirs, balustrades, blindé à droite.",
+        "Établit les objets de la zone de sécurité, pas leur coprésence avec la façade à l’oiseau des vues 03–04."
+      ],
+      "proposed_generation_input": false
+    },
+    {
+      "id": "vasgar_02",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_02.jpg",
+      "sha256": "81c65ec1e24d8be43ff1d4559bedcb264414ae1763a4cf7da47a3512286c1133",
+      "bytes": 644362,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/911/large/william-taylor-parker-mp-vasgar-2.jpg?1600881283",
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "inspection_only_reject_old_composite",
+      "observations": [
+        "Vue de face de la même zone de contrôle : deux passages entre trois montants, blindé, kiosque cylindrique droit, panneau Passport Control, trou latéral sur les dunes.",
+        "Le blindé et les portiques n’apparaissent pas dans la vue 03 retenue pour le nouveau master."
+      ],
+      "proposed_generation_input": false
+    },
+    {
+      "id": "vasgar_03",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "bytes": 734447,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "sole_spatial_reference_for_corrected_master",
+      "observations": [
+        "Vue cohérente au sol du hall de billetterie : voûte dorée trouée, grand pilier clair à gauche, un seul oiseau au centre, kiosque sous l’oiseau.",
+        "Dune rouge au centre-droit, cabine étroite de billetterie droite, chariot bas gauche, balustrades et débris au premier plan.",
+        "Aucun portique de sécurité ni blindé dans ce cadrage. Le sol avant est irrégulier ; sa bande de combat plane restera une adaptation déclarée."
+      ],
+      "proposed_generation_input": true
+    },
+    {
+      "id": "vasgar_04",
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_04.jpg",
+      "sha256": "4e3460540bb030be87d4a31858af64cdf84c566763eb3d51a9a56b84620af1a7",
+      "bytes": 727262,
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/943/large/william-taylor-parker-mp-vasgar-4.jpg?1600881321",
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "download_method": "public_portfolio_visible_link_downloadMedia",
+      "bytes_modified": false,
+      "visually_inspected": true,
+      "inspection_method": "view_image_original_local_bytes",
+      "inspection_date": "2026-12-14",
+      "review_role": "inspection_only_alternate_angle",
+      "observations": [
+        "Contre-plongée rapprochée sur arches Passport Control, toiture trouée et emblème ailé au-dessus du kiosque, dune rouge en bas.",
+        "La vue ne contient pas les portiques de sécurité déplacés dans le master V11. Ne pas fusionner sa perspective avec la vue 03."
+      ],
+      "proposed_generation_input": false
+    }
+  ],
+  "priority_stage_plans": [
+    {
+      "priority": 1,
+      "subject_id": "stage_nexus_g5",
+      "name": "Nexus — galerie humide à capsule",
+      "source_game": "Gears 5 — Operation 5",
+      "decision": "decompose_existing_master_with_primary_checks",
+      "contrast": "caverne sombre et humide, froid bleu / Imulsion jaune-vert",
+      "existing_master": {
+        "path": "assets/stages_v8/nexus_gears5_master.png",
+        "absolute_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+        "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+        "bytes": 2752121,
+        "width": 1672,
+        "height": 941,
+        "record": "data/generation_v8/nexus_record.json",
+        "visually_inspected": true,
+        "has_alpha": false,
+        "fidelity_1to1_certified": false
+      },
+      "primary_input_ids": [
+        "nexus_05",
+        "nexus_02"
+      ],
+      "inspection_only_ids": [
+        "nexus_03"
+      ],
+      "canonical_scope": "Cette galerie précise et la chambre à capsule ; pas tout Nexus, pas le Nexus de Gears of War 2.",
+      "documentary_source": {
+        "url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+        "publisher": "Xbox Wire",
+        "date": "2020-11-17",
+        "claim": "Nexus appartient à Operation 5 et se situe sous le mont Kadar."
+      },
+      "source_limits": [
+        "La vue 05 fournit la composition ; 02 précise la capsule et les banquettes.",
+        "Le master agrandit la bande horizontale du sol ; les intervalles sont adaptés à la 2D.",
+        "Aucune photographie ne documente les surfaces cachées derrière les piliers. Les extensions révélées par la parallaxe doivent rester minimes."
+      ],
+      "landmark_invariants": [
+        "Une capsule bleue à droite ; porte ouverte à gauche, grille jaune.",
+        "Formations poreuses lumineuses à gauche ; banquettes minérales froides à droite.",
+        "Torches orange dans les embrasures profondes, grands piliers enracinés au-dessus."
+      ],
+      "layers": [
+        {
+          "layer_id": "stage_nexus_g5_far",
+          "layer_role": "far",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/far.png",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": false,
+          "content": "Atmosphère de caverne noire, bleu froid discret en haut/droite et lueur jaune diffuse à gauche. Aucun objet identifiable.",
+          "exclude": [
+            "piliers",
+            "racines épaisses",
+            "portes",
+            "torches dessinées",
+            "capsule",
+            "sol"
+          ],
+          "registered_region": [
+            0,
+            0,
+            1200,
+            675
+          ],
+          "invariants": [
+            "Fond totalement opaque, sans ciel extérieur ni soleil."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_nexus_g5_horizon",
+          "layer_role": "horizon",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/horizon.png",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Architecture locuste lointaine et embrasures avec torches orange dans les ouvertures de gauche et du centre. Masse de caverne lointaine seulement.",
+          "exclude": [
+            "capsule",
+            "banquettes proches",
+            "grands piliers",
+            "formations poreuses de premier plan"
+          ],
+          "registered_region": [
+            0,
+            190,
+            840,
+            500
+          ],
+          "invariants": [
+            "Garder les portes dans la profondeur, aucune copie des grands supports du calque architecture.",
+            "Ne pas ajouter les capsules du corridor montré dans la référence 03."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_nexus_g5_architecture",
+          "layer_role": "architecture",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/architecture.png",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Voûte sombre, racines et filaments suspendus, grands piliers irréguliers, paroi fibreuse droite et banquettes de calcite turquoise.",
+          "exclude": [
+            "capsule",
+            "formations poreuses jaunes proches",
+            "reflets du sol jouable",
+            "architecture lointaine répétée"
+          ],
+          "registered_region": [
+            0,
+            0,
+            1200,
+            510
+          ],
+          "invariants": [
+            "Une seule occurrence des colonnes et des racines principales.",
+            "Ouvertures entre piliers réellement transparentes pour voir horizon et far.",
+            "La base des supports et gradins recouvre le tablier du sol entre y480 et y510."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_nexus_g5_mid",
+          "layer_role": "mid",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/mid.png",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Formations poreuses jaune-vert à gauche, une capsule bleue à droite, cailloux et petites concrétions à leur pied.",
+          "exclude": [
+            "deuxième capsule",
+            "grandes colonnes",
+            "plafond",
+            "décor continu opaque",
+            "sol de combat"
+          ],
+          "registered_region": [
+            0,
+            280,
+            1200,
+            530
+          ],
+          "invariants": [
+            "Capsule approximativement x870–1055, y285–455 dans le master normalisé ; porte ouverte du côté gauche et grille intérieure jaune. Ces bornes sont visuelles, pas une mesure de carte.",
+            "Formations poreuses approximativement x0–355, y300–480 ; aucune réplique dans les autres calques.",
+            "Tout reste derrière les acteurs et la surface physique y545."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_nexus_g5_floor",
+          "layer_role": "floor",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/floor.png",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Roche humide presque noire, reflets jaunes à gauche et bleu froid à droite ; promenade horizontale continue.",
+          "exclude": [
+            "capsule",
+            "rochers saillants",
+            "gradins",
+            "racines",
+            "piliers",
+            "marches",
+            "armes",
+            "acteurs"
+          ],
+          "registered_region": [
+            0,
+            480,
+            1200,
+            675
+          ],
+          "invariants": [
+            "Tablier continu dès y480, dessiné derrière architecture et mid.",
+            "Aucune translation de parallaxe ; y545 physique inchangé.",
+            "Aucune marche ni rupture de niveau sur la bande des combattants."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_nexus_g5_foreground",
+          "layer_role": "foreground",
+          "purpose": "stage_layer",
+          "subject_id": "stage_nexus_g5",
+          "composition_id": "stage_nexus_g5_v18",
+          "asset_path": "assets/stage_layers_v18/stage_nexus_g5/foreground.png",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Quelques petits cailloux sombres, fragments fibreux et toiles très bas aux coins.",
+          "exclude": [
+            "capsule",
+            "pilier",
+            "gros rocher",
+            "bordure au centre",
+            "végétation inventée"
+          ],
+          "registered_region": {
+            "corners_only": true,
+            "x_left_max": 144,
+            "x_right_min": 1056,
+            "y_min": 580
+          },
+          "invariants": [
+            "Centre x144–1056 transparent.",
+            "Opacité de rendu plafonnée à 0.12 après les acteurs et avant effets/HUD."
+          ],
+          "status": "planned_not_generated"
+        }
+      ],
+      "ready_for_generation_planning": true,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "priority": 2,
+      "subject_id": "stage_vasgar_airport",
+      "name": "Vasgar — hall de billetterie, vue cohérente",
+      "source_game": "Gears 5",
+      "decision": "correct_master_from_one_primary_view_before_layers",
+      "contrast": "terminal ruiné chaud et lumineux, pierre claire/dorure et sable rouge",
+      "existing_master": {
+        "path": "assets/stages_v11/vasgar_airport_gears5_terminal_master.png",
+        "absolute_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v11/vasgar_airport_gears5_terminal_master.png",
+        "sha256": "e5c3bfc05740ca554587fab0c09a9bff503584b2deaf72efe665629b47212bab",
+        "bytes": 3168262,
+        "width": 1672,
+        "height": 941,
+        "record": "data/generation_v11/stage_vasgar_airport_record.json",
+        "visually_inspected": true,
+        "has_alpha": false,
+        "fidelity_1to1_certified": false
+      },
+      "existing_master_disposition": "Conserver le master V11 et son journal comme alternative ; ne pas écraser les archives. Le nouveau candidat doit indiquer sa relation de correction et son entrée primaire unique.",
+      "primary_input_ids": [
+        "vasgar_03"
+      ],
+      "inspection_only_ids": [
+        "vasgar_01",
+        "vasgar_02",
+        "vasgar_04"
+      ],
+      "canonical_scope": "Hall de billetterie de la carte multijoueur Vasgar, point de vue 03 de William Taylor-Parker ; pas l’ensemble de l’aéroport de campagne.",
+      "new_master_plan": {
+        "proposed_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+        "sole_primary_image": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+        "sole_primary_sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+        "old_master_as_spatial_input": false,
+        "retain": [
+          "voûte dorée trouée",
+          "grand pilier clair à gauche",
+          "oiseau unique au centre sur son kiosque",
+          "dune rouge centre-droit",
+          "cabine de billetterie étroite à droite",
+          "chariot bas gauche et balustrades du même cadrage"
+        ],
+        "omit": [
+          "portiques de contrôle des vues 01–02",
+          "blindé des vues 01–02",
+          "perspective de façade de la vue 04",
+          "bande de crédits photographique"
+        ],
+        "allowed_adaptation": "Mettre à plat et dégager la bande inférieure de combat ; garder les rapports de côté et les silhouettes architecturales de la vue 03. Déclarer cette adaptation, sans certification de plan de carte.",
+        "generation_gate": "Inspecter le nouveau master contre la seule vue 03 ; ne générer ses couches qu’après absence de mélange de façade, de doublon d’oiseau et de réintroduction des portiques."
+      },
+      "source_limits": [
+        "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+        "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+        "Les détails non visibles et le plan complet de la carte ne sont pas prouvés."
+      ],
+      "landmark_invariants": [
+        "Un seul oiseau sur son support, dans le même plan de parallaxe.",
+        "Voûte trouée et grand pilier à gauche.",
+        "Aucun portique de sécurité ni blindé ajouté.",
+        "Cabine à droite et dune centre-droit, aucune permutation latérale."
+      ],
+      "layers": [
+        {
+          "layer_id": "stage_vasgar_airport_far",
+          "layer_role": "far",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/far.png",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": false,
+          "content": "Ciel nuageux gris-brun et ambiance désertique chaude, visibles uniquement à travers les vrais percements du terminal.",
+          "exclude": [
+            "emblème",
+            "murs",
+            "toiture",
+            "colonnes",
+            "dunes de premier plan"
+          ],
+          "registered_region": [
+            0,
+            0,
+            1200,
+            675
+          ],
+          "invariants": [
+            "Fond opaque ; pas de ciel bleu éclatant inventé ni de flare central."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_vasgar_airport_horizon",
+          "layer_role": "horizon",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/horizon.png",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Mur profond et arche du fond derrière la dune, profondeur de hall attestée par la seule vue 03.",
+          "exclude": [
+            "oiseau",
+            "kiosque central",
+            "portiques",
+            "blindé",
+            "façade supplémentaire",
+            "ville inventée"
+          ],
+          "registered_region": [
+            520,
+            200,
+            1200,
+            510
+          ],
+          "invariants": [
+            "Ne pas repeindre les mêmes arches que le calque architecture.",
+            "N’utiliser ni la perspective 04 ni la zone de sécurité 01–02."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_vasgar_airport_architecture",
+          "layer_role": "architecture",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/architecture.png",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Voûte et brisures, grands piliers, corniches, claustras dorés, kiosque central et son unique emblème ailé, dans les rapports spatiaux du nouveau master validé depuis la vue 03.",
+          "exclude": [
+            "portiques de sécurité",
+            "blindé",
+            "dune au premier plan",
+            "cabine étroite droite du mid",
+            "chariots"
+          ],
+          "registered_region": [
+            0,
+            0,
+            1200,
+            530
+          ],
+          "invariants": [
+            "Emblème et support dans le même calque pour éviter toute séparation visuelle.",
+            "Deux grandes familles de percements de toiture selon la vue 03 ; leur intérieur est transparent.",
+            "Les positions exactes seront mesurées sur le nouveau master avant génération des six couches, sans recopier la disposition V11."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_vasgar_airport_mid",
+          "layer_role": "mid",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/mid.png",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Dune rouge au centre-droit, cabine étroite de billetterie à droite, chariot bas gauche, balustrades et caisses derrière la ligne de combat.",
+          "exclude": [
+            "portiques",
+            "blindé",
+            "deuxième oiseau",
+            "sol complet",
+            "grande façade"
+          ],
+          "registered_region": [
+            0,
+            410,
+            1200,
+            535
+          ],
+          "invariants": [
+            "Conserver le côté de chaque objet observé dans la vue 03.",
+            "Les débris saillants restent derrière y545 ; aucune barrière dans la trajectoire des acteurs.",
+            "La réduction du relief au droit de la piste est une adaptation déclarée."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_vasgar_airport_floor",
+          "layer_role": "floor",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/floor.png",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Dallage usé et sable rouge compact, bande horizontale lisible et continue devant le hall.",
+          "exclude": [
+            "escalier",
+            "trou",
+            "bloc saillant",
+            "portique",
+            "blindé",
+            "chariot",
+            "grosse dune traversant la piste"
+          ],
+          "registered_region": [
+            0,
+            480,
+            1200,
+            675
+          ],
+          "invariants": [
+            "Tablier plein dès y480, derrière architecture et mid.",
+            "Le sol de la source est irrégulier : la piste plane y545 constitue la seule adaptation géométrique autorisée au nouveau cadrage.",
+            "Sol fixe sans parallaxe, aucun faux trottoir surélevé inventé."
+          ],
+          "status": "planned_not_generated"
+        },
+        {
+          "layer_id": "stage_vasgar_airport_foreground",
+          "layer_role": "foreground",
+          "purpose": "stage_layer",
+          "subject_id": "stage_vasgar_airport",
+          "composition_id": "stage_vasgar_airport_v18",
+          "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/foreground.png",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "floor_anchor_y": 545,
+          "transparent_background": true,
+          "content": "Petits éclats de pierre et fins débris sombres aux coins inférieurs.",
+          "exclude": [
+            "barrière haute",
+            "chariot",
+            "panneau",
+            "débris au centre",
+            "carcasse"
+          ],
+          "registered_region": {
+            "corners_only": true,
+            "x_left_max": 144,
+            "x_right_min": 1056,
+            "y_min": 580
+          },
+          "invariants": [
+            "Centre transparent, y545 dégagé.",
+            "Opacité de rendu plafonnée à 0.12."
+          ],
+          "status": "planned_not_generated"
+        }
+      ],
+      "ready_for_generation_planning": true,
+      "six_layers_pending_new_master_review": true,
+      "fidelity_1to1_certified": false
+    }
+  ],
+  "production_invariants": {
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_anchor_y": 545,
+    "floor_apron_top_y": 480,
+    "draw_order": [
+      "far",
+      "horizon",
+      "floor",
+      "architecture",
+      "mid",
+      "actors",
+      "foreground",
+      "effects_and_HUD"
+    ],
+    "parallax_camera_clamp_px": [
+      -10,
+      10
+    ],
+    "vertical_parallax": false,
+    "floor_render_offset": [
+      0,
+      0
+    ],
+    "foreground_max_render_opacity": 0.12,
+    "foreground_bounds": {
+      "x": [
+        0,
+        144,
+        1056,
+        1200
+      ],
+      "y_min": 580
+    },
+    "full_registered_frame": true,
+    "native_png_pixel_edits_permitted": false,
+    "size_normalization": "Canvas draw only; preserve every original PNG byte",
+    "alpha_contract": "far is fully opaque; the other five layers have real alpha and remain full-frame registered; floor is continuous across the entire width from the apron into the bottom edge",
+    "failure_behavior": "select a stage pack only when all six images decode; otherwise keep its master fallback atomically",
+    "motion_behavior": "reduced motion freezes cosmetic parallax; useIllustrations remains a character/boss preference",
+    "geometry_limits": "The 2D floor and projection are declared gameplay adaptations, not a reconstruction of level collision or a certification of map-accurate geometry."
+  },
+  "qa_gates": [
+    "Inspect each newly generated layer itself: correct role, real alpha, full-frame registration, correct edition and no baked reference footer.",
+    "Composite six unchanged native PNGs in the documented order after Canvas-only normalization; floor apron must close all gaps at y480–545 and all feet sit at y545.",
+    "Confirm unique landmarks (Nexus one capsule; Vasgar one bird attached to its support); no duplicated architecture between horizon and architecture.",
+    "Measure alpha/coverage under props and at floor anchor; inspect both horizontal parallax extremes and reduced motion.",
+    "For Vasgar, inspect corrected master first against source 03 alone and preserve the rejected composite as an alternative, not a replacement of historical evidence.",
+    "Only after every layer decodes may the prototype mark a pack available; partial loading falls back atomically to the selected master.",
+    "Document the remaining 2D projection, floor and hidden-surface limits; do not convert successful technical QA into a 1:1 canonical certificate."
+  ],
+  "deferred_candidates": [
+    {
+      "id": "stage_new_hope",
+      "reason": "Good primary corridor views, but a second cold dark interior contrasts less with Nexus; existing corridor projection also recomposed."
+    },
+    {
+      "id": "stage_settlement5",
+      "reason": "Two perspectives reposition gate/tower/crane; more unresolved spatial mixing than the selected corrected Vasgar view."
+    },
+    {
+      "id": "stage_azura_tower",
+      "reason": "Existing primary evidence concerns a threshold terrace, not the entire requested tower/ocean scope."
+    },
+    {
+      "id": "stage_galangi_volcano",
+      "reason": "Prior master mixes cave and exterior foliage views; avoid extending that mixed composition."
+    }
+  ],
+  "files_changed_by_audit": [
+    "references_v18/base_sync.json",
+    "references_v18/stages/downloads.json",
+    "references_v18/stages_review.json"
+  ],
+  "repo_assets_or_code_modified_by_audit": false,
+  "png_pixel_modifications": false,
+  "network_or_credentials_workarounds": false
+}

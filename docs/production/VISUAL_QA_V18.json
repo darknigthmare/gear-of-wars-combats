@@ -1,0 +1,2016 @@
+{
+  "schema_version": 1,
+  "pass": "V18",
+  "date": "2026-12-14",
+  "characters": {
+    "mina_jinn_g4": {
+      "schema_version": "1.0",
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "references_creatures",
+      "subject_id": "mina_jinn_g4",
+      "source_game": "Gears of War 4 — final 2016 model",
+      "status": "selected_corrected_candidate_with_documented_fidelity_limits",
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+          "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+          "dimensions": [
+            1417,
+            1800
+          ],
+          "view": "Front and back complete body, Daniel Bohrer / Dan Roarty / Michelle Zhang production presentation",
+          "visually_inspected": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+          "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+          "dimensions": [
+            1489,
+            1011
+          ],
+          "view": "Front and three-quarter final head close-up",
+          "visually_inspected": true
+        }
+      ],
+      "versions": [
+        {
+          "version": "initial_0364f6c6",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0364f6c6-104e-4ee4-afb3-42d9ceb79374.png",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "bc9ef0b4f94e815cd0fbc589a92120092fd3f4fbf0e3183881c2d4593975e321",
+          "bytes": 1519894,
+          "alpha_extrema": [
+            0,
+            254
+          ],
+          "alpha_counts": {
+            "zero": 1201266,
+            "partial": 371598,
+            "opaque": 0
+          },
+          "bboxes": {
+            "1": {
+              "bbox": [
+                0,
+                23,
+                1004,
+                1520
+              ],
+              "margins_ltrb": [
+                0,
+                23,
+                20,
+                16
+              ]
+            },
+            "16": {
+              "bbox": [
+                293,
+                35,
+                717,
+                1514
+              ],
+              "margins_ltrb": [
+                293,
+                35,
+                307,
+                22
+              ]
+            },
+            "64": {
+              "bbox": [
+                294,
+                35,
+                717,
+                1513
+              ],
+              "margins_ltrb": [
+                294,
+                35,
+                307,
+                23
+              ]
+            },
+            "128": {
+              "bbox": [
+                294,
+                36,
+                716,
+                1513
+              ],
+              "margins_ltrb": [
+                294,
+                36,
+                308,
+                23
+              ]
+            },
+            "240": {
+              "bbox": [
+                294,
+                37,
+                716,
+                1512
+              ],
+              "margins_ltrb": [
+                294,
+                37,
+                308,
+                24
+              ]
+            },
+            "254": {
+              "bbox": [
+                305,
+                73,
+                679,
+                1504
+              ],
+              "margins_ltrb": [
+                305,
+                73,
+                345,
+                32
+              ]
+            },
+            "255": {
+              "bbox": null,
+              "margins_ltrb": null
+            }
+          },
+          "corner_rgba": {
+            "(0, 0)": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "(512, 0)": [
+              32,
+              33,
+              32,
+              0
+            ],
+            "(0, 768)": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "(1023, 1535)": [
+              1,
+              2,
+              1,
+              0
+            ],
+            "(512, 1535)": [
+              25,
+              23,
+              21,
+              0
+            ]
+          },
+          "visually_inspected": true,
+          "findings": [
+            {
+              "severity": "correction_required",
+              "area": "framing",
+              "finding": "Whole hair and shoes are present, but the alpha≥128 silhouette occupies 1477 of 1536 px (96.16%). Top/bottom margins are 36/23 px (2.34%/1.50%), below the requested 8% safety margin."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "identity_and_face",
+              "finding": "Mina remains recognizable: stern adult face, short swept-back dark hair, rectangular black glasses with light hinge accents, small dark hoop earrings and the small forehead beauty mark. Three-quarter reinterpretation sharpens cheeks/jaw and produces brighter skin/hair highlights than the source; identity is not pixel-exact."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "dress_and_insignia",
+              "finding": "Tailored navy/violet knee-length long-sleeve dress, light high stand collar continuing as a central bib, tiny dark vertical collar clasp, left-chest pin and dark wrist cuffs are preserved. Tiny insignia linework, seam curves, cloth grain and folds remain approximate."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "legs_and_shoes",
+              "finding": "Bare lower legs and both complete black closed-toe pumps with heels are visible. Shoes carry brighter leather highlights and rendered toe/heel details vary slightly from the dark source views."
+            },
+            {
+              "severity": "not_a_background_defect",
+              "area": "alpha_rgb_interpretation",
+              "finding": "The broad gray/brown glow visible in an RGB-only view lies under zero alpha at sampled locations. It is not evidence of an opaque retained studio background. Genuine transparency is present."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "low_alpha_residue",
+              "finding": "There are 20,020 pixels at alpha1–15 and 4,039 at alpha16–127. Very faint residue/edge antialiasing extends farther than the visible silhouette; alpha≥1 touches x=0. No assertion of a perfectly clean matte is made."
+            }
+          ],
+          "transparency_checks": {
+            "alpha_zero_pixels": 1201266,
+            "alpha_1_15_pixels": 20020,
+            "alpha_16_127_pixels": 4039,
+            "alpha_128_254_pixels": 347539,
+            "broad_rgb_glow_samples": [
+              {
+                "xy": [
+                  512,
+                  1280
+                ],
+                "rgba": [
+                  97,
+                  72,
+                  56,
+                  0
+                ],
+                "location": "Between lower legs"
+              },
+              {
+                "xy": [
+                  270,
+                  600
+                ],
+                "rgba": [
+                  41,
+                  42,
+                  54,
+                  0
+                ],
+                "location": "Left of torso"
+              },
+              {
+                "xy": [
+                  740,
+                  800
+                ],
+                "rgba": [
+                  90,
+                  69,
+                  58,
+                  0
+                ],
+                "location": "Right of hand"
+              },
+              {
+                "xy": [
+                  270,
+                  1100
+                ],
+                "rgba": [
+                  57,
+                  46,
+                  38,
+                  0
+                ],
+                "location": "Left of lower legs"
+              }
+            ],
+            "no_opaque_background_observed": true,
+            "all_faint_alpha_residue_excluded": false
+          },
+          "recommendation": "Retain identity and outfit as the basis. Apply only a framing/transparent-margin correction through the parent's image-generation workflow, then review the resulting new file separately.",
+          "suggested_correction_prompt": "Keep exactly this single Mina Jinn Gears of War 4 character, her face and glasses, hair, earrings, dress, gray collar and bib, clasp, left chest pin, bare legs, black pumps, pose, proportions and materials. Reframe the intact character smaller inside a genuinely transparent portrait canvas: character no more than 80–84 percent of image height, with at least 8 percent clear transparent space above the hair and below both heels. Keep the whole silhouette and shoes complete. Preserve detail and asymmetries; no second figure, weapon, new outfit, new accessories, floor, cast shadow, vignette or painted backdrop. Do not copy the hidden RGB background into visible alpha."
+        },
+        {
+          "version": "padding_correction_d155a470",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "mode": "RGBA",
+          "sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+          "bytes": 1277232,
+          "alpha_extrema": [
+            0,
+            254
+          ],
+          "alpha_counts": {
+            "zero": 1302327,
+            "partial": 270537,
+            "opaque": 0
+          },
+          "bboxes": {
+            "1": {
+              "bbox": [
+                0,
+                23,
+                992,
+                1422
+              ],
+              "margins_ltrb": [
+                0,
+                23,
+                32,
+                114
+              ]
+            },
+            "16": {
+              "bbox": [
+                334,
+                169,
+                703,
+                1415
+              ],
+              "margins_ltrb": [
+                334,
+                169,
+                321,
+                121
+              ]
+            },
+            "64": {
+              "bbox": [
+                335,
+                169,
+                703,
+                1414
+              ],
+              "margins_ltrb": [
+                335,
+                169,
+                321,
+                122
+              ]
+            },
+            "128": {
+              "bbox": [
+                335,
+                170,
+                702,
+                1414
+              ],
+              "margins_ltrb": [
+                335,
+                170,
+                322,
+                122
+              ]
+            },
+            "240": {
+              "bbox": [
+                336,
+                171,
+                702,
+                1413
+              ],
+              "margins_ltrb": [
+                336,
+                171,
+                322,
+                123
+              ]
+            },
+            "254": {
+              "bbox": [
+                337,
+                221,
+                688,
+                1408
+              ],
+              "margins_ltrb": [
+                337,
+                221,
+                336,
+                128
+              ]
+            },
+            "255": {
+              "bbox": null,
+              "margins_ltrb": null
+            }
+          },
+          "visually_inspected": true,
+          "findings": [
+            {
+              "severity": "pass",
+              "area": "framing",
+              "finding": "Alpha≥128 silhouette is fully inside the frame: bbox (335,170,702,1414), top/bottom margins 170/122 px (11.07%/7.94%); hair-to-shoe height 1244 px (80.99%). The lower margin falls 0.06 percentage point below a literal 8%, a negligible rounding-level difference for the requested safe framing. Both complete heels/toes remain visible."
+            },
+            {
+              "severity": "pass_with_fine_limits",
+              "area": "preservation",
+              "finding": "Compared directly with the initial candidate and both primary references, the correction retains the same three-quarter pose, stern identity, short swept-back hair, glasses, earrings, central forehead beauty mark, dress, gray collar/bib and clasp, left-chest pin, cuffs, bare legs and black pumps. No severe new anatomy defect, crop or invented accessory was observed. It is a regenerated smaller rendition, not a byte-identical geometric resize; fine face, hand, cloth and shoe surfaces differ slightly."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "source_fidelity",
+              "finding": "The generated face remains somewhat sharper in cheek/jaw shape and more mature-looking than the source. Hair and leather highlights are brighter, tiny pin geometry and seam/cloth texture are approximate, and three-quarter proportions are reinterpreted. The frontal/back source does not document soles or a full side view. No pixel-level or canonical 1:1 certification is made."
+            },
+            {
+              "severity": "not_a_background_defect",
+              "area": "alpha_rgb_interpretation",
+              "finding": "The broad gray/brown glow seen by the image viewer remains hidden RGB under alpha0 at all eight sampled background points. It does not constitute a visible opaque retained background."
+            },
+            {
+              "severity": "minor_limit",
+              "area": "low_alpha_residue",
+              "finding": "11,770 pixels have alpha1–15 and 3,430 have alpha16–127. Very faint residue extends to x=0 at alpha≥1, while alpha≥16 is confined around the character at bbox (334,169,703,1415). Genuine transparency is present; a mathematically perfect zero-alpha exterior is not claimed."
+            }
+          ],
+          "transparency_checks": {
+            "alpha_zero_pixels": 1302327,
+            "alpha_1_15_pixels": 11770,
+            "alpha_16_127_pixels": 3430,
+            "alpha_128_254_pixels": 255337,
+            "broad_rgb_glow_samples": [
+              {
+                "xy": [
+                  512,
+                  1280
+                ],
+                "rgba": [
+                  110,
+                  85,
+                  70,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  270,
+                  600
+                ],
+                "rgba": [
+                  25,
+                  24,
+                  32,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  740,
+                  800
+                ],
+                "rgba": [
+                  66,
+                  51,
+                  46,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  270,
+                  1100
+                ],
+                "rgba": [
+                  44,
+                  34,
+                  28,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  512,
+                  1450
+                ],
+                "rgba": [
+                  20,
+                  18,
+                  16,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  100,
+                  800
+                ],
+                "rgba": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  900,
+                  800
+                ],
+                "rgba": [
+                  1,
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "xy": [
+                  512,
+                  100
+                ],
+                "rgba": [
+                  18,
+                  17,
+                  17,
+                  0
+                ]
+              }
+            ],
+            "no_opaque_background_observed": true,
+            "all_faint_alpha_residue_excluded": false
+          },
+          "recommendation": "selected: prefer this correction over the initial candidate because the framing defect is resolved without a severe identity or outfit regression. Retain the fine visual and low-alpha limits in the audit."
+        }
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "source_png_modified": false,
+      "images_generated_by_reviewer": 0,
+      "remaining_review": "No further correction required for this pass. Initial-version findings remain attached only to initial_0364f6c6; corrected metrics and findings are recorded separately.",
+      "selected_version": "padding_correction_d155a470",
+      "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d155a470-b257-4fef-8c9c-f863267b967f.png",
+      "selected_sha256": "5a5612797b3a61bbaa5835365d33d885cd102da2eb6adcb57225d4508786a1c1",
+      "review_methods": [
+        "Pillow read-only PNG metadata, SHA256 and alpha histogram/bounding boxes; no pixels changed",
+        "view_image of both generated candidates and both primary references",
+        "Read-only RGBA samples distinguish hidden RGB from visible alpha"
+      ]
+    }
+  },
+  "costumes": {
+    "sam_skin_02": {
+      "schema_version": 1,
+      "pass": "V18",
+      "date": "2026-12-14",
+      "reviewer": "root_independent_of_generating_agent",
+      "subject_id": "sam_skin_02",
+      "source_game": "Gears of War 4",
+      "status": "accepted_static_reference_candidate",
+      "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+      "selected_sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+      "reference": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+        "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+        "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+        "source_type": "primary_production_final_textured_model",
+        "visually_inspected": true
+      },
+      "versions": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e0c37813-7845-43ae-8bc9-92682bb636cb.png",
+          "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+          "status": "archived",
+          "reason": "Tenue cohérente, pose gauche, mais cadrage trop serré aux cheveux et chaussures.",
+          "visually_inspected_by_root": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-bde3cee1-0f2a-4fad-b9c7-a9797ace856c.png",
+          "sha256": "52dd7e2e87f655a7abb2fac53a5c7be8d9f1540a019f4351fd43962d7e66a15a",
+          "status": "rejected",
+          "reason": "Rotation vers droite effectuée comme miroir : tatouage du bras gauche et grand disque de poitrine déplacés au côté anatomique droit.",
+          "visually_inspected_by_root": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+          "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+          "status": "selected",
+          "reason": "Pose source vers gauche et asymétries rétablies ; cadrage avec marges et pieds dégagés.",
+          "visually_inspected_by_root": true
+        }
+      ],
+      "findings": [
+        "Visage mature, coiffure courte brune et bandeau olive conformes au modèle Old Sam Armored montré par Mindwalk.",
+        "Armure patinée argent/bronze, points bleus, gants, poches, genouillères et deux bottes conservés.",
+        "Le tatouage reste sur le bras anatomique gauche, visible à droite de cette vue vers gauche ; le grand disque est du même côté que la source.",
+        "L’orientation vers gauche est volontaire pour préserver les asymétries ; un miroir de ce fichier ne constitue pas un modèle canonique côté opposé.",
+        "Les doigts et semelles sont inclus ; le cadrage est corrigé sans retoucher les pixels par script."
+      ],
+      "alpha_samples": [
+        {
+          "xy": [
+            20,
+            20
+          ],
+          "rgba": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "xy": [
+            512,
+            80
+          ],
+          "rgba": [
+            14,
+            10,
+            8,
+            0
+          ]
+        },
+        {
+          "xy": [
+            180,
+            600
+          ],
+          "rgba": [
+            14,
+            12,
+            11,
+            0
+          ]
+        },
+        {
+          "xy": [
+            850,
+            600
+          ],
+          "rgba": [
+            28,
+            25,
+            21,
+            0
+          ]
+        },
+        {
+          "xy": [
+            512,
+            1120
+          ],
+          "rgba": [
+            60,
+            54,
+            48,
+            37
+          ]
+        },
+        {
+          "xy": [
+            512,
+            1490
+          ],
+          "rgba": [
+            17,
+            14,
+            9,
+            0
+          ]
+        },
+        {
+          "xy": [
+            280,
+            380
+          ],
+          "rgba": [
+            19,
+            16,
+            15,
+            0
+          ]
+        }
+      ],
+      "metrics": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "bytes": 1612058,
+        "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1228770,
+        "fully_opaque_pixels": 0,
+        "threshold_bboxes": {
+          "0": {
+            "bbox": [
+              43,
+              147,
+              976,
+              1472
+            ],
+            "margins_pixels": [
+              43,
+              147,
+              48,
+              64
+            ],
+            "height_fraction": 0.8626
+          },
+          "16": {
+            "bbox": [
+              242,
+              177,
+              791,
+              1400
+            ],
+            "margins_pixels": [
+              242,
+              177,
+              233,
+              136
+            ],
+            "height_fraction": 0.7962
+          },
+          "128": {
+            "bbox": [
+              242,
+              178,
+              790,
+              1399
+            ],
+            "margins_pixels": [
+              242,
+              178,
+              234,
+              137
+            ],
+            "height_fraction": 0.7949
+          },
+          "240": {
+            "bbox": [
+              243,
+              180,
+              789,
+              1398
+            ],
+            "margins_pixels": [
+              243,
+              180,
+              235,
+              138
+            ],
+            "height_fraction": 0.793
+          },
+          "250": {
+            "bbox": [
+              243,
+              181,
+              787,
+              1398
+            ],
+            "margins_pixels": [
+              243,
+              181,
+              237,
+              138
+            ],
+            "height_fraction": 0.7923
+          }
+        }
+      },
+      "remaining_checks": [
+        "Très petits motifs du tatouage, usure et détails de visage restent approximatifs.",
+        "Des traces de faible alpha existent hors silhouette ; le fond RGB visible dans certains lecteurs n’est pas à lui seul un fond opaque.",
+        "Pas de vue latérale opposée, d’animation ni de nouveau combattant jouable produit.",
+        "Un point de contrôle entre les jambes (512,1120) présente encore alpha37/255 ; le détourage n’est donc pas entièrement exempt de résidu translucide."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "native_pixels_modified": false
+    }
+  },
+  "stages": {
+    "nexus": {
+      "schema_version": "1.0",
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "references_costumes",
+      "subject_id": "stage_nexus_g5",
+      "composition_id": "stage_nexus_g5_v18",
+      "source_game": "Gears 5 — Operation 5",
+      "status": "accepted",
+      "recommendation": "Accept mid INITIAL with the FINAL raised horizon and the unchanged far, architecture, floor and foreground layers. The first mid correction is too small/high and visibly floats; the second remains too low and extends the prop groups toward the combat lane. Initial is the closest usable registration among the three, with the original scale/placement reserve retained.",
+      "layers": [
+        {
+          "role": "far",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fe285b9a-8a57-452d-a7f9-e3fde8577c17.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+          "bytes": 1510334,
+          "alpha_extrema": [
+            255,
+            255
+          ],
+          "alpha_counts": {
+            "255": 1573352,
+            "zero": 0,
+            "1_15": 0,
+            "16_127": 0,
+            "128_254": 0
+          },
+          "bboxes": {
+            "1": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              0,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "horizon",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+          "bytes": 692864,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 288,
+            "zero": 1119134,
+            "1_15": 30036,
+            "16_127": 2479,
+            "128_254": 420474
+          },
+          "bboxes": {
+            "1": [
+              0,
+              3,
+              1641,
+              941
+            ],
+            "16": [
+              0,
+              131,
+              1180,
+              610
+            ],
+            "128": [
+              0,
+              132,
+              1180,
+              609
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "architecture",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6f00bf21-d583-43bb-9bab-2d0517ba5731.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+          "bytes": 1998326,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 432,
+            "zero": 648976,
+            "1_15": 107155,
+            "16_127": 8085,
+            "128_254": 808704
+          },
+          "bboxes": {
+            "1": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              0,
+              1672,
+              654
+            ],
+            "128": [
+              0,
+              0,
+              1672,
+              653
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "mid",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "bytes": 565508,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 455,
+            "zero": 1350287,
+            "1_15": 20536,
+            "16_127": 2599,
+            "128_254": 199475
+          },
+          "bboxes": {
+            "1": [
+              0,
+              35,
+              1656,
+              923
+            ],
+            "16": [
+              8,
+              377,
+              1623,
+              693
+            ],
+            "128": [
+              9,
+              378,
+              1622,
+              692
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "floor",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38349be7-eb01-4ffb-86f9-95e675377d09.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+          "bytes": 1169431,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 104,
+            "zero": 1003578,
+            "1_15": 12272,
+            "16_127": 760,
+            "128_254": 556638
+          },
+          "bboxes": {
+            "1": [
+              0,
+              33,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              607,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              608,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        },
+        {
+          "role": "foreground",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-aa201e45-393c-4f9a-ba58-9c01f7013f92.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGBA",
+          "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+          "bytes": 113077,
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_counts": {
+            "255": 15,
+            "zero": 1553048,
+            "1_15": 4231,
+            "16_127": 2275,
+            "128_254": 13783
+          },
+          "bboxes": {
+            "1": [
+              0,
+              242,
+              1672,
+              941
+            ],
+            "16": [
+              0,
+              850,
+              1672,
+              941
+            ],
+            "128": [
+              0,
+              852,
+              1672,
+              941
+            ]
+          },
+          "status": "accepted"
+        }
+      ],
+      "references": [
+        {
+          "path": "assets/stages_v8/nexus_gears5_master.png",
+          "absolute_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+          "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+          "bytes": 2752121,
+          "width": 1672,
+          "height": 941,
+          "record": "data/generation_v8/nexus_record.json",
+          "visually_inspected": true,
+          "has_alpha": false,
+          "fidelity_1to1_certified": false,
+          "role": "registration_master",
+          "reinspected_by_reviewer": true
+        },
+        {
+          "id": "nexus_05",
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_05.jpg",
+          "sha256": "755c8a5608d229839ce5e86922852492b50919dffa72bbb326a9de6ff27ae9fb",
+          "bytes": 562117,
+          "width": 1920,
+          "height": 1013,
+          "mode": "RGB",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/032/463/166/large/adam-bodden-gears-5-hollows-05.jpg?1606507322",
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "download_method": "public_portfolio_visible_link_downloadMedia",
+          "bytes_modified": false,
+          "visually_inspected": true,
+          "inspection_method": "view_image_original_local_bytes",
+          "inspection_date": "2026-12-14",
+          "review_role": "primary_spatial_reference",
+          "observations": [
+            "Galerie humide complète : formations poreuses éclairées jaune-vert à gauche, architecture locuste lointaine à torches orange, piliers/racines sombres, banquettes calcaires turquoise à droite.",
+            "Une capsule métallique bleue à droite, porte ouverte sur son côté gauche et grille intérieure jaune ; sol humide noir.",
+            "Bande de crédits en bas ; ne pas l’intégrer à une nouvelle illustration."
+          ],
+          "proposed_generation_input": true,
+          "reinspected_by_reviewer": true
+        },
+        {
+          "id": "nexus_02",
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/stages/nexus_02.jpg",
+          "sha256": "a52712f0f99bb36be6397b77ef7eed1ef7d86e9c0275802114df868357212610",
+          "bytes": 486017,
+          "width": 1920,
+          "height": 1013,
+          "mode": "RGB",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/463/163/large/adam-bodden-gears-5-hollows-02.jpg?1606507305",
+          "page_url": "https://abodden.artstation.com/projects/xJekrm",
+          "download_method": "public_portfolio_visible_link_downloadMedia",
+          "bytes_modified": false,
+          "visually_inspected": true,
+          "inspection_method": "view_image_original_local_bytes",
+          "inspection_date": "2026-12-14",
+          "review_role": "secondary_detail_reference_same_chamber",
+          "observations": [
+            "Angle rapproché du même côté droit : capsule, porte ouverte, grille, gradins calcaires humides et lumière bleue.",
+            "Confirme les matières et le volume de la capsule, pas un deuxième objet à ajouter à la vue 05."
+          ],
+          "proposed_generation_input": true,
+          "reinspected_by_reviewer": true
+        }
+      ],
+      "composition": {
+        "renderer": "@napi-rs/canvas",
+        "canvas": [
+          1200,
+          675
+        ],
+        "draw_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "actors (runtime only)",
+          "foreground"
+        ],
+        "foreground_opacity": 0.12,
+        "floor_anchor_y": 545,
+        "all_six_original_pngs_visually_inspected": true,
+        "master_and_two_primary_screenshots_visually_inspected": true,
+        "composite_and_checkerboard_visually_inspected": true,
+        "source_images_modified": false,
+        "native_canvas_qa_artifacts_only": true,
+        "captures": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+            "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_1_final_horizon.png",
+            "sha256": "548c12760ccb43ebbcae5cfdd8eda29c58cb60c553acbaf3561f6eed78f5db82",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_2_final_horizon.png",
+            "sha256": "63674c9288e9c6f2d8f74b3568eb620ca76c85d9373421cb335085c2b9f4cd50",
+            "dimensions": [
+              1200,
+              675
+            ]
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_mid_comparison_master.png",
+            "sha256": "d4362e66856482f976bb0c24a5a4d68690effab0398af03b9270d01cd046175f",
+            "dimensions": [
+              2400,
+              1410
+            ]
+          }
+        ],
+        "final_selected_layers_visually_inspected_in_composite": true,
+        "all_three_mid_variants_compared_to_master": true,
+        "final_horizon_compared_to_prior_composite": true,
+        "selected_composite": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+          "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+          "dimensions": [
+            1200,
+            675
+          ]
+        },
+        "comparison_renderer": "@napi-rs/canvas, same1200x675 placement and draw order for all three variants",
+        "initial_capture_archive": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/initial"
+      },
+      "findings": [
+        {
+          "severity": "pass",
+          "area": "ground_continuity",
+          "finding": "The floor covers the complete 1200px combat width at y545 (alpha min251, max253 after native Canvas sampling). Across all 234,000 pixels in y480–674, alpha is247–254, with no pixel below240. There is no missing-ground gap under actors."
+        },
+        {
+          "severity": "pass_with_minor_registration_limit",
+          "area": "rear_overlap",
+          "finding": "The unchanged floor becomes visibly continuous around logical y437–440 and overlaps architecture bases. With the FINAL horizon and INITIAL mid, the combined horizon/floor/architecture/mid band y420–479 has zero pixels below alpha128 (minimum215). No missing support seam appears under the props; opaque far is not needed to hide a structural hole in that band."
+        },
+        {
+          "severity": "pass",
+          "area": "prop_uniqueness",
+          "finding": "Exactly one blue industrial capsule appears, on the mid layer at right. Its open left-side door, blue shell and yellow grille remain recognizable. Porous yellow-green formations occur only in the left mid group. Main root supports and turquoise benches occur only in architecture; distant torch architecture occurs in horizon. No duplicated capsule or near support is observed."
+        },
+        {
+          "severity": "pass",
+          "area": "alpha_and_layer_separation",
+          "finding": "Far is full-frame RGB and opaque. The remaining five images are RGBA with genuine transparent openings and bottom/upper empty regions as appropriate. The native checkerboard confirms separate props/structures; RGB under alpha0 is not treated as retained background."
+        },
+        {
+          "severity": "pass",
+          "area": "foreground_and_occlusion",
+          "finding": "Foreground stays in the extreme lower corners. In logical center x144–1055 there are no pixels with alpha≥16 (maximum1), and no pixel above y580 with alpha≥16. At runtime opacity0.12 it does not visibly mask the combat lane. Mid props end above y500 and are behind actors by the specified order."
+        },
+        {
+          "severity": "documented_visual_deviation",
+          "area": "mid_scale_and_registration",
+          "finding": "Final comparison retains the INITIAL mid. Its one capsule and porous cluster preserve grounded assembly better than both corrections. The first correction visibly floats and is too small/high; the second lowers both groups another17–22px at their bases toward the combat lane. Initial remains enlarged/shifted against the master, so 1:1 positioning is not claimed. Group measurements include supporting stones."
+        },
+        {
+          "severity": "improved_with_residual_visual_deviation",
+          "area": "horizon_upper_edge",
+          "finding": "Selected final horizon raises the distant background and reduces the obvious jagged cutout boundary of the first horizon, as compared in the old and final Canvas composites. Dark openings and an adapted contour remain under some central-right roots. This is a source-fidelity reserve, not a transparency hole: final composite alpha is255 everywhere."
+        },
+        {
+          "severity": "documented_visual_deviation",
+          "area": "materials_and_depth",
+          "finding": "Cold blue wet stone, yellow-green porous formations and orange background torches match the source family. Generated surfaces are brighter and crisper, the wet floor is a more regular horizontal fighting apron, and its rear line is straighter than the in-game perspective. Hidden depth and exact root/calcite shapes remain adapted."
+        },
+        {
+          "severity": "minor_alpha_limit",
+          "area": "strict_opacity",
+          "finding": "Most solid cutout interiors use alpha near253 rather than mathematically255, and very faint alpha1–15 residue extends beyond visible objects. The source PNGs were preserved. The opaque far layer provides an opaque final composite; a perfect binary matte is not asserted."
+        }
+      ],
+      "measurements": {
+        "floor_rows": [
+          {
+            "y": 420,
+            "min": 0,
+            "max": 0,
+            "mean": 0,
+            "alpha_ge128": 0,
+            "missing_runs_ge128": [
+              [
+                0,
+                1200
+              ]
+            ]
+          },
+          {
+            "y": 430,
+            "min": 0,
+            "max": 2,
+            "mean": 0.2991666666666667,
+            "alpha_ge128": 0,
+            "missing_runs_ge128": [
+              [
+                0,
+                1200
+              ]
+            ]
+          },
+          {
+            "y": 436,
+            "min": 120,
+            "max": 193,
+            "mean": 151.12916666666666,
+            "alpha_ge128": 1181,
+            "missing_runs_ge128": [
+              [
+                178,
+                182
+              ],
+              [
+                209,
+                212
+              ],
+              [
+                675,
+                680
+              ],
+              [
+                756,
+                763
+              ]
+            ]
+          },
+          {
+            "y": 440,
+            "min": 247,
+            "max": 252,
+            "mean": 249.78166666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 450,
+            "min": 251,
+            "max": 253,
+            "mean": 252.4775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 460,
+            "min": 252,
+            "max": 254,
+            "mean": 252.60666666666665,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 470,
+            "min": 252,
+            "max": 253,
+            "mean": 252.60583333333332,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 480,
+            "min": 251,
+            "max": 253,
+            "mean": 252.61083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 500,
+            "min": 251,
+            "max": 253,
+            "mean": 252.6575,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 510,
+            "min": 252,
+            "max": 253,
+            "mean": 252.74666666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 530,
+            "min": 252,
+            "max": 254,
+            "mean": 252.86083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 545,
+            "min": 251,
+            "max": 253,
+            "mean": 252.84333333333333,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 600,
+            "min": 252,
+            "max": 254,
+            "mean": 252.83166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 674,
+            "min": 247,
+            "max": 254,
+            "mean": 252.8775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          }
+        ],
+        "structural_support_excluding_far_rows": [
+          {
+            "y": 420,
+            "min": 252,
+            "max": 255,
+            "mean": 254.38,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 430,
+            "min": 250,
+            "max": 255,
+            "mean": 254.25916666666666,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 436,
+            "min": 215,
+            "max": 255,
+            "mean": 251.31916666666666,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 440,
+            "min": 249,
+            "max": 255,
+            "mean": 254.48333333333332,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 450,
+            "min": 252,
+            "max": 255,
+            "mean": 254.73833333333334,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 460,
+            "min": 252,
+            "max": 255,
+            "mean": 254.73,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 470,
+            "min": 252,
+            "max": 255,
+            "mean": 253.89166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 480,
+            "min": 252,
+            "max": 255,
+            "mean": 254.0175,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 500,
+            "min": 251,
+            "max": 253,
+            "mean": 252.6575,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 510,
+            "min": 252,
+            "max": 253,
+            "mean": 252.74666666666667,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 530,
+            "min": 252,
+            "max": 254,
+            "mean": 252.86083333333335,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 545,
+            "min": 251,
+            "max": 253,
+            "mean": 252.84333333333333,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 600,
+            "min": 252,
+            "max": 254,
+            "mean": 252.83166666666668,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          },
+          {
+            "y": 674,
+            "min": 247,
+            "max": 254,
+            "mean": 252.8775,
+            "alpha_ge128": 1200,
+            "missing_runs_ge128": []
+          }
+        ],
+        "floor_region_y480_674": {
+          "pixels": 234000,
+          "below_alpha128": 0,
+          "below_alpha240": 0,
+          "min_alpha": 247,
+          "max_alpha": 254
+        },
+        "structural_support_region_y420_479": {
+          "pixels": 72000,
+          "below_alpha128": 0,
+          "min_alpha": 215
+        },
+        "foreground": {
+          "center_x144_1055_alpha_ge16": 0,
+          "center_x144_1055_alpha_ge128": 0,
+          "center_max_alpha": 1,
+          "above_y580_alpha_ge16": 0
+        },
+        "mid_prop_group_bboxes": {
+          "left_porous_and_stones": {
+            "bbox": [
+              6,
+              303,
+              436,
+              493
+            ],
+            "pixels_ge128": 59505
+          },
+          "right_capsule_and_stones": {
+            "bbox": [
+              873,
+              271,
+              1164,
+              497
+            ],
+            "pixels_ge128": 43419
+          }
+        },
+        "final_composite_min_alpha": 255
+      },
+      "limits": [
+        "This is the selected wet gallery from Nexus Gears5 Operation5, not a reconstruction of all Nexus or of Gears2 Nexus.",
+        "Primary view05 establishes room placement; view02 clarifies the same capsule and benches. The other corridor view03 was not mixed into the composition.",
+        "Static Canvas QA does not by itself validate browser CSS, runtime actor/HUD legibility, fallback behavior or moving parallax. Those will be checked separately when integrated.",
+        "No PNG source pixels were edited, no generated layer replaced the master, and no new layer generation was performed by the reviewer.",
+        "canonical_fidelity_validated=false; fidelity_1to1_certified=false.",
+        "Final selection rejects both attempted mid corrections. Accepting the original mid as the best available static candidate does not remove its scale/placement deviations from the registration master."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "correction_required": false,
+      "review_commands": [
+        "Pillow read-only native PNG dimensions, SHA256 and alpha metrics",
+        "node references_v18/qa_nexus/compose_nexus.cjs (@napi-rs/canvas)",
+        "view_image of six original layer PNGs, master, two primary sources, final composite and layer checkerboard",
+        "node references_v18/qa_nexus/compare_mid_candidates.cjs (@napi-rs/canvas) — three mid variants with final horizon and same other four layers",
+        "view_image of master, four-panel comparison, selected final composite and prior-horizon composite",
+        "Pillow/NumPy read-only native SHA, dimensions and alpha metrics for all six final selected layers"
+      ],
+      "repo_edits": false,
+      "reviewers": [
+        "references_creatures (initial six-layer audit)",
+        "references_costumes (final horizon and three-mid-candidate comparison)"
+      ],
+      "acceptance_scope": "Static candidate layer assembly only; native PNGs preserved. No canonical/pixel-exact fidelity certification.",
+      "selected": {
+        "far": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fe285b9a-8a57-452d-a7f9-e3fde8577c17.png",
+          "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "horizon": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+          "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+          "status": "accepted",
+          "native_pixels_modified": false,
+          "candidate": "final_raised_background"
+        },
+        "architecture": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6f00bf21-d583-43bb-9bab-2d0517ba5731.png",
+          "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "mid": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+          "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+          "status": "accepted",
+          "native_pixels_modified": false,
+          "candidate": "initial"
+        },
+        "floor": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38349be7-eb01-4ffb-86f9-95e675377d09.png",
+          "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+          "status": "accepted",
+          "native_pixels_modified": false
+        },
+        "foreground": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-aa201e45-393c-4f9a-ba58-9c01f7013f92.png",
+          "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+          "status": "accepted",
+          "native_pixels_modified": false
+        }
+      },
+      "replaced_horizon": {
+        "previous_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6d3a48ab-a885-4af1-bf1d-6964690c38c0.png",
+        "previous_sha256": "e981754945c196af7c5c2e2effee93296d7d75a9a11b5e116d009928b60c34c0",
+        "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6ec8f882-dae8-44ca-9142-040e1b0bf24a.png",
+        "selected_sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+        "reason": "Higher distant background reduces the conspicuous jagged cutout boundary. Some dark openings/contour adaptation remain visible; not a perfect reconstruction."
+      },
+      "mid_candidates_review": {
+        "comparison_capture": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_mid_comparison_master.png",
+          "sha256": "d4362e66856482f976bb0c24a5a4d68690effab0398af03b9270d01cd046175f",
+          "dimensions": [
+            2400,
+            1410
+          ]
+        },
+        "metrics_path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/mid_comparison_metrics.json",
+        "master_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v8/nexus_gears5_master.png",
+        "selected": "initial",
+        "candidate_verdicts": [
+          {
+            "candidate": "initial",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-69a89d84-7758-4141-af9b-2de4d2a86fea.png",
+            "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+            "left_group": {
+              "bbox": [
+                6,
+                303,
+                436,
+                493
+              ],
+              "pixels_ge128": 59505
+            },
+            "right_group": {
+              "bbox": [
+                873,
+                271,
+                1164,
+                497
+              ],
+              "pixels_ge128": 43419
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_initial_final_horizon.png",
+              "sha256": "92c70249fd4709a81cba2d3aaf2a2d6ba844da3a08c9832dae747eb8980a7d35",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "accepted_with_reserves",
+            "reason": "Best overall ground contact and registration among three. One capsule and one porous cluster, no visible floating strip. Props remain larger/farther toward the lane than master; this existing source-fidelity reserve remains."
+          },
+          {
+            "candidate": "correction_1",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e7e3df74-45b8-412c-9a87-17836b084eb3.png",
+            "sha256": "adedc4eb3a3665090c373114835c512148b310af3662e3ee3cefcd17b0edee68",
+            "left_group": {
+              "bbox": [
+                14,
+                260,
+                333,
+                401
+              ],
+              "pixels_ge128": 32578
+            },
+            "right_group": {
+              "bbox": [
+                887,
+                250,
+                1061,
+                391
+              ],
+              "pixels_ge128": 17570
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_1_final_horizon.png",
+              "sha256": "548c12760ccb43ebbcae5cfdd8eda29c58cb60c553acbaf3561f6eed78f5db82",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "rejected_archive",
+            "reason": "Both prop groups are too small and too high. Left base y401 and right base y391 versus initial493/497; left cluster visibly floats above the floor/terrace contact. Wrong scale and support despite recognizable prop identity."
+          },
+          {
+            "candidate": "correction_2",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-a9fe99fd-f216-4179-ad74-6df86871d619.png",
+            "sha256": "130ee19cbb3e71fbd220aaaf5e18da1ef0bb1b13ecfe5ed1c1d891e077679708",
+            "left_group": {
+              "bbox": [
+                3,
+                327,
+                419,
+                515
+              ],
+              "pixels_ge128": 56787
+            },
+            "right_group": {
+              "bbox": [
+                892,
+                309,
+                1147,
+                514
+              ],
+              "pixels_ge128": 38090
+            },
+            "capture": {
+              "path": "/workspace/scratch/75cc2432ca95/references_v18/qa_nexus/nexus_correction_2_final_horizon.png",
+              "sha256": "63674c9288e9c6f2d8f74b3568eb620ca76c85d9373421cb335085c2b9f4cd50",
+              "dimensions": [
+                1200,
+                675
+              ]
+            },
+            "status": "rejected_archive",
+            "reason": "Groups move too low: left base515/right514 versus initial493/497, bringing them farther onto the combat apron. The right group is actually smaller than initial by measured extents, so rejection is not falsely described as larger than initial; placement remains worse relative to master."
+          }
+        ],
+        "note": "Measured bounds describe prop PLUS supporting-stone groups at alpha>=128, not exact capsule-only extents or claimed pixel-perfect master bounding boxes."
+      }
+    },
+    "vasgar": {
+      "schema_version": 1,
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "root_independent_of_generating_agent",
+      "subject_id": "stage_vasgar_airport",
+      "source_game": "Gears 5",
+      "status": "completed_static_layer_composition_accepted_as_candidate",
+      "master_review": {
+        "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+        "selected_sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+        "reviewer": "root_independent_of_generating_agent",
+        "source_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+        "source_sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+        "source_page": "https://willtparker.com/projects/d8QvdK",
+        "source_visually_inspected": true,
+        "output_visually_inspected": true,
+        "status": "accepted_static_master_candidate_with_clearance_reserve",
+        "findings": [
+          "Cadrage de la seule vue Vasgar03, architecture asymétrique et oiseau unique conservés ; aucun portique/blindé ajouté.",
+          "Le premier master intersectait la ligne physique545 ; la correction dégage cette ligne mais conserve une faible marge de quelques pixels.",
+          "La cible prévisionnelle des bases≤510 n’est pas atteinte dans le master ; le master reste un fallback statique candidat, non une géométrie 1:1."
+        ],
+        "versions": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e13dc61d-6258-44d2-81f2-e3ae9241619c.png",
+            "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+            "status": "archived_floor_clearance_failed"
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+            "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+            "status": "selected"
+          }
+        ],
+        "canonical_fidelity_validated": false
+      },
+      "layers": [
+        {
+          "role": "far",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fd50885f-cc6d-466e-9152-1dbc2e578c26.png",
+          "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "horizon",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-4ff03cf4-8e28-4693-8580-092a0cacf7c6.png",
+          "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "floor",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-789d763c-ce72-4bd2-8b82-a90aca8e4e01.png",
+          "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "architecture",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-98d852e0-59ed-4414-9840-7c53c34b9228.png",
+          "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "mid",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+          "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "registration_offset_y": -55,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "foreground",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e884eedd-559b-4730-9a7d-7a9ed1859bcd.png",
+          "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        }
+      ],
+      "composition": {
+        "phase": "final_aligned_55",
+        "method": "@napi-rs/canvas drawImage of unchanged native source PNGs",
+        "logical_canvas": [
+          1200,
+          675
+        ],
+        "physical_floor_anchor_y": 545,
+        "draw_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "foreground"
+        ],
+        "foreground_opacity": 0.12,
+        "normalization_only_at_draw": true,
+        "static_layer_offsets": {
+          "mid": [
+            0,
+            -55
+          ]
+        },
+        "vertical_parallax": false,
+        "registration_note": "Constant mid anchor -55 logical pixels; generated native content ends at y581.03 and renders at y526.03. Declared 2D registration adaptation, not pixel editing or vertical parallax.",
+        "source_pngs_unchanged": true,
+        "sources": [
+          {
+            "role": "far",
+            "call_id": "v18_vasgar_far_01",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fd50885f-cc6d-466e-9152-1dbc2e578c26.png",
+            "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "horizon",
+            "call_id": "vasgar_horizon",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-4ff03cf4-8e28-4693-8580-092a0cacf7c6.png",
+            "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "floor",
+            "call_id": "vasgar_floor_overlap",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-789d763c-ce72-4bd2-8b82-a90aca8e4e01.png",
+            "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "architecture",
+            "call_id": "vasgar_architecture",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-98d852e0-59ed-4414-9840-7c53c34b9228.png",
+            "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "mid",
+            "call_id": "vasgar_mid_ground_alignment",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+            "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+            "native_width": 1671,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              -55
+            ]
+          },
+          {
+            "role": "foreground",
+            "call_id": "vasgar_foreground",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e884eedd-559b-4730-9a7d-7a9ed1859bcd.png",
+            "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_excludes_far_and_foreground": {
+          "400": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 273,
+            "pixels_below220": 269
+          },
+          "408": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 258,
+            "pixels_below220": 246
+          },
+          "410": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 252,
+            "pixels_below220": 241
+          },
+          "420": {
+            "width": 1200,
+            "alpha_min": 3,
+            "alpha_max": 255,
+            "pixels_below240": 207,
+            "pixels_below220": 179
+          },
+          "450": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "480": {
+            "width": 1200,
+            "alpha_min": 253,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "500": {
+            "width": 1200,
+            "alpha_min": 253,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "510": {
+            "width": 1200,
+            "alpha_min": 254,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "530": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 254,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "545": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 254,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          }
+        },
+        "output": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/vasgar_composite_final_aligned_55.png",
+          "bytes": 1662775,
+          "sha256": "37d8b4388ef3767d1b416642ad5ebab34d8cde62d542e37b5ce2c8122d96b3b8"
+        },
+        "independent_visual_qa_pending": false,
+        "canonical_fidelity_certified": false
+      },
+      "findings": [
+        "Une seule occurrence de l’oiseau et de son kiosque ; corniches, grand pilier gauche, dune rouge, cabine droite et chariot correspondent au même hall.",
+        "Le sol initial révélait une bande de ciel sous l’architecture ; le sol prolongé ferme les raccords et conserve les textures natives.",
+        "Le mid initial flottait à y408. La correction native descend à y581 ; un ancrage constant au rendu de -55 pixels logiques place ses bases à y526, devant les façades~516.",
+        "Les composites à -75 et -55 sont inspectés : -55 est retenu pour la cohérence de profondeur, avec environ19 pixels libres avant la ligne des pieds545.",
+        "L’ancrage constant est une donnée de placement de la couche, indépendante du mouvement réduit et de la parallaxe ; aucun pixel PNG ni sol physique n’est modifié.",
+        "Toutes les lignes vérifiées450,480,500,510,530,545 couvrent1200pixels sans alpha<240 hors fond lointain."
+      ],
+      "limits": [
+        "Le placement latéral, les surfaces auparavant occultées et la piste aplatie sont des adaptations2D déclarées.",
+        "Les petits motifs, textes de signalétique et proportions exactes ne sont pas certifiés1:1.",
+        "Le master seul ne reproduit pas l’ancrage séparé du mid et reste une alternative statique.",
+        "La vérification présente est Canvas statique ; les acteurs et replis de chargement seront revus dans le prototype."
+      ],
+      "native_pngs_modified": false,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "correction_required": false
+    }
+  },
+  "canonical_fidelity_validated": false
+}

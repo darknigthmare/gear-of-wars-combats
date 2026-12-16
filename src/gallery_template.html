@@ -56,7 +56,8 @@ function normalized(text){return text.normalize("NFD").replace(/[\u0300-\u036f]/
 function refs(row){return row.asset_ids.map(id=>assetById.get(id)).filter(Boolean);}
 function current(row){return assetById.get(selectedBySubject.get(row.id)||row.selected_asset_id);}
 const totals=coverage.totals;
-[[`${totals.characters_with_reference} / ${totals.roster_characters}`,"roster de conception illustré"],[`${totals.production_characters_with_reference||0} / ${totals.production_character_entries||0}`,"extensions de personnages illustrées"],[`${totals.costumes_with_reference||0} / ${totals.costume_catalog_entries||0}`,"costumes avec image attribuée"],[`${totals.bosses_with_reference} / ${totals.boss_catalog_entries}`,"boss avec une référence"],[`${totals.stage_png_files}`,`masters de décor · ${totals.stages_with_reference}/${totals.stage_catalog_entries} arènes associées`],[`${totals.projectiles_with_reference||0} / ${totals.projectile_catalog_entries||0}`,"projectiles avec une référence"],[`${totals.active_png_files}`,"PNG actifs, alternatives incluses"]].forEach(([number,label])=>{const box=el("div","stat");box.append(el("strong","",number),el("span","",label));document.getElementById("stats").append(box);});
+const layerNames={far:"ciel et fond lointain",horizon:"horizon",architecture:"architecture",mid:"plan intermédiaire",floor:"sol",foreground:"premier plan"};
+[[`${totals.characters_with_reference} / ${totals.roster_characters}`,"roster de conception illustré"],[`${totals.production_characters_with_reference||0} / ${totals.production_character_entries||0}`,"extensions de personnages illustrées"],[`${totals.costumes_with_reference||0} / ${totals.costume_catalog_entries||0}`,"costumes avec image attribuée"],[`${totals.bosses_with_reference} / ${totals.boss_catalog_entries}`,"boss avec une référence"],[`${totals.stage_master_png_files??totals.stage_png_files}`,`masters de décor · ${totals.stages_with_reference}/${totals.stage_catalog_entries} arènes associées`],[`${totals.stage_layer_png_files||0}`,`calques séparés · ${totals.stages_with_six_layer_candidates||0} ensembles de six candidats`],[`${totals.projectiles_with_reference||0} / ${totals.projectile_catalog_entries||0}`,"projectiles avec une référence"],[`${totals.active_png_files}`,"PNG actifs, alternatives incluses"]].forEach(([number,label])=>{const box=el("div","stat");box.append(el("strong","",number),el("span","",label));document.getElementById("stats").append(box);});
 function makeCard(row){
   const candidates=refs(row),asset=current(row),card=el("article","card");
   card.dataset.subject=row.id;
@@ -71,19 +72,22 @@ function makeCard(row){
   top.append(badges,el("h2","",row.name),el("p","",row.character_name||row.faction||row.requested_source_game));card.append(top);
   if(asset){
     const preview=link("",asset.path,"preview");preview.setAttribute("aria-label",`Ouvrir ${row.name} — ${asset.source_variant}`);
-    const img=el("img");img.src=asset.path;img.alt=`${row.name}, ${asset.source_variant}, ${asset.purpose==="presentation"?"image de présentation":"référence individuelle"}`;img.loading="lazy";img.decoding="async";img.width=asset.width;img.height=asset.height;preview.append(img);card.append(preview);
+    const img=el("img");img.src=asset.path;img.alt=`${row.name}, ${asset.source_variant}, ${asset.purpose==="stage_layer"?`calque ${layerNames[asset.layer_role]||asset.layer_role}`:asset.purpose==="presentation"?"image de présentation":"référence individuelle"}`;img.loading="lazy";img.decoding="async";img.width=asset.width;img.height=asset.height;preview.append(img);card.append(preview);
   }else{
     const empty=el("div","preview empty-preview");empty.append(el("div","missing-mark","—"),el("strong","",row.category==="costume"?"Aucune image attribuée":"Aucune image produite"),el("span","",row.visual_status==="generation_blocked"?"Le dernier essai a été refusé par le générateur. Aucun visuel de remplacement n’est compté.":row.category==="costume"?"Cette apparence attend sa propre référence ou la validation d’un rattachement explicite à une image existante.":"Sujet inscrit au catalogue ; sa référence visuelle reste à produire."));card.append(empty);
   }
   const body=el("div","card-body");
   if(candidates.length>1){
     const label=el("label","variant-label","Afficher une autre référence");label.htmlFor=`variant-${row.id}`;const select=el("select","variant-select");select.id=label.htmlFor;
-    candidates.slice().sort((a,b)=>b.selection_priority-a.selection_priority).forEach(a=>{const option=el("option","",`${a.source_variant} · ${a.purpose==="presentation"?"présentation":a.origin_batch.replace(/_\d{4}-\d{2}-\d{2}$/u,"")}${a.asset_id===row.selected_asset_id?" · sélection":""}`);option.value=a.asset_id;option.selected=asset&&asset.asset_id===a.asset_id;select.append(option);});
+    candidates.slice().sort((a,b)=>b.selection_priority-a.selection_priority).forEach(a=>{const option=el("option","",`${a.source_variant} · ${a.purpose==="stage_layer"?`calque ${layerNames[a.layer_role]||a.layer_role}`:a.purpose==="presentation"?"présentation":a.origin_batch.replace(/_\d{4}-\d{2}-\d{2}$/u,"")}${a.asset_id===row.selected_asset_id?" · sélection":""}`);option.value=a.asset_id;option.selected=asset&&asset.asset_id===a.asset_id;select.append(option);});
     select.addEventListener("change",()=>{selectedBySubject.set(row.id,select.value);const replacement=makeCard(row);card.replaceWith(replacement);replacement.querySelector("select")?.focus({preventScroll:true});});body.append(label,select);
   }
   body.append(el("p","version",asset?asset.source_variant:`Cible : ${row.requested_source_game}`));
   if(row.scope_note)body.append(el("p","primary-note",row.scope_note));
-  if(row.category==="stage"&&asset)body.append(el("p","primary-note","Master statique ; calques de parallaxe séparés à produire et contrôler."));
+  if(row.category==="stage"){
+    const layerCount=row.parallax_layer_count||0;
+    body.append(el("p","primary-note",`${asset?.purpose==="stage_layer"?`Calque isolé : ${layerNames[asset.layer_role]||asset.layer_role}. `:asset?"Master statique. ":""}${layerCount}/6 calques séparés dans la composition sélectionnée${layerCount===6?" ; ensemble candidat, raccords et fidélité à contrôler.":" ; ensemble à compléter."}`));
+  }
   if(row.category==="projectile"&&asset)body.append(el("p","primary-note",`Sprite statique${row.source_weapon?` · ${row.source_weapon}`:""} ; trajectoire, collisions et effet à l’impact non validés par l’image.`));
   if(asset){
     const metadata=el("div","metadata");metadata.append(el("span","",`${asset.width} × ${asset.height}`),el("span","",asset.has_transparency?"PNG avec alpha":"Fond opaque"),el("span","",`${(asset.size_bytes/1048576).toFixed(2)} Mio`));body.append(metadata);

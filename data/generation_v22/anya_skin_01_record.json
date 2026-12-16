@@ -1,0 +1,308 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "character_id": "anya",
+  "costume_id": "anya_skin_01",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v22.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v21/anya_skin_01_record.json",
+    "record_sha256": "75b5830afe1d28a21d94a1f5d401a776eed8ac7de4abe5e4ed4ba706fa570bbd",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+    "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+    "V21 : aucune nouvelle vue en pied GOW2 inspectée ; les costumes civils GOW3/GOW5 ne peuvent pas combler ses jambes invisibles.",
+    "V22 : Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M0.jpg",
+      "sha256": "f1716dd1636d8b488c1aba31606b8483e82be8d4389d0197c7bb40bac900798e",
+      "bytes": 54892,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 0,
+      "first_time_s": 0.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M1.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M1.jpg",
+      "sha256": "2ee210294c356a912fececb07bb6a9c54f138e3190421bc3a4b05588f10f0276",
+      "bytes": 66450,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 1,
+      "first_time_s": 9.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M2.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M2.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M2.jpg",
+      "sha256": "9c88d54a0b1bb2404a0cc7e382a43f92a9e1274eed87ec517d3a4ffcc39336b0",
+      "bytes": 54635,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 2,
+      "first_time_s": 18.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M3.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M3.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M3.jpg",
+      "sha256": "923cfcb50fafe5beefb8cbdfefd0c7a98136157e167695dbd7bccfed93a5f05d",
+      "bytes": 63259,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 3,
+      "first_time_s": 27.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M4.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M4.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M4.jpg",
+      "sha256": "cd682684b62db5e3ad2cf97b6e3f6140810d2e975c6047d657cf94a36f8b19df",
+      "bytes": 50688,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 4,
+      "first_time_s": 36.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M5.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M5.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M5.jpg",
+      "sha256": "b5be5f1315b323b4b51c6c6cf6023b53b312250d42e16eb137ed077ab7eacb99",
+      "bytes": 51015,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 5,
+      "first_time_s": 45.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=jdbcnK_r0is",
+      "image_url": "https://i.ytimg.com/sb/jdbcnK_r0is/storyboard3_L3/M6.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ2WidIG&sigh=rs$AOn4CLBuF9rDwZ3vaNsUNAr0-hvSFf2gaQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya.",
+      "repository_path": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M6.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M6.jpg",
+      "sha256": "6a341de257f6b3cfe812290d5937891745e1243f8a777fa4210212707203ebc8",
+      "bytes": 47966,
+      "dimensions": [
+        960,
+        540
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_source.json",
+      "video_title": "Gears of War 2 - Act 5: Delta Squad Meets with Anya Stroud and Richard Prescott Cutscene",
+      "video_duration_seconds": 63,
+      "sheet": 6,
+      "first_time_s": 54.0,
+      "tile_dimensions": [
+        320,
+        180
+      ],
+      "sample_interval_ms": 1000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    }
+  ],
+  "research_leads": [],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V22 distincte des précédentes passes ; aucune génération pour cette entrée.",
+    "V22 : Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+      "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+      "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+      "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+      "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+      "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+      "V21 : aucune nouvelle vue en pied GOW2 inspectée ; les costumes civils GOW3/GOW5 ne peuvent pas combler ses jambes invisibles.",
+      "V22 : Sept planches natives inspectées, échantillonnage à une seconde sur la vidéo de 63 secondes de la rencontre Act5 Gears2. Les vues montrent le modèle final : cheveux attachés, haut de l’uniforme, ceinture et hanches, parfois le haut du dos. Ni chevilles ni bottes exploitables. Les dernières planches reviennent au jeu extérieur sans Anya."
+    ]
+  },
+  "quality_state": "research_pending",
+  "generation_status": "reference_research_pending",
+  "engine": null,
+  "source_urls": [
+    "https://www.youtube.com/watch?v=jdbcnK_r0is"
+  ],
+  "reference_evidence_files": [
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M0.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M1.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M2.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M3.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M4.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M5.jpg",
+    "production/reference_inputs/v22/costumes_anya_gow2_ending_storyboard_L3_M6.jpg"
+  ],
+  "new_visual_evidence": true
+}

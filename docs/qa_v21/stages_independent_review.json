@@ -1,0 +1,186 @@
+{
+  "pass": "V21",
+  "reviewer": "/root/v21_characters",
+  "review_date": "2026-12-14",
+  "scope": "Independent static composition/source review; runtime common QA remains root responsibility. No production PNG edits.",
+  "stages": [
+    {
+      "stage": "stage_ritual_g5",
+      "reviewer": "/root/v21_characters",
+      "review_date": "2026-12-14",
+      "result": "acceptable_static_layer_candidate_with_documented_limits",
+      "inputs": [
+        {
+          "role": "registration_master",
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+          "sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+          "visually_inspected": true
+        },
+        {
+          "role": "primary_game_reference",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg",
+          "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+          "visually_inspected": true
+        },
+        {
+          "role": "architecture2_composite",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_composite_floor_before_horizon_architecture2.png",
+          "sha256": "1443419b8f5127c5208a747bf3ef77d79de4cc616e5f6dd9fad66e5b87d1937d",
+          "visually_inspected": true
+        },
+        {
+          "role": "mid3_fg1_composite",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_composite_floor_before_horizon_mid3_fg1.png",
+          "sha256": "b30ebcbffacdc2d913a7de1d07d01cccdffe2a61a63a1c9083ceb18779a35c4c",
+          "visually_inspected": true
+        }
+      ],
+      "selected_mid_native": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-39d3ddb8-aa14-45a1-a1da-c1fbe7d18e6d.png",
+        "sha256": "f52020a1453c92527b01ce35dbf9cfaa51226a2d2d84b7b0460e69cf1219a382",
+        "alpha_ge128_bbox_native": [
+          266,
+          528,
+          1179,
+          782
+        ],
+        "logical_canvas": [
+          1200,
+          675
+        ],
+        "logical_top": 378.7460148777896,
+        "logical_bottom_exclusive": 560.9458023379384
+      },
+      "recommended_draw_order": [
+        "far",
+        "floor",
+        "horizon",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "recommended_foreground_opacity": 1,
+      "findings": [
+        {
+          "severity": "blocking_omission_resolved",
+          "finding": "Initial architecture omitted the leafy tree at right. Architecture2 visibly restores it while preserving the left torch and large idol."
+        },
+        {
+          "severity": "blocking_order_error_resolved",
+          "finding": "The floor-before-horizon order preserves distant flames/shrine instead of covering them with an elevated pavement."
+        },
+        {
+          "severity": "scale_error_improved_with_residue",
+          "finding": "Initial full-frame midgroup had its highest spiked tip at about361.5logical pixels; the master visually places it around390-400. Mid3 lowers it to378.75, keeps bases near560.95 and reduces the oversized impression. Residual height difference of roughly11-21logical pixels and slightly thickened spikes remain."
+        },
+        {
+          "severity": "rendering_opacity_issue_resolved",
+          "finding": "The foreground consists of the two lower-corner fern clumps; opacity0.12 nearly erases them. Controlled Canvas at opacity1 restores them without covering the central fighting lane. No extra image generation needed for these corner ferns."
+        },
+        {
+          "severity": "passed_static_composite",
+          "finding": "No large opaque alpha halo or broken base seam visible in selected mid3/architecture2/fg1 composite; lower lane remains continuous."
+        },
+        {
+          "severity": "fidelity_limit",
+          "finding": "Small fern population at the arch feet, some stone reliefs, paving topology and prop proportions differ from master/primary scene. The master is itself a 2D adaptation; this is not canonical1:1 certification."
+        }
+      ],
+      "new_image_correction_recommended": false,
+      "recommendation": "Integrate mid3, archive mid2, document residual height/point thickness and do no fourth mid call solely for the remaining small mismatch.",
+      "native_pixels_modified": false,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "pass": "V21",
+      "stage": "stage_clocktower_g5",
+      "reviewer": "/root/v21_characters",
+      "review_date": "2026-12-14",
+      "result": "acceptable_static_layer_candidate_with_documented_limits",
+      "inputs": [
+        {
+          "role": "registration_master",
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/clocktower_gears5_master.png",
+          "sha256": "b97db88ba5866082ba8f6eb187bb07cb210b9bc3eb18f3b6290fb59b4d00a332",
+          "visually_inspected": true
+        },
+        {
+          "role": "primary_game_reference",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_mike_tam_overlay.jpg",
+          "sha256": "55d32431c19da0e7a34413e7b42f7ae54ea01f13a4992e497b301a92bf117a94",
+          "visually_inspected": true
+        },
+        {
+          "role": "secondary_loading_image",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_g5_database_loading.jpg",
+          "sha256": "d18aaca7bfd36310a49b987b8952dfa3f6673283a4ccfdbdc16dbab49cbb420c",
+          "visually_inspected": true
+        },
+        {
+          "role": "rejected_draw_order_preview",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_composite.png",
+          "sha256": "2a026df79032e6eceb06e5d8f300ea21dfd224523faa89f0280b09d2150d203b",
+          "visually_inspected": true
+        },
+        {
+          "role": "selected_draw_order_preview",
+          "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_composite_floor_before_horizon.png",
+          "sha256": "72d89242238b388e0b1227ab945852aeb415ffc80c4003bbf7fbad2bcc236e14",
+          "visually_inspected": true
+        },
+        {
+          "role": "architecture_layer",
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+          "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+          "visually_inspected": true
+        },
+        {
+          "role": "horizon_layer",
+          "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+          "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+          "visually_inspected": true
+        }
+      ],
+      "recommended_draw_order": [
+        "far",
+        "floor",
+        "horizon",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "findings": [
+        {
+          "severity": "blocking_order_error_resolved",
+          "finding": "Drawing floor after horizon produced an implausibly raised continuous pavement behind statues and masked background facades. Drawing floor before horizon resolves this visible defect."
+        },
+        {
+          "severity": "passed_static_composite",
+          "finding": "No large opaque blue/grey halo is visible around architecture in the selected normal composite. Raw RGBA RGB preview fringe colors alone are insufficient to reject the native layer."
+        },
+        {
+          "severity": "documented_isolation_limit",
+          "finding": "The small left domed building is visibly present in both architecture and horizon. At neutral registration the two overlap without obvious duplicated silhouettes; layer separation is not exact."
+        },
+        {
+          "severity": "targeted_remaining_verification",
+          "finding": "Common runtime QA should inspect the left dome and architectural edges at parallax extremes. app.js uses horizon0.15 and architecture0.36 with reference offset limited to10, so differential displacement magnitude is about2.1logical pixels. No independent extreme render was performed in this review."
+        },
+        {
+          "severity": "fidelity_limit",
+          "finding": "Clocktower, facade arch, colonnade, statues, tree and night palette agree with the V9 adaptation. Fine relief, clock detail, foliage and central/floor geometry remain reinterpreted. The primary screenshot minimap occludes much of the center; the alternate loading view cannot certify those hidden surfaces."
+        }
+      ],
+      "new_image_correction_recommended": false,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "native_pixels_modified": false,
+      "prototype_modified": false,
+      "browser_activity_open": false
+    }
+  ],
+  "native_pixels_modified": false,
+  "fidelity_1to1_certified": false,
+  "runtime_extreme_parallax_checked_in_this_review": false
+}

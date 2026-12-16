@@ -1,0 +1,566 @@
+{
+  "id": "stage_vasgar_airport_mid",
+  "subject_id": "stage_vasgar_airport",
+  "name": "Aéroport de Vasgar — mid",
+  "category": "stage",
+  "source_game": "Gears 5",
+  "variant": "Gears 5 — calque mid",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+    "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+    "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+    "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+    "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v11/stage_vasgar_airport_record.json",
+    "record_sha256": "b252cd078930681afdef83b98177866496a4af430bf13b30bee8dffb031ae0a1",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "layer_id": "stage_vasgar_airport_mid",
+  "layer_role": "mid",
+  "composition_id": "stage_vasgar_airport_v18",
+  "z": 4,
+  "parallax_x": 0.65,
+  "parallax_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+  "source_review": "docs/references/stages_review_v18.json",
+  "qa_selected_output_sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+  "registration_offset_y": -55,
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "vasgar_mid",
+      "prompt": "Use case: background-extraction. Asset type: ONE transparent MID props layer for a six-layer 2D stage. Input image 1 is the retained corrected Vasgar ticket-hall master, the exact registration and style target. Input image 2 is the SOLE canonical environment reference, William Taylor-Parker's Gears 5 Vasgar image 03. This is one coherent ticket-hall shot, not the security checkpoint. Preserve this camera, spatial relationships, realistic painted 2D game style, warm directional light, weathered cream stone, gold-bronze geometric decoration and red dust. Use the same full 16:9 landscape framing as image 1, corresponding to logical 1200 by 675 pixels. Do not crop to content, zoom, center, enlarge or reframe isolated objects; keep all empty canvas space. Exactly ONE file for the specified role, not a contact sheet. No actors, weapons, HUD, captions, labels, guide lines, coordinates, fake checkerboard, portfolio credit strip or watermark. No security scanner gates or armored vehicle from another Vasgar view. No new landmark or second winged bird. Output a genuinely TRANSPARENT full-frame RGBA PNG: every excluded region must have real zero alpha, not black, white, grey, painted sky or checkerboard. Preserve only the specified isolated content at its registered positions. Isolate ONLY these rear-ground objects observed in the retained master: the low baggage cart with its small cases and warm cloth at left, the dark jagged broken structural rubble at the far left, the red sand mound at center-right, the narrow freestanding ticket booth at right, and the low decorated balustrade and boxes on the right. Preserve the exact source identities and left-to-right ordering; no new object or additional copy. Broken dark material should look like shattered structural stone, not newly invented magical crystals. Keep the single low cart, not a second cart. Remove ALL hall architecture, roof, wall, column, window, sky, bird emblem, bird pedestal and its central ticket kiosk, and all continuous ground/paving. Retain the little debris only where immediately attached to these objects. TARGETED GAME ADAPTATION: shift/reproject these props slightly farther back and upward so every wheel, booth base, rail, sand edge, rubble point and attached shadow terminates at or ABOVE logical y510 (75.56% height). The band y530–675 must be completely transparent across the full width; no stone, cart wheel, grass or shadow may spill there. Keep original horizontal positions and proportions as closely as possible. The floor behind will begin at y420–450, so clean transparent edges are required around and beneath the props. No other visual content.",
+      "prompt_sha256": "bab3adf1f5c1d626d26a6b55cd11cd7132d47728a04b558a195228273136c24d",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+          "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://willtparker.com/projects/d8QvdK",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+          "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-4d21c4e0-7195-487d-9628-5b458f1ead1d.png",
+      "native_output_sha256": "a77fcc3f740118819387df001a5d4851c4fa6f68e1532c2311f7f12415509e02",
+      "blocking_error": null
+    },
+    {
+      "call_id": "vasgar_mid_ground_alignment",
+      "prompt": "Use case: precise-object-edit.\nAsset type: ONE registered transparent MID props layer, corrected only in vertical placement.\nInput image 1 is the transparent props layer to EDIT. Input image 2 is the accepted Vasgar ticket-hall master, a REGISTRATION GUIDE only: do not copy any architecture or scene pixels from it into this layer.\nMake ONE targeted change to input1: translate ALL existing visible props together DOWN by approximately 100 logical pixels on a 1200 by675 frame. Preserve their size, shape, materials, lighting, texture, horizontal positions and spacing. Do not zoom, scale, mirror, crop or redesign them. In the current input the common bottom of the props is about y408/675 (60.5% frame height); the corrected common ground baseline should be y505–515/675 (about75.5% frame height). On a native1672 by941 output this is approximately a140-pixel downward move. All opaque object bases and attached shadows must stay at or ABOVE logical y530. The fighters' physical ground line y545 must remain fully clear. The image must still be the same full16:9 canvas with real transparent empty space.\nKeep exactly the SAME content from input1: left jagged broken stone debris, the single low baggage cart and its cases/cloth at left, the red sand mound center-right, the single narrow ticket booth on the right, and the low ornate balustrade and attached rubble at the far right. They must appear grounded at the base of the hall in input2, not mounted high on a balcony or floating in front of the walls. Retain all original left/right relations and object proportions. Move them as one registered group; do not move individual pieces by unrelated amounts.\nEvery part of input1 that was transparent must remain transparent after the group translation. Do NOT draw the building, ceiling, distant wall, sky, bird emblem, bird pedestal, central ticket kiosk, pavement, a platform under the props, a new support, or any other background. No additional cart, security scanner gates, armored vehicle, new crystals, actors, weapons, text, border, HUD, coordinates, debug guides, watermark or checkerboard. Exactly ONE full-frame transparent PNG. The only intended adaptation is this static downward registration correction; the geometry and all other scene layers remain unchanged.",
+      "prompt_sha256": "135a51ee0c31bfffd608cd7aa4347ed38ac1fbaadd7c7c718df339e32f252f6a",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-4d21c4e0-7195-487d-9628-5b458f1ead1d.png",
+          "sha256": "a77fcc3f740118819387df001a5d4851c4fa6f68e1532c2311f7f12415509e02",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+          "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+      "native_output_sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v18/stage_vasgar_airport/mid.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: background-extraction. Asset type: ONE transparent MID props layer for a six-layer 2D stage. Input image 1 is the retained corrected Vasgar ticket-hall master, the exact registration and style target. Input image 2 is the SOLE canonical environment reference, William Taylor-Parker's Gears 5 Vasgar image 03. This is one coherent ticket-hall shot, not the security checkpoint. Preserve this camera, spatial relationships, realistic painted 2D game style, warm directional light, weathered cream stone, gold-bronze geometric decoration and red dust. Use the same full 16:9 landscape framing as image 1, corresponding to logical 1200 by 675 pixels. Do not crop to content, zoom, center, enlarge or reframe isolated objects; keep all empty canvas space. Exactly ONE file for the specified role, not a contact sheet. No actors, weapons, HUD, captions, labels, guide lines, coordinates, fake checkerboard, portfolio credit strip or watermark. No security scanner gates or armored vehicle from another Vasgar view. No new landmark or second winged bird. Output a genuinely TRANSPARENT full-frame RGBA PNG: every excluded region must have real zero alpha, not black, white, grey, painted sky or checkerboard. Preserve only the specified isolated content at its registered positions. Isolate ONLY these rear-ground objects observed in the retained master: the low baggage cart with its small cases and warm cloth at left, the dark jagged broken structural rubble at the far left, the red sand mound at center-right, the narrow freestanding ticket booth at right, and the low decorated balustrade and boxes on the right. Preserve the exact source identities and left-to-right ordering; no new object or additional copy. Broken dark material should look like shattered structural stone, not newly invented magical crystals. Keep the single low cart, not a second cart. Remove ALL hall architecture, roof, wall, column, window, sky, bird emblem, bird pedestal and its central ticket kiosk, and all continuous ground/paving. Retain the little debris only where immediately attached to these objects. TARGETED GAME ADAPTATION: shift/reproject these props slightly farther back and upward so every wheel, booth base, rail, sand edge, rubble point and attached shadow terminates at or ABOVE logical y510 (75.56% height). The band y530–675 must be completely transparent across the full width; no stone, cart wheel, grass or shadow may spill there. Keep original horizontal positions and proportions as closely as possible. The floor behind will begin at y420–450, so clean transparent edges are required around and beneath the props. No other visual content.",
+  "prompt_sha256": "bab3adf1f5c1d626d26a6b55cd11cd7132d47728a04b558a195228273136c24d",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+      "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "previous_native_generated_candidate_for_correction",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+      "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "previous_native_generated_candidate_for_correction",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG"
+    },
+    {
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://willtparker.com/projects/d8QvdK",
+    "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+  "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 567943,
+  "image_metadata": {
+    "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+    "size_bytes": 567943,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.858606,
+      "near_opaque_fraction_alpha_ge_240": 0.122263,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        532,
+        1671,
+        810
+      ],
+      "subject_margins_ltrb_px": [
+        0,
+        532,
+        0,
+        131
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": 1,
+      "pass": "V18",
+      "review_date": "2026-12-14",
+      "reviewer": "root_independent_of_generating_agent",
+      "subject_id": "stage_vasgar_airport",
+      "source_game": "Gears 5",
+      "status": "completed_static_layer_composition_accepted_as_candidate",
+      "master_review": {
+        "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+        "selected_sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+        "reviewer": "root_independent_of_generating_agent",
+        "source_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+        "source_sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+        "source_page": "https://willtparker.com/projects/d8QvdK",
+        "source_visually_inspected": true,
+        "output_visually_inspected": true,
+        "status": "accepted_static_master_candidate_with_clearance_reserve",
+        "findings": [
+          "Cadrage de la seule vue Vasgar03, architecture asymétrique et oiseau unique conservés ; aucun portique/blindé ajouté.",
+          "Le premier master intersectait la ligne physique545 ; la correction dégage cette ligne mais conserve une faible marge de quelques pixels.",
+          "La cible prévisionnelle des bases≤510 n’est pas atteinte dans le master ; le master reste un fallback statique candidat, non une géométrie 1:1."
+        ],
+        "versions": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e13dc61d-6258-44d2-81f2-e3ae9241619c.png",
+            "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+            "status": "archived_floor_clearance_failed"
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+            "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+            "status": "selected"
+          }
+        ],
+        "canonical_fidelity_validated": false
+      },
+      "layers": [
+        {
+          "role": "far",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fd50885f-cc6d-466e-9152-1dbc2e578c26.png",
+          "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "horizon",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-4ff03cf4-8e28-4693-8580-092a0cacf7c6.png",
+          "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "floor",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-789d763c-ce72-4bd2-8b82-a90aca8e4e01.png",
+          "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "architecture",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-98d852e0-59ed-4414-9840-7c53c34b9228.png",
+          "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "mid",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+          "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+          "dimensions": [
+            1671,
+            941
+          ],
+          "registration_offset_y": -55,
+          "visually_inspected_in_composition": true
+        },
+        {
+          "role": "foreground",
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e884eedd-559b-4730-9a7d-7a9ed1859bcd.png",
+          "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "registration_offset_y": 0,
+          "visually_inspected_in_composition": true
+        }
+      ],
+      "composition": {
+        "phase": "final_aligned_55",
+        "method": "@napi-rs/canvas drawImage of unchanged native source PNGs",
+        "logical_canvas": [
+          1200,
+          675
+        ],
+        "physical_floor_anchor_y": 545,
+        "draw_order": [
+          "far",
+          "horizon",
+          "floor",
+          "architecture",
+          "mid",
+          "foreground"
+        ],
+        "foreground_opacity": 0.12,
+        "normalization_only_at_draw": true,
+        "static_layer_offsets": {
+          "mid": [
+            0,
+            -55
+          ]
+        },
+        "vertical_parallax": false,
+        "registration_note": "Constant mid anchor -55 logical pixels; generated native content ends at y581.03 and renders at y526.03. Declared 2D registration adaptation, not pixel editing or vertical parallax.",
+        "source_pngs_unchanged": true,
+        "sources": [
+          {
+            "role": "far",
+            "call_id": "v18_vasgar_far_01",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fd50885f-cc6d-466e-9152-1dbc2e578c26.png",
+            "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "horizon",
+            "call_id": "vasgar_horizon",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-4ff03cf4-8e28-4693-8580-092a0cacf7c6.png",
+            "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "floor",
+            "call_id": "vasgar_floor_overlap",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-789d763c-ce72-4bd2-8b82-a90aca8e4e01.png",
+            "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "architecture",
+            "call_id": "vasgar_architecture",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-98d852e0-59ed-4414-9840-7c53c34b9228.png",
+            "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "role": "mid",
+            "call_id": "vasgar_mid_ground_alignment",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-950ee98d-0d38-416d-99f2-6035bb755793.png",
+            "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+            "native_width": 1671,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              -55
+            ]
+          },
+          {
+            "role": "foreground",
+            "call_id": "vasgar_foreground",
+            "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e884eedd-559b-4730-9a7d-7a9ed1859bcd.png",
+            "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+            "native_width": 1672,
+            "native_height": 941,
+            "static_render_offset": [
+              0,
+              0
+            ]
+          }
+        ],
+        "coverage_excludes_far_and_foreground": {
+          "400": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 273,
+            "pixels_below220": 269
+          },
+          "408": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 258,
+            "pixels_below220": 246
+          },
+          "410": {
+            "width": 1200,
+            "alpha_min": 0,
+            "alpha_max": 255,
+            "pixels_below240": 252,
+            "pixels_below220": 241
+          },
+          "420": {
+            "width": 1200,
+            "alpha_min": 3,
+            "alpha_max": 255,
+            "pixels_below240": 207,
+            "pixels_below220": 179
+          },
+          "450": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "480": {
+            "width": 1200,
+            "alpha_min": 253,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "500": {
+            "width": 1200,
+            "alpha_min": 253,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "510": {
+            "width": 1200,
+            "alpha_min": 254,
+            "alpha_max": 255,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "530": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 254,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          },
+          "545": {
+            "width": 1200,
+            "alpha_min": 252,
+            "alpha_max": 254,
+            "pixels_below240": 0,
+            "pixels_below220": 0
+          }
+        },
+        "output": {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/vasgar_composite_final_aligned_55.png",
+          "bytes": 1662775,
+          "sha256": "37d8b4388ef3767d1b416642ad5ebab34d8cde62d542e37b5ce2c8122d96b3b8"
+        },
+        "independent_visual_qa_pending": false,
+        "canonical_fidelity_certified": false
+      },
+      "findings": [
+        "Une seule occurrence de l’oiseau et de son kiosque ; corniches, grand pilier gauche, dune rouge, cabine droite et chariot correspondent au même hall.",
+        "Le sol initial révélait une bande de ciel sous l’architecture ; le sol prolongé ferme les raccords et conserve les textures natives.",
+        "Le mid initial flottait à y408. La correction native descend à y581 ; un ancrage constant au rendu de -55 pixels logiques place ses bases à y526, devant les façades~516.",
+        "Les composites à -75 et -55 sont inspectés : -55 est retenu pour la cohérence de profondeur, avec environ19 pixels libres avant la ligne des pieds545.",
+        "L’ancrage constant est une donnée de placement de la couche, indépendante du mouvement réduit et de la parallaxe ; aucun pixel PNG ni sol physique n’est modifié.",
+        "Toutes les lignes vérifiées450,480,500,510,530,545 couvrent1200pixels sans alpha<240 hors fond lointain."
+      ],
+      "limits": [
+        "Le placement latéral, les surfaces auparavant occultées et la piste aplatie sont des adaptations2D déclarées.",
+        "Les petits motifs, textes de signalétique et proportions exactes ne sont pas certifiés1:1.",
+        "Le master seul ne reproduit pas l’ancrage séparé du mid et reste une alternative statique.",
+        "La vérification présente est Canvas statique ; les acteurs et replis de chargement seront revus dans le prototype."
+      ],
+      "native_pngs_modified": false,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "correction_required": false
+    },
+    "remaining_checks": [
+      "Le master V11 fusionne des zones/vues attestées mais pas coprésentes ; il est impropre comme ancrage spatial strict.",
+      "La source 03 montre un premier plan de débris et du relief. Une piste plane de combat reste une adaptation même si les façades sont conservées.",
+      "Les détails non visibles et le plan complet de la carte ne sont pas prouvés.",
+      "Couches adaptées au combat 2D : portions cachées, placement et échelle des objets restent des reconstructions candidates.",
+      "Les raccords, alpha et lisibilité sont revus sur Canvas ; ce contrôle ne certifie pas une reproduction géométrique ni une animation du décor."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v18/stage_vasgar_airport/mid_revision_1.png",
+      "sha256": "a77fcc3f740118819387df001a5d4851c4fa6f68e1532c2311f7f12415509e02",
+      "call_id": "vasgar_mid",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    }
+  ]
+}

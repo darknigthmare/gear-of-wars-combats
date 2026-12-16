@@ -1,0 +1,63 @@
+{
+  "id": "gabe_skin_02",
+  "subject_id": "gabe_skin_02",
+  "name": "Gabe Diaz — Gabe Gears 5",
+  "category": "costume",
+  "source_game": "Gears 5 — multijoueur Operation 5",
+  "variant": "Gears 5 — multijoueur Operation 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v19.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+    "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V19 uniquement ; aucun nouvel appel ni image attribuée pour cette entrée."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/gabe_skin_02_record.json",
+    "record_sha256": "590754f075af206952d38d6be75175058e1edb3b477c98f67586e94c4f52a4e7",
+    "status": "reference_research_pending"
+  },
+  "research_leads": [
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+      "result": "Annonce primaire de lancement du12octobre2020 confirmée. Source déjà connue, haut du corps seulement ; pas de nouvelle couverture des pieds.",
+      "image_visually_inspected_in_v19": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+      "result": "Annonce officielle de correctif février2021 confirmant amélioration du modèle ; version finale après correctif toujours non documentée en pied.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://www.artstation.com/artwork/YezN5K",
+      "result": "Piste primaire Gears5 Classes Screen Design. Web retourne coque de connexion ; navigateur charge titre/navigation sans image de costume exploitable. Aucun asset récupéré ou visuellement vérifié.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_visual_evidence": [],
+  "historical_references_reinspected_in_v19": false,
+  "character_id": "gabe",
+  "costume_id": "gabe_skin_02"
+}

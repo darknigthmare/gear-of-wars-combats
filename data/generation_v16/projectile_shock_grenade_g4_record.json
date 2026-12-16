@@ -1,0 +1,301 @@
+{
+  "id": "projectile_shock_grenade_g4",
+  "subject_id": "projectile_shock_grenade_g4",
+  "name": "Grenade Shock",
+  "category": "projectile",
+  "character_id": null,
+  "source_game": "Gears of War 4",
+  "catalog_target_game": "Gears of War 4",
+  "variant": "Gears of War 4 — modèle extérieur Shock Grenade vérifié dans le guide officiel",
+  "variant_relation": "target_version_candidate",
+  "purpose": "projectile_static",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "generated_reference_pending_validation",
+  "generation_status": "generated_reference_pending_validation",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": true,
+  "asset_path": "assets/projectiles_v16/projectile_shock_grenade_g4.png",
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "manual_validation_required",
+  "reference_limitations": [
+    "One external view only; back of head partially hidden by perspective."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/projectile_shock_grenade_g4_record.json",
+    "record_sha256": "d434161134e72e711bb6848428a487bc948d500c14684643272409b5d149b8fe",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1."
+  ],
+  "projectile_id": "projectile_shock_grenade_g4",
+  "prompt": "Use case: stylized-concept. Create one isolated static 2D game sprite of the Shock Grenade from Gears of War 4, precisely following the attached official Prima guide render. Preserve its flattened circular dark metal head with concentric rims and restrained brass-gold bands, its smooth rigid bent metallic linkage, black knurled cylindrical handle with gold rings, and small angular T-shaped end cap. Keep the exact exterior proportions and source three-quarter orientation: circular head toward lower left and handle toward upper right. Render the entire single prop, with generous clear margins, detailed worn game materials and crisp outline. Genuine transparent background outside the object. Remove the reference white background and cast shadow. No redesign, chain, blue canister, discharge effect, smoke, text, page graphics, extra objects, duplicate views or internal cutaway.",
+  "prompt_sha256": "4390a598b431dfd305b500800d2cb523f70077ba1de688e8f0e890ecd93d9b9b",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": false,
+  "reference_inputs": [
+    {
+      "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+      "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/38028.jpg",
+      "source_type": "official_licensed_guide_final_model_render",
+      "source_author": "Prima Games / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg",
+      "sha256": "85935966af4ad885d4c4eff2daeebd73c94d35b2ecde01707237d252a8619770",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1950,
+        729
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+      "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/38028.jpg",
+      "source_type": "official_licensed_guide_final_model_render",
+      "source_author": "Prima Games / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg",
+      "sha256": "85935966af4ad885d4c4eff2daeebd73c94d35b2ecde01707237d252a8619770",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1950,
+        729
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept. Create one isolated static 2D game sprite of the Shock Grenade from Gears of War 4, precisely following the attached official Prima guide render. Preserve its flattened circular dark metal head with concentric rims and restrained brass-gold bands, its smooth rigid bent metallic linkage, black knurled cylindrical handle with gold rings, and small angular T-shaped end cap. Keep the exact exterior proportions and source three-quarter orientation: circular head toward lower left and handle toward upper right. Render the entire single prop, with generous clear margins, detailed worn game materials and crisp outline. Genuine transparent background outside the object. Remove the reference white background and cast shadow. No redesign, chain, blue canister, discharge effect, smoke, text, page graphics, extra objects, duplicate views or internal cutaway.",
+      "prompt_sha256": "4390a598b431dfd305b500800d2cb523f70077ba1de688e8f0e890ecd93d9b9b",
+      "reference_inputs": [
+        {
+          "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+          "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/38028.jpg",
+          "source_type": "official_licensed_guide_final_model_render",
+          "source_author": "Prima Games / The Coalition",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg",
+          "sha256": "85935966af4ad885d4c4eff2daeebd73c94d35b2ecde01707237d252a8619770",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1950,
+            729
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-807592fd-3926-40fe-aa53-5ed78f415e55.png",
+      "blocking_error": null
+    }
+  ],
+  "source_urls": [
+    "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+    "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/38028.jpg"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-807592fd-3926-40fe-aa53-5ed78f415e55.png",
+  "sha256": "550a40e40ea952177d66ea8908d12a562be4e56225f6486b7f207921f21fb6ba",
+  "byte_size": 624892,
+  "width": 2051,
+  "height": 767,
+  "image_metadata": {
+    "sha256": "550a40e40ea952177d66ea8908d12a562be4e56225f6486b7f207921f21fb6ba",
+    "size_bytes": 624892,
+    "width": 2051,
+    "height": 767,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.867304,
+      "near_opaque_fraction_alpha_ge_240": 0.108662,
+      "subject_bbox_alpha_ge_128": [
+        443,
+        91,
+        1634,
+        674
+      ],
+      "subject_margins_ltrb_px": [
+        443,
+        91,
+        417,
+        93
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "independent_review": {
+      "asset": "projectile_shock_grenade_g4",
+      "review_version": "V16",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-807592fd-3926-40fe-aa53-5ed78f415e55.png",
+        "dimensions": [
+          2051,
+          767
+        ],
+        "mode": "RGBA",
+        "sha256": "550a40e40ea952177d66ea8908d12a562be4e56225f6486b7f207921f21fb6ba",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "pixels_total": 1573117,
+        "fully_transparent_pixels": 1364370,
+        "fully_transparent_fraction": 0.8673035762756363,
+        "alpha_atleast128": 174926,
+        "alpha_atleast250": 163165,
+        "bbox_alpha1": [
+          0,
+          15,
+          2050,
+          767
+        ],
+        "bbox_alpha8": [
+          442,
+          89,
+          1635,
+          675
+        ],
+        "bbox_alpha128": [
+          443,
+          91,
+          1634,
+          674
+        ],
+        "margins_alpha128": {
+          "left": 443,
+          "top": 91,
+          "right": 417,
+          "bottom": 93
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "corner_samples": {
+          "0,0": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,0": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "0,766": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,766": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "0,383": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "2050,383": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_shock_full.jpg",
+          "dimensions": [
+            1950,
+            729
+          ],
+          "sha256": "85935966af4ad885d4c4eff2daeebd73c94d35b2ecde01707237d252a8619770",
+          "source_type": "official_licensed_guide_complete_object_render",
+          "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades"
+        }
+      ],
+      "status": "acceptable_reference_candidate",
+      "one_to_one_certified": false,
+      "mandatory_correction": false,
+      "summary_fr": "Candidat cohérent avec la référence complète de la Shock Grenade G4. La tête aplatie striée noire/laiton, la tige rigide coudée, la poignée moletée annelée et l’embout anguleux sont repris, avec la bonne orientation générale. Aucun défaut visuel sévère relevé; le cadrage est confortable et la transparence réelle.",
+      "observations": [
+        {
+          "area": "silhouette_orientation",
+          "severity": "informational",
+          "finding_fr": "Tête circulaire aplatie en bas à gauche, tige métallique montant vers un coude, poignée diagonale descendant vers la droite; l’orientation et l’architecture correspondent à la référence.",
+          "confidence": "high"
+        },
+        {
+          "area": "geometry",
+          "severity": "informational",
+          "finding_fr": "La liaison est bien une tige métallique rigide, sans chaîne. Plusieurs anneaux concentriques sombres et bandes laiton de la tête, collerettes de poignée et embout terminal élargi sont repris.",
+          "confidence": "high"
+        },
+        {
+          "area": "color_material",
+          "severity": "informational",
+          "finding_fr": "Métal gris patiné, éléments sombres moletés et laiton; aucune cellule bleue ni éclair électrique ajouté. Les liserés dorés sont plus lumineux que sur la petite source, sans constituer un effet externe.",
+          "confidence": "high"
+        },
+        {
+          "area": "detail_limit",
+          "severity": "minor",
+          "finding_fr": "La source présente l’objet sur environ 515 px de largeur utile; la gravure, les rayures et de petits raccords de la sortie agrandie sont nécessairement interprétés. La fidélité de la micro-géométrie et du revers non montré n’est pas certifiable.",
+          "confidence": "high"
+        },
+        {
+          "area": "framing_alpha",
+          "severity": "informational",
+          "finding_fr": "Silhouette alpha >=128 à 91 px du haut et 93 px du bas sur 2051 x 767. Environ 86,7 % des pixels totalement transparents. Les quelques résidus atteignant les bords gauche et bas sont alpha 1 seulement. Aucun découpage opaque à un bord.",
+          "confidence": "high"
+        }
+      ],
+      "correction_prompt_en": null,
+      "candidate_modified": false
+    },
+    "remaining_checks": [
+      "One external view only; back of head partially hidden by perspective.",
+      "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+      "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+    ]
+  }
+}

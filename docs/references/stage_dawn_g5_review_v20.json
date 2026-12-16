@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "pass": "V20",
+  "date": "2026-12-14",
+  "subject_id": "stage_dawn_g5",
+  "source_game": "Gears 5 — Operation 8 Drop 2",
+  "source": {
+    "page_url": "https://www.gearsofwar.com/en-us/news/operation-8-drop-2-reveal/",
+    "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2021/09/op8-drop-2-dawn-69cb1e5013459.jpg",
+    "source_author": "The Coalition / official Gears of War publication",
+    "source_type": "first_party_official_operation_8_drop_2_final_game_capture",
+    "scope": "Dawn in Gears 5 Operation 8 Drop 2; same official screenshot used for the V7 master, not the Gears 4 version.",
+    "local_path": "/workspace/scratch/75cc2432ca95/references_v20/stages/dawn_official_op8.jpg",
+    "repository_path": "production/reference_inputs/v20/dawn_official_op8.jpg",
+    "sha256": "16425bd926eafebc30cd987879a6a577edeeb56f9f5490f19d4ef74438e49ecb",
+    "dimensions": [
+      1024,
+      576
+    ],
+    "bytes": 104511,
+    "accessed_date": "2026-12-14",
+    "visually_inspected": true,
+    "visual_reference_used": true,
+    "preserved_native_reference": true
+  },
+  "registration_master": {
+    "path": "assets/stages_v7/dawn_gears5_master.png",
+    "sha256": "64e66a7c8e1ab4189bc157e66492da431368fe27c79c80a71cd8adf9a15cd027",
+    "source_edition_verified": true
+  },
+  "status": "six_layer_candidate_reviewed",
+  "actual_generation_calls": 9,
+  "active_pngs": 6,
+  "archived_pngs": 3,
+  "refusals": 0,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "source_pixels_modified": false,
+  "layers": [
+    {
+      "layer_id": "stage_dawn_g5_far",
+      "layer_role": "far",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+      "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_dawn_g5_horizon",
+      "layer_role": "horizon",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+      "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_dawn_g5_architecture",
+      "layer_role": "architecture",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+      "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_dawn_g5_mid",
+      "layer_role": "mid",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+      "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_dawn_g5_floor",
+      "layer_role": "floor",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+      "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1671,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_dawn_g5_foreground",
+      "layer_role": "foreground",
+      "asset_path": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+      "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1671,
+      "height": 941
+    }
+  ],
+  "composition_review": {
+    "method": "Canvas render of unchanged native PNGs",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_y": 545,
+    "vertical_parallax": false,
+    "layers": [
+      {
+        "role": "far",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/far.png",
+        "sha256": "521b98930e50a75e6886b2f20ffa3a82539a8deb5534e6c71350f63fcc79d202",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "horizon",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/horizon.png",
+        "sha256": "e7d0301e133133631d2c083e40c673de41e81f26422796e01c543aa7af669fdd",
+        "dimensions": [
+          1670,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "floor",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/floor.png",
+        "sha256": "c555dcbb1d64e87b4172964db752356bc95c432104e77f485b1f1cdf8b499789",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "architecture",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/architecture.png",
+        "sha256": "d06145a993a9f122919f35a4ecac4bb2f4d5e57181d897e4d4c19a0857bcdb03",
+        "dimensions": [
+          1670,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "mid",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/mid.png",
+        "sha256": "7731e929bd5059868ca848d0a4d2db505acdea5f628d64d22ac7f50aaa73b4c8",
+        "dimensions": [
+          1670,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "foreground",
+        "file": "assets/stage_layers_v20/stage_dawn_g5/foreground.png",
+        "sha256": "90136c9898668295a709ae55dc271826f0bb82b01c81ea5d202d246acc0d9d07",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "offset_y": 0
+      }
+    ],
+    "coverage_excludes_far_and_foreground": {
+      "420": {
+        "alpha_min": 3,
+        "pixels_below128": 5,
+        "pixels_below240": 11
+      },
+      "430": {
+        "alpha_min": 0,
+        "pixels_below128": 33,
+        "pixels_below240": 37
+      },
+      "440": {
+        "alpha_min": 1,
+        "pixels_below128": 37,
+        "pixels_below240": 50
+      },
+      "450": {
+        "alpha_min": 250,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "480": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "500": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "520": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "530": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "545": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "600": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "674": {
+        "alpha_min": 245,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      }
+    },
+    "output": {
+      "file": "dawn_composite.png",
+      "sha256": "c90eeaf9f30cbd30c7196f2735831544f0675ee7835b785d5345e24694e48980"
+    },
+    "native_pixels_modified": false,
+    "canonical_fidelity_validated": false
+  },
+  "review_observations": [
+    "Neuf sorties natives conservées : six calques actifs et trois versions initiales archivées.",
+    "Les trois corrections natives restaurent des structures réellement observées dans le master et la source.",
+    "La bande de terre reste adaptée au combat latéral, avec simplifications locales explicitement conservées."
+  ],
+  "limits": [
+    "Le master V7 transforme la capture officielle oblique en scène frontale ; perspective, distances et dimensions ne sont pas une géométrie 1:1.",
+    "La source officielle de 1024 × 576 pixels ne prouve pas tous les rivets, détails des rails, pierres et petites pièces des machines.",
+    "Les falaises et les surfaces autrefois cachées par les bâtiments sont reconstruites ; formes des échafaudages et distances entre accessoires restent adaptées.",
+    "De petits murets, caisses et fragments de décor arrière restent simplifiés ; la bande de sol est plus dépouillée que la capture de jeu.",
+    "Le sol demandé dès y420 atteint une couverture continue mesurée à y450 ; la ligne physique y545 est couverte sur toute sa largeur.",
+    "Quelques franges de très faible alpha subsistent sur les couches ; aucun détourage ou rééchantillonnage des PNG natifs par script.",
+    "Aucune conformité 1:1 ni animation complète n’est certifiée."
+  ],
+  "runtime_review": "docs/qa_v20/runtime_visual_review.json",
+  "independent_review": "docs/qa_v20/stages_independent_review.json"
+}

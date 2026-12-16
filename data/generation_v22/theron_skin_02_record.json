@@ -1,0 +1,104 @@
+{
+  "id": "theron_skin_02",
+  "subject_id": "theron_skin_02",
+  "name": "Garde Theron — Garde Theron Gears Tactics",
+  "category": "costume",
+  "character_id": "theron",
+  "costume_id": "theron_skin_02",
+  "source_game": "Gears Tactics",
+  "variant": "Gears Tactics",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v22.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v21/theron_skin_02_record.json",
+    "record_sha256": "42a7df98485482dede814c816316a86519174b41c70aa2525887151970cb5df6",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+    "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+    "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos.",
+    "V21 : le rendu officiel et la capture Windows Central couvrent tête/torse, mais aucune cheville ni botte. Les trois images Adobe examinées montrent des décors.",
+    "V22 : Planche couvrant 125 à245 secondes de All Enemy Intros Gears Tactics. Theron observé vers170–180 secondes, tête et torse seulement ; aucune cheville ni botte dans les cases Theron effectivement inspectées."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+      "image_url": "https://i.ytimg.com/sb/6sjDDwzKuvg/storyboard3_L2/M1.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJy0rPUF&sigh=rs$AOn4CLCpdL6-HhJu74BkEMSacuw8WrvrpQ",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Planche couvrant 125 à245 secondes de All Enemy Intros Gears Tactics. Theron observé vers170–180 secondes, tête et torse seulement ; aucune cheville ni botte dans les cases Theron effectivement inspectées.",
+      "repository_path": "production/reference_inputs/v22/costumes_theron_intro_storyboard_L2_M1.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_theron_intro_storyboard_L2_M1.jpg",
+      "sha256": "c6e318b3a335e8d4b5706d2e06976888aa67f4855b8b782a73afbf0070638c45",
+      "bytes": 44589,
+      "dimensions": [
+        800,
+        450
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_theron_intro_storyboard_source.json",
+      "video_title": "GEARS TACTICS All Enemy Cinematic Introduction Scenes",
+      "video_duration_seconds": 339,
+      "sheet": 1,
+      "first_time_s": 125.0,
+      "tile_dimensions": [
+        160,
+        90
+      ],
+      "sample_interval_ms": 5000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    }
+  ],
+  "research_leads": [],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V22 distincte des précédentes passes ; aucune génération pour cette entrée.",
+    "V22 : Planche couvrant 125 à245 secondes de All Enemy Intros Gears Tactics. Theron observé vers170–180 secondes, tête et torse seulement ; aucune cheville ni botte dans les cases Theron effectivement inspectées."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+      "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+      "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos.",
+      "V21 : le rendu officiel et la capture Windows Central couvrent tête/torse, mais aucune cheville ni botte. Les trois images Adobe examinées montrent des décors.",
+      "V22 : Planche couvrant 125 à245 secondes de All Enemy Intros Gears Tactics. Theron observé vers170–180 secondes, tête et torse seulement ; aucune cheville ni botte dans les cases Theron effectivement inspectées."
+    ]
+  },
+  "quality_state": "research_pending",
+  "generation_status": "reference_research_pending",
+  "engine": null,
+  "source_urls": [
+    "https://www.youtube.com/watch?v=6sjDDwzKuvg"
+  ],
+  "reference_evidence_files": [
+    "production/reference_inputs/v22/costumes_theron_intro_storyboard_L2_M1.jpg"
+  ],
+  "new_visual_evidence": true
+}

@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "pass": "V19",
+  "date": "2026-12-14",
+  "status": "passed_with_documented_limits",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "new_active_images": 14,
+  "new_archived_revisions": 2,
+  "native_source_pixels_modified": false,
+  "costumes_independent_review": "docs/qa_v19/costumes_independent_review.json",
+  "tomb_independent_review": "docs/qa_v19/tomb_independent_review.json",
+  "river_review": "docs/references/stage_stage_river_g5_review_v19.json",
+  "runtime_review": "docs/qa_v19/runtime_visual_review.json",
+  "runtime_capture_count": 13,
+  "runtime_embedded_images": 47,
+  "browser_css_responsive_validation": false,
+  "real_file_browser_validation": false,
+  "reports_sha256": {
+    "docs/qa_v19/costumes_independent_review.json": "fd55f12085a22a881909ac4e2c6caa9ebf6d3fe186539fafc9988a1ffb9d32d3",
+    "docs/qa_v19/tomb_independent_review.json": "39df0e95bfba436bb2b2daf0ae708ff7714c63f66632e523bfe01e3b887e85e2",
+    "docs/qa_v19/runtime_visual_review.json": "8d8d325ea1c1a65aeb799a86a12719f9f2cf1ab5295a2bdd85714358723e39f6",
+    "docs/references/stage_stage_river_g5_review_v19.json": "a42189dfe5f911e33201668af85ec9abf2763b1b5a7a0fcb85567e9ca6c1ec1c",
+    "docs/references/stage_tomb_g5_review_v19.json": "f43fca394276154b2c098b6a68997b2e3fde4f66e9c3a7fc88ad1e6b36adacf2"
+  },
+  "image_metrics": [
+    {
+      "path": "assets/costumes_v19/cole_skin_01.png",
+      "sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.734746,
+        "near_opaque_fraction_alpha_ge_240": 0.251322,
+        "subject_bbox_alpha_ge_128": [
+          247,
+          174,
+          795,
+          1404
+        ],
+        "subject_margins_ltrb_px": [
+          247,
+          174,
+          229,
+          132
+        ]
+      }
+    },
+    {
+      "path": "assets/costumes_v19/dom_skin_03.png",
+      "sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "fully_transparent_fraction": 0.673086,
+        "near_opaque_fraction_alpha_ge_240": 0.305364,
+        "subject_bbox_alpha_ge_128": [
+          196,
+          105,
+          827,
+          1429
+        ],
+        "subject_margins_ltrb_px": [
+          196,
+          105,
+          197,
+          107
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+      "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.396929,
+        "near_opaque_fraction_alpha_ge_240": 0.553184,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1671,
+          759
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          182
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/far.png",
+      "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": null
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+      "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.662881,
+        "near_opaque_fraction_alpha_ge_240": 0.330653,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          626,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          626,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+      "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.995678,
+        "near_opaque_fraction_alpha_ge_240": 0.00069,
+        "subject_bbox_alpha_ge_128": [
+          12,
+          894,
+          1669,
+          929
+        ],
+        "subject_margins_ltrb_px": [
+          12,
+          894,
+          3,
+          12
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+      "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.741375,
+        "near_opaque_fraction_alpha_ge_240": 0.230853,
+        "subject_bbox_alpha_ge_128": [
+          63,
+          292,
+          1612,
+          683
+        ],
+        "subject_margins_ltrb_px": [
+          63,
+          292,
+          59,
+          258
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+      "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "width": 1671,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.922331,
+        "near_opaque_fraction_alpha_ge_240": 0.066509,
+        "subject_bbox_alpha_ge_128": [
+          153,
+          260,
+          1592,
+          687
+        ],
+        "subject_margins_ltrb_px": [
+          153,
+          260,
+          79,
+          254
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.419834,
+        "near_opaque_fraction_alpha_ge_240": 0.468814,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          0,
+          1672,
+          642
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          0,
+          0,
+          299
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "alpha": null
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.635233,
+        "near_opaque_fraction_alpha_ge_240": 0.353776,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          605,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          605,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.986527,
+        "near_opaque_fraction_alpha_ge_240": 0.006151,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          861,
+          1672,
+          941
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          861,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.959082,
+        "near_opaque_fraction_alpha_ge_240": 0.021709,
+        "subject_bbox_alpha_ge_128": [
+          853,
+          109,
+          1647,
+          250
+        ],
+        "subject_margins_ltrb_px": [
+          853,
+          109,
+          25,
+          691
+        ]
+      }
+    },
+    {
+      "path": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 255,
+        "fully_transparent_fraction": 0.748638,
+        "near_opaque_fraction_alpha_ge_240": 0.212023,
+        "subject_bbox_alpha_ge_128": [
+          0,
+          262,
+          1672,
+          743
+        ],
+        "subject_margins_ltrb_px": [
+          0,
+          262,
+          0,
+          198
+        ]
+      }
+    }
+  ],
+  "limits": [
+    "Visages, doigts et microdétails des costumes restent approximatifs.",
+    "Des résidus alpha très faibles subsistent hors silhouette.",
+    "Géométrie des décors adaptée au combat latéral ; fidélité1:1 non certifiée.",
+    "Aucune nouvelle animation ni validation de manette dans un vrai navigateur."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "baird_skin_02",
+  "subject_id": "baird_skin_02",
+  "name": "Damon Baird — Campagne Gears of War 2006",
+  "category": "costume",
+  "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+  "variant": "Gears of War (2006) — capture promotionnelle de prépublication",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Capture de prépublication juin2006; non preuve de chaque détail final.",
+    "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+    "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/baird_skin_02_record.json",
+    "record_sha256": "b61374fe4e2c65365eca380369f4cad3f5708a6010de18d06ea08db6e83809ee",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "baird",
+  "costume_id": "baird_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "sources": [
+    {
+      "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+      "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+      "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+      "scope": "Entretien de Cliff Bleszinski du 16 juin 2006, images créditées Epic/Microsoft. La légende identifie de gauche à droite Baird, Cole, Marcus et Dom. Baird est visible en pied à gauche ; capture prépublication 1024 × 576, détails sombres et bras partiellement masqué. Il ne s'agit pas d'Ultimate Edition.",
+      "access_v16": "downloaded_and_visually_inspected",
+      "visually_inspected_v16": true,
+      "used_for_generation_v16": false,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 80399,
+      "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/baird_2006_squad.jpg",
+        "reference_sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+        "visually_inspected": true,
+        "visual_reference_used": true,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/299/302625.png?updated=1755500901",
+      "source_type": "secondary_original_extracted_game_model_preview",
+      "scope": "Nouvelle corroboration du modèle Xbox 360 original Gears of War, aperçu entier. Employée pour contrôle documentaire/visuel après production ; pas ajoutée aux entrées du générateur afin de reprendre le prompt et ses références originales sans changer leur rôle.",
+      "access_v16": "failed_download",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "error": "HTTP Error 403: Forbidden",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/baird_g1_preview.png",
+        "reference_sha256": "5fab105bc807d26bf23bbf3c99d74175a575fcef483d198f8c0730e0c460e9a7",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    }
+  ],
+  "source_urls": [
+    "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+    "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+    "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+    "https://models.spriters-resource.com/media/preview_icons/299/302625.png?updated=1755500901"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Capture de prépublication juin2006; non preuve de chaque détail final.",
+      "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+      "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+    ]
+  }
+}

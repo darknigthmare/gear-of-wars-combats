@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "pass": "V20",
+  "date": "2026-12-14",
+  "reviewer": "v20_personnages",
+  "status": "completed_native_canvas_runtime_review",
+  "result": "pass_with_documented_limits",
+  "reviewed_capture_count": 13,
+  "captures": [
+    {
+      "file": "canvas-village-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "7660cf1146e470908f3b670f06432ce86a685e3aa1d61d347a4b379bebf101eb",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Les quatre colonnes, le totem central unique, l’autel bas et les deux braseros restent reconnaissables.",
+        "Marcus et RAAM restent visibles devant les éléments du décor ; les lianes du premier plan ne cachent pas les combattants."
+      ]
+    },
+    {
+      "file": "canvas-village-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0cb5d49ad25443464b8eebb67afa0d8d6034b7029da7d631f1c30b42c843db5a",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "La silhouette de Berserker se détache du bois sculpté et de la végétation.",
+        "Le signal doré et le texte FAIBLESSE restent visibles au-dessus du boss."
+      ]
+    },
+    {
+      "file": "canvas-village-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "5b5ff4f28b38e5427db446972fcf5b606fddc2fc063a9558ffbfe5230f068304",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le King Raven, son rotor fixe et le repère MOTEUR EXPOSÉ restent lisibles devant les colonnes.",
+        "Le cercle de bombardement et le décompte 0.6 sont visibles sur les marches et le plancher."
+      ]
+    },
+    {
+      "file": "canvas-village-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2c5448c5abdaa9b3d5f3a95d914ab660da0e2e7d2edb890be6d8860909b5d158",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le master Village V7 apparaît seul, sans mélange partiel de plans ni substitution par Ephyra.",
+        "Le voile sombre, la grille au sol et les éléments procéduraux du secours historique restent présents ; cette apparence diffère du montage en six plans."
+      ]
+    },
+    {
+      "file": "canvas-village-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "94da80bf704ee51520fb430af4646861d2686faae4f5d24f9132bf7a438ffbea",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le décalage modéré des structures conserve un plancher continu dans la bande de combat.",
+        "Marcus placé à gauche reste visible ; aucun trou de transparence gênant n’apparaît sous ses pieds."
+      ]
+    },
+    {
+      "file": "canvas-village-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9aecb3fdcf3d168411fef8a950ce9311b9220ce0fae507ed7980004394f99e24",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le second extrême de parallaxe conserve les raccords utiles et la ligne physique fixe.",
+        "Marcus placé à droite garde une silhouette lisible devant les marches latérales."
+      ]
+    },
+    {
+      "file": "canvas-dawn-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "bcc778be63e161fa22c998afbad5683e7dced0ec655e113895fb1378e46bc404",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Les réservoirs cyan et rouille, les abris et les deux rails courbes au bas droit sont visibles.",
+        "Marcus et RAAM sont lisibles devant les wagonnets et bâtiments ; la bande de terre reste continue."
+      ]
+    },
+    {
+      "file": "canvas-dawn-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "35928564657177a06d5e590febe2634e938a997b78d83e35efb48c3dede97a79",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Berserker reste visible devant les machines et le wagonnet droit.",
+        "Le texte FAIBLESSE et le repère doré ne sont pas masqués par le premier plan."
+      ]
+    },
+    {
+      "file": "canvas-dawn-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "57ecc40f301cb1e8456b6087b93aa9da9cf7a9197bc3fcc40ab09babc6a52324",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le rotor fixe et le repère MOTEUR EXPOSÉ restent visibles sur les falaises et structures.",
+        "Le cercle de bombardement et le décompte 0.6 sont lisibles au premier plan."
+      ]
+    },
+    {
+      "file": "canvas-dawn-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9208a3dffde7c9d5e0a346225ef037124863c8050678a7c67bb799c52ad0512d",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le bon master Dawn V7 remplace les six plans dès qu’un plan manque.",
+        "Le secours conserve le voile sombre et les tracés procéduraux historiques ; aucun plan partiellement chargé ne se superpose."
+      ]
+    },
+    {
+      "file": "canvas-dawn-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "a84e6aa7818ccd34c86dfe8995d49e7b18862102cd51eb9bdd2e14a7041d628a",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le déplacement des réservoirs et de l’horizon reste modéré ; le terrain ne dérive pas verticalement.",
+        "Marcus placé à gauche conserve une silhouette complète et lisible."
+      ]
+    },
+    {
+      "file": "canvas-dawn-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c5db84a026e6f54a88b3ba894938bd1adef56c8a9bf622d6becd8bf129c780cd",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Les rails courbes restent visibles près du bord droit ; les raccords utiles de terrain restent continus.",
+        "Marcus placé à droite reste devant le décor, sans masquage par le premier plan."
+      ]
+    },
+    {
+      "file": "canvas-dawn-square-layout.png",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "8e192a7affc7d431b0cea9026a7f4e47e12219fc764b7abef77333e68fe9155c",
+      "visually_inspected": true,
+      "reviewer": "v20_personnages",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "La scène logique de 1200×675 reste centrée dans la sortie de 1200×1200 avec des bandes unies en haut et en bas.",
+        "Cette capture Canvas ne constitue pas un contrôle du HTML/CSS responsive dans un navigateur."
+      ]
+    }
+  ],
+  "render_report": "docs/qa_v20/render-report-v20.json",
+  "render_report_sha256": "0651c5c1afe3b2451f3a32045df91f4a725ecb89ab7650ba329a01ee63b2922e",
+  "build_report": "docs/qa_v20/build-report-v20.json",
+  "build_report_sha256": "6148bc2c7cecbe5d067e0e9ba48a42b166f2f49a518657e02abdd873e07e020c",
+  "stage_choices": [
+    "stage_ephyra",
+    "stage_gridlock_gow4",
+    "stage_regency_g5",
+    "stage_nexus_g5",
+    "stage_vasgar_airport",
+    "stage_river_g5",
+    "stage_tomb_g5",
+    "stage_village_g5",
+    "stage_dawn_g5"
+  ],
+  "native_embedded_png_count": 61,
+  "previous_v19_png_bytes_preserved": 47,
+  "prototype_tests": {
+    "command": "node prototype/tests.cjs",
+    "passed": 17,
+    "failed": 0
+  },
+  "runtime_check_groups": 15,
+  "checks": [
+    "Ordre des six calques et absence de mélange entre compositions.",
+    "Sept décors précédents sélectionnés et rendus ; ancrage statique −55 de Vasgar conservé.",
+    "Sol fixe y545 ; aucune parallaxe verticale ; ancrages Village/Dawn nuls.",
+    "Six cas de calque manquant testés par nouveau stage : repli atomique sur le bon master.",
+    "Master manquant : décor de secours, sans substitution par Ephyra.",
+    "Commutateur de sprites indépendant du décor ; conservation du combat au changement de stage.",
+    "61 PNG décodés et embarqués identiques aux sources ; 47 anciens identiques au rapport V19.",
+    "17 scripts ordonnés sous 8 Mio ; aucune dépendance réseau ou image relative.",
+    "Monofichier comparé octet par octet à la reconstruction du paquet et des sources courantes.",
+    "Engine et anciennes QA V16 à V19 inchangés."
+  ],
+  "execution_notes": [
+    {
+      "phase": "initial_render_attempt",
+      "exit_code": 137,
+      "javascript_error_reported": false,
+      "captures_produced": 0,
+      "diagnosis": "Interruption de processus ; pression mémoire soupçonnée, sans événement OOM système disponible.",
+      "resolution": "Harness limité aux quatre figures et à un décor décodé à la fois, avec collecte explicite entre scènes. Les 61 PNG sont tous décodés dans la passe finale."
+    },
+    {
+      "phase": "initial_standalone_build_attempt",
+      "exit_code": 137,
+      "javascript_error_reported": false,
+      "previous_standalone_bytes_after_attempt": 84962864,
+      "resolution": "Assemblage écrit par parties et contrôle exact par lecture bornée ; disposition des octets inchangée. Le lien symbolique existant est conservé.",
+      "previous_standalone_size_unchanged_after_attempt": true,
+      "previous_standalone_sha_rechecked_before_retry": false,
+      "standalone_symlink_retained": true
+    }
+  ],
+  "limits": [
+    "Canvas natif et VM JavaScript ; aucune ouverture réelle du paquet file:// dans un navigateur.",
+    "Responsive HTML/CSS, tactile réel et manette physique non validés.",
+    "Le contrôle par chargement successif ne mesure pas la mémoire réelle d’un navigateur chargeant le paquet.",
+    "Adaptation en calques de vues de production ; aucune conformité canonique 1:1 certifiée.",
+    "Les props restent décoratifs et certaines bases traversent visuellement la ligne physique dans le fond ; ils ne constituent pas une géométrie de collision originale.",
+    "Village : totem encore un peu grand, brasero gauche légèrement décalé, sculptures et végétation interprétées ; ouvertures de fond plus hautes suivies dans la revue des sources.",
+    "Dawn : volumes des falaises, échafaudages et intervalles entre props encore distincts du master ; détails de bois, rouille et sol interprétés.",
+    "Les illustrations des combattants restent des poses fixes existantes ; aucun nouveau combattant jouable ni animation complète."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "native_source_pixels_modified": false,
+  "historical_qa_files_modified": false,
+  "code_or_asset_change_required": false
+}

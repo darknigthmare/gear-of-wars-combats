@@ -1,0 +1,62 @@
+{
+  "id": "prescott",
+  "subject_id": "prescott",
+  "name": "Armored Prescott",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v20.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_limitations": [
+    "complete lower legs",
+    "boots",
+    "back"
+  ],
+  "sources": [],
+  "notes": [
+    "Recherche V20 documentée, sans nouvelle image source complète qualifiée et sans appel de génération pour ce personnage.",
+    "Les sources visuelles V18/V19 restent des références partielles ; aucune réinspection visuelle de leurs images ni promotion de fidélité n’est attribuée à V20."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "pass": "V19",
+    "record_path": "data/generation_v19/prescott_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "new_evidence": [],
+  "new_video_sources": [],
+  "target_variant": "Operation 6 Drop 2 Armored Prescott, not G3 Chairman coat",
+  "historical_generation_refusal_retried": false,
+  "character_id": "prescott",
+  "research_leads_v20": [
+    {
+      "url": "https://secam_station.artstation.com/projects/q9ydPz",
+      "source_author": "Sebastien Camrrubi, The Coalition",
+      "source_type": "primary_production_rigging_portfolio",
+      "page_read_this_pass": true,
+      "new_visual_angle": false,
+      "result": "Page primaire relue. Elle confirme le travail de rigging et renvoie aux vidéos déjà identifiées ; aucune nouvelle vue complète des jambes et des bottes n’a été obtenue."
+    },
+    {
+      "url": "https://www.pcgamesdatabase.de/gameinfo.php?id=12507&sort=2",
+      "source_type": "secondary_video_index",
+      "page_read_this_pass": false,
+      "search_metadata_read": true,
+      "new_visual_angle": false,
+      "result": "L’index liste le trailer Operation 6 Drop 2 du 7 avril 2021 ; aucun fichier vidéo ni angle de Prescott inspecté depuis cette piste."
+    }
+  ]
+}

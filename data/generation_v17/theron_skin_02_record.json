@@ -1,0 +1,113 @@
+{
+  "id": "theron_skin_02",
+  "subject_id": "theron_skin_02",
+  "name": "Garde Theron — Garde Theron Gears Tactics",
+  "category": "costume",
+  "source_game": "Gears Tactics",
+  "variant": "Gears Tactics",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+    "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/theron_skin_02_record.json",
+    "record_sha256": "9d947f40fa3841c8c09307689426c6a8859edb9080d4975772752c92a93b1b8a",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "theron",
+  "costume_id": "theron_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "sources": [
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "source_type": "official_developer_enemy_blog",
+      "scope": "Theron Tactics tête/torse/jambes hautes ; cadre coupé avant les pieds, déjà inspecté en V12.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/theron_tactics_developer.png",
+        "reference_sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+        "reference_dimensions": [
+          1024,
+          1024
+        ],
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://www.jeuxvideo.com/wikis-soluce-astuces/1235733/chapitre-5-contrebande.htm",
+      "image_url": "https://image.jeuxvideo.com/medias-md/159162/1591621646-4944-capture-d-ecran.jpg",
+      "source_type": "secondary_gameplay_capture",
+      "scope": "Introduction en jeu du Theron ; haut du corps, aucun pied visible. Nom local historique conservé, ce fichier est une introduction et non une carte.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/theron_tactics_jvc_map.jpg",
+        "reference_sha256": "a7a8f439e6e43403faf903e37472d30f1e60d5a7eaaba279e6c5bf5d5b0c1782",
+        "reference_dimensions": [
+          768,
+          432
+        ],
+        "visual_reference_used": false
+      }
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "source_type": "official_developer_enemy_blog",
+      "historical_scope": "Theron Tactics tête/torse/jambes hautes ; cadre coupé avant les pieds, déjà inspecté en V12.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/theron_skin_02_partial_v16.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "bytes": 857313,
+      "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "source_urls": [
+    "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+    "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+    "https://www.jeuxvideo.com/wikis-soluce-astuces/1235733/chapitre-5-contrebande.htm",
+    "https://image.jeuxvideo.com/medias-md/159162/1591621646-4944-capture-d-ecran.jpg"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+      "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard."
+    ]
+  }
+}

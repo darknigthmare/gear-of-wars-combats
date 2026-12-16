@@ -1,0 +1,123 @@
+{
+  "pass": "V21",
+  "date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "baseline_report": "docs/qa_v20/build-report-v20.json",
+  "baseline_report_sha256": "6148bc2c7cecbe5d067e0e9ba48a42b166f2f49a518657e02abdd873e07e020c",
+  "reason": "Paquet standard remplacé par HTML inline et références aux PNG natifs : les17scripts ne servent plus. Artefacts reproductibles V20 vérifiés avant retrait autorisé.",
+  "files": [
+    {
+      "file": "prototype/Gears_Combats_Assets_01.js",
+      "bytes": 6066109,
+      "sha256": "d2f53d014efbe00ae30b3cac8994eb48c19e747f0be257afc2f92f2a414dcb38",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_02.js",
+      "bytes": 4629670,
+      "sha256": "bc29b1331a93d1b0c7d84d1e7b66d0c0e863e2960ee070518b8da142746d7aad",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_03.js",
+      "bytes": 8165046,
+      "sha256": "d881fdb327010d9f1a53fcf30cd3bd941966a979b536c6742f5c774a748fc46d",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_04.js",
+      "bytes": 6555800,
+      "sha256": "ea311e562524957edc3c2749b4a8ee03db1b7d3713997448451003efe456d18f",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_05.js",
+      "bytes": 7861565,
+      "sha256": "3439b1ff0fa31a2a9d0f8b4b433dd4883208cbbb3bad06a613c24e8d86685658",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_06.js",
+      "bytes": 7650846,
+      "sha256": "9f5c68a05920e8122cf11c7ecbea65cf809b872f3e0526ac4d4808502af9589a",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_07.js",
+      "bytes": 6750294,
+      "sha256": "aa7cafe94101199ecc65d8c3eb2558251234cfa46f132680ef0717aedd4019a7",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_08.js",
+      "bytes": 7360241,
+      "sha256": "16a301dbd5ddb66313f027d5f2c5cef066ca09a8effba3fd6e8a29a82e615477",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_09.js",
+      "bytes": 5525729,
+      "sha256": "880d5c58caf2173b438ea32620f57c63fbe0593cfedee4e9c9083502ca775d97",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_10.js",
+      "bytes": 7015700,
+      "sha256": "ff9ba38cc1c0bb79ebf54a9cee67fcc2619319361493219efc74e804c3eb60d6",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_11.js",
+      "bytes": 4549753,
+      "sha256": "d652d6bc7692e4d0b71f40710a20ea2c0b647a3ed54011f86d82262161e5a305",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_12.js",
+      "bytes": 6686661,
+      "sha256": "475281c59b4b0426f646977420987babe1d547dd668b0b27c8f32e0614667d46",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_13.js",
+      "bytes": 6088113,
+      "sha256": "d54a1c98a682121edb073fefdad7a245273bc18e7fed73d4e229947a444a028d",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_14.js",
+      "bytes": 7145038,
+      "sha256": "f108403f9d8610137b73d0fee5bbd5260ec5ba200f596473dd95dd9aabbb0462",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_15.js",
+      "bytes": 5521869,
+      "sha256": "5853168ce5109622b62df8ac7e1a540cb821e6b88cd531089801398783c37e4c",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_16.js",
+      "bytes": 7957017,
+      "sha256": "4cfad7b219d58b18c4f8edce0bc0a0668fb3bef6a4ac34c1319a5a42ef05d431",
+      "verified_before_removal": true
+    },
+    {
+      "file": "prototype/Gears_Combats_Assets_17.js",
+      "bytes": 4893381,
+      "sha256": "411f598147522d1d6fcbc908516d943440a2e78e02fcccce88ee506ac3628fc3",
+      "verified_before_removal": true
+    }
+  ],
+  "files_count": 17,
+  "removed_bytes": 110422832,
+  "png_files_removed": 0,
+  "result": "removed_after_all_checks_passed",
+  "dangling_standalone_link": {
+    "path": "prototype/Gears_Combats_Prototype_Standalone.html",
+    "previous_target": "/dev/shm/gears-combats-75cc2432ca95/gear-of-wars-combats/prototype/Gears_Combats_Prototype_Standalone.html",
+    "target_existed": false,
+    "action": "removed dangling link; final --standalone will create a regular local file",
+    "native_pngs_affected": false
+  }
+}

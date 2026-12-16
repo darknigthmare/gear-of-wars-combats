@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "pass": "V22",
+  "date": "2026-12-14",
+  "compositions": [
+    {
+      "id": "stage_jacinto_v22",
+      "subject_id": "stage_jacinto",
+      "source_game": "Gears of War 2 — Tenuous Footing",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 490,
+      "floor_apron_complete_from_y": 493.51753453772585,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "foreground_opacity": 1,
+      "runtime_stage_properties": {
+        "backgroundLayerOrder": [
+          0,
+          1,
+          4,
+          2,
+          3
+        ],
+        "foregroundOpacity": 1
+      },
+      "far_render_bounds": [
+        -2,
+        -2,
+        1204,
+        679
+      ],
+      "source_master_path": "assets/stages_v10/jacinto_gears2_collapse_master.png",
+      "source_master_sha256": "0e92959dcf4623e39b706198e2f0d4b9d2f4a05eed7ef888cbe448d0dab25c98",
+      "source_review": "docs/references/stage_jacinto_review_v22.json",
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_jacinto_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/far.png",
+          "sha256": "d3536f17cd166ad95bf3052832f33e329632b4137954dcfea0bd310cdc438ef2",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_jacinto_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/horizon.png",
+          "sha256": "2194653d9ef45b009ab860f3b7d58a31433b7487695793855f6531a402777103",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_jacinto_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/architecture.png",
+          "sha256": "e3d88297c053eada302fb3b7edfff9dac6c6c9d4888f063b64554a13cc4eed31",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1670,
+          "height": 942
+        },
+        {
+          "layer_id": "stage_jacinto_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/mid.png",
+          "sha256": "c77fea88ad68717cbd2bc637b41d9e8920b211ca27b82d6a0c6ed06c6b82b0fe",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_jacinto_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/floor.png",
+          "sha256": "fef8086e7a40193f54d83e92b3304e839d7345f8bd44e6d7786f1eb6471ba6d1",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1670,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_jacinto_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v22/stage_jacinto/foreground.png",
+          "sha256": "fd4e0a35c1e0e724daa29ea278c32f3797e88a5fb3611b6fcdd3d37caea11f64",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        }
+      ],
+      "render_order_reason": "Le sol reste après les fumées lointaines et avant les structures proches pour garder une bande de combat continue à y545."
+    },
+    {
+      "id": "stage_galangi_beach_v22",
+      "subject_id": "stage_galangi_beach",
+      "source_game": "Gears 5 — Hivebusters",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "render_order": [
+        "far",
+        "floor",
+        "horizon",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "foreground_opacity": 1,
+      "runtime_stage_properties": {
+        "backgroundLayerOrder": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "foregroundOpacity": 1
+      },
+      "source_master_path": "assets/stages_v11/stage_galangi_beach.png",
+      "source_master_sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+      "source_review": "docs/references/stage_galangi_beach_review_v22.json",
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_galangi_beach_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/far.png",
+          "sha256": "1487bf880592282ea85d14fb151ca41a2182cb7027f8b39b49e5f0a6686199ef",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_galangi_beach_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/horizon.png",
+          "sha256": "7dc2aec40cba672c0b268a1bae7fb002901af9cf15781424f0ec81901438782e",
+          "z": 2,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_galangi_beach_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/architecture.png",
+          "sha256": "ae3cf354b0eed2872addbc0db20bbb80a01637e7e613c610a96b6fc37242b7ed",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_galangi_beach_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/mid.png",
+          "sha256": "aa06403f912f37877b1bfb68880da0efa7329115e877fdbc6336f23febafaab1",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_galangi_beach_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/floor.png",
+          "sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+          "z": 1,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_galangi_beach_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v22/stage_galangi_beach/foreground.png",
+          "sha256": "fcc29865169f224296e70cdd7289cae4dedf07b1847b0d1eca98f6df1ffc94a9",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        }
+      ],
+      "floor_measurements": {
+        "alpha_min_at_y545": 252,
+        "full_width_alpha_ge240_from_native_y": 504,
+        "full_width_alpha_ge240_from_logical_y": 361.53028692879917
+      }
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-14",
+  "renderer": "@napi-rs/canvas",
+  "dimensions": [
+    1200,
+    675
+  ],
+  "source_app_sha256": "4788527712d9d92e803ee56e2b374804075834c003491e06c6ec99476b7b6dd0",
+  "source_engine_sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+  "source_index_sha256": "be21ba3b6dc3d82795bda72ec16a46026a195aed4592baf97dbaac190ae7c749",
+  "source_asset_map_sha256": "938d3f5dc46260266184ff82447f97a40f0a9d5effda29d824b535a157023ac1",
+  "layer_order": [
+    "far",
+    "horizon",
+    "floor",
+    "architecture",
+    "mid",
+    "actors",
+    "foreground",
+    "effects",
+    "HUD"
+  ],
+  "stage_choices": [
+    "stage_ephyra",
+    "stage_gridlock_gow4",
+    "stage_regency_g5",
+    "stage_nexus_g5",
+    "stage_vasgar_airport",
+    "stage_river_g5",
+    "stage_tomb_g5"
+  ],
+  "logical_floor_y": 545,
+  "vertical_parallax": false,
+  "foreground_opacity": 0.12,
+  "static_registration_offsets": {
+    "stage_vasgar_airport": {
+      "mid": -55
+    }
+  },
+  "previous_thirty_three_sources_byte_identical": true,
+  "source_engine_unchanged_from_v18": true,
+  "loaded_assets": [
+    {
+      "key": "marcus",
+      "file": "assets/marcus_neutral_cutout.png",
+      "sha256": "ff56c1c274bf365a45912c1ec2507ebe47a21b8e738c3ebe415df017f792c3ba",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "key": "raam",
+      "file": "assets/characters_v5/raam_gow1_fullbody.png",
+      "sha256": "d5090cda44057420ff40438a3e3f8d18c94167b95e1bed83a04fc6b2bcd97f95",
+      "dimensions": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "key": "berserker",
+      "file": "assets/bosses_v9/berserker_gears2006_fullbody.png",
+      "sha256": "af1609c95eed912ba1648d3a29eb6f94f6adfba3da813778243fb751e739fa8c",
+      "dimensions": [
+        1086,
+        1448
+      ]
+    },
+    {
+      "key": "king_raven",
+      "file": "assets/bosses_v4/boss_king_raven_reference_v4.png",
+      "sha256": "b890c97ce973fb54aaa07497e912a886a014b29dc1a55226fd4b28122c47627e",
+      "dimensions": [
+        1774,
+        887
+      ]
+    },
+    {
+      "key": "stage",
+      "file": "assets/stage_ephyra.png",
+      "sha256": "3e5dc9544ded1a605efbcbbb0bed1125001aa0b8d5ca2cae49033ba24deb6ff3",
+      "dimensions": [
+        1897,
+        829
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_master",
+      "file": "assets/stages_v6/gridlock_gow4_master.png",
+      "sha256": "6fbba543e665f1ffd101cfe4aabafc8fef17e558863bb93008bef64d3f4a48d6",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_master",
+      "file": "assets/stages_v8/regency_gears5_master.png",
+      "sha256": "5933e0e5a4e9d679b8a8bdad935fbda5165f699fbce59fbac0108dc6fe354fb6",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_far",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/far.png",
+      "sha256": "7f4a51b8560922411384bf27143dc08e84ba48142d203ee6b381e30640522788",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_horizon",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/horizon.png",
+      "sha256": "65ac0da7d55c54dc58b7a3519043a9e0a31eb6482632b97621ede256d6b8deaa",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_architecture",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/architecture.png",
+      "sha256": "478bdaab13d12cd660ae2e8576a96a3d96425c4a3b34ba9675e2276cc7bfa216",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_mid",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/mid.png",
+      "sha256": "6dd348149f6fbcd042eacb255b2c73cf7736430dfd353102d6bcf33fbab6e7f0",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_floor",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/floor.png",
+      "sha256": "b8eb845babfb36370399f1816b21d00af8401fd2ab77ad1e20f6abd24d0e1ada",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_gridlock_gow4_foreground",
+      "file": "assets/stage_layers_v17/stage_gridlock_gow4/foreground.png",
+      "sha256": "afd5bb3d426add8dc105afdc8a937118e1f938422f9d58be3ea16c022887d4db",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_far",
+      "file": "assets/stage_layers_v17/stage_regency_g5/far.png",
+      "sha256": "70964b14163e36c3b4701cdf114c6190ad0d91301b40782a181c28781f575e70",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_horizon",
+      "file": "assets/stage_layers_v17/stage_regency_g5/horizon.png",
+      "sha256": "ceff4d0ed51c38b2b3cf94d5f1d4fa4d7bb8cdff340adff04497d1b4798fc24b",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_architecture",
+      "file": "assets/stage_layers_v17/stage_regency_g5/architecture.png",
+      "sha256": "cce797a8a379d48fc3295ef1845244f80d46baf9b5d4387de5742da327d80206",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_mid",
+      "file": "assets/stage_layers_v17/stage_regency_g5/mid.png",
+      "sha256": "3cabea2ce309729fe797ea414fe420b5f3ae1654d0fbe986d6cb2a40e21f3444",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_floor",
+      "file": "assets/stage_layers_v17/stage_regency_g5/floor.png",
+      "sha256": "843518aa0cc089a8e6f0ab523a0c7603394a205d7d0476f5194fc7bd5749ea5a",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_regency_g5_foreground",
+      "file": "assets/stage_layers_v17/stage_regency_g5/foreground.png",
+      "sha256": "e2ffac0c42427455fa147d6ae4ff64ba429c8f9870e42661f06067f6cb823b5a",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_master",
+      "file": "assets/stages_v8/nexus_gears5_master.png",
+      "sha256": "2bd8d215d6bbd957bee918af05bc67350ec6495aa97b25c965ae9b62b45f9db2",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_master",
+      "file": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+      "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_far",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/far.png",
+      "sha256": "ac3d157298b5c85b0b46a240a9c440696a81562628c7c4126e6d6e8c67ac7e8a",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_horizon",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/horizon.png",
+      "sha256": "f59e92ce6d613ea728f64888b9eaef2b8e3f9d738769129f145aae61422896fc",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_architecture",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/architecture.png",
+      "sha256": "beca91e8e69b3bec4b8d4b098469075aa9de8a4e8b9633a3d21a9038df732bb2",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_mid",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/mid.png",
+      "sha256": "9d5781326662e28c724c74043406b0472a0e5db09de5af1d57b684c24191f4dd",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_floor",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/floor.png",
+      "sha256": "6e1067b3a7794c72467e9a045f014e616f151ef1a3edd9800eb1fa847d1f4ccc",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_nexus_g5_foreground",
+      "file": "assets/stage_layers_v18/stage_nexus_g5/foreground.png",
+      "sha256": "69a8a07bcf432dd9ad767ec44940c9c5a5b3cbbc27f517e5518989e44bdbbc36",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_far",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/far.png",
+      "sha256": "cbc886167340fc3b8ef83df98a3b5bed25c0a9e224bf27b9003c9be707606fe0",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_horizon",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/horizon.png",
+      "sha256": "ff66a2928f3772e484dbb78e02e2a7b9ca349721682905f62985fec3549bc18e",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_architecture",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/architecture.png",
+      "sha256": "97c78e89444f765bec929e98e6909fb0cadf606cd7389eb5dac7c13fa43bca44",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_mid",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/mid.png",
+      "sha256": "2271a6f3487beb69852065c4e79790dbcd277d6e3dd2e138341256deade322d8",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_floor",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/floor.png",
+      "sha256": "2265c8cffcb7c36b2800c856dc4e1c7d2210bbca0595a438be06d8dc289dbe4a",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_vasgar_airport_foreground",
+      "file": "assets/stage_layers_v18/stage_vasgar_airport/foreground.png",
+      "sha256": "55f1e8e50da3591979bc6c0d9e76a7350c91ca46f137e76956990ef214689424",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_master",
+      "file": "assets/stages_v9/river_gears5_tavern_master.png",
+      "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_far",
+      "file": "assets/stage_layers_v19/stage_river_g5/far.png",
+      "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_horizon",
+      "file": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+      "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_architecture",
+      "file": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+      "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_mid",
+      "file": "assets/stage_layers_v19/stage_river_g5/mid.png",
+      "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "dimensions": [
+        1671,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_floor",
+      "file": "assets/stage_layers_v19/stage_river_g5/floor.png",
+      "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_river_g5_foreground",
+      "file": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+      "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_master",
+      "file": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_far",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_horizon",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_architecture",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_mid",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_floor",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "key": "stage_tomb_g5_foreground",
+      "file": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "dimensions": [
+        1672,
+        941
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "stage": "stage_river_g5",
+      "mode": "duel",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_river_g5",
+      "mode": "berserker",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_river_g5",
+      "mode": "raven",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_river_g5",
+      "selector_preserves_combat": "pass",
+      "all_six_missing_role_cases_master_fallback": "pass",
+      "missing_master_blockout": "pass",
+      "parallax_architecture_x_at_player_100_and_1100": [
+        3.5999999999999996,
+        -3.5999999999999996
+      ],
+      "floor_x_fixed": "pass",
+      "no_vertical_parallax": "pass",
+      "static_registration_offsets": {},
+      "static_registration_independent_of_motion": "pass",
+      "reduced_motion": "pass",
+      "fighter_toggle_independent": "pass"
+    },
+    {
+      "stage": "stage_tomb_g5",
+      "mode": "duel",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_tomb_g5",
+      "mode": "berserker",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_tomb_g5",
+      "mode": "raven",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_tomb_g5",
+      "selector_preserves_combat": "pass",
+      "all_six_missing_role_cases_master_fallback": "pass",
+      "missing_master_blockout": "pass",
+      "parallax_architecture_x_at_player_100_and_1100": [
+        3.5999999999999996,
+        -3.5999999999999996
+      ],
+      "floor_x_fixed": "pass",
+      "no_vertical_parallax": "pass",
+      "static_registration_offsets": {},
+      "static_registration_independent_of_motion": "pass",
+      "reduced_motion": "pass",
+      "fighter_toggle_independent": "pass"
+    },
+    {
+      "stage": "stage_ephyra",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_gridlock_gow4",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_regency_g5",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_nexus_g5",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_vasgar_airport",
+      "existing_stage_selection_preserved": "pass"
+    }
+  ],
+  "captures": [
+    {
+      "file": "canvas-river-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c72a2ed72a6845c2cf9ef09760bfad50e3c42583b4e25f4b2df4f0a148765d19"
+    },
+    {
+      "file": "canvas-river-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "21a116a348509f112de580ff4926424f4b9727a211875bb7e0522648c356a1a4"
+    },
+    {
+      "file": "canvas-river-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "df9c51a9f5cbd6d7fe33d3c0048a3c1a9e85779ff2aa49c7ceaf6f63eca33ba1"
+    },
+    {
+      "file": "canvas-river-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b74c9e52464eb4392b91e2ef3d2f15b6f1004177c1fa970c36280f3e7f34d42e"
+    },
+    {
+      "file": "canvas-river-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3a7da277e3f2eda4d4e7b07310aa2f1b3fd0fb5a2c29c6ffad2a10bfdf0bf43f"
+    },
+    {
+      "file": "canvas-river-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d902e704538ac8bdccf64975ea803c46db8570c7441f4aa0e466ccb00d979b98"
+    },
+    {
+      "file": "canvas-tomb-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "02ff63206884775ed1e0669538b42e67e337a7fb99613b25a65afa5c2fdfe7e2"
+    },
+    {
+      "file": "canvas-tomb-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2480822a0186fdf47b09b26ec8052ea3c207ab695c07737742ca7aa21583d5ce"
+    },
+    {
+      "file": "canvas-tomb-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "e4c289a1645d748b3975ea8531fb1309a364bbd18f00d77804045960eff7342a"
+    },
+    {
+      "file": "canvas-tomb-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "52ce36490a0f6687365928358158a03babff0b05e1bf35846302a59818fa7b45"
+    },
+    {
+      "file": "canvas-tomb-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "5c4935af11de7f75c57bdf38a7db5112ec5eb30639b94fb99bd24b528d494f17"
+    },
+    {
+      "file": "canvas-tomb-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "fa73ab09b0fc3c886572a4cc0d7fc7e833abaadb706d33763fe544f0c55706a9"
+    },
+    {
+      "file": "canvas-tomb-square-layout.png",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "72813d202f025030c2bcd0ec2c067b7d42b8c26e4795e41e61bcfd3e8d51ad21"
+    }
+  ],
+  "native_square_canvas_centering": "pass",
+  "browser_css_responsive_validation": "not_run",
+  "real_file_browser_validation": "not_run",
+  "production_image_fidelity_validation": "separate visual review required",
+  "historical_qa_files_modified": false,
+  "execution_argv": [
+    "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/prototype/qa-v19-render.cjs",
+    ".",
+    "docs/qa_v19"
+  ],
+  "test_command": "node prototype/qa-v19-render.cjs . docs/qa_v19",
+  "result": "pass"
+}

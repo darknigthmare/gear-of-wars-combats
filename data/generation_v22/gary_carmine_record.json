@@ -1,0 +1,638 @@
+{
+  "id": "gary_carmine",
+  "subject_id": "gary_carmine",
+  "character_id": "gary_carmine",
+  "name": "Gary Carmine",
+  "category": "character",
+  "source_game": "Gears of War 4",
+  "variant": "Gears of War 4",
+  "target_variant": "Base 2016 Tenth Anniversary Gear Pack / Outsider appearance",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v22.json",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/characters_v22/gary_carmine.png",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "id": "gary_carmine",
+      "pass": "V22",
+      "call_id": "gary_carmine_v22_01",
+      "status": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: one static full-body character reference for the Gears of War Combats project.\nCreate ONE faithful realistic 2D game sprite of Gary Carmine in his base Gears of War 4 Outsider / Tenth Anniversary appearance. Image 1 governs the identity, outfit, exact front three-quarter viewing direction, upper-body proportions and relaxed empty-handed pose. Image 2 is native Gears of War 4 footage: the human in the blue vest behind the foreground creature is Gary; use only his visible dark trousers, pale boot cuffs and plain dark tall boots as supporting lower-body reference. Image 3 is the public gameplay storyboard for this same base Gears of War 4 Gary, supporting the vest length and leg proportions. Do not copy any other character or background from the footage.\nPreserve the brown fur-lined trapper hat with its long ear flaps, rectangular blue goggles, pale skull-teeth face covering, worn sleeveless blue denim vest over a black shirt, diagonal dark strap with three rectangular cyan illuminated panels on his anatomical right chest, dark buckles, black armband on his anatomical left upper arm, dark fingerless gloves, belt and the dark trousers. Keep the same left-arm-forward three-quarter orientation as Image 1, naturally hiding the unseen side of his right upper arm. No mirroring. Keep the trousers and footwear restrained and source-compatible: dark cloth, the source-visible pale rolled cuffs above the plain tall dark boots, no additional leg armor, ornamental plates or invented glowing equipment. Both boots and both soles must be fully inside the picture. Upper-body detail is the main invariant; lower-body fine seams remain a reconstruction reference, not a model turnaround.\nNatural worn cloth and leather shading, realistic Gears proportions and clearly readable sprite contour. Neutral standing pose with empty relaxed hands and feet separated, one figure only, alive and uninjured. Full figure from hat to soles, centered on a tall portrait canvas, subject height about 76 percent of the canvas with at least 10 percent clear space above the hat and below the boots, generous space around the hands. Genuinely transparent alpha background, including all gaps. No floor, shadow patch, lettering, label, logo, frame, extra views, weapon, opponent, damage or environment. No Zombie, Black Steel or Gears 5 variant features.",
+      "prompt_sha256": "6dcbb98d4731b385b9700a3dba2c8a62ea057f38b3b8ed1d9f79d91b3df9a7a3",
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_g4_wiki_screenshot.png",
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_teaser_2.6s.png",
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_storyboard_level3_M0.jpg"
+      ],
+      "transparent_background": true,
+      "input_sha256": {
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_g4_wiki_screenshot.png": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_teaser_2.6s.png": "7055d768f9f99d4dc8ecf989386f31a2da671a6c1c3b6294a756b3358f4b51ad",
+        "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_storyboard_level3_M0.jpg": "0285183e1a90605843a83e7a05213c57407ebb667ec4a95c23e358feed08964a"
+      },
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-2f105b27-f247-4256-ab22-8398a72fe0dc.png",
+      "native_output_sha256": "e20a6deecb2a657b6fffa5f8ed8705b6debce84e0bf92121de47324d69fc6a0f",
+      "archive_path": "rejected_candidates/characters_v22/gary_carmine_initial_padding.png",
+      "repository_output": "rejected_candidates/characters_v22/gary_carmine_initial_padding.png",
+      "image_metadata": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-2f105b27-f247-4256-ab22-8398a72fe0dc.png",
+        "sha256": "e20a6deecb2a657b6fffa5f8ed8705b6debce84e0bf92121de47324d69fc6a0f",
+        "size_bytes": 1799329,
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.7004108428955078,
+          "opaque_fraction": 0.0,
+          "near_opaque_fraction_alpha_ge_240": 0.2828788757324219,
+          "faint_alpha_1_to_15_fraction": 0.01111602783203125,
+          "bbox_alpha_ge_1": [
+            39,
+            43,
+            1004,
+            1507
+          ],
+          "bbox_alpha_ge_16": [
+            219,
+            45,
+            769,
+            1505
+          ],
+          "bbox_alpha_ge_128": [
+            220,
+            46,
+            769,
+            1505
+          ],
+          "bbox_alpha_ge_240": [
+            221,
+            47,
+            768,
+            1504
+          ],
+          "subject_margins_ltrb_px": [
+            220,
+            46,
+            255,
+            31
+          ]
+        },
+        "has_transparency": true
+      },
+      "output_visually_inspected": true,
+      "visual_review": "Source-compatible upper body and complete silhouette; both boots visible, but subject fills almost entire canvas and native alpha must be reviewed on controlled backgrounds. Archived for transparent framing correction. Lower-body seam/boot detail remains interpretive.",
+      "reference_inputs": [
+        {
+          "file_name": "gary_g4_wiki_screenshot.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_g4_wiki_screenshot.png",
+          "bytes": 132914,
+          "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+          "dimensions": [
+            701,
+            969
+          ],
+          "mode": "RGB",
+          "format": "WEBP",
+          "retrieval_date": "2026-12-14",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "source_pixels_modified": false,
+          "preserved_native_reference": true,
+          "repository_path": "production/reference_inputs/v21/gary_g4_wiki_screenshot.png",
+          "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338",
+          "source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+          "source_author": "Gears of War Wiki; underlying game render The Coalition",
+          "source_type": "secondary_wiki_render_of_game_character",
+          "view": "Front three-quarter head through upper thighs, relaxed empty hands; no lower legs",
+          "complete_body_including_feet": false,
+          "visual_reference_used": true,
+          "reused_visual_evidence": true,
+          "repository_source_sha256_verified": true,
+          "qualification": "Reused V21 bytes; identity and upper-body costume reference only."
+        },
+        {
+          "file_name": "gary_teaser_2.6s.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_teaser_2.6s.png",
+          "bytes": 978862,
+          "sha256": "7055d768f9f99d4dc8ecf989386f31a2da671a6c1c3b6294a756b3358f4b51ad",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "mode": "RGB",
+          "format": "PNG",
+          "retrieval_date": "2026-12-14",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "source_pixels_modified": false,
+          "preserved_native_reference": true,
+          "repository_path": "production/reference_inputs/v22/gary_g4_teaser_2p6s.png",
+          "url": "https://attachments-cdn-s.coub.com/coub_storage/coub/simple/cw_file/180f8d54ca3/4a01c6f165213c71131be/muted_mp4_big_size_1484759174_muted_big.mp4",
+          "source_page": "https://coub.com/view/orrzi",
+          "source_author": "Dr.Junkenstein; excerpt of The Coalition Gears of War 4 Tenth Anniversary teaser",
+          "source_type": "secondary_trailer_excerpt_native_frame",
+          "source_video_sha256": "dcee2d94904653f7841dada0690ba0f9de8f3278200e8d36ed7f37704726952d",
+          "source_video_bytes": 4255273,
+          "source_time_seconds": 2.6,
+          "extraction": "ffmpeg native-resolution decoded frame, no crop, resize, color change, enhancement or compositing",
+          "view": "Gary at center-right behind the foreground creature; both dark boot outlines are visible, one partially occluded; low-resolution figure",
+          "complete_body_including_feet": false,
+          "visual_reference_used": true,
+          "reused_visual_evidence": false,
+          "repository_source_sha256_verified": true,
+          "qualification": "New timestamp in an already known teaser; improves footwear silhouette evidence, does not certify fine seams, soles or complete trouser geometry."
+        },
+        {
+          "file_name": "gary_storyboard_level3_M0.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_storyboard_level3_M0.jpg",
+          "bytes": 45907,
+          "sha256": "0285183e1a90605843a83e7a05213c57407ebb667ec4a95c23e358feed08964a",
+          "dimensions": [
+            960,
+            540
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "retrieval_date": "2026-12-14",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "source_pixels_modified": false,
+          "preserved_native_reference": true,
+          "repository_path": "production/reference_inputs/v22/gary_g4_gameplay_storyboard_m0.jpg",
+          "url": "https://i.ytimg.com/sb/gF3DpS9gbOw/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCPvSpLwG&sigh=rs$AOn4CLDfF5KZ_DUOo0I0SjT6wyGyarN_KA",
+          "source_page": "https://www.youtube.com/watch?v=gF3DpS9gbOw",
+          "source_author": "TheRazoredEdge; actual Gears of War 4 gameplay uploaded 2016-11-07",
+          "source_type": "secondary_gameplay_public_storyboard",
+          "view": "3x3 public native storyboard, 320x180 tiles, 5-second interval, first sheet; some rear standing/running views",
+          "complete_body_including_feet": false,
+          "visual_reference_used": true,
+          "reused_visual_evidence": false,
+          "repository_source_sha256_verified": true,
+          "qualification": "Same 2016 base variant; rough rear silhouette and vest/trouser proportions only. Individual tiles are small, dark and motion-softened; no full-detail turnaround."
+        }
+      ]
+    },
+    {
+      "id": "gary_carmine",
+      "pass": "V22",
+      "call_id": "gary_carmine_v22_02_framing",
+      "status": "generated",
+      "prompt": "Use case: background-extraction. Edit this existing single Gary Carmine sprite only to give it safe transparent production framing. Preserve the existing entire character, exact pose and orientation, proportions, trapper hat, goggles, skull face covering, worn denim vest, three cyan chest panels, all straps and buckles, left armband, gloves, dark trousers, pale boot cuffs and the same two boots. Do not redesign any costume detail or mirror the figure.\nReframe the COMPLETE existing figure smaller, centered on a tall portrait canvas: character height about 75 percent, with roughly 12 percent fully transparent empty space above the hat and 12 percent below the lowest boot sole, plus generous left and right clearance around the hands. All unused canvas and every gap between arms, body and legs must be genuinely transparent alpha, with clean natural antialiased contours and a solid readable character interior. Remove any remaining background, glow cloud, floor or shadow patch. Keep the existing realistic shading on the character itself. One complete figure only, no text, label, logo or extra views. This is only an extraction and framing correction of the supplied sprite.",
+      "prompt_sha256": "23877578b5b73d7587b3e099eee18916186b16af25b3a6cb228c64e8c6d52d04",
+      "referenced_image_paths": [
+        "/workspace/scratch/75cc2432ca95/generated_images/exec-2f105b27-f247-4256-ab22-8398a72fe0dc.png"
+      ],
+      "transparent_background": true,
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-982796d1-deee-4865-9621-381ff6ae2858.png",
+      "native_output_sha256": "5058d8c65e16416dc1edad4e87889b2ebaf2069cab2724023b0cb6521b857b54",
+      "repository_output": "assets/characters_v22/gary_carmine.png",
+      "image_metadata": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-982796d1-deee-4865-9621-381ff6ae2858.png",
+        "sha256": "5058d8c65e16416dc1edad4e87889b2ebaf2069cab2724023b0cb6521b857b54",
+        "size_bytes": 1565518,
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.7776934305826823,
+          "opaque_fraction": 0.0,
+          "near_opaque_fraction_alpha_ge_240": 0.20797030131022134,
+          "faint_alpha_1_to_15_fraction": 0.009335199991861979,
+          "bbox_alpha_ge_1": [
+            41,
+            119,
+            962,
+            1424
+          ],
+          "bbox_alpha_ge_16": [
+            262,
+            170,
+            738,
+            1417
+          ],
+          "bbox_alpha_ge_128": [
+            263,
+            171,
+            737,
+            1416
+          ],
+          "bbox_alpha_ge_240": [
+            264,
+            172,
+            737,
+            1415
+          ],
+          "subject_margins_ltrb_px": [
+            263,
+            171,
+            287,
+            120
+          ]
+        },
+        "has_transparency": true
+      },
+      "output_visually_inspected": true,
+      "visual_review": "Complete figure with improved transparent margins and source-compatible upper body; all hands/boots contained. Fine lower-body and skin texture remain reinterpretations; no 1:1 certification.",
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-2f105b27-f247-4256-ab22-8398a72fe0dc.png",
+          "repository_path": "rejected_candidates/characters_v22/gary_carmine_initial_padding.png",
+          "sha256": "e20a6deecb2a657b6fffa5f8ed8705b6debce84e0bf92121de47324d69fc6a0f",
+          "source_type": "previous_native_generated_candidate_for_framing_correction",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG"
+        }
+      ]
+    }
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: one static full-body character reference for the Gears of War Combats project.\nCreate ONE faithful realistic 2D game sprite of Gary Carmine in his base Gears of War 4 Outsider / Tenth Anniversary appearance. Image 1 governs the identity, outfit, exact front three-quarter viewing direction, upper-body proportions and relaxed empty-handed pose. Image 2 is native Gears of War 4 footage: the human in the blue vest behind the foreground creature is Gary; use only his visible dark trousers, pale boot cuffs and plain dark tall boots as supporting lower-body reference. Image 3 is the public gameplay storyboard for this same base Gears of War 4 Gary, supporting the vest length and leg proportions. Do not copy any other character or background from the footage.\nPreserve the brown fur-lined trapper hat with its long ear flaps, rectangular blue goggles, pale skull-teeth face covering, worn sleeveless blue denim vest over a black shirt, diagonal dark strap with three rectangular cyan illuminated panels on his anatomical right chest, dark buckles, black armband on his anatomical left upper arm, dark fingerless gloves, belt and the dark trousers. Keep the same left-arm-forward three-quarter orientation as Image 1, naturally hiding the unseen side of his right upper arm. No mirroring. Keep the trousers and footwear restrained and source-compatible: dark cloth, the source-visible pale rolled cuffs above the plain tall dark boots, no additional leg armor, ornamental plates or invented glowing equipment. Both boots and both soles must be fully inside the picture. Upper-body detail is the main invariant; lower-body fine seams remain a reconstruction reference, not a model turnaround.\nNatural worn cloth and leather shading, realistic Gears proportions and clearly readable sprite contour. Neutral standing pose with empty relaxed hands and feet separated, one figure only, alive and uninjured. Full figure from hat to soles, centered on a tall portrait canvas, subject height about 76 percent of the canvas with at least 10 percent clear space above the hat and below the boots, generous space around the hands. Genuinely transparent alpha background, including all gaps. No floor, shadow patch, lettering, label, logo, frame, extra views, weapon, opponent, damage or environment. No Zombie, Black Steel or Gears 5 variant features.",
+  "prompt_sha256": "6dcbb98d4731b385b9700a3dba2c8a62ea057f38b3b8ed1d9f79d91b3df9a7a3",
+  "sources": [
+    {
+      "file_name": "gary_g4_wiki_screenshot.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_g4_wiki_screenshot.png",
+      "bytes": 132914,
+      "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+      "dimensions": [
+        701,
+        969
+      ],
+      "mode": "RGB",
+      "format": "WEBP",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v21/gary_g4_wiki_screenshot.png",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338",
+      "source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+      "source_author": "Gears of War Wiki; underlying game render The Coalition",
+      "source_type": "secondary_wiki_render_of_game_character",
+      "view": "Front three-quarter head through upper thighs, relaxed empty hands; no lower legs",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": true,
+      "repository_source_sha256_verified": true,
+      "qualification": "Reused V21 bytes; identity and upper-body costume reference only."
+    },
+    {
+      "file_name": "gary_teaser_2.6s.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_teaser_2.6s.png",
+      "bytes": 978862,
+      "sha256": "7055d768f9f99d4dc8ecf989386f31a2da671a6c1c3b6294a756b3358f4b51ad",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v22/gary_g4_teaser_2p6s.png",
+      "url": "https://attachments-cdn-s.coub.com/coub_storage/coub/simple/cw_file/180f8d54ca3/4a01c6f165213c71131be/muted_mp4_big_size_1484759174_muted_big.mp4",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein; excerpt of The Coalition Gears of War 4 Tenth Anniversary teaser",
+      "source_type": "secondary_trailer_excerpt_native_frame",
+      "source_video_sha256": "dcee2d94904653f7841dada0690ba0f9de8f3278200e8d36ed7f37704726952d",
+      "source_video_bytes": 4255273,
+      "source_time_seconds": 2.6,
+      "extraction": "ffmpeg native-resolution decoded frame, no crop, resize, color change, enhancement or compositing",
+      "view": "Gary at center-right behind the foreground creature; both dark boot outlines are visible, one partially occluded; low-resolution figure",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": false,
+      "repository_source_sha256_verified": true,
+      "qualification": "New timestamp in an already known teaser; improves footwear silhouette evidence, does not certify fine seams, soles or complete trouser geometry."
+    },
+    {
+      "file_name": "gary_storyboard_level3_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_storyboard_level3_M0.jpg",
+      "bytes": 45907,
+      "sha256": "0285183e1a90605843a83e7a05213c57407ebb667ec4a95c23e358feed08964a",
+      "dimensions": [
+        960,
+        540
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v22/gary_g4_gameplay_storyboard_m0.jpg",
+      "url": "https://i.ytimg.com/sb/gF3DpS9gbOw/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCPvSpLwG&sigh=rs$AOn4CLDfF5KZ_DUOo0I0SjT6wyGyarN_KA",
+      "source_page": "https://www.youtube.com/watch?v=gF3DpS9gbOw",
+      "source_author": "TheRazoredEdge; actual Gears of War 4 gameplay uploaded 2016-11-07",
+      "source_type": "secondary_gameplay_public_storyboard",
+      "view": "3x3 public native storyboard, 320x180 tiles, 5-second interval, first sheet; some rear standing/running views",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": false,
+      "repository_source_sha256_verified": true,
+      "qualification": "Same 2016 base variant; rough rear silhouette and vest/trouser proportions only. Individual tiles are small, dark and motion-softened; no full-detail turnaround."
+    }
+  ],
+  "reference_inputs": [
+    {
+      "file_name": "gary_g4_wiki_screenshot.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_g4_wiki_screenshot.png",
+      "bytes": 132914,
+      "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+      "dimensions": [
+        701,
+        969
+      ],
+      "mode": "RGB",
+      "format": "WEBP",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v21/gary_g4_wiki_screenshot.png",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338",
+      "source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+      "source_author": "Gears of War Wiki; underlying game render The Coalition",
+      "source_type": "secondary_wiki_render_of_game_character",
+      "view": "Front three-quarter head through upper thighs, relaxed empty hands; no lower legs",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": true,
+      "repository_source_sha256_verified": true,
+      "qualification": "Reused V21 bytes; identity and upper-body costume reference only."
+    },
+    {
+      "file_name": "gary_teaser_2.6s.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_teaser_2.6s.png",
+      "bytes": 978862,
+      "sha256": "7055d768f9f99d4dc8ecf989386f31a2da671a6c1c3b6294a756b3358f4b51ad",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "format": "PNG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v22/gary_g4_teaser_2p6s.png",
+      "url": "https://attachments-cdn-s.coub.com/coub_storage/coub/simple/cw_file/180f8d54ca3/4a01c6f165213c71131be/muted_mp4_big_size_1484759174_muted_big.mp4",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein; excerpt of The Coalition Gears of War 4 Tenth Anniversary teaser",
+      "source_type": "secondary_trailer_excerpt_native_frame",
+      "source_video_sha256": "dcee2d94904653f7841dada0690ba0f9de8f3278200e8d36ed7f37704726952d",
+      "source_video_bytes": 4255273,
+      "source_time_seconds": 2.6,
+      "extraction": "ffmpeg native-resolution decoded frame, no crop, resize, color change, enhancement or compositing",
+      "view": "Gary at center-right behind the foreground creature; both dark boot outlines are visible, one partially occluded; low-resolution figure",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": false,
+      "repository_source_sha256_verified": true,
+      "qualification": "New timestamp in an already known teaser; improves footwear silhouette evidence, does not certify fine seams, soles or complete trouser geometry."
+    },
+    {
+      "file_name": "gary_storyboard_level3_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/gary_storyboard_level3_M0.jpg",
+      "bytes": 45907,
+      "sha256": "0285183e1a90605843a83e7a05213c57407ebb667ec4a95c23e358feed08964a",
+      "dimensions": [
+        960,
+        540
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v22/gary_g4_gameplay_storyboard_m0.jpg",
+      "url": "https://i.ytimg.com/sb/gF3DpS9gbOw/storyboard3_L3/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCPvSpLwG&sigh=rs$AOn4CLDfF5KZ_DUOo0I0SjT6wyGyarN_KA",
+      "source_page": "https://www.youtube.com/watch?v=gF3DpS9gbOw",
+      "source_author": "TheRazoredEdge; actual Gears of War 4 gameplay uploaded 2016-11-07",
+      "source_type": "secondary_gameplay_public_storyboard",
+      "view": "3x3 public native storyboard, 320x180 tiles, 5-second interval, first sheet; some rear standing/running views",
+      "complete_body_including_feet": false,
+      "visual_reference_used": true,
+      "reused_visual_evidence": false,
+      "repository_source_sha256_verified": true,
+      "qualification": "Same 2016 base variant; rough rear silhouette and vest/trouser proportions only. Individual tiles are small, dark and motion-softened; no full-detail turnaround."
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "No complete high-resolution clean reference of both feet was found. New video evidence improves silhouettes, but boot seams, sole undersides, exact cuff geometry and hidden trouser areas remain interpreted.",
+    "The front source is a wiki-hosted actual-game render. The gameplay and teaser are secondary captures/reuploads, not direct production mesh data.",
+    "The chosen front three-quarter pose keeps the unseen back and most of the anatomical right-arm tattoo out of view. There is no certified back view or turnaround.",
+    "The source clothing layout is recognizable, but fur, skull-print strokes, glove details, skin texture, cuffs and boot shapes are not pixel-identical.",
+    "The framing correction changes small surface details; it is a candidate reference, not a 1:1 or animation-ready asset."
+  ],
+  "previous_attempt": {
+    "pass": "V21",
+    "record_path": "data/generation_v21/gary_carmine_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "historical_generation_refusal_retried": false,
+  "quality_state": "manual_validation_required",
+  "rejected_candidates": [
+    {
+      "path": "rejected_candidates/characters_v22/gary_carmine_initial_padding.png",
+      "sha256": "e20a6deecb2a657b6fffa5f8ed8705b6debce84e0bf92121de47324d69fc6a0f",
+      "reason": "Initial full figure has only 46px top and31px bottom clearance; retained unchanged after one framing correction."
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-982796d1-deee-4865-9621-381ff6ae2858.png",
+  "sha256": "5058d8c65e16416dc1edad4e87889b2ebaf2069cab2724023b0cb6521b857b54",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 1565518,
+  "image_metadata": {
+    "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-982796d1-deee-4865-9621-381ff6ae2858.png",
+    "sha256": "5058d8c65e16416dc1edad4e87889b2ebaf2069cab2724023b0cb6521b857b54",
+    "size_bytes": 1565518,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.7776934305826823,
+      "opaque_fraction": 0.0,
+      "near_opaque_fraction_alpha_ge_240": 0.20797030131022134,
+      "faint_alpha_1_to_15_fraction": 0.009335199991861979,
+      "bbox_alpha_ge_1": [
+        41,
+        119,
+        962,
+        1424
+      ],
+      "bbox_alpha_ge_16": [
+        262,
+        170,
+        738,
+        1417
+      ],
+      "bbox_alpha_ge_128": [
+        263,
+        171,
+        737,
+        1416
+      ],
+      "bbox_alpha_ge_240": [
+        264,
+        172,
+        737,
+        1415
+      ],
+      "subject_margins_ltrb_px": [
+        263,
+        171,
+        287,
+        120
+      ]
+    },
+    "has_transparency": true
+  },
+  "new_evidence": [
+    "New native teaser frame at2.6s shows the outlines of both boots with partial occlusion.",
+    "A public storyboard from actual 2016 Gary gameplay provides additional small rear silhouette views."
+  ],
+  "notes": [
+    "One native generation and one targeted framing correction; both outputs retained unchanged.",
+    "No pixels of the native final or input references were modified by scripts.",
+    "Lower-body fine details remain explicitly interpretive; assigned image does not establish canonical fidelity."
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "inspection_method": "Native imagegen result plus read-only Pillow alpha metrics and Canvas rendering on light/dark/checker backgrounds",
+    "subject": "Fur-lined trapper hat, blue goggles, skull face covering, blue sleeveless vest, black shirt, diagonal three-panel cyan strap, anatomical left armband, gloves, dark trousers and pale-cuffed dark boots.",
+    "framing": {
+      "subject_bbox_alpha_ge_128": [
+        263,
+        171,
+        737,
+        1416
+      ],
+      "margins_ltrb_px": [
+        263,
+        171,
+        287,
+        120
+      ],
+      "complete_figure_visible": true
+    },
+    "transparency": {
+      "native_alpha_min": 0,
+      "native_alpha_max": 254,
+      "fully_transparent_fraction": 0.7776934305826823,
+      "faint_alpha_1_to_15_fraction": 0.009335199991861979
+    },
+    "reference_pixels_modified": false,
+    "output_pixels_modified": false,
+    "fidelity_1to1_certified": false,
+    "production_ready": false,
+    "canvas_alpha_review": {
+      "repository_path": "docs/qa_v22/characters/gary_alpha_review.png",
+      "sha256": "0c18bfb6839cf4b23742ae206e48131ce42777125459da1093f635132ab8455f",
+      "render_method": "Canvas2D @napi-rs/canvas draws unchanged native PNG on light/dark/checker backgrounds; no asset editing",
+      "visually_inspected": true,
+      "visual_result": "Figure readable with complete hands and boots, no large opaque background or halo; fine low-alpha residue remains numerically."
+    },
+    "remaining_checks": [
+      "No complete high-resolution clean reference of both feet was found. New video evidence improves silhouettes, but boot seams, sole undersides, exact cuff geometry and hidden trouser areas remain interpreted.",
+      "The front source is a wiki-hosted actual-game render. The gameplay and teaser are secondary captures/reuploads, not direct production mesh data.",
+      "The chosen front three-quarter pose keeps the unseen back and most of the anatomical right-arm tattoo out of view. There is no certified back view or turnaround.",
+      "The source clothing layout is recognizable, but fur, skull-print strokes, glove details, skin texture, cuffs and boot shapes are not pixel-identical.",
+      "The framing correction changes small surface details; it is a candidate reference, not a 1:1 or animation-ready asset."
+    ],
+    "independent_review": {
+      "reviewer": "/root/v22_costumes",
+      "review_date": "2026-12-14",
+      "result": "acceptable_static_candidate_with_reservations",
+      "reference_images": [
+        "production/reference_inputs/v21/gary_g4_wiki_screenshot.png",
+        "production/reference_inputs/v22/gary_g4_teaser_2p6s.png"
+      ],
+      "review_image": "docs/qa_v22/characters/gary_alpha_review.png",
+      "positive_findings": [
+        "Recognizable trapper hat/ear flaps, blue goggles, skull face covering, sleeveless vest, three cyan panels on diagonal strap, armband and gloves.",
+        "Complete silhouette and clear margins on light/dark/checker backgrounds; no disturbing halo."
+      ],
+      "remaining_fidelity_limits": [
+        "Skull drawing is simplified.",
+        "Fur is slightly browner.",
+        "Pale lower-trouser cuffs are much clearer in the candidate than the distant game frame establishes.",
+        "Boot geometry remains interpretive.",
+        "Pose is close to frontal; the sideways orientation is weak."
+      ],
+      "required_corrections": [],
+      "fidelity_1to1_certified": false
+    },
+    "root_alpha_review": {
+      "reviewer": "/root",
+      "result": "Complete silhouette, hands and feet within the frame, no disturbing solid background across three review backgrounds",
+      "review_image": "docs/qa_v22/characters/gary_alpha_review.png",
+      "fidelity_1to1_certified": false
+    }
+  },
+  "reference_availability": "partial_game_views_combined_with_documented_lower_body_interpretation",
+  "source_urls": [
+    "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+    "https://coub.com/view/orrzi",
+    "https://www.youtube.com/watch?v=gF3DpS9gbOw"
+  ],
+  "web_corroboration": [
+    {
+      "url": "https://news.xbox.com/en-us/2016/11/04/celebrating-10-years-of-gears/amp/",
+      "author": "Liam Ashley, The Coalition / Xbox Wire",
+      "role": "Primary announcement confirms exact 2016 Gary anniversary appearance and teaser; no footwear detail inferred from prose",
+      "web_ref": "turn984035144view1"
+    }
+  ],
+  "preservation": {
+    "asset_saved": true,
+    "method": "copyfile",
+    "native_output_retained": true,
+    "source_pixels_modified": false,
+    "output_pixels_modified": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/characters_v22/gary_carmine_initial_padding.png",
+      "sha256": "e20a6deecb2a657b6fffa5f8ed8705b6debce84e0bf92121de47324d69fc6a0f",
+      "reason": "Initial insufficient vertical padding"
+    }
+  ]
+}

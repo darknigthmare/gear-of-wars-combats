@@ -1,0 +1,98 @@
+{
+  "id": "gary_carmine",
+  "subject_id": "gary_carmine",
+  "name": "Gary Carmine",
+  "category": "character",
+  "source_game": "Gears of War 4",
+  "variant": "Gears of War 4",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "The clear 701x969 render is cropped at upper thighs. Knees, lower legs, boots, soles and whole back remain unverified.",
+    "The current wiki infobox is explicitly Gary Carmine Gears 5; it was excluded as a G4 target reference.",
+    "Wiki text mentions right-bicep tattoo and jacket-back lettering, but those details are not visually resolved in the selected images and must not be invented from prose.",
+    "No complete final G4 model reference was established in this pass; do not generate a purported 1:1 fullbody from the partial torso."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v17/gary_carmine_record.json",
+    "record_sha256": "87c927796aeabeb558c8cebcbd14074249388e55cd7a1f4bbe4776a5207ea893",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel : les vues partielles documentent la recherche sans fabriquer les détails cachés."
+  ],
+  "character_id": "gary_carmine",
+  "source_review": "docs/references/characters_review_v18.json",
+  "source_urls": [
+    "https://news.xbox.com/en-us/2016/11/04/celebrating-10-years-of-gears/amp/"
+  ],
+  "reference_availability": "research_pending_lower_body_and_back",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "The clear 701x969 render is cropped at upper thighs. Knees, lower legs, boots, soles and whole back remain unverified.",
+      "The current wiki infobox is explicitly Gary Carmine Gears 5; it was excluded as a G4 target reference.",
+      "Wiki text mentions right-bicep tattoo and jacket-back lettering, but those details are not visually resolved in the selected images and must not be invented from prose.",
+      "No complete final G4 model reference was established in this pass; do not generate a purported 1:1 fullbody from the partial torso."
+    ]
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/gary_g4_official_anniversary.jpg",
+      "file_name": "gary_g4_official_anniversary.jpg",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/10YOG_Wire_300-small-1.jpg",
+      "source_type": "primary_publisher_marketing",
+      "retrieval_date": "2026-12-14",
+      "sha256": "3feffc38db4fa47060b41fa61989eed13858ce3b93753d840bc8804a2880e149",
+      "bytes": 88499,
+      "dimensions": [
+        300,
+        300
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "300px promotion: head, upper torso and arms; waist hidden by weapon/branding",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": true,
+      "url": "https://xboxwire.thesourcemediaassets.com/sites/2/10YOG_Wire_300-small-1.jpg"
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/gary_carmine_g4_secondary_torso.png",
+      "file_name": "gary_carmine_g4_secondary_torso.png",
+      "image_url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338",
+      "source_type": "secondary_wiki_game_render",
+      "retrieval_date": "2026-12-14",
+      "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+      "bytes": 132914,
+      "dimensions": [
+        701,
+        969
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Head to upper thighs, clear hands and chest straps; no knees, boots or back",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338"
+    }
+  ]
+}

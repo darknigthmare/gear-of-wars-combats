@@ -22,6 +22,7 @@ DATE = "2026-11-20"
 CATALOG_CATEGORIES = (("characters", "character"), ("costumes", "costume"),
                       ("bosses", "boss"), ("stages", "stage"),
                       ("projectiles", "projectile"))
+STAGE_LAYER_ROLES = ("far", "horizon", "architecture", "mid", "floor", "foreground")
 
 
 def read_json(path: Path):
@@ -31,6 +32,16 @@ def read_json(path: Path):
 def write_json(path: Path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def generation_record_hashes() -> dict[str, str]:
+    """Index every journal, including older list-shaped records and failed attempts."""
+    return {
+        path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+        for directory in sorted((ROOT / "data").glob("generation_v*"))
+        if re.fullmatch(r"generation_v[1-9]\d*", directory.name)
+        for path in sorted(directory.glob("*.json"))
+    }
 
 
 def record_date(record: dict) -> str | None:
@@ -242,6 +253,15 @@ def collect_assets(registry: dict, roster: list[dict], catalog: dict | None = No
                 "variant_relation": record.get("variant_relation", "target_version_candidate"),
                 "selection_priority": record.get("selection_priority", 30 + generation),
             }
+            if seeds[relative_asset]["purpose"] == "stage_layer":
+                if category != "stage" or record.get("layer_role") not in STAGE_LAYER_ROLES:
+                    raise ValueError(f"Invalid stage layer category or role: {relative_record}")
+                if not isinstance(record.get("composition_id"), str) or not record["composition_id"].strip():
+                    raise ValueError(f"Stage layer requires a composition_id: {relative_record}")
+                for field in ("layer_id", "layer_role", "composition_id", "z", "parallax_x", "parallax_y",
+                              "logical_canvas", "floor_anchor_y", "source_master_path", "registration_offset_y"):
+                    if field in record:
+                        seeds[relative_asset][field] = deepcopy(record[field])
     # Never silently omit a newly copied PNG that has not received its result JSON.
     for path in sorted((ROOT / "assets").rglob("*.png")):
         relative = str(path.relative_to(ROOT))
@@ -354,9 +374,37 @@ def relation_for(asset: dict, category: str) -> str:
 def select_reference(assets: list[dict]):
     # A copied PNG is a physical file, but cannot satisfy a catalog identity
     # until a provenance record establishes which edition and subject it is.
-    eligible = [a for a in assets if a["purpose"] != "presentation"
+    eligible = [a for a in assets if a["purpose"] not in ("presentation", "stage_layer")
                 and a.get("quality_state") != "metadata_pending"]
     return max(eligible, key=lambda a: (a["selection_priority"], a["path"]), default=None)
+
+
+def stage_layer_coverage(assets: list[dict]) -> dict:
+    """Count distinct roles from one composition, without promoting them to a master."""
+    groups = {}
+    for asset in assets:
+        if asset.get("purpose") != "stage_layer" or asset.get("quality_state") == "metadata_pending":
+            continue
+        role = asset.get("layer_role")
+        composition = asset.get("composition_id")
+        if role not in STAGE_LAYER_ROLES or not composition:
+            continue
+        roles = groups.setdefault(composition, {})
+        previous = roles.get(role)
+        if previous is None or (asset["selection_priority"], asset["path"]) > (previous["selection_priority"], previous["path"]):
+            roles[role] = asset
+    chosen = max(groups, key=lambda key: (len(groups[key]) == len(STAGE_LAYER_ROLES),
+                                          max(a["selection_priority"] for a in groups[key].values()),
+                                          len(groups[key]), key), default=None)
+    roles = groups.get(chosen, {})
+    layers = [{"role": role, "asset_id": roles[role]["asset_id"], "path": roles[role]["path"],
+               **({"registration_offset_y": roles[role]["registration_offset_y"]}
+                  if roles[role].get("registration_offset_y") else {})}
+              for role in STAGE_LAYER_ROLES if role in roles]
+    return {"parallax_composition_id": chosen, "parallax_layers": layers,
+            "parallax_layer_count": len(layers),
+            "parallax_status": "separate_layers_complete_candidate" if len(layers) == len(STAGE_LAYER_ROLES)
+            else "separate_layers_partial_candidate" if layers else "separate_layers_not_validated"}
 
 
 def make_coverage(rows, category, assets, attempts):
@@ -393,7 +441,7 @@ def make_coverage(rows, category, assets, attempts):
             "last_generation_attempt": last,
         }
         if category == "stage":
-            entry["parallax_status"] = "separate_layers_not_validated"
+            entry.update(stage_layer_coverage(references))
         if category == "projectile":
             entry["weapon_id"] = row.get("weapon_id")
             entry["source_weapon"] = row.get("source_weapon")
@@ -576,7 +624,9 @@ Les anciennes passes ont été réunies avec les nouvelles sorties réellement p
 | PNG actifs classés comme costumes | {totals['costume_png_files']} |
 | Boss avec une référence | {totals['bosses_with_reference']} / {totals['boss_catalog_entries']} |
 | Fiches d’arènes associées à un master | {totals['stages_with_reference']} / {totals['stage_catalog_entries']} |
-| Masters de décor, Ephyra complémentaire inclus | {totals['stage_png_files']} |
+| Masters de décor, Ephyra complémentaire inclus | {totals['stage_master_png_files']} |
+| Calques de décor indépendants | {totals['stage_layer_png_files']} |
+| Arènes avec six rôles de calque candidats dans une composition | {totals['stages_with_six_layer_candidates']} |
 | Projectiles avec une référence statique | {totals['projectiles_with_reference']} / {totals['projectile_catalog_entries']} |
 | PNG actifs de projectiles | {totals['projectile_png_files']} |
 | PNG actifs uniques | {totals['active_png_files']} |
@@ -655,8 +705,17 @@ def build_inventory(*, report_suffix: str | None = None):
     registry = read_json(ROOT / "production/asset_registry.json")
     roster = read_json(ROOT / "data/roster.json")
     catalog = load_production_catalog(roster)
+    # Keep every input journal independently of the per-subject display choice.
+    generation_records = generation_record_hashes()
     assets, archived, attempts, warnings = collect_assets(registry, roster, catalog)
-    snapshot_date = max([DATE] + [attempt["pass_date"] for attempt in attempts.values() if attempt.get("pass_date")])
+    # A non-last layer can be revised on a later day than the displayed attempt.
+    record_dates = [DATE]
+    for relative in generation_records:
+        record = read_json(ROOT / relative)
+        pass_date = record_date(record) if isinstance(record, dict) else None
+        if pass_date:
+            record_dates.append(pass_date)
+    snapshot_date = max(record_dates)
     if report_suffix is None:
         # The manifest wrapper also calls this function without arguments.
         # Keep an existing versioned report, or version a newer same-day pass.
@@ -722,6 +781,9 @@ def build_inventory(*, report_suffix: str | None = None):
         "boss_png_files": sum(a["category"] == "boss" for a in assets),
         "stage_catalog_entries": len(stages), "stages_with_reference": sum(c["has_visual_reference"] for c in stages),
         "stage_png_files": sum(a["category"] == "stage" for a in assets),
+        "stage_master_png_files": sum(a["category"] == "stage" and a["purpose"] != "stage_layer" for a in assets),
+        "stage_layer_png_files": sum(a["category"] == "stage" and a["purpose"] == "stage_layer" for a in assets),
+        "stages_with_six_layer_candidates": sum(c["parallax_status"] == "separate_layers_complete_candidate" for c in stages),
         "projectile_catalog_entries": len(projectiles), "projectiles_with_reference": sum(c["has_visual_reference"] for c in projectiles),
         "projectiles_missing": sum(not c["has_visual_reference"] for c in projectiles),
         "projectile_png_files": sum(a["category"] == "projectile" for a in assets),
@@ -733,10 +795,11 @@ def build_inventory(*, report_suffix: str | None = None):
     if any(count != 1 for count in counts.values()):
         raise ValueError("Duplicate asset identifiers")
     coverage = {
-        "schema_version": "1.3", "project": "Gears of War Combats", "snapshot_date": snapshot_date,
+        "schema_version": "1.4", "project": "Gears of War Combats", "snapshot_date": snapshot_date,
         "report_path": f"docs/production/CONSOLIDATION_{snapshot_date}{'_' + report_suffix if report_suffix else ''}.md",
         "report_suffix": report_suffix,
         "generator": "src/consolidate_inventory.py", "totals": totals,
+        "generation_records": generation_records,
         "characters": characters, "production_characters": production_characters, "costumes": costumes,
         "bosses": bosses, "stages": stages, "projectiles": projectiles,
         "additional_references": additional_references,
@@ -762,7 +825,7 @@ def build_inventory(*, report_suffix: str | None = None):
         previous = old.get(asset["path"], {})
         row = dict(previous)
         row.update(id=previous.get("id", asset["asset_id"]), name=asset["name"], path=asset["path"],
-                   category={"character": "Référence de personnage", "costume": "Référence de costume", "boss": "Référence de boss", "stage": "Décor complet", "projectile": "Référence de projectile"}.get(asset["category"], "À classer"),
+                   category="Calque de décor" if asset["purpose"] == "stage_layer" else {"character": "Référence de personnage", "costume": "Référence de costume", "boss": "Référence de boss", "stage": "Décor complet", "projectile": "Référence de projectile"}.get(asset["category"], "À classer"),
                    source_game=asset["source_variant"], character_id=asset["subject_id"] if asset["category"] == "character" else asset.get("character_id"),
                    costume_id=asset.get("costume_id"), purpose=asset["purpose"],
                    subject_id=asset["subject_id"], width_px=asset["width"], height_px=asset["height"],
