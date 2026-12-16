@@ -5504,3 +5504,8 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 - [Cartes](../docs/production/FRANCHISE_MAP_RECONCILIATION_V23.md)
 - [Équipements et identités](../docs/production/FRANCHISE_EQUIPMENT_RECONCILIATION_V23.md)
 - [Campagnes, univers étendu et costumes](../docs/production/FRANCHISE_REMAINING_RECONCILIATION_V23.md)
+
+
+## Contrôle des homonymes
+
+[Registre des doublons potentiels](../docs/production/FRANCHISE_DUPLICATE_REVIEW_V23.md) : 53 groupes, 125 lignes concernées. Aucun identifiant fusionné ; le nom seul ne suffit pas à établir l’équivalence.
