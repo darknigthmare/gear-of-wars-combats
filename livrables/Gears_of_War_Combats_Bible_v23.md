@@ -5571,3 +5571,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Registre JSON des candidats d’intégration](../production/integration_candidates_v23.json) : 138 ressources, 172 fiches, SHA et tailles Git, QA en attente et chargement désactivé. Ce fichier n’est pas le manifeste runtime.
+
+
+[Validation technique du registre JSON](../production/integration_candidates_validation_v23.json) : 138 chemins, 172 IDs, 0 erreurs détectées sur les contrôles structurels et Git. Pas de validation visuelle.
