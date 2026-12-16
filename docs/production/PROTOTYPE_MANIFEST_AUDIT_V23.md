@@ -1,0 +1,97 @@
+# V23 — Audit du manifeste du prototype
+
+Vérification statique des chemins du manifeste et occurrences littérales dans app.js. Une absence littérale peut correspondre à une clé construite dynamiquement. Aucun test navigateur exécuté.
+
+| Clé | Chemin | Blob présent | Occurrence littérale app.js |
+|---|---|---|---|
+| marcus | assets/marcus_neutral_cutout.png | Oui | Oui |
+| raam | assets/characters_v5/raam_gow1_fullbody.png | Oui | Oui |
+| berserker | assets/bosses_v9/berserker_gears2006_fullbody.png | Oui | Oui |
+| king_raven | assets/bosses_v4/boss_king_raven_reference_v4.png | Oui | Oui |
+| stage | assets/stage_ephyra.png | Oui | Oui |
+| stage_gridlock_gow4_master | assets/stages_v6/gridlock_gow4_master.png | Oui | Oui |
+| stage_regency_g5_master | assets/stages_v8/regency_gears5_master.png | Oui | Oui |
+| stage_gridlock_gow4_far | assets/stage_layers_v17/stage_gridlock_gow4/far.png | Oui | Oui |
+| stage_gridlock_gow4_horizon | assets/stage_layers_v17/stage_gridlock_gow4/horizon.png | Oui | Oui |
+| stage_gridlock_gow4_architecture | assets/stage_layers_v17/stage_gridlock_gow4/architecture.png | Oui | Oui |
+| stage_gridlock_gow4_mid | assets/stage_layers_v17/stage_gridlock_gow4/mid.png | Oui | Oui |
+| stage_gridlock_gow4_floor | assets/stage_layers_v17/stage_gridlock_gow4/floor.png | Oui | Oui |
+| stage_gridlock_gow4_foreground | assets/stage_layers_v17/stage_gridlock_gow4/foreground.png | Oui | Oui |
+| stage_regency_g5_far | assets/stage_layers_v17/stage_regency_g5/far.png | Oui | Oui |
+| stage_regency_g5_horizon | assets/stage_layers_v17/stage_regency_g5/horizon.png | Oui | Oui |
+| stage_regency_g5_architecture | assets/stage_layers_v17/stage_regency_g5/architecture.png | Oui | Oui |
+| stage_regency_g5_mid | assets/stage_layers_v17/stage_regency_g5/mid.png | Oui | Oui |
+| stage_regency_g5_floor | assets/stage_layers_v17/stage_regency_g5/floor.png | Oui | Oui |
+| stage_regency_g5_foreground | assets/stage_layers_v17/stage_regency_g5/foreground.png | Oui | Oui |
+| stage_nexus_g5_master | assets/stages_v8/nexus_gears5_master.png | Oui | Oui |
+| stage_vasgar_airport_master | assets/stages_v18/vasgar_gears5_ticket_hall_master.png | Oui | Oui |
+| stage_nexus_g5_far | assets/stage_layers_v18/stage_nexus_g5/far.png | Oui | Oui |
+| stage_nexus_g5_horizon | assets/stage_layers_v18/stage_nexus_g5/horizon.png | Oui | Oui |
+| stage_nexus_g5_architecture | assets/stage_layers_v18/stage_nexus_g5/architecture.png | Oui | Oui |
+| stage_nexus_g5_mid | assets/stage_layers_v18/stage_nexus_g5/mid.png | Oui | Oui |
+| stage_nexus_g5_floor | assets/stage_layers_v18/stage_nexus_g5/floor.png | Oui | Oui |
+| stage_nexus_g5_foreground | assets/stage_layers_v18/stage_nexus_g5/foreground.png | Oui | Oui |
+| stage_vasgar_airport_far | assets/stage_layers_v18/stage_vasgar_airport/far.png | Oui | Oui |
+| stage_vasgar_airport_horizon | assets/stage_layers_v18/stage_vasgar_airport/horizon.png | Oui | Oui |
+| stage_vasgar_airport_architecture | assets/stage_layers_v18/stage_vasgar_airport/architecture.png | Oui | Oui |
+| stage_vasgar_airport_mid | assets/stage_layers_v18/stage_vasgar_airport/mid.png | Oui | Oui |
+| stage_vasgar_airport_floor | assets/stage_layers_v18/stage_vasgar_airport/floor.png | Oui | Oui |
+| stage_vasgar_airport_foreground | assets/stage_layers_v18/stage_vasgar_airport/foreground.png | Oui | Oui |
+| stage_river_g5_master | assets/stages_v9/river_gears5_tavern_master.png | Oui | Oui |
+| stage_river_g5_far | assets/stage_layers_v19/stage_river_g5/far.png | Oui | Oui |
+| stage_river_g5_horizon | assets/stage_layers_v19/stage_river_g5/horizon.png | Oui | Oui |
+| stage_river_g5_architecture | assets/stage_layers_v19/stage_river_g5/architecture.png | Oui | Oui |
+| stage_river_g5_mid | assets/stage_layers_v19/stage_river_g5/mid.png | Oui | Oui |
+| stage_river_g5_floor | assets/stage_layers_v19/stage_river_g5/floor.png | Oui | Oui |
+| stage_river_g5_foreground | assets/stage_layers_v19/stage_river_g5/foreground.png | Oui | Oui |
+| stage_tomb_g5_master | assets/stages_v10/tomb_gears5_cemetery_master.png | Oui | Oui |
+| stage_tomb_g5_far | assets/stage_layers_v19/stage_tomb_g5/far.png | Oui | Oui |
+| stage_tomb_g5_horizon | assets/stage_layers_v19/stage_tomb_g5/horizon.png | Oui | Oui |
+| stage_tomb_g5_architecture | assets/stage_layers_v19/stage_tomb_g5/architecture.png | Oui | Oui |
+| stage_tomb_g5_mid | assets/stage_layers_v19/stage_tomb_g5/mid.png | Oui | Oui |
+| stage_tomb_g5_floor | assets/stage_layers_v19/stage_tomb_g5/floor.png | Oui | Oui |
+| stage_tomb_g5_foreground | assets/stage_layers_v19/stage_tomb_g5/foreground.png | Oui | Oui |
+| stage_village_g5_master | assets/stages_v7/village_gears5_master.png | Oui | Oui |
+| stage_village_g5_far | assets/stage_layers_v20/stage_village_g5/far.png | Oui | Oui |
+| stage_village_g5_horizon | assets/stage_layers_v20/stage_village_g5/horizon.png | Oui | Oui |
+| stage_village_g5_architecture | assets/stage_layers_v20/stage_village_g5/architecture.png | Oui | Oui |
+| stage_village_g5_mid | assets/stage_layers_v20/stage_village_g5/mid.png | Oui | Oui |
+| stage_village_g5_floor | assets/stage_layers_v20/stage_village_g5/floor.png | Oui | Oui |
+| stage_village_g5_foreground | assets/stage_layers_v20/stage_village_g5/foreground.png | Oui | Oui |
+| stage_dawn_g5_master | assets/stages_v7/dawn_gears5_master.png | Oui | Oui |
+| stage_dawn_g5_far | assets/stage_layers_v20/stage_dawn_g5/far.png | Oui | Oui |
+| stage_dawn_g5_horizon | assets/stage_layers_v20/stage_dawn_g5/horizon.png | Oui | Oui |
+| stage_dawn_g5_architecture | assets/stage_layers_v20/stage_dawn_g5/architecture.png | Oui | Oui |
+| stage_dawn_g5_mid | assets/stage_layers_v20/stage_dawn_g5/mid.png | Oui | Oui |
+| stage_dawn_g5_floor | assets/stage_layers_v20/stage_dawn_g5/floor.png | Oui | Oui |
+| stage_dawn_g5_foreground | assets/stage_layers_v20/stage_dawn_g5/foreground.png | Oui | Oui |
+| stage_ritual_g5_master | assets/stages_v10/ritual_gears5_courtyard_master.png | Oui | Oui |
+| stage_ritual_g5_far | assets/stage_layers_v21/stage_ritual_g5/far.png | Oui | Oui |
+| stage_ritual_g5_horizon | assets/stage_layers_v21/stage_ritual_g5/horizon.png | Oui | Oui |
+| stage_ritual_g5_architecture | assets/stage_layers_v21/stage_ritual_g5/architecture.png | Oui | Oui |
+| stage_ritual_g5_mid | assets/stage_layers_v21/stage_ritual_g5/mid.png | Oui | Oui |
+| stage_ritual_g5_floor | assets/stage_layers_v21/stage_ritual_g5/floor.png | Oui | Oui |
+| stage_ritual_g5_foreground | assets/stage_layers_v21/stage_ritual_g5/foreground.png | Oui | Oui |
+| stage_clocktower_g5_master | assets/stages_v9/clocktower_gears5_master.png | Oui | Oui |
+| stage_clocktower_g5_far | assets/stage_layers_v21/stage_clocktower_g5/far.png | Oui | Oui |
+| stage_clocktower_g5_horizon | assets/stage_layers_v21/stage_clocktower_g5/horizon.png | Oui | Oui |
+| stage_clocktower_g5_architecture | assets/stage_layers_v21/stage_clocktower_g5/architecture.png | Oui | Oui |
+| stage_clocktower_g5_mid | assets/stage_layers_v21/stage_clocktower_g5/mid.png | Oui | Oui |
+| stage_clocktower_g5_floor | assets/stage_layers_v21/stage_clocktower_g5/floor.png | Oui | Oui |
+| stage_clocktower_g5_foreground | assets/stage_layers_v21/stage_clocktower_g5/foreground.png | Oui | Oui |
+| stage_jacinto_master | assets/stages_v10/jacinto_gears2_collapse_master.png | Oui | Oui |
+| stage_jacinto_far | assets/stage_layers_v22/stage_jacinto/far.png | Oui | Oui |
+| stage_jacinto_horizon | assets/stage_layers_v22/stage_jacinto/horizon.png | Oui | Oui |
+| stage_jacinto_architecture | assets/stage_layers_v22/stage_jacinto/architecture.png | Oui | Oui |
+| stage_jacinto_mid | assets/stage_layers_v22/stage_jacinto/mid.png | Oui | Oui |
+| stage_jacinto_floor | assets/stage_layers_v22/stage_jacinto/floor.png | Oui | Oui |
+| stage_jacinto_foreground | assets/stage_layers_v22/stage_jacinto/foreground.png | Oui | Oui |
+| stage_galangi_beach_master | assets/stages_v11/stage_galangi_beach.png | Oui | Oui |
+| stage_galangi_beach_far | assets/stage_layers_v22/stage_galangi_beach/far.png | Oui | Oui |
+| stage_galangi_beach_horizon | assets/stage_layers_v22/stage_galangi_beach/horizon.png | Oui | Oui |
+| stage_galangi_beach_architecture | assets/stage_layers_v22/stage_galangi_beach/architecture.png | Oui | Oui |
+| stage_galangi_beach_mid | assets/stage_layers_v22/stage_galangi_beach/mid.png | Oui | Oui |
+| stage_galangi_beach_floor | assets/stage_layers_v22/stage_galangi_beach/floor.png | Oui | Oui |
+| stage_galangi_beach_foreground | assets/stage_layers_v22/stage_galangi_beach/foreground.png | Oui | Oui |
+
+89 clés, 89 chemins présents, 89 occurrences littérales, 161 PNG assets hors manifeste. Hors manifeste ne signifie pas inutilisé.
