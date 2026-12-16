@@ -12,8 +12,8 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_006 | Locust — castes | Theron Sentinel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_007 | Locust — castes | Theron Elite | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_008 | Locust — castes | Palace Guard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_009 | Locust — castes | Savage Drone | — | À corroborer individuellement | Indéterminé |
-| research_010 | Locust — castes | Savage Theron | — | À corroborer individuellement | Indéterminé |
+| research_009 | Locust — castes | Savage Drone | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_010 | Locust — castes | Savage Theron | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_011 | Locust — castes | Grinder | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_012 | Locust — castes | Mauler | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_013 | Locust — castes | Butcher | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
@@ -23,12 +23,12 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_017 | Lambent | Lambent Drudge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_018 | Lambent | Lambent Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_019 | Lambent | Lambent Theron | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
-| research_020 | Lambent | Lambent Gunker | — | À corroborer individuellement | Indéterminé |
-| research_021 | Lambent | Lambent Polyp | — | À corroborer individuellement | Indéterminé |
-| research_022 | Lambent | Lambent Stalk | — | À corroborer individuellement | Indéterminé |
+| research_020 | Lambent | Lambent Gunker | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_021 | Lambent | Lambent Polyp | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_022 | Lambent | Lambent Stalk | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_023 | Lambent | Lambent Wretch | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_024 | Lambent | Lambent Bull | — | À corroborer individuellement | Indéterminé |
-| research_025 | Lambent | Lambent Dog | — | À corroborer individuellement | Indéterminé |
+| research_024 | Lambent | Lambent Bull | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_025 | Lambent | Lambent Dog | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_026 | Swarm | Imago | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_027 | Swarm | Elite Drone | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_028 | Swarm | Grenadier | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
@@ -45,7 +45,7 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_039 | Swarm | Ice Scion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_040 | Swarm | Juvie | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_041 | Swarm | Popper | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
-| research_042 | Swarm | Screamer | — | À corroborer individuellement | Indéterminé |
+| research_042 | Swarm | Screamer | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_043 | Swarm | Reject | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_044 | Swarm | Bastion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_045 | Swarm | Stump | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
@@ -58,21 +58,21 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_052 | DeeBee | Watcher | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_053 | DeeBee | Sentinel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_02_V23.md) ; à contrôler | Indéterminé |
 | research_054 | Faune et montures | Bloodmount | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_055 | Faune et montures | Digger | — | À corroborer individuellement | Indéterminé |
-| research_056 | Faune et montures | Heart Leech | — | À corroborer individuellement | Indéterminé |
+| research_055 | Faune et montures | Digger | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_056 | Faune et montures | Heart Leech | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_057 | Faune et montures | Kryll | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_058 | Faune et montures | Mangler | — | À corroborer individuellement | Indéterminé |
+| research_058 | Faune et montures | Mangler | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_059 | Faune et montures | Nemacyst | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_060 | Faune et montures | Nemacyte | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_061 | Faune et montures | Rockworm | — | À corroborer individuellement | Indéterminé |
-| research_062 | Faune et montures | Rock Shrew | — | À corroborer individuellement | Indéterminé |
+| research_061 | Faune et montures | Rockworm | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_062 | Faune et montures | Rock Shrew | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_063 | Faune et montures | Seeder | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
 | research_064 | Faune et montures | Serapede | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_01_V23.md) ; à contrôler | Indéterminé |
-| research_065 | Faune et montures | Siegebeast | — | À corroborer individuellement | Indéterminé |
-| research_066 | Faune et montures | Feral Wretch | — | À corroborer individuellement | Indéterminé |
-| research_067 | Faune et montures | Gas Barge | — | À corroborer individuellement | Indéterminé |
-| research_068 | Faune et montures | Assault Barque | — | À corroborer individuellement | Indéterminé |
-| research_069 | Faune et montures | Torture Barge | — | À corroborer individuellement | Indéterminé |
+| research_065 | Faune et montures | Siegebeast | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_066 | Faune et montures | Feral Wretch | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_067 | Faune et montures | Gas Barge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_068 | Faune et montures | Assault Barque | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
+| research_069 | Faune et montures | Torture Barge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_070 | Gears 1 | Canals | — | À corroborer individuellement | Indéterminé |
 | research_071 | Gears 1 | Clocktower | stage_clocktower_g5 | À corroborer individuellement | Indéterminé |
 | research_072 | Gears 1 | Escalation | — | À corroborer individuellement | Indéterminé |
@@ -557,3 +557,6 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 ## Suivi des preuves ennemis
 
 51 lignes reliées aux rapports de preuves secondaires 01 et 02. Les sources originales ne sont pas revérifiées dans cette passe ; aucun statut asset n’est promu.
+
+
+Lot 03 : 18 entrées supplémentaires reliées. Les 69 cibles initiales ont désormais un rapport secondaire ; les éditions et assets restent indéterminés.
