@@ -73,167 +73,167 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 | research_067 | Faune et montures | Gas Barge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_068 | Faune et montures | Assault Barque | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
 | research_069 | Faune et montures | Torture Barge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_ENEMIES_03_V23.md) ; à contrôler | Indéterminé |
-| research_070 | Gears 1 | Canals | — | À corroborer individuellement | Indéterminé |
-| research_071 | Gears 1 | Clocktower | stage_clocktower_g5 | À corroborer individuellement | Indéterminé |
-| research_072 | Gears 1 | Escalation | — | À corroborer individuellement | Indéterminé |
-| research_073 | Gears 1 | Fuel Depot | — | À corroborer individuellement | Indéterminé |
-| research_074 | Gears 1 | Gridlock | stage_gridlock_gow4 | À corroborer individuellement | Indéterminé |
-| research_075 | Gears 1 | Mansion | — | À corroborer individuellement | Indéterminé |
-| research_076 | Gears 1 | Mausoleum | — | À corroborer individuellement | Indéterminé |
-| research_077 | Gears 1 | Rooftops | — | À corroborer individuellement | Indéterminé |
-| research_078 | Gears 1 | Tyro Station | — | À corroborer individuellement | Indéterminé |
-| research_079 | Gears 1 | War Machine | — | À corroborer individuellement | Indéterminé |
-| research_080 | Gears 1 | Old Bones | — | À corroborer individuellement | Indéterminé |
-| research_081 | Gears 1 | Raven Down | — | À corroborer individuellement | Indéterminé |
-| research_082 | Gears 1 | Bullet Marsh | — | À corroborer individuellement | Indéterminé |
-| research_083 | Gears 1 | Garden | — | À corroborer individuellement | Indéterminé |
-| research_084 | Gears 1 | Process | — | À corroborer individuellement | Indéterminé |
-| research_085 | Gears 1 | Subway | — | À corroborer individuellement | Indéterminé |
-| research_086 | Gears 2 | Avalanche | — | À corroborer individuellement | Indéterminé |
-| research_087 | Gears 2 | Blood Drive | — | À corroborer individuellement | Indéterminé |
-| research_088 | Gears 2 | Day One | — | À corroborer individuellement | Indéterminé |
-| research_089 | Gears 2 | Hail | — | À corroborer individuellement | Indéterminé |
-| research_090 | Gears 2 | Jacinto | — | À corroborer individuellement | Indéterminé |
-| research_091 | Gears 2 | Pavilion | — | À corroborer individuellement | Indéterminé |
-| research_092 | Gears 2 | River | stage_river_g5 | À corroborer individuellement | Indéterminé |
-| research_093 | Gears 2 | Ruins | — | À corroborer individuellement | Indéterminé |
-| research_094 | Gears 2 | Security | — | À corroborer individuellement | Indéterminé |
-| research_095 | Gears 2 | Stasis | — | À corroborer individuellement | Indéterminé |
-| research_096 | Gears 2 | Gridlock | stage_gridlock_gow4 | À corroborer individuellement | Indéterminé |
-| research_097 | Gears 2 | Subway | — | À corroborer individuellement | Indéterminé |
-| research_098 | Gears 2 | Mansion | — | À corroborer individuellement | Indéterminé |
-| research_099 | Gears 2 | Tyro Station | — | À corroborer individuellement | Indéterminé |
-| research_100 | Gears 2 | Canals | — | À corroborer individuellement | Indéterminé |
-| research_101 | Gears 2 | Flood | — | À corroborer individuellement | Indéterminé |
-| research_102 | Gears 2 | Gold Rush | — | À corroborer individuellement | Indéterminé |
-| research_103 | Gears 2 | Fuel Station | — | À corroborer individuellement | Indéterminé |
-| research_104 | Gears 2 | Courtyard | — | À corroborer individuellement | Indéterminé |
-| research_105 | Gears 2 | Underhill | — | À corroborer individuellement | Indéterminé |
-| research_106 | Gears 2 | Grindyard | — | À corroborer individuellement | Indéterminé |
-| research_107 | Gears 2 | Fuel Depot | — | À corroborer individuellement | Indéterminé |
-| research_108 | Gears 2 | Allfathers Garden | — | À corroborer individuellement | Indéterminé |
-| research_109 | Gears 2 | Memorial | — | À corroborer individuellement | Indéterminé |
-| research_110 | Gears 2 | Sanctuary | — | À corroborer individuellement | Indéterminé |
-| research_111 | Gears 2 | War Machine | — | À corroborer individuellement | Indéterminé |
-| research_112 | Gears 2 | Highway | — | À corroborer individuellement | Indéterminé |
-| research_113 | Gears 2 | Way Station | — | À corroborer individuellement | Indéterminé |
-| research_114 | Gears 2 | Nowhere | — | À corroborer individuellement | Indéterminé |
-| research_115 | Gears 3 | Checkout | — | À corroborer individuellement | Indéterminé |
-| research_116 | Gears 3 | Drydock | — | À corroborer individuellement | Indéterminé |
-| research_117 | Gears 3 | Gridlock | stage_gridlock_gow4 | À corroborer individuellement | Indéterminé |
-| research_118 | Gears 3 | Hotel | — | À corroborer individuellement | Indéterminé |
-| research_119 | Gears 3 | Mercy | — | À corroborer individuellement | Indéterminé |
-| research_120 | Gears 3 | Old Town | — | À corroborer individuellement | Indéterminé |
-| research_121 | Gears 3 | Overpass | — | À corroborer individuellement | Indéterminé |
-| research_122 | Gears 3 | Sandbar | — | À corroborer individuellement | Indéterminé |
-| research_123 | Gears 3 | Thrashball | — | À corroborer individuellement | Indéterminé |
-| research_124 | Gears 3 | Trenches | — | À corroborer individuellement | Indéterminé |
-| research_125 | Gears 3 | Blood Drive | — | À corroborer individuellement | Indéterminé |
-| research_126 | Gears 3 | Azura | — | À corroborer individuellement | Indéterminé |
-| research_127 | Gears 3 | Rustlung | — | À corroborer individuellement | Indéterminé |
-| research_128 | Gears 3 | Bullet Marsh | — | À corroborer individuellement | Indéterminé |
-| research_129 | Gears 3 | Clocktower | stage_clocktower_g5 | À corroborer individuellement | Indéterminé |
-| research_130 | Gears 3 | Academy | — | À corroborer individuellement | Indéterminé |
-| research_131 | Gears 3 | Anvil | — | À corroborer individuellement | Indéterminé |
-| research_132 | Gears 3 | Depths | — | À corroborer individuellement | Indéterminé |
-| research_133 | Gears 3 | Escalation | — | À corroborer individuellement | Indéterminé |
-| research_134 | Gears 3 | The Slab | — | À corroborer individuellement | Indéterminé |
-| research_135 | Gears 3 | Aftermath | — | À corroborer individuellement | Indéterminé |
-| research_136 | Gears 3 | Artillery | — | À corroborer individuellement | Indéterminé |
-| research_137 | Gears 3 | Cove | — | À corroborer individuellement | Indéterminé |
-| research_138 | Gears 3 | Jacinto | — | À corroborer individuellement | Indéterminé |
-| research_139 | Gears 3 | Raven Down | — | À corroborer individuellement | Indéterminé |
-| research_140 | Judgment | Estate | — | À corroborer individuellement | Indéterminé |
-| research_141 | Judgment | Gondola | — | À corroborer individuellement | Indéterminé |
-| research_142 | Judgment | Island | — | À corroborer individuellement | Indéterminé |
-| research_143 | Judgment | Junkyard | — | À corroborer individuellement | Indéterminé |
-| research_144 | Judgment | Library | — | À corroborer individuellement | Indéterminé |
-| research_145 | Judgment | Rig | — | À corroborer individuellement | Indéterminé |
-| research_146 | Judgment | Skyline | — | À corroborer individuellement | Indéterminé |
-| research_147 | Judgment | Streets | — | À corroborer individuellement | Indéterminé |
-| research_148 | Judgment | Blood Drive | — | À corroborer individuellement | Indéterminé |
-| research_149 | Judgment | Boneyard | — | À corroborer individuellement | Indéterminé |
-| research_150 | Judgment | Terminal | — | À corroborer individuellement | Indéterminé |
-| research_151 | Judgment | Checkout | — | À corroborer individuellement | Indéterminé |
-| research_152 | Judgment | Lost City | — | À corroborer individuellement | Indéterminé |
-| research_153 | Judgment | Museum | — | À corroborer individuellement | Indéterminé |
-| research_154 | Judgment | Ward | — | À corroborer individuellement | Indéterminé |
-| research_155 | Judgment | Dreadnought | — | À corroborer individuellement | Indéterminé |
-| research_156 | Judgment | Haven | — | À corroborer individuellement | Indéterminé |
-| research_157 | Gears 4 | Dam | — | À corroborer individuellement | Indéterminé |
-| research_158 | Gears 4 | Fallout | — | À corroborer individuellement | Indéterminé |
-| research_159 | Gears 4 | Forge | — | À corroborer individuellement | Indéterminé |
-| research_160 | Gears 4 | Foundation | — | À corroborer individuellement | Indéterminé |
-| research_161 | Gears 4 | Gridlock | stage_gridlock_gow4 | À corroborer individuellement | Indéterminé |
-| research_162 | Gears 4 | Harbor | — | À corroborer individuellement | Indéterminé |
-| research_163 | Gears 4 | Impact | — | À corroborer individuellement | Indéterminé |
-| research_164 | Gears 4 | Lift | — | À corroborer individuellement | Indéterminé |
-| research_165 | Gears 4 | Reclaimed | — | À corroborer individuellement | Indéterminé |
-| research_166 | Gears 4 | Relic | — | À corroborer individuellement | Indéterminé |
-| research_167 | Gears 4 | Avalanche | — | À corroborer individuellement | Indéterminé |
-| research_168 | Gears 4 | Blood Drive | — | À corroborer individuellement | Indéterminé |
-| research_169 | Gears 4 | Canals | — | À corroborer individuellement | Indéterminé |
-| research_170 | Gears 4 | Checkout | — | À corroborer individuellement | Indéterminé |
-| research_171 | Gears 4 | Clocktower | stage_clocktower_g5 | À corroborer individuellement | Indéterminé |
-| research_172 | Gears 4 | Dawn | stage_dawn_g5 | À corroborer individuellement | Indéterminé |
-| research_173 | Gears 4 | Diner | — | À corroborer individuellement | Indéterminé |
-| research_174 | Gears 4 | Drydock | — | À corroborer individuellement | Indéterminé |
-| research_175 | Gears 4 | Forge Blitz | — | À corroborer individuellement | Indéterminé |
-| research_176 | Gears 4 | Fuel Depot | — | À corroborer individuellement | Indéterminé |
-| research_177 | Gears 4 | Glory | — | À corroborer individuellement | Indéterminé |
-| research_178 | Gears 4 | Harbor Haze | — | À corroborer individuellement | Indéterminé |
-| research_179 | Gears 4 | Hotel | — | À corroborer individuellement | Indéterminé |
-| research_180 | Gears 4 | Impact Dark | — | À corroborer individuellement | Indéterminé |
-| research_181 | Gears 4 | Lift Apex | — | À corroborer individuellement | Indéterminé |
-| research_182 | Gears 4 | Mercy | — | À corroborer individuellement | Indéterminé |
-| research_183 | Gears 4 | Old Town | — | À corroborer individuellement | Indéterminé |
-| research_184 | Gears 4 | Raven Down | — | À corroborer individuellement | Indéterminé |
-| research_185 | Gears 4 | Reclaimed Windflare | — | À corroborer individuellement | Indéterminé |
-| research_186 | Gears 4 | Rustlung | — | À corroborer individuellement | Indéterminé |
-| research_187 | Gears 4 | Security | — | À corroborer individuellement | Indéterminé |
-| research_188 | Gears 4 | Speyer | — | À corroborer individuellement | Indéterminé |
-| research_189 | Gears 4 | The Slab | — | À corroborer individuellement | Indéterminé |
-| research_190 | Gears 4 | War Machine | — | À corroborer individuellement | Indéterminé |
-| research_191 | Gears 5 | Asylum | — | À corroborer individuellement | Indéterminé |
-| research_192 | Gears 5 | Bunker | — | À corroborer individuellement | Indéterminé |
-| research_193 | Gears 5 | District | — | À corroborer individuellement | Indéterminé |
-| research_194 | Gears 5 | Exhibit | — | À corroborer individuellement | Indéterminé |
-| research_195 | Gears 5 | Foundation | — | À corroborer individuellement | Indéterminé |
-| research_196 | Gears 5 | Icebound | — | À corroborer individuellement | Indéterminé |
-| research_197 | Gears 5 | Training Grounds | — | À corroborer individuellement | Indéterminé |
-| research_198 | Gears 5 | Vasgar | — | À corroborer individuellement | Indéterminé |
-| research_199 | Gears 5 | Dam | — | À corroborer individuellement | Indéterminé |
-| research_200 | Gears 5 | Forge | — | À corroborer individuellement | Indéterminé |
-| research_201 | Gears 5 | Harbor | — | À corroborer individuellement | Indéterminé |
-| research_202 | Gears 5 | Reclaimed | — | À corroborer individuellement | Indéterminé |
-| research_203 | Gears 5 | Allfathers Arena | — | À corroborer individuellement | Indéterminé |
-| research_204 | Gears 5 | Blood Drive | — | À corroborer individuellement | Indéterminé |
-| research_205 | Gears 5 | Canals | — | À corroborer individuellement | Indéterminé |
-| research_206 | Gears 5 | Checkout | — | À corroborer individuellement | Indéterminé |
-| research_207 | Gears 5 | Clocktower | stage_clocktower_g5 | À corroborer individuellement | Indéterminé |
-| research_208 | Gears 5 | Dawn | stage_dawn_g5 | À corroborer individuellement | Indéterminé |
-| research_209 | Gears 5 | Ephyra | stage_ephyra | À corroborer individuellement | Indéterminé |
-| research_210 | Gears 5 | Gridlock | stage_gridlock_gow4 | À corroborer individuellement | Indéterminé |
-| research_211 | Gears 5 | Lift | — | À corroborer individuellement | Indéterminé |
-| research_212 | Gears 5 | Mercy | — | À corroborer individuellement | Indéterminé |
-| research_213 | Gears 5 | Nexus | stage_nexus_g5 | À corroborer individuellement | Indéterminé |
-| research_214 | Gears 5 | Pahanu | — | À corroborer individuellement | Indéterminé |
-| research_215 | Gears 5 | Reactor | — | À corroborer individuellement | Indéterminé |
-| research_216 | Gears 5 | Regency | stage_regency_g5 | À corroborer individuellement | Indéterminé |
-| research_217 | Gears 5 | Ritual | stage_ritual_g5 | À corroborer individuellement | Indéterminé |
-| research_218 | Gears 5 | River | stage_river_g5 | À corroborer individuellement | Indéterminé |
-| research_219 | Gears 5 | Speyer | — | À corroborer individuellement | Indéterminé |
-| research_220 | Gears 5 | Tomb | stage_tomb_g5 | À corroborer individuellement | Indéterminé |
-| research_221 | Gears 5 | Village | stage_village_g5 | À corroborer individuellement | Indéterminé |
-| research_222 | Gears 5 Escape | The Descent | — | À corroborer individuellement | Indéterminé |
-| research_223 | Gears 5 Escape | The Gauntlet | — | À corroborer individuellement | Indéterminé |
-| research_224 | Gears 5 Escape | The Hive | — | À corroborer individuellement | Indéterminé |
-| research_225 | Gears 5 Escape | The Mines | — | À corroborer individuellement | Indéterminé |
-| research_226 | Gears 5 Escape | The Hunters | — | À corroborer individuellement | Indéterminé |
-| research_227 | Gears 5 Escape | The Surge | — | À corroborer individuellement | Indéterminé |
-| research_228 | Gears 5 Escape | The Wanderer | — | À corroborer individuellement | Indéterminé |
-| research_229 | Gears 5 Escape | Venom Run | — | À corroborer individuellement | Indéterminé |
-| research_230 | Gears 5 Escape | The Labyrinth | — | À corroborer individuellement | Indéterminé |
+| research_070 | Gears 1 | Canals | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_071 | Gears 1 | Clocktower | stage_clocktower_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_072 | Gears 1 | Escalation | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_073 | Gears 1 | Fuel Depot | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_074 | Gears 1 | Gridlock | stage_gridlock_gow4 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_075 | Gears 1 | Mansion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_076 | Gears 1 | Mausoleum | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_077 | Gears 1 | Rooftops | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_078 | Gears 1 | Tyro Station | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_079 | Gears 1 | War Machine | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_080 | Gears 1 | Old Bones | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_081 | Gears 1 | Raven Down | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_082 | Gears 1 | Bullet Marsh | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_083 | Gears 1 | Garden | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_084 | Gears 1 | Process | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_085 | Gears 1 | Subway | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_086 | Gears 2 | Avalanche | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_087 | Gears 2 | Blood Drive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_088 | Gears 2 | Day One | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_089 | Gears 2 | Hail | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_090 | Gears 2 | Jacinto | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_091 | Gears 2 | Pavilion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_092 | Gears 2 | River | stage_river_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_093 | Gears 2 | Ruins | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_094 | Gears 2 | Security | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_095 | Gears 2 | Stasis | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_096 | Gears 2 | Gridlock | stage_gridlock_gow4 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_097 | Gears 2 | Subway | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_098 | Gears 2 | Mansion | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_099 | Gears 2 | Tyro Station | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_100 | Gears 2 | Canals | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_101 | Gears 2 | Flood | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_102 | Gears 2 | Gold Rush | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_103 | Gears 2 | Fuel Station | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_104 | Gears 2 | Courtyard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_105 | Gears 2 | Underhill | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_106 | Gears 2 | Grindyard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_107 | Gears 2 | Fuel Depot | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_108 | Gears 2 | Allfathers Garden | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_109 | Gears 2 | Memorial | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_110 | Gears 2 | Sanctuary | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_111 | Gears 2 | War Machine | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_112 | Gears 2 | Highway | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_113 | Gears 2 | Way Station | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_114 | Gears 2 | Nowhere | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_115 | Gears 3 | Checkout | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_116 | Gears 3 | Drydock | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_117 | Gears 3 | Gridlock | stage_gridlock_gow4 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_118 | Gears 3 | Hotel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_119 | Gears 3 | Mercy | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_120 | Gears 3 | Old Town | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_121 | Gears 3 | Overpass | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_122 | Gears 3 | Sandbar | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_123 | Gears 3 | Thrashball | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_124 | Gears 3 | Trenches | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_125 | Gears 3 | Blood Drive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_126 | Gears 3 | Azura | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_127 | Gears 3 | Rustlung | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_128 | Gears 3 | Bullet Marsh | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_129 | Gears 3 | Clocktower | stage_clocktower_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_130 | Gears 3 | Academy | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_131 | Gears 3 | Anvil | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_132 | Gears 3 | Depths | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_133 | Gears 3 | Escalation | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_134 | Gears 3 | The Slab | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_135 | Gears 3 | Aftermath | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_136 | Gears 3 | Artillery | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_137 | Gears 3 | Cove | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_138 | Gears 3 | Jacinto | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_139 | Gears 3 | Raven Down | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_140 | Judgment | Estate | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_141 | Judgment | Gondola | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_142 | Judgment | Island | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_143 | Judgment | Junkyard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_144 | Judgment | Library | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_145 | Judgment | Rig | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_146 | Judgment | Skyline | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_147 | Judgment | Streets | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_148 | Judgment | Blood Drive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_149 | Judgment | Boneyard | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_150 | Judgment | Terminal | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_151 | Judgment | Checkout | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_152 | Judgment | Lost City | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_153 | Judgment | Museum | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_154 | Judgment | Ward | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_155 | Judgment | Dreadnought | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_156 | Judgment | Haven | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_157 | Gears 4 | Dam | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_158 | Gears 4 | Fallout | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_159 | Gears 4 | Forge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_160 | Gears 4 | Foundation | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_161 | Gears 4 | Gridlock | stage_gridlock_gow4 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_162 | Gears 4 | Harbor | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_163 | Gears 4 | Impact | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_164 | Gears 4 | Lift | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_165 | Gears 4 | Reclaimed | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_166 | Gears 4 | Relic | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_167 | Gears 4 | Avalanche | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_168 | Gears 4 | Blood Drive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_169 | Gears 4 | Canals | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_170 | Gears 4 | Checkout | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_171 | Gears 4 | Clocktower | stage_clocktower_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_172 | Gears 4 | Dawn | stage_dawn_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_173 | Gears 4 | Diner | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_174 | Gears 4 | Drydock | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_175 | Gears 4 | Forge Blitz | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_176 | Gears 4 | Fuel Depot | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_177 | Gears 4 | Glory | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_178 | Gears 4 | Harbor Haze | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_179 | Gears 4 | Hotel | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_180 | Gears 4 | Impact Dark | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_181 | Gears 4 | Lift Apex | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_182 | Gears 4 | Mercy | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_183 | Gears 4 | Old Town | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_184 | Gears 4 | Raven Down | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_185 | Gears 4 | Reclaimed Windflare | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_186 | Gears 4 | Rustlung | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_187 | Gears 4 | Security | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_188 | Gears 4 | Speyer | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_189 | Gears 4 | The Slab | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_190 | Gears 4 | War Machine | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_191 | Gears 5 | Asylum | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_192 | Gears 5 | Bunker | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_193 | Gears 5 | District | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_194 | Gears 5 | Exhibit | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_195 | Gears 5 | Foundation | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_196 | Gears 5 | Icebound | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_197 | Gears 5 | Training Grounds | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_198 | Gears 5 | Vasgar | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_199 | Gears 5 | Dam | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_200 | Gears 5 | Forge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_201 | Gears 5 | Harbor | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_202 | Gears 5 | Reclaimed | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_203 | Gears 5 | Allfathers Arena | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_204 | Gears 5 | Blood Drive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_205 | Gears 5 | Canals | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_206 | Gears 5 | Checkout | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_207 | Gears 5 | Clocktower | stage_clocktower_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_208 | Gears 5 | Dawn | stage_dawn_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_209 | Gears 5 | Ephyra | stage_ephyra | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_210 | Gears 5 | Gridlock | stage_gridlock_gow4 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_211 | Gears 5 | Lift | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_212 | Gears 5 | Mercy | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_213 | Gears 5 | Nexus | stage_nexus_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_214 | Gears 5 | Pahanu | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_215 | Gears 5 | Reactor | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_216 | Gears 5 | Regency | stage_regency_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_217 | Gears 5 | Ritual | stage_ritual_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_218 | Gears 5 | River | stage_river_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_219 | Gears 5 | Speyer | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_220 | Gears 5 | Tomb | stage_tomb_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_221 | Gears 5 | Village | stage_village_g5 | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_222 | Gears 5 Escape | The Descent | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_223 | Gears 5 Escape | The Gauntlet | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_224 | Gears 5 Escape | The Hive | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_225 | Gears 5 Escape | The Mines | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_226 | Gears 5 Escape | The Hunters | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_227 | Gears 5 Escape | The Surge | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_228 | Gears 5 Escape | The Wanderer | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_229 | Gears 5 Escape | Venom Run | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
+| research_230 | Gears 5 Escape | The Labyrinth | — | Preuve secondaire enregistrée — [lot](FRANCHISE_EVIDENCE_MAPS_01_V23.md) ; à contrôler | Indéterminé |
 | research_231 | Armes individuelles | Lancer Mk 1 (Retro) | — | À corroborer individuellement | Indéterminé |
 | research_232 | Armes individuelles | Lancer Mk 2 | — | À corroborer individuellement | Indéterminé |
 | research_233 | Armes individuelles | Lancer Mk 3 | — | À corroborer individuellement | Indéterminé |
@@ -560,3 +560,6 @@ Ce registre remplace les conclusions de corroboration non étayées du rapport F
 
 
 Lot 03 : 18 entrées supplémentaires reliées. Les 69 cibles initiales ont désormais un rapport secondaire ; les éditions et assets restent indéterminés.
+
+
+Cartes : 161 lignes reliées au tableau Maps consulté. 12 omissions documentées séparément ; aucun statut asset promu.
