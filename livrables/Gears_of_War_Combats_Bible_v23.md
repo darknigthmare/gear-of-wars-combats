@@ -5529,3 +5529,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Spécification modulaire équipements et véhicules](../docs/production/EQUIPMENT_VEHICLE_SPEC_V23.md) : 80 cibles, types et composants proposés, sans promotion de statut canonique ou asset.
+
+
+[Costumes complémentaires par porteur](../docs/production/COSTUME_IDENTITY_RECONCILIATION_V23.md) : 88 cibles, 57 pistes nominales. Vérifier les faux positifs, éditions et modèles avant toute mutualisation.
