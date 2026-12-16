@@ -5532,3 +5532,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Costumes complémentaires par porteur](../docs/production/COSTUME_IDENTITY_RECONCILIATION_V23.md) : 88 cibles, 57 pistes nominales. Vérifier les faux positifs, éditions et modèles avant toute mutualisation.
+
+
+[Contrôle physique des chemins Git](../docs/production/HISTORICAL_PATH_AUDIT_V23.md) : 204 présents, 0 absents, 19 non déclarés. Vérification des blobs, pas des pixels.
