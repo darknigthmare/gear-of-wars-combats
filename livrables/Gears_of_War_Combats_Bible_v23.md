@@ -5541,3 +5541,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Répartition physique et tri des doublons PNG](../docs/production/PNG_USAGE_TRIAGE_V23.md) : ventilation par racine, conservation des copies jusqu’au contrôle des usages.
+
+
+[Liens catalogue et PNG actifs](../docs/production/ACTIVE_PNG_CATALOG_LINKS_V23.md) : 170 chemins sélectionnés, 72 calques, 8 autres PNG ; 35 chemins mutualisés. Aucun fichier déclaré inutilisé sans contrôle moteur.
