@@ -5547,3 +5547,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Contrôle des références mutualisées](../docs/production/SHARED_REFERENCE_QA_V23.md) : 35 chemins triés selon éditions et rôles ; alertes à vérifier visuellement.
+
+
+[Backlog consolidé historique](../docs/production/CONSOLIDATED_BACKLOG_V23.md) : 101 P0, 21 P1, 101 P2 ; une ligne par fiche, priorités proposées.
