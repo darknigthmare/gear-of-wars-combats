@@ -5535,3 +5535,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 
 
 [Contrôle physique des chemins Git](../docs/production/HISTORICAL_PATH_AUDIT_V23.md) : 204 présents, 0 absents, 19 non déclarés. Vérification des blobs, pas des pixels.
+
+
+[Inventaire PNG et doublons binaires](../docs/production/PNG_BLOB_AUDIT_V23.md) : 447 chemins, 436 blobs distincts, 11 groupes identiques. Aucun fichier supprimé ; contrôle des usages et éventuels pointeurs LFS requis.
