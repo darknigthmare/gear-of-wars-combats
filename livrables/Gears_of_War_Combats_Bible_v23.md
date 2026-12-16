@@ -5474,3 +5474,11 @@ Les entrées suivantes sont des pistes de recherche, non des absences globales a
 - [FRANCHISE_EXTENDED_V23.md](../docs/production/FRANCHISE_EXTENDED_V23.md)
 
 679 lignes documentaires brutes (223 historiques + 456 cibles complémentaires), avant déduplication. Les rapports de rapprochement ne sont pas ajoutés à ce total. Les sources individuelles, éditions et absences d’assets restent à vérifier ; aucun changement moteur ou graphique.
+
+
+## Extension V23 — costumes et préparation au combat
+
+- [Index de 88 cibles de costumes](../docs/production/FRANCHISE_COSTUMES_V23.md).
+- [Matrice de préparation au combat des 61 identités](../docs/production/COMBAT_READINESS_V23.md).
+
+767 lignes documentaires brutes (223 historiques + 544 cibles complémentaires), avant déduplication. La matrice réutilise les identités existantes et ne gonfle pas ce total. Aucun ensemble d’animations complet attesté. Les exigences de production restent des propositions à valider selon le rôle.
