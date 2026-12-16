@@ -5517,3 +5517,6 @@ Le registre maître comprend désormais 556 cibles (544 initiales et 12 cartes s
 ## Contrôle des références historiques
 
 [File QA des 223 fiches](../docs/production/HISTORICAL_REFERENCE_QA_V23.md) : priorité aux références absentes, alternatives puis certification des candidats. Aucun statut modifié.
+
+
+[Plan de production des calques](../docs/production/STAGE_LAYER_BACKLOG_V23.md) : 22 stages incomplets, 132 calques de déficit déclaré. Rôles proposés à vérifier avant génération.
