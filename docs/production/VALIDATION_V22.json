@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-14",
+  "pass": "V22",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "baseline_git_commit",
+      "status": "pass",
+      "evidence": "372fa5934e4c32eed0ed3c8b6701b63834d49297"
+    },
+    {
+      "name": "historical_pngs_byte_preservation",
+      "status": "pass",
+      "evidence": {
+        "files": 391,
+        "changed": []
+      }
+    },
+    {
+      "name": "historical_historical_qa_byte_preservation",
+      "status": "pass",
+      "evidence": {
+        "files": 117,
+        "changed": []
+      }
+    },
+    {
+      "name": "historical_generation_journals_unchanged",
+      "status": "pass",
+      "evidence": {
+        "files": 449,
+        "changed": []
+      }
+    },
+    {
+      "name": "six_gitlinks_preserved",
+      "status": "pass",
+      "evidence": {
+        ".ai-tools/3dviz-pro-max/upstream": "d077e0e68915c25be8e71d74684d3144fd1c2aca",
+        ".ai-tools/gamedev-skills/upstream": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+        ".external-sources/Terrain3D": "69699ff0e3b629230dd1a0d7e6e7dda84cca2d26",
+        ".external-sources/awesome-llm-apps": "416f8569c805fcde6125a2531760637be690f678",
+        ".external-sources/joltphysics": "33df8bcb0d86d9d502d972ff232372a3060e9639",
+        ".external-sources/recastnavigation": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1"
+      }
+    },
+    {
+      "name": "no_tracked_deletion",
+      "status": "pass",
+      "evidence": {
+        "tracked_deletions": 0
+      }
+    },
+    {
+      "name": "catalogue_totals",
+      "status": "pass",
+      "evidence": {
+        "catalog_characters_with_reference": 59,
+        "character_catalog_entries": 61,
+        "costumes_with_reference": 75,
+        "costume_catalog_entries": 85,
+        "bosses_with_reference": 30,
+        "boss_catalog_entries": 34,
+        "stages_with_reference": 34,
+        "stage_catalog_entries": 34,
+        "projectiles_with_reference": 6,
+        "projectile_catalog_entries": 9,
+        "stages_with_six_layer_candidates": 12,
+        "active_png_files": 250,
+        "archived_png_files": 55,
+        "canonical_fidelity_validated": 0,
+        "completed_animation_sets": 0
+      }
+    },
+    {
+      "name": "remaining_entries_and_stage_packs",
+      "status": "pass",
+      "evidence": {
+        "entries_without_reference": 19,
+        "six_layer_packs_missing": 22
+      }
+    },
+    {
+      "name": "consolidation_no_warnings",
+      "status": "pass",
+      "evidence": []
+    },
+    {
+      "name": "all_active_and_archive_file_hashes",
+      "status": "pass",
+      "evidence": {
+        "active": 250,
+        "archived": 55,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "active_png_hashes_unique",
+      "status": "pass",
+      "evidence": 250
+    },
+    {
+      "name": "consolidated_generation_journal_hashes",
+      "status": "pass",
+      "evidence": {
+        "journals": 471,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "generation_calls_reconciled",
+      "status": "pass",
+      "evidence": {
+        "journals": 22,
+        "subjects_or_layers_with_calls": 15,
+        "without_calls": 7,
+        "calls": 23
+      }
+    },
+    {
+      "name": "prompt_hashes",
+      "status": "pass",
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "name": "generation_input_repository_hashes",
+      "status": "pass",
+      "evidence": {
+        "reference_occurrences_checked": 69,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "native_outputs_preserved_exactly",
+      "status": "pass",
+      "evidence": {
+        "returned": 21,
+        "active": 13,
+        "archived": 8,
+        "missing": 0,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "two_refusals_have_no_image",
+      "status": "pass",
+      "evidence": [
+        "anthony_black_steel_g5",
+        "raam_skin_02"
+      ]
+    },
+    {
+      "name": "no_indeterminate_dispatch",
+      "status": "pass",
+      "evidence": 0
+    },
+    {
+      "name": "reference_snapshots_accounted",
+      "status": "pass",
+      "evidence": {
+        "added_snapshots": 23,
+        "added_used": 9,
+        "previous_files_reused": 4,
+        "reused_used": 1,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "prototype_native_map_preserved_and_extended",
+      "status": "pass",
+      "evidence": {
+        "old": 75,
+        "current": 89,
+        "new_layers": 12,
+        "old_masters_newly_used": 2
+      }
+    },
+    {
+      "name": "bundle_native_assets_and_bytes",
+      "status": "pass",
+      "evidence": {
+        "pngs": 89,
+        "bytes": 120318203
+      }
+    },
+    {
+      "name": "application_diff_limited_to_asset_paths_and_stage_definitions",
+      "status": "pass",
+      "evidence": {
+        "mechanics_changed": false,
+        "stage_definitions_added": 2
+      }
+    },
+    {
+      "name": "html_diff_limited_to_two_stage_options",
+      "status": "pass",
+      "evidence": 2
+    },
+    {
+      "name": "engine_unchanged",
+      "status": "pass",
+      "evidence": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6"
+    },
+    {
+      "name": "tested_application_sources_match_final_sources",
+      "status": "pass",
+      "evidence": {
+        "paths": [
+          "prototype/app.js",
+          "prototype/index.html",
+          "prototype/engine.js",
+          "prototype/asset-map.json"
+        ]
+      }
+    },
+    {
+      "name": "stage_composition_metadata_matches_runtime",
+      "status": "pass",
+      "evidence": {
+        "stages": [
+          "stage_jacinto",
+          "stage_galangi_beach"
+        ],
+        "layers": 12,
+        "floor_y": 545,
+        "vertical_parallax": false
+      }
+    },
+    {
+      "name": "native_canvas_checks_and_captures",
+      "status": "pass",
+      "evidence": {
+        "groups": 19,
+        "captures": 24,
+        "decoded_pngs": 89,
+        "stage_choices": 13
+      }
+    },
+    {
+      "name": "runtime_capture_hashes",
+      "status": "pass",
+      "evidence": {
+        "files": 24,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "visual_review_scope_not_inflated",
+      "status": "pass",
+      "evidence": {
+        "visually_inspected_unique": 13,
+        "root_subset": 3,
+        "historical_automatic_only": 11
+      }
+    },
+    {
+      "name": "completed_python_and_engine_tests",
+      "status": "pass",
+      "evidence": {
+        "python": 35,
+        "engine": 17,
+        "logs": [
+          "docs/qa_v22/python-tests-v22.log",
+          "docs/qa_v22/engine-tests-v22.log"
+        ],
+        "note": "Existing completed test executions; the only subsequent source edit is the Bible version/chapter list, whose current builder executed successfully."
+      }
+    },
+    {
+      "name": "standard_bundle_exact_hash",
+      "status": "pass",
+      "evidence": {
+        "path": "prototype/Gears_Combats_Prototype.html",
+        "bytes": 66732,
+        "sha256": "21139d6339f011b07701441332607027241dfe022efc8e6e072d0d492f264afe",
+        "requires_native_assets_tree": true
+      }
+    },
+    {
+      "name": "standalone_verified_then_temporary_removed",
+      "status": "pass",
+      "evidence": {
+        "bytes_verified": 160488345,
+        "sha256": "aff29816335ba5b15d4661bc297d943bc7dfcf41f7835f6385892bee73f4126d",
+        "native_pngs_removed": 0,
+        "temporary_retained": false
+      }
+    },
+    {
+      "name": "report_evidence_hashes_current",
+      "status": "pass",
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "name": "bible_built_from_current_sources",
+      "status": "pass",
+      "evidence": {
+        "path": "livrables/Gears_of_War_Combats_Bible_v22.md",
+        "bytes": 519986,
+        "sha256": "f764286d7a7662823f54afee3bdc6cbf48688fa7c90015cec0f6e749395a54f4"
+      }
+    },
+    {
+      "name": "bible_design_scope_preserved",
+      "status": "pass",
+      "evidence": {
+        "source_chapters": 15,
+        "design_requirements": 68,
+        "design_acceptance_cases_not_executed": 40
+      }
+    },
+    {
+      "name": "document_local_links",
+      "status": "pass",
+      "evidence": {
+        "links_checked": 920,
+        "validation_report_self_link_resolved_on_write": true,
+        "broken": []
+      }
+    },
+    {
+      "name": "tracked_modification_scope",
+      "status": "pass",
+      "evidence": [
+        "Galerie_Personnages.html",
+        "README.md",
+        "data/assets_manifest.json",
+        "production/asset_manifest.json",
+        "production/asset_registry.json",
+        "production/coverage.json",
+        "prototype/Gears_Combats_Prototype.html",
+        "prototype/README.md",
+        "prototype/app.js",
+        "prototype/asset-map.json",
+        "prototype/index.html",
+        "src/build_bible_markdown.py"
+      ]
+    },
+    {
+      "name": "fidelity_and_playable_claims",
+      "status": "pass",
+      "evidence": {
+        "certified_1to1": 0,
+        "new_playable_fighters": 0,
+        "new_complete_animation_sets": 0
+      }
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 23,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 59,
+    "catalog_characters_missing": 2,
+    "character_png_files": 68,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 75,
+    "costumes_without_explicit_reference": 10,
+    "costume_png_files": 38,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 108,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 72,
+    "stages_with_six_layer_candidates": 12,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 250,
+    "unique_active_png_sha256": 250,
+    "archived_png_files": 55,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "artifacts": {
+    "README.md": "fba1ac85d88e7f9090b33cdf7eeef3ff90ce36702387cb10b72cbb33eb657f6c",
+    "prototype/README.md": "1317fe7600f2a925387a8278ea864ce47049eb7148e7df7a2c076d3bc4f8b736",
+    "prototype/Gears_Combats_Prototype.html": "21139d6339f011b07701441332607027241dfe022efc8e6e072d0d492f264afe",
+    "Galerie_Personnages.html": "7a2d261238434cc42caa97450cfd309df35977909f0b79c588150d49625954b5",
+    "production/coverage.json": "6e466c6c56c2afb243ac1aee4170fed351fb92bf87606e9162abb4596af9d49e",
+    "production/asset_manifest.json": "4e8eefdb69a1abd121e7a379091db47eb81e2ab065b60740cd44594268444b54",
+    "production/reference_inputs/v22/manifest.json": "141c3957ad06de3938bd1094c00901a8b538606c4e3fc2bc2b8a6ffe8cfe33ed",
+    "data/stage_compositions_v22.json": "2749cc214722c65aceaa74691963ccdd09331dbff627eafcec95efb49e3fe636",
+    "docs/production/LISTING_V22.md": "b6d6a472767ca74251f16075165792472be048b7c612e37dd6808cedbd239aa7",
+    "docs/production/REPRISE_V22.md": "08df1b31c6f170e6409b951c42b385009b723e204a8fe4388de2843c17cefb36",
+    "docs/production/REFERENCE_REVIEW_V22.md": "b0548a97153032f7e9e40f6c859d2998f6770ce320664612f31f80dfb8987ac6",
+    "docs/production/GAPS_AUDIT_V22.json": "b74b5d2ef3b5435c53ebe28dbf77bf7f66fcbefe7e8961f29a794f9d3fd730c4",
+    "docs/production/VISUAL_QA_V22.json": "4900617c922063600d3aafd7e5376bb88ee231c6e93ae594236e4a4156415706",
+    "docs/production/BIBLE_BUILD_V22.json": "ec89faa1dcff7b56de3bffc200fc3b57759c40dd02652ef480c3195d5de00b66",
+    "livrables/Gears_of_War_Combats_Bible_v22.md": "f764286d7a7662823f54afee3bdc6cbf48688fa7c90015cec0f6e749395a54f4",
+    "docs/qa_v22/native_output_accounting.json": "3557240d9769eed8e148546e0c616cf80ead9b0dab52384d767622d5a79f5121",
+    "docs/qa_v22/tests-summary-v22.json": "a60b97af05970317ae14e96a934d82c0bc25aed73c7ec38b900a3569bfe7c1fb",
+    "docs/qa_v22/root_runtime_review.json": "26488f386c0f4df1f02407acf2a5fe1d228bd91322dafe1ddedbbb33e9699cf0",
+    "docs/qa_v22/runtime_visual_review.json": "b8bc2bb45d3ef4ae826cd69035022879ad954d084b0171b29fc63e7a804a83f5",
+    "docs/qa_v22/build-report-v22.json": "c71d1c98ff5d878c8e202835fdc196fd2dc5844a97a9bd2179f26a99a532cf1c",
+    "docs/qa_v22/render-report-v22.json": "b5e79db725e69b5f867dad0a669a7e972144909f5be557286c173b655a1ae075",
+    "docs/qa_v22/standalone_cleanup_v22.json": "0151d21379c6473762413673025ea51a3ced0011f71c972b529bd2bb2cf6a772"
+  },
+  "limitations": [
+    "Gary : silhouette complète, identité et tenue source reconnues ; coutures, revers, bottes, visage masqué et texture fine restent interprétés.",
+    "Jacinto : la source de campagne est de résolution limitée ; le cadrage latéral et la piste de combat adaptent les volumes originaux.",
+    "Galangi : la source cinématique est oblique ; la bande de sable, le sous-bois et les volumes cachés sont recomposés. Une fine limite de quelques pixels reste au bord droit à l’extrême de parallaxe.",
+    "Les masters de secours sont fonctionnels mais plus sombres ; la ligne de sol et les aplats du chemin historique restent visibles.",
+    "Les détails de fumée, feuillage, fissures et teintes varient ; le contrôle des captures 800 pixels ne certifie pas les contours natifs.",
+    "Les trente-quatre masters ne signifient pas trente-quatre décors jouables en six plans.",
+    "Aucune animation complète, conformité canonique 1:1, topologie de collision originale ou validation de périphérique physique n’est attestée.",
+    "No real browser, CSS responsive, actual touch, physical gamepad or browser memory validation was performed.",
+    "Publication is a separate guarded step; this local report does not claim the commit is already on GitHub.",
+    "The 68 design requirements and 40 acceptance cases in the Bible are not executed test cases."
+  ]
+}

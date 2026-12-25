@@ -1,0 +1,206 @@
+{
+  "id": "stage_tomb_g5_horizon",
+  "subject_id": "stage_tomb_g5",
+  "name": "Tomb — horizon",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 Operation 6 — calque horizon",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V10 adapte la vue spectateur inclinée en scène latérale ; distances, perspective et collisions ne sont pas une géométrie 1:1.",
+    "Les détails de sculpture, lierre, nuages, tracé des branches et surfaces cachées restent des reconstructions candidates.",
+    "Le fond vert visible derrière les grandes ouvertures ne reconstitue pas entièrement le jardin au-delà du portail.",
+    "Les PNG sont conservés sans retouche ; quelques franges de faible alpha existent aux branches et aux feuilles.",
+    "Le sol prolongé commence vers y432 logique, au lieu de la cible420 ; la couverture complète mesurée est atteinte dès y440 et reste continue au sol physique545.",
+    "La source de départ et la décomposition n’établissent aucune animation ni conformité canonique certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v10/stage_tomb_g5_record.json",
+    "record_sha256": "b5f5b50d3a0a08b9053c87d7e8ac8cffc8e2c372fb00b47fe5f6828c7a3e789e",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche ni rééchantillonnage ; seule la normalisation Canvas intervient au rendu.",
+    "Deux sorties initiales non sauvegardées après saturation disque sont tracées séparément des PNG actifs et archives."
+  ],
+  "layer_id": "stage_tomb_g5_horizon",
+  "layer_role": "horizon",
+  "composition_id": "stage_tomb_g5_v19",
+  "z": 1,
+  "parallax_x": 0.15,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+  "source_review": "docs/references/stage_tomb_g5_review_v19.json",
+  "qa_selected_output_sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "call_id": "tomb_horizon_1",
+      "prompt": "Use case: stylized-concept / background-extraction.\nCreate ONE native PNG scenery layer for TOMB specifically in GEARS 5 OPERATION 6, for a 2D fighting stage. Image 1 is the project's existing registration master: retain its full wide 16:9 framing, exact landmark positions, level camera and scale. Image 2 is the real final-game production screenshot by Adam Bodden; use it for the original materials and sculptural details, not to change image 1's camera.\nLogical full-canvas coordinates are 1200 wide by 675 high. They are placement instructions and must NOT appear as numbers or labels. Do not zoom, crop, rotate or reframe. Keep the intricate weathered gray-green masonry, oxidized turquoise copper roofs, orange autumn ivy, wet pavement and murky green storm lighting of the master. Output only the requested layer, not a finished composite. Avoid any new architectural feature, any duplicated landmark, characters, HUD, text, credit band, logos or borders. Statues are inanimate weathered stone carvings, not living figures. Keep high-detail realistic 2D game scenery and native transparent alpha wherever requested.\nLayer HORIZON, transparent cutout: only the distant cemetery skyline visible BEHIND the foreground roofs in image 1. Include the small distant square gray masonry tower near logical x725 y125–205 and the far oxidized segmented dome around x875 y85–185, with the tiny roof silhouettes and distant hazy bare branches shown between them and toward x1050. Match their exact existing scale and placement. All these are far background fragments; no foreground roof, arcade, large eagle pediment, archway, gate, memorial gear, stone angel, lion, foreground tree trunk, pavement or sky. Do not add a skyline elsewhere. Every pixel outside these distant fragments must be truly alpha-transparent, including the upper open sky and the whole lower half. Atmospheric softness only on distant objects, not a full-canvas green haze or rectangular matte.",
+      "prompt_sha256": "0d2f635ba4e749884249cc5a3c1eecff8b0acf30fe5d616baa29e1a731a455e8",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/tomb_gears5_cemetery_master.png",
+          "repository_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+          "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+          "source_author": "Adam Bodden — level artist, The Coalition",
+          "source_type": "primary_production_artist_final_game_spectator_screenshot",
+          "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+          "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+          "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-8851c4cb-2793-4dba-825f-a71f3e0a22fe.png",
+      "native_output_sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: stylized-concept / background-extraction.\nCreate ONE native PNG scenery layer for TOMB specifically in GEARS 5 OPERATION 6, for a 2D fighting stage. Image 1 is the project's existing registration master: retain its full wide 16:9 framing, exact landmark positions, level camera and scale. Image 2 is the real final-game production screenshot by Adam Bodden; use it for the original materials and sculptural details, not to change image 1's camera.\nLogical full-canvas coordinates are 1200 wide by 675 high. They are placement instructions and must NOT appear as numbers or labels. Do not zoom, crop, rotate or reframe. Keep the intricate weathered gray-green masonry, oxidized turquoise copper roofs, orange autumn ivy, wet pavement and murky green storm lighting of the master. Output only the requested layer, not a finished composite. Avoid any new architectural feature, any duplicated landmark, characters, HUD, text, credit band, logos or borders. Statues are inanimate weathered stone carvings, not living figures. Keep high-detail realistic 2D game scenery and native transparent alpha wherever requested.\nLayer HORIZON, transparent cutout: only the distant cemetery skyline visible BEHIND the foreground roofs in image 1. Include the small distant square gray masonry tower near logical x725 y125–205 and the far oxidized segmented dome around x875 y85–185, with the tiny roof silhouettes and distant hazy bare branches shown between them and toward x1050. Match their exact existing scale and placement. All these are far background fragments; no foreground roof, arcade, large eagle pediment, archway, gate, memorial gear, stone angel, lion, foreground tree trunk, pavement or sky. Do not add a skyline elsewhere. Every pixel outside these distant fragments must be truly alpha-transparent, including the upper open sky and the whole lower half. Atmospheric softness only on distant objects, not a full-canvas green haze or rectangular matte.",
+  "prompt_sha256": "0d2f635ba4e749884249cc5a3c1eecff8b0acf30fe5d616baa29e1a731a455e8",
+  "sources": [
+    {
+      "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+      "source_author": "Adam Bodden — level artist, The Coalition",
+      "source_type": "primary_production_artist_final_game_spectator_screenshot",
+      "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+      "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+      "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://abodden.artstation.com/projects/q9VOrP",
+    "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079"
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "repository_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "existing_project_registration_master"
+    },
+    {
+      "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+      "source_author": "Adam Bodden — level artist, The Coalition",
+      "source_type": "primary_production_artist_final_game_spectator_screenshot",
+      "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+      "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+      "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-8851c4cb-2793-4dba-825f-a71f3e0a22fe.png",
+  "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+  "width": 1672,
+  "height": 941,
+  "byte_size": 207075,
+  "image_metadata": {
+    "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+    "size_bytes": 207075,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.959082,
+      "near_opaque_fraction_alpha_ge_240": 0.021709,
+      "subject_bbox_alpha_ge_128": [
+        853,
+        109,
+        1647,
+        250
+      ],
+      "subject_margins_ltrb_px": [
+        853,
+        109,
+        25,
+        691
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Un seul monument en roue et une seule arche proche, deux lions et deux anges architecturaux conservés.",
+      "Les couches composées conservent le cadrage du master avec sol horizontal dégagé et ordre de profondeur cohérent."
+    ],
+    "remaining_checks": [
+      "Le master V10 adapte la vue spectateur inclinée en scène latérale ; distances, perspective et collisions ne sont pas une géométrie 1:1.",
+      "Les détails de sculpture, lierre, nuages, tracé des branches et surfaces cachées restent des reconstructions candidates.",
+      "Le fond vert visible derrière les grandes ouvertures ne reconstitue pas entièrement le jardin au-delà du portail.",
+      "Les PNG sont conservés sans retouche ; quelques franges de faible alpha existent aux branches et aux feuilles.",
+      "Le sol prolongé commence vers y432 logique, au lieu de la cible420 ; la couverture complète mesurée est atteinte dès y440 et reste continue au sol physique545.",
+      "La source de départ et la décomposition n’établissent aucune animation ni conformité canonique certifiée."
+    ],
+    "independent_review_repository": "docs/qa_v19/tomb_independent_review.json",
+    "independent_review_sha256": "39df0e95bfba436bb2b2daf0ae708ff7714c63f66632e523bfe01e3b887e85e2",
+    "independent_verdict": "accept_static_candidate",
+    "runtime_review": "docs/qa_v19/runtime_visual_review.json"
+  }
+}

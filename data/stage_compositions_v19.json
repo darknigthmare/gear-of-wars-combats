@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "pass": "V19",
+  "date": "2026-12-14",
+  "compositions": [
+    {
+      "id": "stage_river_g5_v19",
+      "subject_id": "stage_river_g5",
+      "source_game": "Gears 5 — Operation 5",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "floor_apron_observed_full_alpha_start_y": 455,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v9/river_gears5_tavern_master.png",
+      "source_master_sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+      "source_review": "docs/references/stage_stage_river_g5_review_v19.json",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_river_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/far.png",
+          "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_river_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+          "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_river_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+          "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_river_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+          "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_river_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+          "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_river_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+          "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "id": "stage_tomb_g5_v19",
+      "subject_id": "stage_tomb_g5",
+      "source_game": "Gears 5 — Operation 6",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 420,
+      "render_order": [
+        "far",
+        "horizon",
+        "floor",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "source_master_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+      "source_master_sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_tomb_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+          "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_tomb_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+          "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+          "z": 1,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_tomb_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+          "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_tomb_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+          "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_tomb_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+          "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+          "z": 2,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_tomb_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+          "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    }
+  ]
+}

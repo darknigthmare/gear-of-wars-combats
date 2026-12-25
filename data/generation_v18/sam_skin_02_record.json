@@ -1,0 +1,506 @@
+{
+  "id": "sam_skin_02",
+  "subject_id": "sam_skin_02",
+  "name": "Samantha Byrne — Vétérane Gears of War 4, Old Sam Armored",
+  "category": "costume",
+  "source_game": "Gears of War 4 (2016) — Sam vétéran en armure de campagne",
+  "variant": "Gears of War 4 (2016) — Sam vétéran en armure de campagne",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Absence de vraie vue latérale orthographique et du dessous des semelles ; certaines surfaces internes entre bras et torse restent naturellement cachées.",
+    "Le visage est intégré à une planche de deux personnages ; les détails microscopiques et la déformation vers une autre pose nécessitent une QA, sans portrait alternatif inventé.",
+    "Très petits motifs du tatouage, usure et détails de visage restent approximatifs.",
+    "Des traces de faible alpha existent hors silhouette ; le fond RGB visible dans certains lecteurs n’est pas à lui seul un fond opaque.",
+    "Pas de vue latérale opposée, d’animation ni de nouveau combattant jouable produit.",
+    "Un point de contrôle entre les jambes (512,1120) présente encore alpha37/255 ; le détourage n’est donc pas entièrement exempt de résidu translucide."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v17/sam_skin_02_record.json",
+    "record_sha256": "3f7b2b5c908eb5e741e2b26b6b417567fcc358baa912743a85c2268e5fd5aa4f",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "sam",
+  "costume_id": "sam_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v18.json",
+  "reference_availability": "complete_primary_model_reference_candidate_ready",
+  "sources": [
+    {
+      "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+      "source_author": "Mindwalk, A Keywords Studio",
+      "source_type": "primary_production_vendor_final_textured_character_model_sheet",
+      "scope": "Deux vues de la même Sam mature Gears of War 4 : trois-quarts avant et trois-quarts arrière. Tête, doigts, jambes, jambières et deux bottes intégralement visibles dans les deux vues.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+      "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        2464
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/sam_g4_veteran_mindwalk_large.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://mindwalkstudios.artstation.com/projects/oA1Y0w"
+  ],
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 3,
+  "generation_steps": [
+    {
+      "call_id": "sam_skin_02_1",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume sprite, sam_skin_02.\nSubject: Samantha 'Sam' Byrne, the mature veteran in original GEARS OF WAR 4 campaign armor. The single supplied image is a PRIMARY PRODUCTION MODEL reference published by Mindwalk: its left figure is the front three-quarter view and its right figure is the rear three-quarter view of the SAME Sam. Reproduce this specific model faithfully and create only ONE person in ONE pose. Ignore the reference poster background and copyright band.\nPreserve the reference's mature brown-haired adult face, natural skin tone, strong cheekbones and subtle age lines; shoulder-length straight dark-brown bob, side-swept fringe and narrow dull-olive forehead band. Use the actual face in this planche; do not make young Gears 3 Sam or a different woman's portrait. Preserve her athletic, normally proportioned body and the worn silver/olive-gray COG armor: thick sloped collar straps, prominent circular chest fittings with small cyan-blue lights, scratched rounded shoulder caps, layered ribbed black side straps and dark segmented abdominal undersuit. Match the upper-arm tan fabric wraps and the black tribal tattoo on her ANATOMICAL LEFT upper arm only; keep left/right anatomy correct when changing view. Both forearms have long battered silver-and-brown plated bracers; hands wear brown full-finger protective gloves. Copy the broad mechanical belt buckle, weathered utility pouches and elongated armored leather hip tabs exactly from the source. Keep the dark brown fitted paneled trousers, diagonal seams and tan cloth bands immediately above the shin guards. Reproduce both tall heavy dark brown/metal armored boots faithfully: long curved shin plates with dark inset channels and fasteners, side buckles, rounded reinforced toe caps and thick flat rugged soles. Preserve the source material wear and restrained olive/silver/brown palette with small blue lights. Where visible, preserve the actual rear armor with paired columns of blue ovals, ribs, lower plate and belt straps from the right-hand reference figure.\nPose: ONE unarmed figure standing at rest, front three-quarter facing screen RIGHT, head and toes to the right, two empty gloved hands relaxed and slightly separated from the torso. No rifle or new equipment. No mirrored tattoo. No Black Steel costume, dress uniform, Gears 3 youthful model or Gears 5 replacement.\nComposition: whole head, all fingers and both entire boots and soles visible and clear of any edge. Figure occupies 78 to 80 percent of canvas height, centered with at least 10 percent empty transparent padding above the hair and below the boot soles. True transparent alpha background; opaque character with crisp antialiased edges. Realistic original-game materials, neutral even readable light. No background, environment, floor, ground shadow, smoke, halo, gradient, decorative border, text, logo, alternate view, second person or animation.",
+      "prompt_sha256": "7e4eeac47c816a4f335cbb0f9e7531a98457f88a15ab652001cbf4b32fbcbd2c",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+          "source_author": "Mindwalk, A Keywords Studio",
+          "source_type": "primary_production_vendor_final_textured_character_model_sheet",
+          "scope": "Deux vues de la même Sam mature Gears of War 4 : trois-quarts avant et trois-quarts arrière. Tête, doigts, jambes, jambières et deux bottes intégralement visibles dans les deux vues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+          "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            2464
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/sam_g4_veteran_mindwalk_large.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-e0c37813-7845-43ae-8bc9-92682bb636cb.png",
+      "native_output_sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+      "blocking_error": null
+    },
+    {
+      "call_id": "sam_skin_02_2",
+      "prompt": "Use case: identity-preserve / precise-object-edit.\nImage 1 is the EXISTING SAM GEARS OF WAR 4 SPRITE TO CORRECT. Image 2 is the primary Mindwalk production model reference of the same woman, showing front and back; use it only to preserve anatomy and asymmetric costume details during rotation.\nMake only this targeted correction to image 1: rotate Sam's standing pose in three dimensions so she is front THREE-QUARTER FACING SCREEN RIGHT. Her nose, gaze, torso orientation and toe direction must clearly point toward the RIGHT EDGE of the image. This is a new camera/pose orientation, NOT a horizontal mirror. Preserve the existing mature Sam face, exact hair and olive headband, body proportions, worn silver/olive armor, cyan lights, forearm guards, closed gloves, belt and hip pouches, brown trousers, tan bands above the shin plates, and complete heavy armored boots with all buckles and soles.\nPreserve every anatomical asymmetry from the production reference: the black tribal tattoo remains on her ANATOMICAL LEFT upper arm. In this right-facing three-quarter view the left arm may be farther from the viewer and the tattoo may become partly obscured. Never transfer that tattoo to the anatomical right arm. Keep chest fittings, armor construction and boot details on their correct anatomical sides; do not mirror the costume or create a symmetrical replacement.\nScale the complete figure down to occupy 78 to 80 percent of the canvas height. Center her with approximately 10 percent fully transparent empty space above the topmost hair and 10 percent fully transparent empty space below the lowest boot sole. Both complete boots and their soles must be clearly separated from the canvas edges; all fingers and the complete head remain inside the frame. Maintain the calm unarmed stance, two empty relaxed hands slightly separated from the torso and the same readable realistic original-game material rendering.\nThe output must be exactly ONE corrected figure with TRUE transparent alpha, opaque character interior, clean antialiased edge and fully empty transparent surroundings. Remove the diffuse halo around the figure; no gradient, background, floor, ground shadow, smoke, border, letters, logo or extra views. Do not change the costume or invent new accessories.",
+      "prompt_sha256": "e0edb0064d721d21515a8c235b7fa95eed62c9fc57272ba13bde603b07fb561e",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "scope": "15 costumes absents au départ V18 ; deux nouvelles couvertures (DeeBee G5, Sam vétéran G4). Quatre appels autorisés : DeeBee refusé, Sam initial puis rotation rejetée puis padding depuis original ; trois PNG natifs Sam conservés. Dernier candidat soumis à QA indépendante. Aucune modification du dépôt par cet agent.",
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e0c37813-7845-43ae-8bc9-92682bb636cb.png",
+          "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+          "source_author": "Mindwalk, A Keywords Studio",
+          "source_type": "primary_production_vendor_final_textured_character_model_sheet",
+          "scope": "Deux vues de la même Sam mature Gears of War 4 : trois-quarts avant et trois-quarts arrière. Tête, doigts, jambes, jambières et deux bottes intégralement visibles dans les deux vues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+          "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            2464
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/sam_g4_veteran_mindwalk_large.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-bde3cee1-0f2a-4fad-b9c7-a9797ace856c.png",
+      "native_output_sha256": "52dd7e2e87f655a7abb2fac53a5c7be8d9f1540a019f4351fd43962d7e66a15a",
+      "blocking_error": null
+    },
+    {
+      "call_id": "sam_skin_02_3",
+      "prompt": "Use case: precise-object-edit.\nEDIT ONLY THE CANVAS PADDING OF IMAGE 1. Image 1 is the selected original Sam Gears of War 4 sprite. Image 2 is the matching Mindwalk production source, supplied only as an identity/anatomy preservation reference.\nKeep the character from image 1 EXACTLY as it is: the same standing pose FACING SCREEN LEFT, same mature face and expression, same hair and olive headband, same worn armor, the same cyan lamps, same gloves and fingers, belt and hip pouches, brown trousers, shin guards, boots and buckles. The tattoo must remain on the SAME anatomical LEFT upper arm currently visible on the RIGHT SIDE of image 1. The large circular chest fitting must remain on that same anatomical LEFT chest side. Preserve all shapes, material details, anatomical asymmetries and proportions. No rotation, no mirroring, no new pose and no redesign.\nThe sole edit is to ZOOM OUT and EXPAND THE EMPTY TRANSPARENT CANVAS around the unchanged figure. Scale this complete existing figure uniformly to approximately 81 percent of its current pixel size relative to the canvas; the figure should then occupy approximately 78 percent of the final image height. Center the figure vertically: about 11 percent of the entire canvas must be fully empty transparent space ABOVE the topmost hair, and about 11 percent must be fully empty transparent space BELOW the lowest boot sole. These two large empty bands are essential. The boots and their complete soles must sit well above the lower edge, with the same generous padding as above the hair. Leave roomy transparent side margins as well.\nOutput exactly the same one left-facing woman, smaller in the frame, on true transparent alpha. Character interior remains opaque and the edge antialiased. The added surrounding canvas is completely transparent, with no background, gradient, halo, floor or shadow plane. No extra person, alternate view, text, logo or border. Do not crop or cut off any hair, fingers, boots or soles. Do not turn the figure to the right.",
+      "prompt_sha256": "2eebfd1fb8d9d69ee20987838e79e129ae2823a572a755e348228db5f900cbab",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "scope": "15 costumes absents au départ V18 ; deux nouvelles couvertures (DeeBee G5, Sam vétéran G4). Quatre appels autorisés : DeeBee refusé, Sam initial puis rotation rejetée puis padding depuis original ; trois PNG natifs Sam conservés. Dernier candidat soumis à QA indépendante. Aucune modification du dépôt par cet agent.",
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e0c37813-7845-43ae-8bc9-92682bb636cb.png",
+          "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+          "source_author": "Mindwalk, A Keywords Studio",
+          "source_type": "primary_production_vendor_final_textured_character_model_sheet",
+          "scope": "Deux vues de la même Sam mature Gears of War 4 : trois-quarts avant et trois-quarts arrière. Tête, doigts, jambes, jambières et deux bottes intégralement visibles dans les deux vues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+          "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            2464
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/sam_g4_veteran_mindwalk_large.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+      "native_output_sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/costumes_v18/sam_skin_02.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume sprite, sam_skin_02.\nSubject: Samantha 'Sam' Byrne, the mature veteran in original GEARS OF WAR 4 campaign armor. The single supplied image is a PRIMARY PRODUCTION MODEL reference published by Mindwalk: its left figure is the front three-quarter view and its right figure is the rear three-quarter view of the SAME Sam. Reproduce this specific model faithfully and create only ONE person in ONE pose. Ignore the reference poster background and copyright band.\nPreserve the reference's mature brown-haired adult face, natural skin tone, strong cheekbones and subtle age lines; shoulder-length straight dark-brown bob, side-swept fringe and narrow dull-olive forehead band. Use the actual face in this planche; do not make young Gears 3 Sam or a different woman's portrait. Preserve her athletic, normally proportioned body and the worn silver/olive-gray COG armor: thick sloped collar straps, prominent circular chest fittings with small cyan-blue lights, scratched rounded shoulder caps, layered ribbed black side straps and dark segmented abdominal undersuit. Match the upper-arm tan fabric wraps and the black tribal tattoo on her ANATOMICAL LEFT upper arm only; keep left/right anatomy correct when changing view. Both forearms have long battered silver-and-brown plated bracers; hands wear brown full-finger protective gloves. Copy the broad mechanical belt buckle, weathered utility pouches and elongated armored leather hip tabs exactly from the source. Keep the dark brown fitted paneled trousers, diagonal seams and tan cloth bands immediately above the shin guards. Reproduce both tall heavy dark brown/metal armored boots faithfully: long curved shin plates with dark inset channels and fasteners, side buckles, rounded reinforced toe caps and thick flat rugged soles. Preserve the source material wear and restrained olive/silver/brown palette with small blue lights. Where visible, preserve the actual rear armor with paired columns of blue ovals, ribs, lower plate and belt straps from the right-hand reference figure.\nPose: ONE unarmed figure standing at rest, front three-quarter facing screen RIGHT, head and toes to the right, two empty gloved hands relaxed and slightly separated from the torso. No rifle or new equipment. No mirrored tattoo. No Black Steel costume, dress uniform, Gears 3 youthful model or Gears 5 replacement.\nComposition: whole head, all fingers and both entire boots and soles visible and clear of any edge. Figure occupies 78 to 80 percent of canvas height, centered with at least 10 percent empty transparent padding above the hair and below the boot soles. True transparent alpha background; opaque character with crisp antialiased edges. Realistic original-game materials, neutral even readable light. No background, environment, floor, ground shadow, smoke, halo, gradient, decorative border, text, logo, alternate view, second person or animation.",
+  "prompt_sha256": "7e4eeac47c816a4f335cbb0f9e7531a98457f88a15ab652001cbf4b32fbcbd2c",
+  "reference_inputs": [
+    {
+      "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+      "source_author": "Mindwalk, A Keywords Studio",
+      "source_type": "primary_production_vendor_final_textured_character_model_sheet",
+      "scope": "Deux vues de la même Sam mature Gears of War 4 : trois-quarts avant et trois-quarts arrière. Tête, doigts, jambes, jambières et deux bottes intégralement visibles dans les deux vues.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+      "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        2464
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/sam_g4_veteran_mindwalk_large.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+  "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 1612058,
+  "image_metadata": {
+    "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+    "size_bytes": 1612058,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.781231,
+      "near_opaque_fraction_alpha_ge_240": 0.202824,
+      "subject_bbox_alpha_ge_128": [
+        242,
+        178,
+        790,
+        1399
+      ],
+      "subject_margins_ltrb_px": [
+        242,
+        178,
+        234,
+        137
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": 1,
+      "pass": "V18",
+      "date": "2026-12-14",
+      "reviewer": "root_independent_of_generating_agent",
+      "subject_id": "sam_skin_02",
+      "source_game": "Gears of War 4",
+      "status": "accepted_static_reference_candidate",
+      "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+      "selected_sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+      "reference": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v18/costumes/sam_g4_veteran_mindwalk_large.jpg",
+        "sha256": "422d7e6d2f70c4585e2590f617486331566f863ad13781834ca5a4c5ef6df848",
+        "page_url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+        "source_type": "primary_production_final_textured_model",
+        "visually_inspected": true
+      },
+      "versions": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e0c37813-7845-43ae-8bc9-92682bb636cb.png",
+          "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+          "status": "archived",
+          "reason": "Tenue cohérente, pose gauche, mais cadrage trop serré aux cheveux et chaussures.",
+          "visually_inspected_by_root": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-bde3cee1-0f2a-4fad-b9c7-a9797ace856c.png",
+          "sha256": "52dd7e2e87f655a7abb2fac53a5c7be8d9f1540a019f4351fd43962d7e66a15a",
+          "status": "rejected",
+          "reason": "Rotation vers droite effectuée comme miroir : tatouage du bras gauche et grand disque de poitrine déplacés au côté anatomique droit.",
+          "visually_inspected_by_root": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+          "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+          "status": "selected",
+          "reason": "Pose source vers gauche et asymétries rétablies ; cadrage avec marges et pieds dégagés.",
+          "visually_inspected_by_root": true
+        }
+      ],
+      "findings": [
+        "Visage mature, coiffure courte brune et bandeau olive conformes au modèle Old Sam Armored montré par Mindwalk.",
+        "Armure patinée argent/bronze, points bleus, gants, poches, genouillères et deux bottes conservés.",
+        "Le tatouage reste sur le bras anatomique gauche, visible à droite de cette vue vers gauche ; le grand disque est du même côté que la source.",
+        "L’orientation vers gauche est volontaire pour préserver les asymétries ; un miroir de ce fichier ne constitue pas un modèle canonique côté opposé.",
+        "Les doigts et semelles sont inclus ; le cadrage est corrigé sans retoucher les pixels par script."
+      ],
+      "alpha_samples": [
+        {
+          "xy": [
+            20,
+            20
+          ],
+          "rgba": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "xy": [
+            512,
+            80
+          ],
+          "rgba": [
+            14,
+            10,
+            8,
+            0
+          ]
+        },
+        {
+          "xy": [
+            180,
+            600
+          ],
+          "rgba": [
+            14,
+            12,
+            11,
+            0
+          ]
+        },
+        {
+          "xy": [
+            850,
+            600
+          ],
+          "rgba": [
+            28,
+            25,
+            21,
+            0
+          ]
+        },
+        {
+          "xy": [
+            512,
+            1120
+          ],
+          "rgba": [
+            60,
+            54,
+            48,
+            37
+          ]
+        },
+        {
+          "xy": [
+            512,
+            1490
+          ],
+          "rgba": [
+            17,
+            14,
+            9,
+            0
+          ]
+        },
+        {
+          "xy": [
+            280,
+            380
+          ],
+          "rgba": [
+            19,
+            16,
+            15,
+            0
+          ]
+        }
+      ],
+      "metrics": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0a42e2dc-3770-4ebb-9024-c8042a2fad17.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "bytes": 1612058,
+        "sha256": "51d2ac35c65fed954495f645219cc69db5f7fde3b7b54b6634848b3be3ff67b4",
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1228770,
+        "fully_opaque_pixels": 0,
+        "threshold_bboxes": {
+          "0": {
+            "bbox": [
+              43,
+              147,
+              976,
+              1472
+            ],
+            "margins_pixels": [
+              43,
+              147,
+              48,
+              64
+            ],
+            "height_fraction": 0.8626
+          },
+          "16": {
+            "bbox": [
+              242,
+              177,
+              791,
+              1400
+            ],
+            "margins_pixels": [
+              242,
+              177,
+              233,
+              136
+            ],
+            "height_fraction": 0.7962
+          },
+          "128": {
+            "bbox": [
+              242,
+              178,
+              790,
+              1399
+            ],
+            "margins_pixels": [
+              242,
+              178,
+              234,
+              137
+            ],
+            "height_fraction": 0.7949
+          },
+          "240": {
+            "bbox": [
+              243,
+              180,
+              789,
+              1398
+            ],
+            "margins_pixels": [
+              243,
+              180,
+              235,
+              138
+            ],
+            "height_fraction": 0.793
+          },
+          "250": {
+            "bbox": [
+              243,
+              181,
+              787,
+              1398
+            ],
+            "margins_pixels": [
+              243,
+              181,
+              237,
+              138
+            ],
+            "height_fraction": 0.7923
+          }
+        }
+      },
+      "remaining_checks": [
+        "Très petits motifs du tatouage, usure et détails de visage restent approximatifs.",
+        "Des traces de faible alpha existent hors silhouette ; le fond RGB visible dans certains lecteurs n’est pas à lui seul un fond opaque.",
+        "Pas de vue latérale opposée, d’animation ni de nouveau combattant jouable produit.",
+        "Un point de contrôle entre les jambes (512,1120) présente encore alpha37/255 ; le détourage n’est donc pas entièrement exempt de résidu translucide."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "native_pixels_modified": false
+    },
+    "remaining_checks": [
+      "Absence de vraie vue latérale orthographique et du dessous des semelles ; certaines surfaces internes entre bras et torse restent naturellement cachées.",
+      "Le visage est intégré à une planche de deux personnages ; les détails microscopiques et la déformation vers une autre pose nécessitent une QA, sans portrait alternatif inventé.",
+      "Très petits motifs du tatouage, usure et détails de visage restent approximatifs.",
+      "Des traces de faible alpha existent hors silhouette ; le fond RGB visible dans certains lecteurs n’est pas à lui seul un fond opaque.",
+      "Pas de vue latérale opposée, d’animation ni de nouveau combattant jouable produit.",
+      "Un point de contrôle entre les jambes (512,1120) présente encore alpha37/255 ; le détourage n’est donc pas entièrement exempt de résidu translucide."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/costumes_v18/sam_skin_02_revision_1.png",
+      "sha256": "b52354d1728b5159f0727ae793ac0548b324abb15e8ec5f8dca0531e1602c14c",
+      "call_id": "sam_skin_02_1",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    },
+    {
+      "path": "rejected_candidates/costumes_v18/sam_skin_02_revision_2.png",
+      "sha256": "52dd7e2e87f655a7abb2fac53a5c7be8d9f1540a019f4351fd43962d7e66a15a",
+      "call_id": "sam_skin_02_2",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    }
+  ]
+}

@@ -1,0 +1,955 @@
+{
+  "schema_version": 2,
+  "pass": "V21",
+  "date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "native_reference_files": 32,
+  "reused_previous_pass_reference_files": 2,
+  "new_reference_files_used_for_generation": 6,
+  "new_reference_files_for_research_only": 26,
+  "reference_files": [
+    {
+      "repository_path": "production/reference_inputs/v21/clocktower_g5_database_loading.jpg",
+      "sha256": "d18aaca7bfd36310a49b987b8952dfa3f6673283a4ccfdbdc16dbab49cbb420c",
+      "bytes": 162327,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/stage_clocktower_g5_architecture_record.json",
+        "data/generation_v21/stage_clocktower_g5_far_record.json",
+        "data/generation_v21/stage_clocktower_g5_floor_record.json",
+        "data/generation_v21/stage_clocktower_g5_foreground_record.json",
+        "data/generation_v21/stage_clocktower_g5_horizon_record.json",
+        "data/generation_v21/stage_clocktower_g5_mid_record.json",
+        "docs/references/stage_clocktower_g5_review_v21.json"
+      ],
+      "source_urls": [
+        "https://gearsofwardatabases.github.io/GoW5DB/maps/",
+        "https://gearsofwardatabases.github.io/GoW5DB/images/maps/clocktower.jpg"
+      ],
+      "source_types": [
+        "secondary_hosted_ingame_loading_image_alternate_camera"
+      ],
+      "qualification_notes": [],
+      "dimensions": [
+        1400,
+        558
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/clocktower_mike_tam_overlay.jpg",
+      "sha256": "55d32431c19da0e7a34413e7b42f7ae54ea01f13a4992e497b301a92bf117a94",
+      "bytes": 499541,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/stage_clocktower_g5_architecture_record.json",
+        "data/generation_v21/stage_clocktower_g5_far_record.json",
+        "data/generation_v21/stage_clocktower_g5_floor_record.json",
+        "data/generation_v21/stage_clocktower_g5_foreground_record.json",
+        "data/generation_v21/stage_clocktower_g5_horizon_record.json",
+        "data/generation_v21/stage_clocktower_g5_mid_record.json",
+        "docs/references/stage_clocktower_g5_review_v21.json"
+      ],
+      "source_urls": [
+        "https://mt145.artstation.com/projects/KrJDg4",
+        "https://cdnb.artstation.com/p/assets/images/images/033/497/495/large/mike-tam-g5-clocktower-overhex-map.jpg?1609783890"
+      ],
+      "source_types": [
+        "primary_final_game_background_with_map_overlay"
+      ],
+      "qualification_notes": [],
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_49.jpg",
+      "sha256": "ba5749f6065e9a77e4c132b10da99b29cc96ff0708340866b3d6e7f250a42e40",
+      "bytes": 73017,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/theron_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+        "https://www.adobe.com/products/substance3d/magazine/media_1f74e83b6f264e7010933cfae010f8c373b0a82fc.jpg?format=jpg&optimize=medium&width=750"
+      ],
+      "source_types": [
+        "first_party_developer_interview_art"
+      ],
+      "qualification_notes": [
+        "Vue urbaine côtière, concept par Malte Langheim ; aucun Theron."
+      ],
+      "dimensions": [
+        750,
+        426
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_50.jpg",
+      "sha256": "b2259f610adcaf749c1ecbe7feeaef2fe9795c11f4ad0994d9d4bc0d912b9d7f",
+      "bytes": 66616,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/theron_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+        "https://www.adobe.com/products/substance3d/magazine/media_1e75a9cb0026af493eeceaec2254766157d61b15b.jpg?format=jpg&optimize=medium&width=750"
+      ],
+      "source_types": [
+        "first_party_developer_interview_art"
+      ],
+      "qualification_notes": [
+        "Rue et architecture éclairée, crédit Fabio Sibil ; aucun Theron."
+      ],
+      "dimensions": [
+        750,
+        445
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_51.jpg",
+      "sha256": "af4f03da344719bb0ec93cf3e1d4198c1193f93a4ef7e9e83d80fabe8d48ff4b",
+      "bytes": 120946,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/theron_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+        "https://www.adobe.com/products/substance3d/magazine/media_12df4adcb6921354aebbe4db55ac8602764ab341a.jpg?format=jpg&optimize=medium&width=750"
+      ],
+      "source_types": [
+        "first_party_developer_interview_art"
+      ],
+      "qualification_notes": [
+        "Façade COG et statues, crédit Akash Dholakia ; aucun modèle Theron exploitable."
+      ],
+      "dimensions": [
+        750,
+        426
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_landscape.jpg",
+      "sha256": "6d6c9661eb674523e1f0caedd3097d5aac8926a81b253ff0f2938ebaac33143b",
+      "bytes": 30993,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/anthony_black_steel_g5_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+        "https://store-images.s-microsoft.com/image/apps.34958.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.d6e1e7b8-66ae-4563-b2cf-d89de2f1b6f6?h=270&q=90&w=480"
+      ],
+      "source_types": [
+        "first_party_store_character_render"
+      ],
+      "qualification_notes": [
+        "Carte officielle paysage Black Steel Anthony Gears 5 : casque et torse noir brillant à accents bleus ; fondu inférieur aux cuisses, aucun pied."
+      ],
+      "dimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_portrait.jpg",
+      "sha256": "706968479870f939483387d33e8e5b3bf237c2712dc2015f3b0f2138e2555afa",
+      "bytes": 19036,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/anthony_black_steel_g5_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+        "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e?h=265&q=90&w=177"
+      ],
+      "source_types": [
+        "first_party_store_character_render"
+      ],
+      "qualification_notes": [
+        "Carte officielle verticale nommée Black Steel Anthony Carmine, casque/torse et mains ; partie inférieure coupée/fondue avant les genoux et pieds."
+      ],
+      "dimensions": [
+        177,
+        265
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_baird_skin_02_0.jpg",
+      "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+      "bytes": 80399,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+        "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg"
+      ],
+      "source_types": [
+        "first_party_developer_interview_promotional_capture_rehosted_by_press"
+      ],
+      "qualification_notes": [
+        "Capture de prépublication juin 2006 réinspectée : Baird en pied à gauche, avec arme et ombres ; la date ne prouve toujours pas le modèle final Xbox 360."
+      ],
+      "dimensions": [
+        1024,
+        576
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_theron_tactics_primary.png",
+      "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+      "bytes": 857313,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/theron_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+        "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png"
+      ],
+      "source_types": [
+        "first_party_developer_character_render"
+      ],
+      "qualification_notes": [
+        "Rendu officiel du Theron Tactics réinspecté : tête découverte, grand col rouge riveté, torse, mains, pans et genoux. L’image se termine avant les chevilles et les pieds."
+      ],
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_theron_windowscentral.jpg",
+      "sha256": "0fd766cb70ed7d902a84409a032aae5ba11c411201bcf785af329d560b166afa",
+      "bytes": 327911,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/theron_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.windowscentral.com/list-enemies-and-monsters-gears-tactics",
+        "https://cdn.mos.cms.futurecdn.net/HacgKGkhub9XuPmQ55DGM8.jpg"
+      ],
+      "source_types": [
+        "press_authored_game_capture"
+      ],
+      "qualification_notes": [
+        "Capture de jeu publiée et créditée Windows Central, 30 avril 2020 : tête, col, épaules, torse et Torque Bow visibles ; cadrage coupé au bassin. Elle n’apporte pas les jambes et chaussures."
+      ],
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_125383.jpg",
+      "sha256": "b51b6888a7a75e83c751288acbd96b20c27bb1b1dfd8b5a99b807157de36658d",
+      "bytes": 89713,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125383/",
+        "https://worthplaying.com/wpimages/g/e/gearsofwar/125383.jpg"
+      ],
+      "source_types": [
+        "contemporary_press_review_game_screenshot"
+      ],
+      "qualification_notes": [
+        "Marcus avec bandana, tir devant le torse ; aucun Baird."
+      ],
+      "dimensions": [
+        800,
+        450
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_125385.jpg",
+      "sha256": "90bb3a783c3bbe54a626110d5a03ddb83afdba7fad484817e71f6bd6a4d6711b",
+      "bytes": 86205,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125385/",
+        "https://worthplaying.com/wpimages/g/e/gearsofwar/125385.jpg"
+      ],
+      "source_types": [
+        "contemporary_press_review_game_screenshot"
+      ],
+      "qualification_notes": [
+        "Locuste armé dans le cadre, bas des jambes coupé ; aucun Baird."
+      ],
+      "dimensions": [
+        800,
+        450
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_134578.jpg",
+      "sha256": "4a59657edd6aaf9215af14eaddf4ef0323d5404b2058fe232ee7489c48749b82",
+      "bytes": 153359,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://worthplaying.com/article/2006/11/15/reviews/37785/images/134578/",
+        "https://worthplaying.com/wpimages/g/e/gearsofwar/134578.jpg"
+      ],
+      "source_types": [
+        "contemporary_press_review_game_screenshot"
+      ],
+      "qualification_notes": [
+        "Marcus vu de dos ; aucun Baird dans cette vue."
+      ],
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_139061.jpg",
+      "sha256": "033dae2a25f99eaf4f8b3cb719c616b3b3d55b29d86045233b87e7f19dbdf673",
+      "bytes": 291284,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139061/",
+        "https://worthplaying.com/wpimages/g/e/gearsofwar/139061.jpg"
+      ],
+      "source_types": [
+        "contemporary_press_review_game_screenshot"
+      ],
+      "qualification_notes": [
+        "Marcus et Dom accroupis ; personnage locuste au fond trop petit et occulté pour une tenue complète."
+      ],
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_139063.jpg",
+      "sha256": "a0f3f4a89b5e1dfd193ff7a2bb88d39d115d92e458743d47a10d3927a99ad6f1",
+      "bytes": 286081,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/baird_skin_02_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139063/",
+        "https://worthplaying.com/wpimages/g/e/gearsofwar/139063.jpg"
+      ],
+      "source_types": [
+        "contemporary_press_review_game_screenshot"
+      ],
+      "qualification_notes": [
+        "Marcus et Dom derrière des couverts ; aucun Baird."
+      ],
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_port_public_1.webp",
+      "sha256": "fff4e2d3f6db4606bb4da94495f4f0df0f386e519312251413a13797b4c93c5f",
+      "bytes": 82096,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://libertycity.net/files/gta-san-andreas/129273-gary-carmine-zombie-gears-of-war-4.html",
+        "https://files.libertycity.net/download/gtasa_newskins/fulls/2019-07/gary-carmine-zombie-gears-of-war-4_1686002204_805548.webp"
+      ],
+      "source_types": [
+        "secondary_gta_sa_model_conversion_preview"
+      ],
+      "qualification_notes": [
+        "Secondary republication of known G4 promotional image; no new angle.",
+        "Promo with upper body and Lancer"
+      ],
+      "dimensions": [
+        800,
+        450
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_port_public_2.webp",
+      "sha256": "10286253bebbc6180ae4a054c9e5cc0204a2f395c894b7186006ef03b597a4db",
+      "bytes": 61232,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://libertycity.net/files/gta-san-andreas/129273-gary-carmine-zombie-gears-of-war-4.html",
+        "https://files.libertycity.net/download/gtasa_newskins/fulls/2019-07/gary-carmine-zombie-gears-of-war-4_1686002204_416300.webp"
+      ],
+      "source_types": [
+        "secondary_gta_sa_model_conversion_preview"
+      ],
+      "qualification_notes": [
+        "New partial front view of claimed G4 model port; geometry/materials modified by destination rendering/rig, no legs or feet.",
+        "Normal Gary, front upper body in GTA SA"
+      ],
+      "dimensions": [
+        800,
+        452
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_port_public_3.webp",
+      "sha256": "af3fe127ec5b7eeebabd3855e5e4f96bc970ea36051dfcddffca41f5580cfa8d",
+      "bytes": 44194,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://libertycity.net/files/gta-san-andreas/129273-gary-carmine-zombie-gears-of-war-4.html",
+        "https://files.libertycity.net/download/gtasa_newskins/fulls/2019-07/gary-carmine-zombie-gears-of-war-4_1686002204_469557.webp"
+      ],
+      "source_types": [
+        "secondary_gta_sa_model_conversion_preview"
+      ],
+      "qualification_notes": [
+        "New oblique rear vest/strap image; possible port deformation/material change; no lower body.",
+        "Normal Gary, oblique upper back in GTA SA"
+      ],
+      "dimensions": [
+        800,
+        452
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_port_public_4.webp",
+      "sha256": "7d4ed29bc2ca29b7a625b240063ceebca7856151a04001c56aa4a5015a76ba62",
+      "bytes": 38946,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://libertycity.net/files/gta-san-andreas/129273-gary-carmine-zombie-gears-of-war-4.html",
+        "https://files.libertycity.net/download/gtasa_newskins/fulls/2019-07/gary-carmine-zombie-gears-of-war-4_1686002204_66556.webp"
+      ],
+      "source_types": [
+        "secondary_gta_sa_model_conversion_preview"
+      ],
+      "qualification_notes": [
+        "EXCLUDED: zombie variant, cropped before legs.",
+        "Zombie Gary with gun, upper body"
+      ],
+      "dimensions": [
+        800,
+        452
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_port_public_5.webp",
+      "sha256": "f89c90e395f00fe00c14e8cbc9a807d1be4c4574f6ba0bcd33b20a1e5abe092d",
+      "bytes": 42932,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://libertycity.net/files/gta-san-andreas/129273-gary-carmine-zombie-gears-of-war-4.html",
+        "https://files.libertycity.net/download/gtasa_newskins/fulls/2019-07/gary-carmine-zombie-gears-of-war-4_1686002204_428584.webp"
+      ],
+      "source_types": [
+        "secondary_gta_sa_model_conversion_preview"
+      ],
+      "qualification_notes": [
+        "EXCLUDED: zombie variant, cropped before legs.",
+        "Zombie Gary upper body"
+      ],
+      "dimensions": [
+        800,
+        452
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gary_g4_wiki_screenshot.png",
+      "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+      "bytes": 132914,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json"
+      ],
+      "source_urls": [
+        "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+        "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338"
+      ],
+      "source_types": [
+        "secondary_wiki_render"
+      ],
+      "qualification_notes": [
+        "Byte-identical to V18 gary_carmine_g4_secondary_torso.png; reinspection only, not a new source discovery.",
+        "Head to upper thighs, empty hands"
+      ],
+      "dimensions": [
+        701,
+        969
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gow5db_jermad-krav-jermad-portrait.jpg",
+      "sha256": "fa27e6c907dc1cb3a4cd6acbe8fef07d32a83f5003a19c2d8ee375eaee8bf4a3",
+      "bytes": 75199,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+        "https://gearsofwardatabases.github.io/GoW5DB/images/characters/jermad-krav-jermad-portrait.jpg"
+      ],
+      "source_types": [
+        "secondary_game_menu_screenshot"
+      ],
+      "qualification_notes": [
+        "New game screenshot; no missing feet resolved",
+        "Head and shoulders crop"
+      ],
+      "dimensions": [
+        576,
+        367
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gow5db_jermad-krav-jermad.jpg",
+      "sha256": "2bc3f465ca3b23d92ec978d534deebbb845f4efe7c85a5e26846f8345d551b72",
+      "bytes": 222251,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/jermad_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+        "https://gearsofwardatabases.github.io/GoW5DB/images/characters/jermad-krav-jermad.jpg"
+      ],
+      "source_types": [
+        "secondary_game_menu_screenshot"
+      ],
+      "qualification_notes": [
+        "Head through knees; boots cropped, weapon over waist",
+        "New game screenshot; no missing feet resolved",
+        "Head through knees/upper shins; footwear cropped"
+      ],
+      "dimensions": [
+        633,
+        972
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gow5db_prescott-portrait.jpg",
+      "sha256": "586ece03bff45b2d9b36225c671d06a5168668d58b75f227ea135587d66e0b73",
+      "bytes": 75690,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/prescott_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+        "https://gearsofwardatabases.github.io/GoW5DB/images/characters/prescott-portrait.jpg"
+      ],
+      "source_types": [
+        "secondary_game_menu_screenshot"
+      ],
+      "qualification_notes": [
+        "New game screenshot; no missing feet resolved",
+        "Head and shoulders crop"
+      ],
+      "dimensions": [
+        576,
+        367
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/gow5db_prescott.jpg",
+      "sha256": "a919df733752444880374459f1854b7eae6c39e5e0a5301a79445afa955084aa",
+      "bytes": 218380,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/prescott_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+        "https://gearsofwardatabases.github.io/GoW5DB/images/characters/prescott.jpg"
+      ],
+      "source_types": [
+        "secondary_game_menu_screenshot"
+      ],
+      "qualification_notes": [
+        "New game screenshot; no missing feet resolved",
+        "Head through knees/upper shins; footwear cropped"
+      ],
+      "dimensions": [
+        633,
+        972
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/jermad_deviantart_indexed_preview.jpg",
+      "sha256": "2515ab0fd0060e2a379cb1454edf8b90374e8a5507a71def473f4dd309d92470",
+      "bytes": 112682,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/jermad_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+        "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a72903b2-49fb-43db-9525-1eff69a9f7fe/dfp616g-0ef009a2-52cb-4031-8b21-05c832aa9b49.png/v1/fill/w_670%2Ch_1192%2Cq_70%2Cstrp/jermad_models__gears_5__by_thoracichen3811_dfp616g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTkyMCIsInBhdGgiOiJcL2ZcL2E3MjkwM2IyLTQ5ZmItNDNkYi05NTI1LTFlZmY2OWE5ZjdmZVwvZGZwNjE2Zy0wZWYwMDlhMi01MmNiLTQwMzEtOGIyMS0wNWM4MzJhYTliNDkucG5nIiwid2lkdGgiOiI8PTEwODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sqrxSXjT8NyAt2d1_b80SzAnGd9vTLHfgSH3drUOm_k"
+      ],
+      "source_types": [
+        "secondary_claimed_game_model_port_public_preview",
+        "secondary_claimed_extracted_model_port_preview"
+      ],
+      "qualification_notes": [
+        "Complete front three-quarter A-pose with both boots and empty hands",
+        "Complete base brown-cloth/orange-light Jermad silhouette, newly accessible public preview. Materials more reflective than game; no original mesh independently verified.",
+        "Complete front three-quarter A-pose, open hands, both boots"
+      ],
+      "dimensions": [
+        670,
+        1192
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/jermad_deviantart_public_image.png",
+      "sha256": "c6821dfc675fff96ad1d4f05717460da610de986ff5dffca59461eee68ebb9aa",
+      "bytes": 4488633,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+        "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a72903b2-49fb-43db-9525-1eff69a9f7fe/dfp616g-d98cc61f-c8a5-444c-aae7-be731ddd408c.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hNzI5MDNiMi00OWZiLTQzZGItOTUyNS0xZWZmNjlhOWY3ZmUvZGZwNjE2Zy1kOThjYzYxZi1jOGE1LTQ0NGMtYWFlNy1iZTczMWRkZDQwOGMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.U20KeAGYMWYSBvgKzg6Cdt8QDEYimUoDyPrNuXmwN8Y"
+      ],
+      "source_types": [
+        "secondary_model_port_current_page_render"
+      ],
+      "qualification_notes": [
+        "EXCLUDED: material treatment and belt differ from base fullbody preview; exact variant unverified; cropped bust does not resolve footwear.",
+        "Close head/torso portrait; no lower body"
+      ],
+      "dimensions": [
+        1920,
+        1920
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/jermad_g5_official_scene.jpg",
+      "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+      "bytes": 396890,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/jermad_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+        "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg"
+      ],
+      "source_types": [
+        "primary_publisher_in_game_promotional_scene"
+      ],
+      "qualification_notes": [
+        "Small approximately 200x330px Jermad figure at left: pose, waist strips, thigh and knee plates; feet partly hidden by ledge and pose"
+      ],
+      "dimensions": [
+        1024,
+        576
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/jermad_youtube_maxres.jpg",
+      "sha256": "a126bd813d7fdd3ad0030d629a054bd6f9ad8f69b257ac511917dcccac40444a",
+      "bytes": 166629,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://www.youtube.com/watch?v=do2u24Hz7H8",
+        "https://i.ytimg.com/vi/do2u24Hz7H8/maxresdefault.jpg"
+      ],
+      "source_types": [
+        "secondary_gameplay_showcase_thumbnail"
+      ],
+      "qualification_notes": [
+        "Confirms upper-body base appearance only; no native video frames obtained.",
+        "Two upper-body layouts, helmet, shoulder, gun; no lower legs"
+      ],
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/prescott_g5_artist_rigging.jpg",
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "bytes": 406471,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/prescott_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384"
+      ],
+      "source_types": [
+        "primary_production_rigging_showcase"
+      ],
+      "qualification_notes": [
+        "1920x1080 gameplay-like render, profile head and torso with Longshot; lower legs outside frame"
+      ],
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/prescott_g5_official_reveal.jpg",
+      "sha256": "92f72bc9d3b93e5d5ff6a3ae34318c106bbfe775d33cd5392db718ed451b8b51",
+      "bytes": 67193,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/prescott_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg"
+      ],
+      "source_types": [
+        "primary_publisher_reveal"
+      ],
+      "qualification_notes": [
+        "1024x576 version of same composition as the artist rigging still; not a new angle"
+      ],
+      "dimensions": [
+        1024,
+        576
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v21/ritual_boyd_courtyard.jpg",
+      "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+      "bytes": 612083,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": true,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/stage_ritual_g5_architecture_record.json",
+        "data/generation_v21/stage_ritual_g5_far_record.json",
+        "data/generation_v21/stage_ritual_g5_floor_record.json",
+        "data/generation_v21/stage_ritual_g5_foreground_record.json",
+        "data/generation_v21/stage_ritual_g5_horizon_record.json",
+        "data/generation_v21/stage_ritual_g5_mid_record.json",
+        "docs/references/stage_ritual_g5_review_v21.json"
+      ],
+      "source_urls": [
+        "https://dakkon.artstation.com/projects/kD55Jn",
+        "https://cdna.artstation.com/p/assets/images/images/040/218/132/large/boyd-mckenzie-1-ritual-courtyard.jpg?1628194213"
+      ],
+      "source_types": [
+        "production_artist_portfolio_final_game_capture"
+      ],
+      "qualification_notes": [
+        "Ritual courtyard in Gears 5; final-game production-artist portfolio screenshot."
+      ],
+      "dimensions": [
+        1920,
+        1013
+      ]
+    }
+  ],
+  "reused_reference_files": [
+    {
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_3s.png",
+      "sha256": "6256ac6ee8789131e8d90b96697054a3bb22abf3570a9d17f0565ff14d3b999c",
+      "bytes": 976179,
+      "used_for_generation": false,
+      "new_snapshot_in_v21": false,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/gary_carmine_record.json",
+        "docs/references/characters_review_v21.json"
+      ],
+      "source_urls": [
+        "https://coub.com/view/orrzi"
+      ],
+      "source_types": [
+        "secondary_trailer_excerpt"
+      ],
+      "qualification_notes": [
+        "Front action view at 3.0s, Gary held by Swarm opponent"
+      ],
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "repository_path": "production/reference_inputs/v19/kait_skin_03_0.jpg",
+      "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+      "bytes": 269312,
+      "used_for_generation": true,
+      "new_snapshot_in_v21": false,
+      "preserved_native_reference": true,
+      "source_pixels_modified": false,
+      "evidence_records": [
+        "data/generation_v21/kait_skin_03_record.json",
+        "docs/references/costumes_review_v21.json"
+      ],
+      "source_urls": [
+        "https://mediumrare.artstation.com/projects/OyVRz8",
+        "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636"
+      ],
+      "source_types": [
+        "first_party_art_director_production_turnaround"
+      ],
+      "qualification_notes": [
+        "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues."
+      ],
+      "dimensions": [
+        1920,
+        1077
+      ]
+    }
+  ],
+  "generated_assets": false,
+  "source_pixels_modified": false,
+  "note": "Les fichiers de recherche incomplets ou exclus restent distincts des sources réellement données au générateur. Un nouveau snapshot ne prouve pas une nouvelle vue complète. Masters et cibles de correction sont tracés dans les journaux, hors de ce total de sources externes."
+}

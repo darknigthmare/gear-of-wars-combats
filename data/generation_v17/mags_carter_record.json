@@ -1,0 +1,970 @@
+{
+  "id": "mags_carter",
+  "subject_id": "mags_carter",
+  "name": "Mags Carter",
+  "category": "character",
+  "source_game": "Gears of War: E-Day",
+  "variant": "Gears of War: E-Day",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "007 is a mirror reflection, unsuitable as left/right reference.",
+    "Hand covering varies across artist renders: 001 bare fingers, 004/005 gloves. Choose 005 gloved aiming configuration consistently.",
+    "Do not use unused Kev Chu grenadier concepts or early casual designs as final model details.",
+    "Complete front and back exist, but no orthographic turntable or final in-engine 360 was reviewed; fidelity remains to be visually assessed per output."
+  ],
+  "previous_attempt": null,
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "character_id": "mags_carter",
+  "source_review": "docs/references/characters_review_v17.json",
+  "source_urls": [
+    "https://viniciusfavero.artstation.com/projects/q00KNN",
+    "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+    "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823"
+  ],
+  "reference_availability": "ready_primary_production_fullbody",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 3,
+  "generation_steps": [
+    {
+      "call_id": "mags_carter_eday",
+      "prompt": "Create ONE independent full-body 2D fighting-game character sprite of Mags Carter from Gears of War: E-Day, using these primary production renders by Vinicius Favero as the visual authority. Transparent background. Refined hand-painted 2D game rendering, precise contours and detailed worn materials suitable for a high-quality 2D fighter. Preserve Mags's actual face, short closely cropped textured dark hair, medium brown skin, powerful athletic build, thick off-white battered chest and shoulder armor, brown fabric uniform with short rolled sleeves, brown gloves and belt pouches, round metal belt buckle, huge off-white armored shin guards and weathered brown boots. Preserve the chest construction: TWO large round dark chest disks within off-white metal housings, yellow marking on the ANATOMICAL RIGHT disk, hand-scratched tally marks on the ANATOMICAL LEFT disk, skull medallion and pipes below them. Do not copy Lucas's blue armor or cap. Use a readable three-quarter neutral guard stance directed to the viewer's right, holding her Lancer across her lower chest without covering the face. The Lancer from the full-body source has a curved toothed chainsaw bayonet; keep its silhouette recognizable. Head, both hands, whole weapon, both boots and soles must be fully visible with at least 8 percent transparent safety margins on all sides. Single character and one pose only, no panels, no terrain, no background, no cast shadow plane, no captions. The provided full-body view establishes legs and boots; the close-up establishes face and chest details. Reproduce this specific demonstrated E-Day outfit rather than a generic COG soldier.",
+      "prompt_sha256": "3fd6b0c580b540bfa1701276b9cf25b183ba288e1828f365363648294227595e",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_author": "Vinicius Favero",
+          "source_type": "production_artist_character_model_renders_and_game_screenshots",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+          "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+          "coverage": "Complete hair-to-boots with margins; weapon obscures some face/chest.",
+          "view": "Front fullbody aiming stance",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_005.webp",
+          "sha256": "bafae6df324922223002d55624d4c7394b1220fc72b009f1f10ef1c8aad1a5c3",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/mags_favero_005.webp",
+          "preserved_native_reference": true
+        },
+        {
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_author": "Vinicius Favero",
+          "source_type": "production_artist_character_model_renders_and_game_screenshots",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823",
+          "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+          "coverage": "Clear face, short hair, chest tally marks, shoulder construction.",
+          "view": "Front three-quarter upperbody without raised weapon",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+          "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/mags_favero_002.webp",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-d94da05b-b000-446d-b03b-be3861ffd0c1.png",
+      "native_output_sha256": "a6ff48d6f5781c70256c15605bc8876e9d57914e1295eef70c653ff87f849074",
+      "blocking_error": null
+    },
+    {
+      "call_id": "mags_carter_eday_padding",
+      "prompt": "Edit this existing Mags Carter E-Day full-body sprite only to give it generous transparent framing. Keep this exact character, face, short hair, pose, anatomical sides, chest markings, off-white armor, brown clothes, rifle and boots unchanged. The entire character-and-weapon silhouette must occupy about 78 percent of the canvas height and at most 78 percent of its width, centered horizontally and vertically. Leave clearly empty transparent padding of at least 10 percent of canvas height above the hair and below both soles, and at least 10 percent of canvas width beyond both the left elbow and the rifle tip. Do not zoom the subject to fill the canvas. No cropping, no cut feet, no new backdrop, no floor or shadow plane, no panel, no text. Preserve a single independent sprite with true transparency. This is a framing correction to the supplied sprite.",
+      "prompt_sha256": "67d0f993d45083aca223879a9a37d58f8ca9fe4a2ba5469e190539768a9ec5b8",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d94da05b-b000-446d-b03b-be3861ffd0c1.png",
+          "sha256": "a6ff48d6f5781c70256c15605bc8876e9d57914e1295eef70c653ff87f849074",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "format": "PNG"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-01fa0155-2656-4f46-8634-1d751130972f.png",
+      "native_output_sha256": "3c5e743c808e86e71e36f2b09d42c4ac751dba70951e09ad7d35e53bb7b4269a",
+      "blocking_error": null
+    },
+    {
+      "call_id": "mags_carter_eday_details",
+      "prompt": "Make a precise small fidelity correction to the FIRST supplied Mags Carter E-Day full-body sprite. The second and third images are primary production references, not extra subjects. Preserve the first sprite's full transparent canvas, exactly its current generous margins, whole-body scale, pose, face identity, gun, gloves, boots and armor shapes. Fix only these details: (1) on her ANATOMICAL RIGHT circular chest disk (the disk on the VIEWER'S LEFT), replace the incorrect short horizontal yellow rectangle with the actual yellow emblem visible in source two: a small yellow cog-ring at the lower center of the dark disk, with TWO stacked upward-pointing chevrons above it. The emblem is painted on the dark circular disk, not on the shoulder or collar. Keep the handwritten pale tally marks exclusively on the opposite, anatomical LEFT chest disk. Keep the separate tiny horizontal yellow patch on her upper chest plate as it is. (2) Match the primary reference's short dark closely cropped textured hair, with much less curl height and less gold highlight; no longer curly tuft. Maintain a strong readable detailed hand-painted 2D game sprite. This is a local detail correction, not a redesign. Keep silhouette height about78 percent of canvas and all transparent margins. One character only; no background, floor, panels, text or decorative additions.",
+      "prompt_sha256": "f6ca4e94f47736f90cdd5be713d2330f3aad07eae8c16fcc5b8c0d683a962d78",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-01fa0155-2656-4f46-8634-1d751130972f.png",
+          "sha256": "3c5e743c808e86e71e36f2b09d42c4ac751dba70951e09ad7d35e53bb7b4269a",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "format": "PNG"
+        },
+        {
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_author": "Vinicius Favero",
+          "source_type": "production_artist_character_model_renders_and_game_screenshots",
+          "url": "https://cdna.artstation.com/p/assets/images/images/103/431/490/large/vinicius-favero-mags001.webp?1792657818",
+          "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+          "coverage": "Face and chest; hands appear bare in this pose, unlike gloved aiming 004/005.",
+          "view": "Front upperbody holding weapon",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_001.webp",
+          "sha256": "cfea8f06bb815aeeddc6a7ca09bc4f482b272299c6644b95c85ac2e275a414c7",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/mags_favero_001.webp",
+          "preserved_native_reference": true
+        },
+        {
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_author": "Vinicius Favero",
+          "source_type": "production_artist_character_model_renders_and_game_screenshots",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823",
+          "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+          "coverage": "Clear face, short hair, chest tally marks, shoulder construction.",
+          "view": "Front three-quarter upperbody without raised weapon",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+          "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "format": "WEBP",
+          "repository_path": "production/reference_inputs/v17/mags_favero_002.webp",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-f60a1abb-4e11-4018-850f-a3a46b5e37d4.png",
+      "native_output_sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/characters_v17/mags_carter.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Create ONE independent full-body 2D fighting-game character sprite of Mags Carter from Gears of War: E-Day, using these primary production renders by Vinicius Favero as the visual authority. Transparent background. Refined hand-painted 2D game rendering, precise contours and detailed worn materials suitable for a high-quality 2D fighter. Preserve Mags's actual face, short closely cropped textured dark hair, medium brown skin, powerful athletic build, thick off-white battered chest and shoulder armor, brown fabric uniform with short rolled sleeves, brown gloves and belt pouches, round metal belt buckle, huge off-white armored shin guards and weathered brown boots. Preserve the chest construction: TWO large round dark chest disks within off-white metal housings, yellow marking on the ANATOMICAL RIGHT disk, hand-scratched tally marks on the ANATOMICAL LEFT disk, skull medallion and pipes below them. Do not copy Lucas's blue armor or cap. Use a readable three-quarter neutral guard stance directed to the viewer's right, holding her Lancer across her lower chest without covering the face. The Lancer from the full-body source has a curved toothed chainsaw bayonet; keep its silhouette recognizable. Head, both hands, whole weapon, both boots and soles must be fully visible with at least 8 percent transparent safety margins on all sides. Single character and one pose only, no panels, no terrain, no background, no cast shadow plane, no captions. The provided full-body view establishes legs and boots; the close-up establishes face and chest details. Reproduce this specific demonstrated E-Day outfit rather than a generic COG soldier.",
+  "prompt_sha256": "3fd6b0c580b540bfa1701276b9cf25b183ba288e1828f365363648294227595e",
+  "sources": [
+    {
+      "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+      "source_author": "Vinicius Favero",
+      "source_type": "production_artist_character_model_renders_and_game_screenshots",
+      "url": "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Complete hair-to-boots with margins; weapon obscures some face/chest.",
+      "view": "Front fullbody aiming stance",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_005.webp",
+      "sha256": "bafae6df324922223002d55624d4c7394b1220fc72b009f1f10ef1c8aad1a5c3",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/mags_favero_005.webp",
+      "preserved_native_reference": true
+    },
+    {
+      "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+      "source_author": "Vinicius Favero",
+      "source_type": "production_artist_character_model_renders_and_game_screenshots",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Clear face, short hair, chest tally marks, shoulder construction.",
+      "view": "Front three-quarter upperbody without raised weapon",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+      "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/mags_favero_002.webp",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+      "source_author": "Vinicius Favero",
+      "source_type": "production_artist_character_model_renders_and_game_screenshots",
+      "url": "https://cdna.artstation.com/p/assets/images/images/103/431/502/large/vinicius-favero-mags005.webp?1792657843",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Complete hair-to-boots with margins; weapon obscures some face/chest.",
+      "view": "Front fullbody aiming stance",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_005.webp",
+      "sha256": "bafae6df324922223002d55624d4c7394b1220fc72b009f1f10ef1c8aad1a5c3",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/mags_favero_005.webp",
+      "preserved_native_reference": true
+    },
+    {
+      "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+      "source_author": "Vinicius Favero",
+      "source_type": "production_artist_character_model_renders_and_game_screenshots",
+      "url": "https://cdnb.artstation.com/p/assets/images/images/103/431/495/large/vinicius-favero-mags002.webp?1792657823",
+      "scope": "Nouvelles identités de personnages absentes du catalogue V16. Recherche et inspection de sources seulement; aucune génération ni édition du dépôt.",
+      "coverage": "Clear face, short hair, chest tally marks, shoulder construction.",
+      "view": "Front three-quarter upperbody without raised weapon",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+      "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "format": "WEBP",
+      "repository_path": "production/reference_inputs/v17/mags_favero_002.webp",
+      "preserved_native_reference": true
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-f60a1abb-4e11-4018-850f-a3a46b5e37d4.png",
+  "sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+  "width": 1199,
+  "height": 1312,
+  "byte_size": 1009147,
+  "image_metadata": {
+    "sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+    "size_bytes": 1009147,
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.768307,
+      "near_opaque_fraction_alpha_ge_240": 0.218037,
+      "subject_bbox_alpha_ge_128": [
+        262,
+        129,
+        947,
+        1188
+      ],
+      "subject_margins_ltrb_px": [
+        262,
+        129,
+        252,
+        124
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "schema_version": "1.0",
+      "pass": "V17",
+      "review_date": "2026-12-14",
+      "reviewer": "references_creatures",
+      "character_id": "mags_carter",
+      "source_game": "Gears of War: E-Day",
+      "review_scope": "Independent review of all three Mags outputs. Initial/padding findings remain explicitly scoped; final selection follows a fresh third-output inspection. No PNG modifications or repository edits.",
+      "assets": {
+        "initial": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d94da05b-b000-446d-b03b-be3861ffd0c1.png",
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "mode": "RGBA",
+          "sha256": "a6ff48d6f5781c70256c15605bc8876e9d57914e1295eef70c653ff87f849074",
+          "bytes": 1418869,
+          "alpha_range": [
+            0,
+            255
+          ],
+          "alpha_zero_pixel_count": 1066774,
+          "alpha_zero_percent": 67.814,
+          "alpha_255_pixel_count": 150,
+          "alpha_measures": {
+            "1": {
+              "bbox_exclusive_right_bottom": [
+                50,
+                17,
+                1155,
+                1296
+              ],
+              "bbox_size": [
+                1105,
+                1279
+              ],
+              "margins_left_top_right_bottom_px": [
+                50,
+                17,
+                44,
+                16
+              ],
+              "margins_left_top_right_bottom_percent": [
+                4.17,
+                1.296,
+                3.67,
+                1.22
+              ],
+              "pixel_count": 506314
+            },
+            "32": {
+              "bbox_exclusive_right_bottom": [
+                185,
+                20,
+                996,
+                1291
+              ],
+              "bbox_size": [
+                811,
+                1271
+              ],
+              "margins_left_top_right_bottom_px": [
+                185,
+                20,
+                203,
+                21
+              ],
+              "margins_left_top_right_bottom_percent": [
+                15.43,
+                1.524,
+                16.931,
+                1.601
+              ],
+              "pixel_count": 480066
+            },
+            "128": {
+              "bbox_exclusive_right_bottom": [
+                186,
+                21,
+                995,
+                1291
+              ],
+              "bbox_size": [
+                809,
+                1270
+              ],
+              "margins_left_top_right_bottom_px": [
+                186,
+                21,
+                204,
+                21
+              ],
+              "margins_left_top_right_bottom_percent": [
+                15.513,
+                1.601,
+                17.014,
+                1.601
+              ],
+              "pixel_count": 475503
+            },
+            "250": {
+              "bbox_exclusive_right_bottom": [
+                187,
+                24,
+                993,
+                1290
+              ],
+              "bbox_size": [
+                806,
+                1266
+              ],
+              "margins_left_top_right_bottom_px": [
+                187,
+                24,
+                206,
+                22
+              ],
+              "margins_left_top_right_bottom_percent": [
+                15.596,
+                1.829,
+                17.181,
+                1.677
+              ],
+              "pixel_count": 456174
+            }
+          },
+          "visually_inspected": true
+        },
+        "padding_corrected": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-01fa0155-2656-4f46-8634-1d751130972f.png",
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "mode": "RGBA",
+          "sha256": "3c5e743c808e86e71e36f2b09d42c4ac751dba70951e09ad7d35e53bb7b4269a",
+          "bytes": 961467,
+          "alpha_range": [
+            0,
+            255
+          ],
+          "alpha_zero_pixel_count": 1217961,
+          "alpha_zero_percent": 77.425,
+          "alpha_255_pixel_count": 529,
+          "alpha_measures": {
+            "1": {
+              "bbox_exclusive_right_bottom": [
+                72,
+                65,
+                1183,
+                1296
+              ],
+              "bbox_size": [
+                1111,
+                1231
+              ],
+              "margins_left_top_right_bottom_px": [
+                72,
+                65,
+                16,
+                16
+              ],
+              "margins_left_top_right_bottom_percent": [
+                6.005,
+                4.954,
+                1.334,
+                1.22
+              ],
+              "pixel_count": 355127
+            },
+            "32": {
+              "bbox_exclusive_right_bottom": [
+                259,
+                122,
+                936,
+                1175
+              ],
+              "bbox_size": [
+                677,
+                1053
+              ],
+              "margins_left_top_right_bottom_px": [
+                259,
+                122,
+                263,
+                137
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.601,
+                9.299,
+                21.935,
+                10.442
+              ],
+              "pixel_count": 338548
+            },
+            "128": {
+              "bbox_exclusive_right_bottom": [
+                259,
+                123,
+                935,
+                1175
+              ],
+              "bbox_size": [
+                676,
+                1052
+              ],
+              "margins_left_top_right_bottom_px": [
+                259,
+                123,
+                264,
+                137
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.601,
+                9.375,
+                22.018,
+                10.442
+              ],
+              "pixel_count": 335414
+            },
+            "250": {
+              "bbox_exclusive_right_bottom": [
+                260,
+                126,
+                932,
+                1173
+              ],
+              "bbox_size": [
+                672,
+                1047
+              ],
+              "margins_left_top_right_bottom_px": [
+                260,
+                126,
+                267,
+                139
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.685,
+                9.604,
+                22.269,
+                10.595
+              ],
+              "pixel_count": 323543
+            }
+          },
+          "visually_inspected": true
+        },
+        "emblem_hair_refined": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-f60a1abb-4e11-4018-850f-a3a46b5e37d4.png",
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "mode": "RGBA",
+          "sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+          "bytes": 1009147,
+          "alpha_range": [
+            0,
+            255
+          ],
+          "alpha_zero_pixel_count": 1208615,
+          "alpha_zero_percent": 76.831,
+          "alpha_255_pixel_count": 702,
+          "alpha_measures": {
+            "1": {
+              "bbox_exclusive_right_bottom": [
+                74,
+                35,
+                954,
+                1194
+              ],
+              "bbox_size": [
+                880,
+                1159
+              ],
+              "margins_left_top_right_bottom_px": [
+                74,
+                35,
+                245,
+                118
+              ],
+              "margins_left_top_right_bottom_percent": [
+                6.172,
+                2.668,
+                20.434,
+                8.994
+              ],
+              "pixel_count": 364473
+            },
+            "32": {
+              "bbox_exclusive_right_bottom": [
+                261,
+                128,
+                948,
+                1189
+              ],
+              "bbox_size": [
+                687,
+                1061
+              ],
+              "margins_left_top_right_bottom_px": [
+                261,
+                128,
+                251,
+                123
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.768,
+                9.756,
+                20.934,
+                9.375
+              ],
+              "pixel_count": 350241
+            },
+            "128": {
+              "bbox_exclusive_right_bottom": [
+                262,
+                129,
+                947,
+                1188
+              ],
+              "bbox_size": [
+                685,
+                1059
+              ],
+              "margins_left_top_right_bottom_px": [
+                262,
+                129,
+                252,
+                124
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.852,
+                9.832,
+                21.018,
+                9.451
+              ],
+              "pixel_count": 347290
+            },
+            "250": {
+              "bbox_exclusive_right_bottom": [
+                263,
+                132,
+                945,
+                1186
+              ],
+              "bbox_size": [
+                682,
+                1054
+              ],
+              "margins_left_top_right_bottom_px": [
+                263,
+                132,
+                254,
+                126
+              ],
+              "margins_left_top_right_bottom_percent": [
+                21.935,
+                10.061,
+                21.184,
+                9.604
+              ],
+              "pixel_count": 336687
+            }
+          },
+          "visually_inspected": true
+        }
+      },
+      "primary_references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_005.webp",
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "bafae6df324922223002d55624d4c7394b1220fc72b009f1f10ef1c8aad1a5c3",
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_type": "primary_production_artist_render",
+          "visually_inspected": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp",
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "2a95ea9257d59877ef72c2cd56768ee35cb355d74ce18592234a85e45d84db65",
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_type": "primary_production_artist_render",
+          "visually_inspected": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_006.webp",
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "6b72aa9965312ad631111634b7abf183832fe1617219c542e545d9a35edd807b",
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_type": "primary_production_artist_render",
+          "visually_inspected": true
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_001.webp",
+          "dimensions": [
+            1920,
+            1280
+          ],
+          "sha256": "cfea8f06bb815aeeddc6a7ca09bc4f482b272299c6644b95c85ac2e275a414c7",
+          "source_page": "https://viniciusfavero.artstation.com/projects/q00KNN",
+          "source_type": "primary_production_artist_render",
+          "visually_inspected": true
+        }
+      ],
+      "recommendation": {
+        "retain": "emblem_hair_refined",
+        "retain_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-f60a1abb-4e11-4018-850f-a3a46b5e37d4.png",
+        "retain_sha256": "77ec0f8f0119eb824e50959c00e860db3e37200a15db465fbed8d8eeea607efc",
+        "status": "retain_final_v17_candidate_with_documented_fine_deviations",
+        "canonical_1to1_validated": false,
+        "reason": "Third output repairs the recognizable right-chest yellow chevron/cog emblem and reduces the previous exaggerated hair volume and highlights while retaining generous real margins. Remaining facial, material and mechanical approximation is documented.",
+        "additional_generation_requested": false
+      },
+      "padding_comparison": {
+        "initial_alpha128_top_bottom_px": [
+          21,
+          21
+        ],
+        "corrected_alpha128_top_bottom_px": [
+          123,
+          137
+        ],
+        "initial_alpha128_bbox_size": [
+          809,
+          1270
+        ],
+        "corrected_alpha128_bbox_size": [
+          676,
+          1052
+        ],
+        "corrected_vs_initial_bbox_height_ratio": 0.82835,
+        "corrected_vs_initial_bbox_width_ratio": 0.8356,
+        "interpretation": "The subject now occupies about 80.2% of canvas height instead of 96.8%, with complete hair and soles visible. Slightly nonidentical width/height ratios indicate this is not evidence of a pure pixel-preserving padding operation.",
+        "low_alpha_note": "At alpha>=1 the corrected file has stray support as close as 16px from right/bottom. At alpha>=32 the actual silhouette is bounded by (259,122,936,1175), essentially matching alpha>=128. Low-alpha residue must not be interpreted as clipped boots or an opaque background.",
+        "background_note": "Both images are true RGBA with a majority of alpha-zero pixels. Black RGB under transparent pixels is not an opaque black backdrop. Near-opaque interiors are often below alpha255; the small count of exact alpha255 pixels does not mean the body is mostly translucent."
+      },
+      "visual_findings": [
+        {
+          "area": "identity_face_hair",
+          "initial_vs_reference": "Short-haired, freckled Mags identity is recognizable, but the generated hairstyle is more heavily clumped, curled and light-highlighted than Favero’s shorter fine textured crop. Facial proportions/eye treatment are stylized; not a precise likeness reproduction.",
+          "correction_vs_initial": "Same general face, head turn, freckles and hairstyle retained. At the reduced scale subtle linework and facial rendering are softer; no gross identity switch observed.",
+          "severity": "medium_fidelity_deviation",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "chest_right_emblem",
+          "initial_vs_reference": "The ANATOMICAL RIGHT circular chest cover carries a small horizontal yellow strip in the generated image. Favero’s production design carries the yellow chevron/cog emblem. The generated strip does not reproduce that emblem.",
+          "correction_vs_initial": "The same incorrect yellow strip remains. This is an inherited error, not introduced by margin correction.",
+          "severity": "medium_identity_detail",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "chest_asymmetry_and_tallies",
+          "initial_vs_reference": "Yellow marking remains on anatomical RIGHT and tally scratches on anatomical LEFT, so the important left/right arrangement is preserved. The tally strokes, rings, rivets and lower skull/cog are approximated rather than copied exactly.",
+          "correction_vs_initial": "Placement preserved; small tally/ring linework is less resolved at the smaller scale. No swap or mirror observed.",
+          "severity": "minor_to_medium_fine_detail",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "costume_materials_and_equipment",
+          "initial_vs_reference": "Off-white worn chest and leg armor, brown rolled sleeves, bare forearms, brown trousers, round central buckle, gloves and asymmetric waist/thigh pouches match the production outfit family. Scratch pattern, seam paths, buckle shapes and fastener counts have been redrawn.",
+          "correction_vs_initial": "Same palette, core armor boundaries, shoulder configuration, belt and pouch arrangement retained; no major extra garment or new missing limb observed.",
+          "severity": "minor_fine_detail",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "pose_proportions",
+          "initial_vs_reference": "Generated pose lowers the weapon across the abdomen and turns the head, exposing more face/chest than the source005 aiming stance. The front stance is wider and more front-facing. This is a compositional adaptation, not pose-exact reproduction. Whether that adaptation was requested is outside this review.",
+          "correction_vs_initial": "Body stance and lowered weapon orientation preserved at smaller scale. Relative silhouette scale is approximately83%; no major new anatomy deformation observed.",
+          "severity": "composition_difference",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "weapon_and_hands",
+          "initial_vs_reference": "A coherent chainsaw-equipped rifle with curved lower saw is retained, appropriate to source005. Body, sight, muzzle, trigger housing, teeth and circular side components are reinterpretations; exact weapon mechanical geometry is not validated. Both generated hands are gloved, consistent with the aiming source005 configuration.",
+          "correction_vs_initial": "Weapon, hand grip and complete saw/muzzle silhouette remain. Small mechanical markings and finger contours changed in rendering detail; no severe new weapon clipping or floating hand observed.",
+          "severity": "medium_fine_geometry",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "knees_boots",
+          "initial_vs_reference": "Separate white knee guards and large tall white shin/boot armor with straps and dark thick soles are preserved. Plate edges, buckle number/placement, leather folds and sole blocks are not 1:1 with source005/006.",
+          "correction_vs_initial": "Both complete boots and soles remain intact; enlarged bottom margin clearly resolves the initial cramped framing. No newly cropped toe/heel detected.",
+          "severity": "minor_fine_detail",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "rear_details",
+          "initial_vs_reference": "Front view cannot substantiate the hidden back light groups, rear pouches or full rear construction from source006.",
+          "correction_vs_initial": "No new evidence of hidden back geometry; do not imply rear validation.",
+          "severity": "not_observable",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        },
+        {
+          "area": "alpha_edges",
+          "initial_vs_reference": "Thin colored edge pixels are visible around parts of silhouette in the viewer; this is a fine matte-edge issue, not an opaque background.",
+          "correction_vs_initial": "Minor colored fringe remains; alpha>=32 and alpha>=128 bounds show the visible body safely inside the canvas. No opaque panel or stage was introduced.",
+          "severity": "minor_edge_quality",
+          "applies_to": [
+            "initial",
+            "padding_corrected"
+          ],
+          "persists_after_padding_correction": true
+        }
+      ],
+      "correction_request_if_fidelity_refinement_is_scheduled": "Historical request resolved by third output for emblem and partly improved hair. No additional generation requested; retain documented fine limitations.",
+      "excluded_assertions": [
+        "No certified1:1 fidelity.",
+        "No claim that padding correction left pixels or all fine geometry unchanged.",
+        "No validation of hidden back surfaces.",
+        "No claim that alpha0 RGB is visible background."
+      ],
+      "lucas_status": "Generation refused as reported by root; no output file exists and no retry requested or performed.",
+      "images_modified": false,
+      "repository_files_modified": false,
+      "padding_selection_history": {
+        "retain": "padding_corrected",
+        "retain_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-01fa0155-2656-4f46-8634-1d751130972f.png",
+        "status": "retain_as_candidate_with_explicit_visual_deviations",
+        "canonical_1to1_validated": false,
+        "reason": "Correction adds substantial real alpha margins without gross alteration of the existing identity, pose or equipment. It does not repair the initial fine fidelity errors.",
+        "urgency": "No severe new clipping or anatomy defect requires another padding pass. The chest emblem remains a meaningful source mismatch to track."
+      },
+      "revisions": [
+        {
+          "revision": "emblem_hair_refinement_after_padding",
+          "asset_key": "emblem_hair_refined",
+          "fresh_visual_review": true,
+          "actual_generation_inputs_as_reported_by_root": [
+            "/workspace/scratch/75cc2432ca95/generated_images/exec-01fa0155-2656-4f46-8634-1d751130972f.png",
+            "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_001.webp",
+            "/workspace/scratch/75cc2432ca95/references_v17/characters/mags_favero_002.webp"
+          ],
+          "resolved_findings": [
+            {
+              "area": "chest_right_emblem",
+              "result": "Yellow chevrons above a cog ring now appear on ANATOMICAL RIGHT chest circle; tally groups remain on ANATOMICAL LEFT. Correct side, no mirroring. Recognizable source emblem restored.",
+              "limit": "Fine emblem proportions, thickness and weathering remain approximate; generated yellow is flatter/brighter than source001."
+            },
+            {
+              "area": "hair",
+              "result": "Hair is lower, darker and less contrasty than in first/padded versions, closer to Favero001/002.",
+              "limit": "Still rendered as relatively sculpted curly clumps rather than the finer short textured crop of the production portraits."
+            }
+          ],
+          "preserved": [
+            "Same lowered rifle pose and head turn",
+            "Same off-white armor over brown rolled-sleeve outfit",
+            "Same gloves, waist/thigh pouch arrangement and chest left/right placement",
+            "Both complete armored boots and soles",
+            "Generous actual alpha margins; no new clipping"
+          ],
+          "unintended_or_fine_changes": [
+            "Surface painting was regenerated beyond the requested emblem/hair areas: chest, forearm, rifle and especially shin armor show altered scratches/veining and lightness. This is not a pixel-preserving correction.",
+            "Small facial, finger, belt and weapon mechanical contours vary from the padded candidate. No gross new anatomical failure observed at review scale."
+          ],
+          "alpha128_bbox": [
+            262,
+            129,
+            947,
+            1188
+          ],
+          "alpha128_margins_left_top_right_bottom_px": [
+            262,
+            129,
+            252,
+            124
+          ],
+          "alpha_interpretation": "Visible silhouette comfortably inside1199x1312 canvas. Alpha>=32 bounds are essentially the same; sparse low-alpha support reaches y35 but is not the head boundary. RGBA remains genuinely transparent.",
+          "decision": "Select third output as final V17 candidate; no further generation requested."
+        }
+      ],
+      "current_canonical_deviations": [
+        "Facial likeness remains an illustrated approximation; exact face proportions and microtexture not certified.",
+        "Hair improved but still more clumped/curled than Favero close crop.",
+        "Chest emblem restored correctly in identity and side; exact line geometry and weathering still approximate.",
+        "Tally stroke grouping/spacing, skull/cog, armor rivets, seam and buckle details are redrawn.",
+        "Weapon sight, muzzle, housing, teeth and hands are not mechanically pixel-exact to source.",
+        "Generated head turn/lowered weapon pose and frontal stance differ from source005 aiming pose.",
+        "Off-white armor shows broad redrawn pale crack/vein patterns, especially on shins, rather than exact source wear.",
+        "Hidden back surfaces remain unverified in a frontal candidate.",
+        "Thin colored matte fringe remains at parts of the silhouette."
+      ],
+      "status": "completed_third_output_selected",
+      "canonical_1to1_validated": false
+    },
+    "remaining_checks": [
+      "007 is a mirror reflection, unsuitable as left/right reference.",
+      "Hand covering varies across artist renders: 001 bare fingers, 004/005 gloves. Choose 005 gloved aiming configuration consistently.",
+      "Do not use unused Kev Chu grenadier concepts or early casual designs as final model details.",
+      "Complete front and back exist, but no orthographic turntable or final in-engine 360 was reviewed; fidelity remains to be visually assessed per output."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/characters_v17/mags_carter_revision_1.png",
+      "sha256": "a6ff48d6f5781c70256c15605bc8876e9d57914e1295eef70c653ff87f849074",
+      "call_id": "mags_carter_eday",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17."
+    },
+    {
+      "path": "rejected_candidates/characters_v17/mags_carter_revision_2.png",
+      "sha256": "3c5e743c808e86e71e36f2b09d42c4ac751dba70951e09ad7d35e53bb7b4269a",
+      "call_id": "mags_carter_eday_padding",
+      "reason": "Candidat remplacé après correction ciblée ; réserves dans la revue V17."
+    }
+  ]
+}

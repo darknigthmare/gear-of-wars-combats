@@ -1,0 +1,569 @@
+{
+  "schema_version": "1.0",
+  "pass": "V19",
+  "review_date": "2026-12-14",
+  "reviewer": "v19_stage_pack",
+  "independent_of_generation": true,
+  "generation_calls_by_reviewer": 0,
+  "status": "completed_independent_costume_visual_and_alpha_review",
+  "result": "accept_two_static_candidates_with_documented_limits",
+  "scope": "Deux PNG retenus Cole Judgment et Dom Gears2 ; lecture des journaux, inspection des cinq références locales, des deux sorties natives et de six rendus sur fond clair/sombre/damier. Aucun fichier du dépôt modifié.",
+  "items": [
+    {
+      "id": "cole_skin_01",
+      "name": "Augustus Cole — Kilo Squad, Gears of War: Judgment (2013)",
+      "source_fidelity_observations": [
+        "Le menu de sélection original identifie explicitement Augustus Cole Judgment et montre le corps entier ; la vue promotionnelle complète la matière et les grandes pièces.",
+        "Le candidat garde le visage adulte jeune sans barbe, les cheveux courts, les deux grands disques pectoraux noirs, les petits émetteurs bleus des épaules, les bras supérieurs nus, les gantelets longs, la boucle circulaire, le pantalon clair et les grandes pièces bleutées de jambe.",
+        "La pose, le visage, les doigts, la gravure fine et certaines coutures/attaches sont réinterprétés ; la ressemblance générale ne valide pas les microdétails ou une reproduction 1:1.",
+        "Tête, deux mains et deux bottes avec semelles visibles, sans coupe du cadrage."
+      ],
+      "alpha_findings": [
+        "La grande lueur gris-brun vue dans le RGB du fichier ne constitue pas un fond affiché : les échantillons de cette zone sont alpha0, et les compositions sur fond clair/sombre/damier ne montrent pas cette lueur.",
+        "Quelques résidus réels très faibles existent : au-delà de4px du masque de silhouette alpha≥128, alpha maximal2/255 ; au-delà de16px, maximal1/255. Aucun pixel alpha≥16 dans ces régions.",
+        "Aucun pixel alpha non nul sur les quatre bords. L’opacité maximale du personnage est254/255 ; détourage non déclaré mathématiquement parfait."
+      ],
+      "margin_assessment": "Marges de174px en haut (11,328%) et132px en bas (8,594%), avec548px de largeur et1230px de hauteur de silhouette alpha≥128. Corps entièrement contenu ; cadrage acceptable comme référence statique.",
+      "verdict_reasons": [
+        "Édition et grandes masses du costume compatibles avec les références inspectées.",
+        "Corps entier, marge utile et alpha fonctionnel sur trois fonds.",
+        "Limites de visage et détails fins explicites ; aucun nouveau jeu d’animations ou vue opposée validé."
+      ],
+      "verdict": "accept_static_candidate",
+      "scope": "Référence statique candidate du costume uniquement. Aucun statut jouable, prêt production ou fidélité1:1 certifiée.",
+      "metrics": {
+        "id": "cole_skin_01",
+        "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/costumes_v19/cole_skin_01.png",
+        "sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+        "bytes": 1765691,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "fully_decoded": true,
+        "journal_hash_match": true,
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1155656,
+        "fully_transparent_fraction": 0.7347462972005209,
+        "pixels_alpha_1_15": 14219,
+        "pixels_alpha_16_127": 3610,
+        "pixels_alpha_ge240": 395296,
+        "subject_bbox_alpha_ge128": [
+          247,
+          174,
+          795,
+          1404
+        ],
+        "subject_margins_ltrb_px": [
+          247,
+          174,
+          229,
+          132
+        ],
+        "subject_margins_top_bottom_percent": [
+          11.328,
+          8.594
+        ],
+        "subject_height_percent": 80.078,
+        "border_nonzero_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "rgb_nonblack_with_alpha0": 864728,
+        "source_pixels_modified": false,
+        "residue_outside_subject": {
+          "beyond_4_pixels": {
+            "alpha_max": 2,
+            "pixels_alpha_ge1": 3249,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          },
+          "beyond_16_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 174,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          },
+          "beyond_32_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 171,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          }
+        },
+        "background_samples": [
+          {
+            "xy": [
+              160,
+              700
+            ],
+            "rgba": [
+              23,
+              21,
+              22,
+              0
+            ]
+          },
+          {
+            "xy": [
+              220,
+              500
+            ],
+            "rgba": [
+              39,
+              37,
+              41,
+              0
+            ]
+          },
+          {
+            "xy": [
+              810,
+              600
+            ],
+            "rgba": [
+              43,
+              37,
+              35,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              80
+            ],
+            "rgba": [
+              13,
+              11,
+              11,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1000
+            ],
+            "rgba": [
+              57,
+              51,
+              48,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1250
+            ],
+            "rgba": [
+              46,
+              47,
+              50,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1480
+            ],
+            "rgba": [
+              5,
+              4,
+              4,
+              0
+            ]
+          },
+          {
+            "xy": [
+              900,
+              700
+            ],
+            "rgba": [
+              17,
+              15,
+              14,
+              0
+            ]
+          },
+          {
+            "xy": [
+              500,
+              1500
+            ],
+            "rgba": [
+              4,
+              3,
+              4,
+              0
+            ]
+          }
+        ],
+        "references": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+            "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+            "dimensions": [
+              1400,
+              784
+            ],
+            "source_type": "first_party_ui_artist_original_game_capture",
+            "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+            "visually_inspected": true,
+            "fully_decoded": true
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+            "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+            "dimensions": [
+              1280,
+              1024
+            ],
+            "source_type": "secondary_original_promotional_render_rehosted",
+            "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+            "visually_inspected": true,
+            "fully_decoded": true
+          }
+        ]
+      },
+      "canvas_background_review": {
+        "id": "cole_skin_01",
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/costumes_qa_independent/cole_skin_01_alpha_backgrounds.png",
+        "sha256": "8f95a23fa5b24b681a0ff9fdeffc11af5ca791b7ddffcaf592acf775155db068",
+        "dimensions": [
+          1536,
+          804
+        ],
+        "source": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/costumes_v19/cole_skin_01.png",
+        "source_sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+        "source_pixels_modified": false,
+        "renderer": "@napi-rs/canvas",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checkerboard"
+        ],
+        "visually_inspected": true,
+        "large_visible_halo_after_correct_alpha_composition": false
+      },
+      "source_images_visually_inspected": true,
+      "native_output_visually_inspected": true,
+      "native_file_bytes_unchanged": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "animation_validated": false,
+      "correction_required_before_static_candidate_assignment": false
+    },
+    {
+      "id": "dom_skin_03",
+      "name": "Dominic Santiago — Campagne Gears of War2 (2008)",
+      "source_fidelity_observations": [
+        "L’aperçu secondaire du modèle extrait original montre avant et arrière ; les deux captures de jeu corroborent le visage, le plastron et les grandes épaulières.",
+        "Le candidat conserve le plastron gris avec emblème COG central, l’émetteur bleu près du col, les bras supérieurs nus, les longs gantelets, la ceinture et les panneaux de hanche, les genouillères à relief concentrique et les bottes ocre.",
+        "La source de modèle montre de petits sujets (~275px de haut) : elle ne confirme pas à la résolution de sortie les rivets, textures, doigts, bouche ou barbe précis. Le visage est approximatif, sans être substitué explicitement à une autre édition.",
+        "Tête, deux mains, deux jambes et deux semelles visibles dans le candidat ; aucune partie du corps ne touche le bord."
+      ],
+      "alpha_findings": [
+        "Le grand halo perçu dans l’aperçu RGB n’est pas un fond opaque : les points mesurés dans la lueur ont alpha0, et il disparaît dans les trois compositions respectant l’alpha.",
+        "Résidus réels très faibles : au-delà de4px du masque alpha≥128, alpha maximal4/255 ; au-delà de16px et32px, maximal1/255. Aucun pixel alpha≥16 dans ces régions.",
+        "Neuf pixels non nuls ont été comptés aux bords (8gauche,1bas), tous à alpha1/255 ; ils ne sont ni un membre coupé ni un plan de fond. Alpha maximal intérieur254/255."
+      ],
+      "margin_assessment": "Marges haut105px (6,836%) etbas107px (6,966%), inférieures à la cible de10%. La silhouette alpha≥128 occupe86,198% de la hauteur, mais cheveux, doigts et semelles sont intégralement contenus. Acceptable comme référence statique avec ce cadrage signalé.",
+      "verdict_reasons": [
+        "Grandes masses et palette Gears2 cohérentes avec les trois sources inspectées.",
+        "Corps entier et transparence réellement utilisable, sans halo opaque en composition.",
+        "Résolution de référence insuffisante pour certifier les détails fins ; marge plus serrée conservée comme limite explicite."
+      ],
+      "verdict": "accept_static_candidate",
+      "scope": "Référence statique candidate du costume uniquement. Aucun statut jouable, prêt production ou fidélité1:1 certifiée.",
+      "metrics": {
+        "id": "dom_skin_03",
+        "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/costumes_v19/dom_skin_03.png",
+        "sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+        "bytes": 1801618,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "fully_decoded": true,
+        "journal_hash_match": true,
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1058672,
+        "fully_transparent_fraction": 0.6730855305989584,
+        "pixels_alpha_1_15": 22916,
+        "pixels_alpha_16_127": 5109,
+        "pixels_alpha_ge240": 480296,
+        "subject_bbox_alpha_ge128": [
+          196,
+          105,
+          827,
+          1429
+        ],
+        "subject_margins_ltrb_px": [
+          196,
+          105,
+          197,
+          107
+        ],
+        "subject_margins_top_bottom_percent": [
+          6.836,
+          6.966
+        ],
+        "subject_height_percent": 86.198,
+        "border_nonzero_pixels": {
+          "top": 0,
+          "bottom": 1,
+          "left": 8,
+          "right": 0
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "rgb_nonblack_with_alpha0": 764206,
+        "source_pixels_modified": false,
+        "residue_outside_subject": {
+          "beyond_4_pixels": {
+            "alpha_max": 4,
+            "pixels_alpha_ge1": 6905,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          },
+          "beyond_16_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 1050,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          },
+          "beyond_32_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 1043,
+            "pixels_alpha_ge16": 0,
+            "pixels_alpha_ge64": 0
+          }
+        },
+        "background_samples": [
+          {
+            "xy": [
+              160,
+              700
+            ],
+            "rgba": [
+              23,
+              23,
+              22,
+              0
+            ]
+          },
+          {
+            "xy": [
+              220,
+              500
+            ],
+            "rgba": [
+              63,
+              53,
+              46,
+              0
+            ]
+          },
+          {
+            "xy": [
+              810,
+              600
+            ],
+            "rgba": [
+              54,
+              51,
+              50,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              80
+            ],
+            "rgba": [
+              25,
+              24,
+              23,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1000
+            ],
+            "rgba": [
+              53,
+              50,
+              47,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1250
+            ],
+            "rgba": [
+              51,
+              43,
+              33,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              1480
+            ],
+            "rgba": [
+              30,
+              23,
+              16,
+              0
+            ]
+          },
+          {
+            "xy": [
+              900,
+              700
+            ],
+            "rgba": [
+              20,
+              18,
+              17,
+              0
+            ]
+          },
+          {
+            "xy": [
+              500,
+              1500
+            ],
+            "rgba": [
+              27,
+              20,
+              14,
+              0
+            ]
+          }
+        ],
+        "references": [
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+            "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+            "dimensions": [
+              750,
+              650
+            ],
+            "source_type": "secondary_original_extracted_game_model_preview",
+            "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+            "visually_inspected": true,
+            "fully_decoded": true
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+            "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+            "dimensions": [
+              768,
+              432
+            ],
+            "source_type": "secondary_press_actual_game_comparison",
+            "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+            "visually_inspected": true,
+            "fully_decoded": true
+          },
+          {
+            "path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+            "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+            "dimensions": [
+              640,
+              360
+            ],
+            "source_type": "secondary_player_capture_of_original_final_game",
+            "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+            "visually_inspected": true,
+            "fully_decoded": true
+          }
+        ]
+      },
+      "canvas_background_review": {
+        "id": "dom_skin_03",
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/costumes_qa_independent/dom_skin_03_alpha_backgrounds.png",
+        "sha256": "13a2ddd55ad7508ae877378f7818ea8513917a4b6fa66654d696d7a20c598d76",
+        "dimensions": [
+          1536,
+          804
+        ],
+        "source": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/costumes_v19/dom_skin_03.png",
+        "source_sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+        "source_pixels_modified": false,
+        "renderer": "@napi-rs/canvas",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checkerboard"
+        ],
+        "visually_inspected": true,
+        "large_visible_halo_after_correct_alpha_composition": false
+      },
+      "source_images_visually_inspected": true,
+      "native_output_visually_inspected": true,
+      "native_file_bytes_unchanged": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "animation_validated": false,
+      "correction_required_before_static_candidate_assignment": false
+    }
+  ],
+  "accepted": 2,
+  "rejected": 0,
+  "all_native_png_fully_decoded": true,
+  "all_source_reference_hashes_match": true,
+  "native_pixels_modified": false,
+  "repository_files_modified": false,
+  "method": [
+    "Pillow lecture et décodage complet, SHA256 natif, valeurs alpha et marges.",
+    "Mesure des résidus au-delà du masque alpha≥128 dilaté à4,16 et32px ; ce masque sert uniquement à l’analyse en mémoire.",
+    "Canvas natif pour affichage de contrôle sur trois fonds ; aucun pixel de l’actif source réécrit.",
+    "view_image des cinq références, des deux PNG natifs et des deux planches Canvas."
+  ],
+  "remaining_limits": [
+    "Une vue frontale trois-quarts par candidat ; pas d’animation ni de côté opposé généré.",
+    "La définition et la lumière des sources limitent la validation du visage, des gravures et des microdétails.",
+    "Aucun verdict de reproduction canonique1:1 ; les faibles résidus alpha et les marges réelles sont conservés dans le rapport."
+  ],
+  "original_scratch_report_sha256": "782ce185f617618bebd05d5f5ec9a20ea36844420f8413b2d922b8ef3c7f95d5",
+  "repository_capture_paths": [
+    {
+      "path": "docs/qa_v19/dom_skin_03_alpha_backgrounds.png",
+      "sha256": "13a2ddd55ad7508ae877378f7818ea8513917a4b6fa66654d696d7a20c598d76"
+    },
+    {
+      "path": "docs/qa_v19/cole_skin_01_alpha_backgrounds.png",
+      "sha256": "8f95a23fa5b24b681a0ff9fdeffc11af5ca791b7ddffcaf592acf775155db068"
+    }
+  ]
+}

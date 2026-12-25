@@ -1,0 +1,56 @@
+{
+  "id": "dom_skin_03",
+  "subject_id": "dom_skin_03",
+  "name": "Dominic Santiago — Campagne Gears of War 2",
+  "category": "costume",
+  "source_game": "Gears of War 2 (2008) — Xbox 360",
+  "variant": "Gears of War 2 (2008) — Xbox 360",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+    "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+    "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+    "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v17/dom_skin_03_record.json",
+    "record_sha256": "c2b90727c1d6389e048bb2483727507a8148f98fd4357585ec492d7e0b51b947",
+    "status": "blocked_generator_refusal"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel V18 ; les preuves héritées et les recherches nouvelles sont distinguées dans le rapport."
+  ],
+  "character_id": "dom",
+  "costume_id": "dom_skin_03",
+  "source_review": "docs/references/remaining_costumes_review_v18.json",
+  "reference_availability": "baseline_retained_not_prioritized_this_pass",
+  "sources": [],
+  "source_urls": [],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+      "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+      "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+      "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee."
+    ]
+  }
+}

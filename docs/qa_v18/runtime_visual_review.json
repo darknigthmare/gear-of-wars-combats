@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "references_creatures",
+  "status": "completed_native_canvas_runtime_review",
+  "result": "pass_with_documented_limits",
+  "summary": "Les 33 PNG sont chargés et identiques aux sources ; les cinq choix de décor sont accessibles ; Nexus et Vasgar utilisent six calques atomiques, avec repli complet au master. Les 13 captures natives ont été inspectées. Aucun défaut bloquant de raccord, de sol ou de lecture des signaux de combat observé. Le paquet hors ligne et le monofichier reconstruit concordent octet par octet.",
+  "scope": "Prototype V18 : ajout Nexus et Vasgar uniquement, sans nouveau combattant ni mécanique ; moteur et QA historiques V17 inchangés.",
+  "runtime": "Node VM + @napi-rs/canvas",
+  "real_file_browser_validation": "not_run",
+  "browser_css_responsive_validation": "not_run",
+  "native_pngs_loaded": 33,
+  "stage_choices": [
+    "stage_ephyra",
+    "stage_gridlock_gow4",
+    "stage_regency_g5",
+    "stage_nexus_g5",
+    "stage_vasgar_airport"
+  ],
+  "stage_layer_counts": {
+    "stage_gridlock_gow4": 6,
+    "stage_regency_g5": 6,
+    "stage_nexus_g5": 6,
+    "stage_vasgar_airport": 6
+  },
+  "layer_order": [
+    "far",
+    "horizon",
+    "floor",
+    "architecture",
+    "mid",
+    "actors",
+    "foreground",
+    "effects",
+    "HUD"
+  ],
+  "logical_floor_y": 545,
+  "static_registration_offsets": {
+    "stage_vasgar_airport": {
+      "mid": -55
+    }
+  },
+  "foreground_alpha": {
+    "requested": 0.12,
+    "native_observed": 0.11764705882352941,
+    "native_observed_8bit": 30,
+    "assertion_tolerance": 0.00392156862745098,
+    "note": "Le moteur Canvas natif quantifie la consigne à un entier 8 bits. Seule l’assertion QA a été ajustée, aucune consigne de l’app n’a changé."
+  },
+  "observations": [
+    {
+      "area": "Nexus",
+      "result": "accepted_as_runtime_candidate",
+      "detail": "Une capsule bleue à droite et un groupe poreux jaune à gauche restent distincts. Le plafond de racines ne montre plus la découpe haute de l’ancien horizon. Le sol humide couvre toute la piste et les pieds des acteurs restent visibles. Les proportions de la capsule et du groupe poreux conservent les écarts déjà consignés dans la QA des sources."
+    },
+    {
+      "area": "Vasgar",
+      "result": "accepted_as_runtime_candidate",
+      "detail": "Le mid final est placé à y=-55 de façon fixe, derrière les acteurs ; les comptoirs, chariot et dune se terminent visuellement au-dessus de la ligne des pieds y545. Le dallage couvre la piste sans trou visible et le décor reste raccordé aux deux extrêmes horizontaux."
+    },
+    {
+      "area": "Modes de combat",
+      "result": "pass",
+      "detail": "Marcus et RAAM restent lisibles. La Berserker porte son marqueur FAIBLESSE et le King Raven son cercle MOTEUR EXPOSÉ ; le compte à rebours 0.6 et la zone de danger au sol sont visibles dans les deux scènes. Le foreground ne masque pas les étiquettes ni les pieds."
+    },
+    {
+      "area": "Mouvement",
+      "result": "pass",
+      "detail": "Les positions horizontales extrêmes et le mouvement réduit conservent l’ancrage vertical de chaque rôle et le sol à y545. Aucun calque d’un autre décor n’est mélangé ; les anciens choix Ephyra, Gridlock et Regency restent disponibles."
+    },
+    {
+      "area": "Repli master",
+      "result": "pass_with_existing_visual_difference",
+      "detail": "La suppression de chacun des six rôles déclenche le master entier, sans calque partiel. Les captures montrent l’assombrissement et les repères/grille du sol du renderer master historique ; ce repli est fonctionnel et diffère visuellement du paquet complet."
+    },
+    {
+      "area": "Canvas carré",
+      "result": "pass_in_native_canvas_only",
+      "detail": "La scène 1200x675 est centrée verticalement dans un Canvas interne 1200x1200 avec bandes libres. Ce contrôle ne valide pas le CSS ni les interactions d’un vrai navigateur."
+    }
+  ],
+  "checks": [
+    {
+      "stage": "stage_nexus_g5",
+      "mode": "duel",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_nexus_g5",
+      "mode": "berserker",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_nexus_g5",
+      "mode": "raven",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_nexus_g5",
+      "selector_preserves_combat": "pass",
+      "all_six_missing_role_cases_master_fallback": "pass",
+      "missing_master_blockout": "pass",
+      "parallax_architecture_x_at_player_100_and_1100": [
+        3.5999999999999996,
+        -3.5999999999999996
+      ],
+      "floor_x_fixed": "pass",
+      "no_vertical_parallax": "pass",
+      "static_registration_offsets": {},
+      "static_registration_independent_of_motion": "pass",
+      "reduced_motion": "pass",
+      "fighter_toggle_independent": "pass"
+    },
+    {
+      "stage": "stage_vasgar_airport",
+      "mode": "duel",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_vasgar_airport",
+      "mode": "berserker",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_vasgar_airport",
+      "mode": "raven",
+      "six_layer_order": "pass",
+      "single_composition": "pass",
+      "foreground_and_hud_order": "pass",
+      "figures_and_combat_signals": "pass",
+      "floor_y": 545
+    },
+    {
+      "stage": "stage_vasgar_airport",
+      "selector_preserves_combat": "pass",
+      "all_six_missing_role_cases_master_fallback": "pass",
+      "missing_master_blockout": "pass",
+      "parallax_architecture_x_at_player_100_and_1100": [
+        3.5999999999999996,
+        -3.5999999999999996
+      ],
+      "floor_x_fixed": "pass",
+      "no_vertical_parallax": "pass",
+      "static_registration_offsets": {
+        "mid": -55
+      },
+      "static_registration_independent_of_motion": "pass",
+      "reduced_motion": "pass",
+      "fighter_toggle_independent": "pass"
+    },
+    {
+      "stage": "stage_ephyra",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_gridlock_gow4",
+      "existing_stage_selection_preserved": "pass"
+    },
+    {
+      "stage": "stage_regency_g5",
+      "existing_stage_selection_preserved": "pass"
+    }
+  ],
+  "captures_inspected": [
+    {
+      "file": "canvas-nexus-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "bc90cfe166a78fec67514434b9e706f54e8ac00d112a42d9e18a560e75740ad5"
+    },
+    {
+      "file": "canvas-nexus-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b64724a0999981f4fe9dab81bc6a8b411d5a1552bb8cd2eccc7e391db3d2a099"
+    },
+    {
+      "file": "canvas-nexus-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "8050df0ddf79e6bcb070ebff271c5d42b36039670682de1898f82f66de6540e4"
+    },
+    {
+      "file": "canvas-nexus-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9bfab1322d9152c6f603c159f35e4496994ac2cfe47c0dd9dd2e0ff3aea49459"
+    },
+    {
+      "file": "canvas-nexus-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "f28c3b3f8f94758fcea5d78102ec7ea0b4d466d65bf3003c86f2a42d219b2c4d"
+    },
+    {
+      "file": "canvas-nexus-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2d2dbbbce3bc60c532947a905b6ef6a10b6562621621453f51b673856915df9a"
+    },
+    {
+      "file": "canvas-vasgar-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "be42e10834eeb3f5ab2a8678c79df578c10e37c79527ae85d50c67a172d972cf"
+    },
+    {
+      "file": "canvas-vasgar-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "20630b4b6afa64a52cc7777be8456d9da15c64c75d88e0ba1477490f90e7b11a"
+    },
+    {
+      "file": "canvas-vasgar-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3c9da1470ad11e30ad11a5b9ab5bdc5012daaccba96c46e471cb93eed7db34ab"
+    },
+    {
+      "file": "canvas-vasgar-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "299a600bbbf043a893117fe1d5cb38d1309ed527c94d8222e5e39e81a3c50b27"
+    },
+    {
+      "file": "canvas-vasgar-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0832b8e63c330ba0bc3157686ee668532f1177e81bb0bc48a2e1d05c15873ac1"
+    },
+    {
+      "file": "canvas-vasgar-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "52d828540b7f162b295bafd7d1b616654240f5f64d42b863f75336bc6867f2af"
+    },
+    {
+      "file": "canvas-vasgar-square-layout.png",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "e85154c0a35afe60baca822cf27bee5127b507fa4965a96f193c2e2aac83bf8e"
+    }
+  ],
+  "package": {
+    "file": "prototype/Gears_Combats_Prototype.html",
+    "bytes": 58094,
+    "sha256": "69d51b9885f5431cbe8e9508e7b41724c439ec30daba06ddfe17ac2be72c6a0b",
+    "adjacent_data_scripts": 9,
+    "largest_script_bytes": 8165046,
+    "all_scripts_under_8_mib": true,
+    "standalone": {
+      "file": "prototype/Gears_Combats_Prototype_Standalone.html",
+      "bytes": 60622453,
+      "sha256": "339d7c8cae3c656d23835d777e631e51fc2797d15c871107fff89d8f4275fb03",
+      "ignored_by_git": true,
+      "build_command": "node prototype/build.mjs --standalone"
+    },
+    "reassembled_standalone_byte_identical": true,
+    "all_33_native_source_bytes_identical": true,
+    "previous_19_source_bytes_unchanged": true,
+    "external_network_dependency_check": "none in static source and VM asset execution; no browser traffic capture performed",
+    "script_order_and_current_template_code_check": "pass"
+  },
+  "source_hashes": {
+    "app.js": "a8340ff1c3cdde2bdd7b8a2098b5363c55d0e140ae99f997f477e3045ca7aca4",
+    "engine.js": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+    "index.html": "5d6a3bb1fb39aa7d42d0cd4119352d04e5ddba5bb55f70b82d76267d6e844f5c",
+    "asset-map.json": "4519c0d8b8efdeaad5834723e3d29fddc42543b0f188163a0f7903bbbe9728ef",
+    "build.mjs": "650c97e5bf873153142f33caa88eb1346d25d0879c5978957d1beea0f865d1c3",
+    "qa-v18-render.cjs": "9204b7ac2cabe67173e173eec17033ce7f206a482d506131b0580e5d27d8e5cd",
+    "qa-v18-bundle.cjs": "c0649beaf72425de4c6e8b698df17722d1f9762fdd043cb064729c7f0366f04c"
+  },
+  "historical_files": {
+    "engine.js": {
+      "sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+      "unchanged_from_baseline": true
+    },
+    "qa-v17-render.cjs": {
+      "sha256": "e76e59aedc141f8451dc82f67af94579b71d51da79364ecb5d6be3f19ae2a83a",
+      "unchanged_from_baseline": true
+    },
+    "qa-v17-bundle.cjs": {
+      "sha256": "8d67a7a8805fcea3c00834be17892e146d4f879009fcc2414d4ef628d4b866f9",
+      "unchanged_from_baseline": true
+    }
+  },
+  "report_links": {
+    "render": {
+      "file": "render-report-v18.json",
+      "sha256": "777c06057fc1b15dee831208d2ea80d2388c2062ba6d9ca45e471837665f1c1d",
+      "result": "pass"
+    },
+    "bundle": {
+      "file": "build-report-v18.json",
+      "sha256": "a7cc98ee629ca5faa2fb9b938561db5876bae31065f2e5ad779cafa89ce7f0ea",
+      "result": "pass"
+    }
+  },
+  "executed_commands": [
+    {
+      "command": "node prototype/build.mjs",
+      "observed": "Paquet produit et vérifié par la QA bundle ; sortie initiale perdue lors de la compaction."
+    },
+    {
+      "command": "node prototype/build.mjs --standalone",
+      "observed": "Monofichier produit, ignoré par Git et vérifié par réassemblage byte-identique ; sortie initiale perdue lors de la compaction."
+    },
+    {
+      "command": "node prototype/qa-v18-render.cjs . /workspace/scratch/75cc2432ca95/references_v18/qa_runtime",
+      "exit_code": 0,
+      "result": "33 assets, 13 captures, 11 grouped checks"
+    },
+    {
+      "command": "node prototype/qa-v18-bundle.cjs . /workspace/scratch/75cc2432ca95/references_v18/qa_runtime",
+      "exit_code": 0,
+      "result": "33 assets, 9 local scripts, native-byte and standalone reconstruction checks pass"
+    }
+  ],
+  "tools_used": [
+    "exec_command / write_stdin for Node commands and read-only SHA validation",
+    "view_image for all 13 native Canvas captures"
+  ],
+  "qa_assertion_adjustments": [
+    "Accept one 8-bit alpha step around 0.12 after observing the native Canvas value 30/255.",
+    "Treat JavaScript -0 and 0 as equal for horizontal drift disabled by reduced motion."
+  ],
+  "limits": [
+    "Aucune certification de fidélité 1:1 : les écarts fins des sources et des images générées restent consignés dans nexus_visual_qa.json et vasgar_visual_qa.json.",
+    "Aucun lancement réel file:// ni contrôle CSS responsive, tactile, gamepad, audio ou performance dans un navigateur.",
+    "La vérification réseau est statique/VM ; aucun journal de requêtes d’un navigateur n’a été observé.",
+    "Les captures sont des états fixes du Canvas natif et ne constituent pas une session de jeu prolongée.",
+    "Les 19 sources V17 sont vérifiées par hash ; leurs 13 captures historiques n’ont pas été recréées.",
+    "Le repli master conserve le renderer historique avec assombrissement/repères au sol et ne vise pas un raccord visuel identique au pack à six calques.",
+    "Le paquet hors ligne doit rester accompagné de ses neuf scripts adjacents du même build."
+  ],
+  "frozen_after_review": true,
+  "pixel_edits_performed": false
+}

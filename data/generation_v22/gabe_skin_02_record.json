@@ -1,0 +1,102 @@
+{
+  "id": "gabe_skin_02",
+  "subject_id": "gabe_skin_02",
+  "name": "Gabe Diaz — Gabe Gears 5",
+  "category": "costume",
+  "character_id": "gabe",
+  "costume_id": "gabe_skin_02",
+  "source_game": "Gears 5 — multijoueur Operation 5",
+  "variant": "Gears 5 — multijoueur Operation 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v22.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v21/gabe_skin_02_record.json",
+    "record_sha256": "d6f94db4f2e1201340540e29b1ff79b145a9a5ba1cbefb8c8996602af4493fa4",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+    "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos.",
+    "V21 : Gabe absent du catalogue Gears5DB inspecté ; aucun nouveau modèle final Gears5 après TU12.0.1 observé.",
+    "V22 : Menu exact Armored Gabe Diaz Gears5 au lancement de novembre2020. Corps en pied à ~80 pixels de haut, proportions globales visibles ; texture et détails des jambes/bottes non lisibles. Ne prouve pas la révision du modèle annoncée au TU12.0.1 de février2021."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.youtube.com/watch?v=jBcbiPle1zg",
+      "image_url": "https://i.ytimg.com/sb/jBcbiPle1zg/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCOfD2v0F&sigh=rs$AOn4CLDTMSsffxk7Mnd6Ohbgw_5hFRqZ8w",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Menu exact Armored Gabe Diaz Gears5 au lancement de novembre2020. Corps en pied à ~80 pixels de haut, proportions globales visibles ; texture et détails des jambes/bottes non lisibles. Ne prouve pas la révision du modèle annoncée au TU12.0.1 de février2021.",
+      "repository_path": "production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_L2_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_L2_M0.jpg",
+      "sha256": "22a58085df5f13b69e66df48601f4ee1a7093deacbcc94890ae515872dbbfa0d",
+      "bytes": 55398,
+      "dimensions": [
+        800,
+        450
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_source.json",
+      "video_title": "GEARS 5 Characters Gameplay - ARMORED GABE DIAZ Character Skin Multiplayer Gameplay!",
+      "video_duration_seconds": 513,
+      "sheet": 0,
+      "first_time_s": 0.0,
+      "tile_dimensions": [
+        160,
+        90
+      ],
+      "sample_interval_ms": 5000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    }
+  ],
+  "research_leads": [],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V22 distincte des précédentes passes ; aucune génération pour cette entrée.",
+    "V22 : Menu exact Armored Gabe Diaz Gears5 au lancement de novembre2020. Corps en pied à ~80 pixels de haut, proportions globales visibles ; texture et détails des jambes/bottes non lisibles. Ne prouve pas la révision du modèle annoncée au TU12.0.1 de février2021."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+      "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos.",
+      "V21 : Gabe absent du catalogue Gears5DB inspecté ; aucun nouveau modèle final Gears5 après TU12.0.1 observé.",
+      "V22 : Menu exact Armored Gabe Diaz Gears5 au lancement de novembre2020. Corps en pied à ~80 pixels de haut, proportions globales visibles ; texture et détails des jambes/bottes non lisibles. Ne prouve pas la révision du modèle annoncée au TU12.0.1 de février2021."
+    ]
+  },
+  "quality_state": "research_pending",
+  "generation_status": "reference_research_pending",
+  "engine": null,
+  "source_urls": [
+    "https://www.youtube.com/watch?v=jBcbiPle1zg"
+  ],
+  "reference_evidence_files": [
+    "production/reference_inputs/v22/costumes_gabe_g5_showcase_storyboard_L2_M0.jpg"
+  ],
+  "new_visual_evidence": true
+}

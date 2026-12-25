@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-14",
+  "command": "node prototype/tests.cjs",
+  "exit_code": 0,
+  "passed": 17,
+  "failed": 0,
+  "stdout": "PASS La garde de face bloque les dégâts de corps à corps et consomme sa jauge\nPASS Le chip des tirs est de 10 % et ne peut pas tuer en duel\nPASS Une attaque géante traverse la garde, mais peut être esquivée\nPASS La recharge parfaite finit à 44 f et renforce exactement deux tirs de 10 % arrondis\nPASS Toutes les bornes de recharge respectent les fenêtres inclusives\nPASS La recharge sans confirmation se termine à 72 f\nPASS Un appui trop tôt provoque un enrayage terminé sans second appui\nPASS La garde attend 45 f, puis récupère 15 points par seconde\nPASS Une rupture immobilise 45 f puis restaure 60 points de garde\nPASS La faiblesse du boss modifie les dégâts, puis déclenche ses trois phases\nPASS Le coup léger touche à portée et ne touche pas hors portée\nPASS La salve du véhicule montre trois zones en phase trois\nPASS La pause et les écrans de résultat stoppent le temps\nPASS Les trois rencontres restent finies et bornées sous 20 000 pas simulés\nPASS Le hasard des particules ne change pas la simulation de combat\nPASS Les deux boss affichent leurs images, leurs volumes de secours et les signaux de faiblesse\nPASS Les stages chargent six plans atomiquement, gardent le sol fixe et préservent le combat\n17 tests passed.\n",
+  "stderr": "",
+  "source_engine_sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6",
+  "source_app_sha256": "f4a8e5659e26462b76197320185ac800822a59871869e6e3e89c6780ebd9e5ff",
+  "tests_source_sha256": "4383d25d0107e4cb55b15ab66493a2d94bf7990edf0744634e754ca56ab04ee6",
+  "real_browser_test": false
+}

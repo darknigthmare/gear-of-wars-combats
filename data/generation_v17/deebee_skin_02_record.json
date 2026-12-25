@@ -1,0 +1,157 @@
+{
+  "id": "deebee_skin_02",
+  "subject_id": "deebee_skin_02",
+  "name": "DeeBee — DeeBee multijoueur Gears 5",
+  "category": "costume",
+  "source_game": "Gears 5 — multijoueur",
+  "variant": "Gears 5 — multijoueur",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Vignette secondaire montée pourYouTube, vidéo non visionnée; palette/contraste peuvent être accentués.",
+    "Bas du torse, bassin, jambes/pieds et dos non documentés.",
+    "Ne pas ajouter carton, nœud papillon Nutcracker, rouille Reject ou infection Swarm."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/deebee_skin_02_record.json",
+    "record_sha256": "31aa78b4d38ad7179ea274f5e3a6cc8fdc7fff6f8d9d2c30282f911a441e2419",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "deebee",
+  "costume_id": "deebee_skin_02",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "sources": [
+    {
+      "page_url": "https://news.xbox.com/en-us/2019/10/16/all-new-heroes-and-villains-are-available-today-in-gears-5/",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Annonce The Coalition/Xbox Wire du 16 octobre 2019 confirmant DeeBee multijoueur. La planche promotionnelle de 300 × 168 pixels ne montre que des portraits de cartes, pas le corps entier.",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2019/10/Halifax_XboxWire_TU1.5_300x300.jpg",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_g5_promo.jpg",
+        "reference_sha256": "37b6be86d4ac72f74689c231a6c9f0a06f30749ebb5251bda2e473d1f08fe152",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=exXSiSv26ps",
+      "source_type": "secondary_gameplay_thumbnail",
+      "scope": "Vignette secondaire de gameplay Shepherd DeeBee Gears 5, publiée le 22 octobre 2019 ; tête et buste, face à quatre capteurs bleus et blindage clair, jambes absentes. Vignette seule inspectée ; ne vaut pas inspection de la vidéo.",
+      "source_author": "SASxSH4DOWZ",
+      "image_url": "https://i.ytimg.com/vi/exXSiSv26ps/maxresdefault.jpg",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_g5_gameplay_thumbnail.jpg",
+        "reference_sha256": "de819f6f04ff0b488776a0e5a17536ab24c84d13a2a2027a6265feacb397a0bf",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.gamesatlas.com/gears-5/characters/deebee",
+      "source_type": "secondary_character_listing",
+      "scope": "Portrait secondaire 134 × 130 de DeeBee Gears 5, sans capture en pied disponible sur la page.",
+      "image_url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_deebee.webp",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_gamesatlas.webp",
+        "reference_sha256": "99818636fbecb3188665e47edc1f739415522c4b098182fce8e39e6b0d1cfdf4",
+        "visually_inspected": true,
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.gears5.com/whatsup-oct15-2019",
+      "source_type": "first_party_publisher_announcement",
+      "scope": "Lien de mise à jour officiel depuis Xbox Wire ; redirige désormais vers la page générale https://www.gearsofwar.com/en-us/games/gears-5/, sans modèle complet du DeeBee ciblé.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "page_url": "https://www.artstation.com/artwork/LJO50",
+      "source_type": "first_party_other_edition_concept",
+      "scope": "Concept de Johnson Ting explicitement Gears of War 4 ; n’établit pas le modèle final multijoueur Gears 5 et n’est pas substitué à la référence manquante.",
+      "source_author": "Johnson Ting",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "visual_reference_used": false,
+        "accessed_date": "2026-11-27"
+      }
+    },
+    {
+      "id": "deebee_skin_02",
+      "page_url": "https://www.youtube.com/watch?v=exXSiSv26ps",
+      "image_url": "https://i.ytimg.com/vi/exXSiSv26ps/maxresdefault.jpg",
+      "source_type": "secondary_gameplay_thumbnail",
+      "historical_scope": "Vignette secondaire de gameplay Shepherd DeeBee Gears 5, publiée le 22 octobre 2019 ; tête et buste, face à quatre capteurs bleus et blindage clair, jambes absentes. Vignette seule inspectée ; ne vaut pas inspection de la vidéo.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/deebee_skin_02_partial_v16.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "bytes": 167269,
+      "sha256": "de819f6f04ff0b488776a0e5a17536ab24c84d13a2a2027a6265feacb397a0bf",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "source_urls": [
+    "https://news.xbox.com/en-us/2019/10/16/all-new-heroes-and-villains-are-available-today-in-gears-5/",
+    "https://xboxwire.thesourcemediaassets.com/sites/2/2019/10/Halifax_XboxWire_TU1.5_300x300.jpg",
+    "https://www.youtube.com/watch?v=exXSiSv26ps",
+    "https://i.ytimg.com/vi/exXSiSv26ps/maxresdefault.jpg",
+    "https://www.gamesatlas.com/gears-5/characters/deebee",
+    "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_deebee.webp",
+    "https://www.gears5.com/whatsup-oct15-2019",
+    "https://www.artstation.com/artwork/LJO50"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "Vignette secondaire montée pourYouTube, vidéo non visionnée; palette/contraste peuvent être accentués.",
+      "Bas du torse, bassin, jambes/pieds et dos non documentés.",
+      "Ne pas ajouter carton, nœud papillon Nutcracker, rouille Reject ou infection Swarm."
+    ]
+  }
+}

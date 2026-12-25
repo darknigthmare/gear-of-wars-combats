@@ -1,0 +1,805 @@
+{
+  "schema_version": "1.0",
+  "pass": "V19",
+  "review_date": "2026-12-14",
+  "reviewer": "v19_stage_pack",
+  "subject_id": "stage_river_g5",
+  "composition_id": "stage_river_g5_v19",
+  "source_game": "Gears 5 — Operation 5",
+  "status": "six_layer_candidate_static_review_complete",
+  "recommendation": "Six premiers candidats retenus après revue statique, revue indépendante ROOT et contrôle du prototype sur Canvas, avec les limites de fidélité documentées.",
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/julius_peters_gears5_river_08.jpg",
+      "repository_path": "production/reference_inputs/v19/julius_peters_gears5_river_08.jpg",
+      "sha256": "f0213217fb05fe1cadd22567ccacb25d18aaa0d9eb128d0a60bb55dca6b6b872",
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+      "source_author": "Julius Peters, Splash Damage",
+      "source_type": "primary_production_artist_final_game_environment_screenshot",
+      "scope": "Vue 08, intérieur de la taverne River Gears5 ; seule vue source utilisée, mêmes arches/fenêtres/extérieur. Ni concept ni autre édition.",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+      "source_type": "primary_publisher_announcement",
+      "scope": "Confirme River parmi les cartes Operation5 de Gears5 ; aucune image issue de cette page utilisée dans la génération.",
+      "visual_reference_used": false,
+      "accessed_date": "2026-12-14"
+    }
+  ],
+  "master": {
+    "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/river_gears5_tavern_master.png",
+    "repository_path": "assets/stages_v9/river_gears5_tavern_master.png",
+    "sha256": "bacbb0441a4b2baea08c0c1e95d67f6492c243cc9d21a35e6f9dcc2138ec8c91",
+    "source_type": "existing_project_registration_master",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "format": "PNG",
+    "accessed_date": "2026-12-14",
+    "visually_inspected": true,
+    "visual_reference_used": true
+  },
+  "single_source_view": true,
+  "source_view": "Julius Peters, River screenshot08 — intérieur de taverne",
+  "invariants_observed": [
+    "Deux grandes arches en pierre pâle et deux fenêtres plus petites à meneaux cassés.",
+    "Enduit bordeaux écaillé, moulures vertes, plafond en bois cassé et petits fanions rouges.",
+    "Bâtiment bleu-gris derrière l’arche gauche ; ruine avec patte pétrifiée derrière l’arche droite.",
+    "Même poteau, sacs de sable et barricade à gauche ; bois, petites caisses et carcasse mécanique à droite.",
+    "Bande de combat dégagée, puddles et plancher lisibles ; pas de texte ni personnage ajouté."
+  ],
+  "generation_calls": 6,
+  "returned_png": 6,
+  "active_png": 6,
+  "archived_png": 0,
+  "refusals": 0,
+  "has_new_master": false,
+  "native_outputs": [
+    {
+      "role": "far",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-be85817d-6e61-4fb6-af8b-ccf01d709fe2.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/far.png",
+      "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+      "bytes": 1520328,
+      "mode": "RGB",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "width": 1671,
+      "height": 941,
+      "alpha_min": 255,
+      "alpha_max": 255,
+      "pixels_alpha_0": 0,
+      "pixels_alpha_1_15": 0,
+      "pixels_alpha_16_127": 0,
+      "pixels_alpha_128": 1572411,
+      "bbox_alpha128": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "source_pixels_modified": false
+    },
+    {
+      "role": "horizon",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6cfe5709-80c1-4c89-b8f0-270157717ce8.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+      "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+      "bytes": 997416,
+      "mode": "RGBA",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "width": 1671,
+      "height": 941,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 1165746,
+      "pixels_alpha_1_15": 28958,
+      "pixels_alpha_16_127": 7012,
+      "pixels_alpha_128": 370695,
+      "bbox_alpha128": [
+        63,
+        292,
+        1612,
+        683
+      ],
+      "source_pixels_modified": false
+    },
+    {
+      "role": "architecture",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d8caadbb-a8be-4ffc-b423-3776626300b6.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+      "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+      "bytes": 2003885,
+      "mode": "RGBA",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "width": 1671,
+      "height": 941,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 624135,
+      "pixels_alpha_1_15": 66270,
+      "pixels_alpha_16_127": 5653,
+      "pixels_alpha_128": 876353,
+      "bbox_alpha128": [
+        0,
+        0,
+        1671,
+        759
+      ],
+      "source_pixels_modified": false
+    },
+    {
+      "role": "mid",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7b2a2b79-e59f-4096-8c65-234049eec37b.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+      "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+      "bytes": 332974,
+      "mode": "RGBA",
+      "dimensions": [
+        1671,
+        941
+      ],
+      "width": 1671,
+      "height": 941,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 1450284,
+      "pixels_alpha_1_15": 11074,
+      "pixels_alpha_16_127": 3317,
+      "pixels_alpha_128": 107736,
+      "bbox_alpha128": [
+        153,
+        260,
+        1592,
+        687
+      ],
+      "source_pixels_modified": false
+    },
+    {
+      "role": "floor",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-87276d57-a569-49f1-b135-a491499a7f96.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+      "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+      "bytes": 1001775,
+      "mode": "RGBA",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 1042945,
+      "pixels_alpha_1_15": 6348,
+      "pixels_alpha_16_127": 1679,
+      "pixels_alpha_128": 522380,
+      "bbox_alpha128": [
+        0,
+        626,
+        1672,
+        941
+      ],
+      "source_pixels_modified": false
+    },
+    {
+      "role": "foreground",
+      "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38e9550f-32b6-4481-803f-965e81a020fb.png",
+      "asset_path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+      "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+      "bytes": 73491,
+      "mode": "RGBA",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "pixels_alpha_0": 1566552,
+      "pixels_alpha_1_15": 3792,
+      "pixels_alpha_16_127": 931,
+      "pixels_alpha_128": 2077,
+      "bbox_alpha128": [
+        12,
+        894,
+        1669,
+        929
+      ],
+      "source_pixels_modified": false
+    }
+  ],
+  "source_png_pixels_modified": false,
+  "new_external_reference_files": 1,
+  "qa": {
+    "native_sources_decoded": true,
+    "native_sha_verified_after_copy": true,
+    "individual_layers_visually_inspected": true,
+    "registration_master_visually_inspected": true,
+    "production_source_visually_inspected": true,
+    "canvas_composite_visually_inspected": true,
+    "checkerboard_visually_inspected": true,
+    "floor_full_width_alpha240_from_y455": true,
+    "structural_support_rows_all_ge128": true,
+    "foreground_center_pixels_alpha16": 0,
+    "mid_group_bounds": {
+      "left": {
+        "bbox": [
+          110,
+          187,
+          343,
+          489
+        ],
+        "pixels": 32382
+      },
+      "right": {
+        "bbox": [
+          873,
+          377,
+          1143,
+          493
+        ],
+        "pixels": 23091
+      }
+    },
+    "architecture_opening_alpha_samples": [
+      {
+        "x": 145,
+        "y": 250,
+        "alpha": 0
+      },
+      {
+        "x": 250,
+        "y": 350,
+        "alpha": 0
+      },
+      {
+        "x": 920,
+        "y": 310,
+        "alpha": 0
+      },
+      {
+        "x": 1080,
+        "y": 330,
+        "alpha": 0
+      },
+      {
+        "x": 475,
+        "y": 300,
+        "alpha": 1
+      },
+      {
+        "x": 710,
+        "y": 300,
+        "alpha": 1
+      },
+      {
+        "x": 900,
+        "y": 25,
+        "alpha": 0
+      }
+    ],
+    "runtime_review": "completed_native_canvas_runtime_review",
+    "browser_review": "not_performed",
+    "independent_review": {
+      "reviewer": "root",
+      "status": "accepted_with_documented_limits",
+      "scope": "Master V9, source Julius Peters08 et composite River inspectés par ROOT, annoncé dans message de délégation. Pas une inspection ROOT de chaque PNG ni une certification1:1.",
+      "observations": [
+        "Bonne cohérence générale de la scène.",
+        "Conserver les adaptations de perspective, l’absence des enseignes et la patte légèrement modifiée comme réserves de fidélité."
+      ],
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false
+    },
+    "runtime_report": "docs/qa_v19/runtime_visual_review.json"
+  },
+  "canvas_review": {
+    "date": "2026-12-14",
+    "renderer": "@napi-rs/canvas",
+    "canvas": [
+      1200,
+      675
+    ],
+    "order": [
+      "far",
+      "horizon",
+      "floor",
+      "architecture",
+      "mid",
+      "foreground"
+    ],
+    "floor_anchor_y": 545,
+    "foreground_opacity": 0.12,
+    "source_images_modified": false,
+    "sources": [
+      {
+        "role": "far",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-be85817d-6e61-4fb6-af8b-ccf01d709fe2.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/far.png",
+        "sha256": "9f9c1adeef33995030a9c6567f81a397581630dbb6ff219a151f179377c940a9",
+        "bytes": 1520328,
+        "mode": "RGB",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "width": 1671,
+        "height": 941,
+        "alpha_min": 255,
+        "alpha_max": 255,
+        "pixels_alpha_0": 0,
+        "pixels_alpha_1_15": 0,
+        "pixels_alpha_16_127": 0,
+        "pixels_alpha_128": 1572411,
+        "bbox_alpha128": [
+          0,
+          0,
+          1671,
+          941
+        ],
+        "source_pixels_modified": false
+      },
+      {
+        "role": "horizon",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-6cfe5709-80c1-4c89-b8f0-270157717ce8.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/horizon.png",
+        "sha256": "40b920026976623e772676f9824e6cdcc00843bcee7e010005fd3fa4de227f68",
+        "bytes": 997416,
+        "mode": "RGBA",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "width": 1671,
+        "height": 941,
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "pixels_alpha_0": 1165746,
+        "pixels_alpha_1_15": 28958,
+        "pixels_alpha_16_127": 7012,
+        "pixels_alpha_128": 370695,
+        "bbox_alpha128": [
+          63,
+          292,
+          1612,
+          683
+        ],
+        "source_pixels_modified": false
+      },
+      {
+        "role": "architecture",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-d8caadbb-a8be-4ffc-b423-3776626300b6.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/architecture.png",
+        "sha256": "0cd03a9aefbaff812eca4024de9272ebd3d7d63f661a315215732991e2597922",
+        "bytes": 2003885,
+        "mode": "RGBA",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "width": 1671,
+        "height": 941,
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "pixels_alpha_0": 624135,
+        "pixels_alpha_1_15": 66270,
+        "pixels_alpha_16_127": 5653,
+        "pixels_alpha_128": 876353,
+        "bbox_alpha128": [
+          0,
+          0,
+          1671,
+          759
+        ],
+        "source_pixels_modified": false
+      },
+      {
+        "role": "mid",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7b2a2b79-e59f-4096-8c65-234049eec37b.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/mid.png",
+        "sha256": "27152c4926d67f0ecc0f3a1f59e899104c27e87695b2745adbcbb1b73c74a5aa",
+        "bytes": 332974,
+        "mode": "RGBA",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "width": 1671,
+        "height": 941,
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "pixels_alpha_0": 1450284,
+        "pixels_alpha_1_15": 11074,
+        "pixels_alpha_16_127": 3317,
+        "pixels_alpha_128": 107736,
+        "bbox_alpha128": [
+          153,
+          260,
+          1592,
+          687
+        ],
+        "source_pixels_modified": false
+      },
+      {
+        "role": "floor",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-87276d57-a569-49f1-b135-a491499a7f96.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/floor.png",
+        "sha256": "e28748a83fea548484396419d3f135247a5a47570f5efb3980854ed73f6abd38",
+        "bytes": 1001775,
+        "mode": "RGBA",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "width": 1672,
+        "height": 941,
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "pixels_alpha_0": 1042945,
+        "pixels_alpha_1_15": 6348,
+        "pixels_alpha_16_127": 1679,
+        "pixels_alpha_128": 522380,
+        "bbox_alpha128": [
+          0,
+          626,
+          1672,
+          941
+        ],
+        "source_pixels_modified": false
+      },
+      {
+        "role": "foreground",
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-38e9550f-32b6-4481-803f-965e81a020fb.png",
+        "asset_path": "assets/stage_layers_v19/stage_river_g5/foreground.png",
+        "sha256": "47eb2eaa4649b26ba3d160bc0081a488c9c3cbabac5f544174f040a0311e7912",
+        "bytes": 73491,
+        "mode": "RGBA",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "width": 1672,
+        "height": 941,
+        "alpha_min": 0,
+        "alpha_max": 255,
+        "pixels_alpha_0": 1566552,
+        "pixels_alpha_1_15": 3792,
+        "pixels_alpha_16_127": 931,
+        "pixels_alpha_128": 2077,
+        "bbox_alpha128": [
+          12,
+          894,
+          1669,
+          929
+        ],
+        "source_pixels_modified": false
+      }
+    ],
+    "captures": [
+      {
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/river_composite.png",
+        "sha256": "1b5d331892705647eb7201980c5a26bb3fde303f37ca1c72ecab88853d2ab1f0",
+        "dimensions": [
+          1200,
+          675
+        ]
+      },
+      {
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/river_groundguide.png",
+        "sha256": "2e39e039be22e6819eea1d9c71be9a377d5f000aa023f1d28c8e89148cb72af9",
+        "dimensions": [
+          1200,
+          675
+        ]
+      },
+      {
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/river_floor_behind_horizon.png",
+        "sha256": "91f52f5033ed8f69784aebbdf2a03bf881a01b42bda9a06173ed66cb2ec89128",
+        "dimensions": [
+          1200,
+          675
+        ]
+      },
+      {
+        "path": "/workspace/scratch/75cc2432ca95/references_v19/stages_stage_river_g5/river_layers_checkerboard.png",
+        "sha256": "8ec697ac194a298a7344386ca2d519f3c461d85e74ac89cf31cd459761e9a457",
+        "dimensions": [
+          1800,
+          720
+        ]
+      }
+    ],
+    "structural_support_excluding_far_rows": [
+      {
+        "y": 420,
+        "min": 223,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1195
+      },
+      {
+        "y": 430,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 440,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 450,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 460,
+        "min": 255,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 480,
+        "min": 255,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 500,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 510,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 530,
+        "min": 252,
+        "max": 255,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 545,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 600,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 674,
+        "min": 252,
+        "max": 254,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      }
+    ],
+    "floor_rows": [
+      {
+        "y": 420,
+        "min": 0,
+        "max": 0,
+        "alpha_ge128": 0,
+        "alpha_ge240": 0
+      },
+      {
+        "y": 440,
+        "min": 0,
+        "max": 1,
+        "alpha_ge128": 0,
+        "alpha_ge240": 0
+      },
+      {
+        "y": 450,
+        "min": 0,
+        "max": 250,
+        "alpha_ge128": 465,
+        "alpha_ge240": 36
+      },
+      {
+        "y": 455,
+        "min": 250,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 460,
+        "min": 251,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 480,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 500,
+        "min": 252,
+        "max": 254,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 530,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 545,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 600,
+        "min": 252,
+        "max": 253,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      },
+      {
+        "y": 674,
+        "min": 252,
+        "max": 254,
+        "alpha_ge128": 1200,
+        "alpha_ge240": 1200
+      }
+    ],
+    "foreground_center_above620": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "foreground_center_fullheight": {
+      "bbox": null,
+      "pixels": 0
+    },
+    "mid_groups": {
+      "left": {
+        "bbox": [
+          110,
+          187,
+          343,
+          489
+        ],
+        "pixels": 32382
+      },
+      "right": {
+        "bbox": [
+          873,
+          377,
+          1143,
+          493
+        ],
+        "pixels": 23091
+      }
+    },
+    "architecture_opening_alpha_samples": [
+      {
+        "x": 145,
+        "y": 250,
+        "alpha": 0
+      },
+      {
+        "x": 250,
+        "y": 350,
+        "alpha": 0
+      },
+      {
+        "x": 920,
+        "y": 310,
+        "alpha": 0
+      },
+      {
+        "x": 1080,
+        "y": 330,
+        "alpha": 0
+      },
+      {
+        "x": 475,
+        "y": 300,
+        "alpha": 1
+      },
+      {
+        "x": 710,
+        "y": 300,
+        "alpha": 1
+      },
+      {
+        "x": 900,
+        "y": 25,
+        "alpha": 0
+      }
+    ],
+    "scope": "Static composition, alpha and registration QA only; not a browser run or a claim of canonical 1:1 fidelity."
+  },
+  "selected_render_order": [
+    "far",
+    "horizon",
+    "floor",
+    "architecture",
+    "mid",
+    "foreground"
+  ],
+  "alternate_render_order_review": "La comparaison far/floor/horizon/architecture/mid/foreground rétablit un peu de pierre sous les bâtiments extérieurs, mais aucune amélioration suffisante pour changer le contrat commun ; ordre standard conservé.",
+  "limits": [
+    "Le master V9 redresse la perspective et étend le plancher pour le combat 2D ; le cadrage du screenshot de production n'est pas reproduit au pixel près.",
+    "La source de production montre une seule vue. Les petits raccords sous les éléments masqués ne sont pas directement observés.",
+    "Les affiches/écritures murales source avaient été omises du master V9 ; les calques conservent ce choix sans certification de reproduction intégrale.",
+    "La patte pétrifiée et la carcasse mécanique sont des éléments fixes de ce décor, pas des personnages ou ennemis jouables.",
+    "Rendu Canvas et contrôles d'alpha ne certifient pas la fidélité géométrique ou les collisions du niveau d'origine.",
+    "Le sol natif commence vers y450 et est pleinement opaque à partir de y455, au lieu de y420 demandé. La superposition des autres calques ferme néanmoins les lignes testées y420–450 ; le sol de combat y545 est continu.",
+    "Le plancher adapté traverse les ouvertures au premier plan ; la transition avec la cour extérieure diffère légèrement du screenshot et du master V9.",
+    "De très faibles valeurs alpha subsistent hors des silhouettes. Le composite n’affiche pas de halo marqué, mais le détourage n’est pas certifié pixel-parfait.",
+    "Le nuage, la géométrie des petits débris, les motifs de pierre et les contours de la patte pétrifiée restent des reconstructions générées ; aucun statut de conformité 1:1."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "persistence_incident": {
+    "role": "mid",
+    "automatic_save_failed": true,
+    "cause": "ENOSPC on shared /workspace; original auto file zero bytes and no output_hint",
+    "resolved": true,
+    "recovery": "PNG data URL returned by the one successful image-generation call decoded and persisted byte-for-byte; no re-generation and no pixel edit.",
+    "verified_by": "Pillow full decode; SHA256; exact copy into project asset path"
+  },
+  "repo_edits_scope": [
+    "assets/stage_layers_v19/stage_river_g5",
+    "data/generation_v19/stage_river_g5_*_record.json",
+    "docs/references/stage_stage_river_g5_review_v19.json"
+  ],
+  "source_pages_opened": [
+    "https://dvids.artstation.com/projects/3dmRZA",
+    "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/"
+  ]
+}

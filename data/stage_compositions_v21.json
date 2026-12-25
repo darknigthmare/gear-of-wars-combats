@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "pass": "V21",
+  "date": "2026-12-14",
+  "compositions": [
+    {
+      "id": "stage_ritual_g5_v21",
+      "subject_id": "stage_ritual_g5",
+      "source_game": "Gears 5",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 430,
+      "floor_apron_complete_from_y": 437,
+      "render_order": [
+        "far",
+        "floor",
+        "horizon",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "foreground_alpha": 1,
+      "runtime_stage_properties": {
+        "backgroundLayerOrder": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ],
+        "foregroundOpacity": 1
+      },
+      "far_render_bounds": [
+        -2,
+        -2,
+        1204,
+        679
+      ],
+      "source_master_path": "assets/stages_v10/ritual_gears5_courtyard_master.png",
+      "source_master_sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+      "source_review": "docs/references/stage_ritual_g5_review_v21.json",
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_ritual_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/far.png",
+          "sha256": "ad13073a81096b4a3ffb9a2e73a99c5f60e1a8d1c26de8e5ec4e82f46b970e05",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941,
+          "opacity": 1
+        },
+        {
+          "layer_id": "stage_ritual_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/horizon.png",
+          "sha256": "3686389bde0e862590816d09727bc2442f4022d2741f875a5a910f6aa83b8358",
+          "z": 2,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941,
+          "opacity": 1
+        },
+        {
+          "layer_id": "stage_ritual_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/architecture.png",
+          "sha256": "10b7a6bdbf77d543b88da503bca6edd444bf108c6bd28c0480d64257bf2d2238",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941,
+          "opacity": 1
+        },
+        {
+          "layer_id": "stage_ritual_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/mid.png",
+          "sha256": "f52020a1453c92527b01ce35dbf9cfaa51226a2d2d84b7b0460e69cf1219a382",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1672,
+          "height": 941,
+          "opacity": 1
+        },
+        {
+          "layer_id": "stage_ritual_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/floor.png",
+          "sha256": "6f51e9ac12c8e14ca64b582679cc1763afbdabe247d4d9b009a8aded7ab92cc5",
+          "z": 1,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1670,
+          "height": 941,
+          "opacity": 1
+        },
+        {
+          "layer_id": "stage_ritual_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v21/stage_ritual_g5/foreground.png",
+          "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "width": 1671,
+          "height": 941,
+          "opacity": 1
+        }
+      ],
+      "render_order_reason": "Le pavage derrière horizon conserve les flammes basses ; ordre propre à Ritual, sans modifier les neuf scènes précédentes."
+    },
+    {
+      "id": "stage_clocktower_g5_v21",
+      "subject_id": "stage_clocktower_g5",
+      "source_game": "Gears 5 — Operation 5",
+      "logical_canvas": [
+        1200,
+        675
+      ],
+      "floor_anchor_y": 545,
+      "floor_apron_target_start_y": 430,
+      "render_order": [
+        "far",
+        "floor",
+        "horizon",
+        "architecture",
+        "mid",
+        "foreground"
+      ],
+      "actors_after": "mid",
+      "parallax_y_enabled": false,
+      "foreground_opacity": 1,
+      "source_master_path": "assets/stages_v9/clocktower_gears5_master.png",
+      "source_master_sha256": "b97db88ba5866082ba8f6eb187bb07cb210b9bc3eb18f3b6290fb59b4d00a332",
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "status": "six_layer_candidate_with_review",
+      "layers": [
+        {
+          "layer_id": "stage_clocktower_g5_far",
+          "layer_role": "far",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/far.png",
+          "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+          "z": 0,
+          "parallax_x": 0.04,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_clocktower_g5_horizon",
+          "layer_role": "horizon",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+          "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+          "z": 2,
+          "parallax_x": 0.15,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_clocktower_g5_architecture",
+          "layer_role": "architecture",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+          "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+          "z": 3,
+          "parallax_x": 0.36,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_clocktower_g5_mid",
+          "layer_role": "mid",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/mid.png",
+          "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+          "z": 4,
+          "parallax_x": 0.65,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 940
+        },
+        {
+          "layer_id": "stage_clocktower_g5_floor",
+          "layer_role": "floor",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/floor.png",
+          "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+          "z": 1,
+          "parallax_x": 0,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1671,
+          "height": 941
+        },
+        {
+          "layer_id": "stage_clocktower_g5_foreground",
+          "layer_role": "foreground",
+          "asset_path": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png",
+          "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+          "z": 5,
+          "parallax_x": 1.12,
+          "parallax_y": 0,
+          "registration_offset_y": 0,
+          "render_opacity": 1,
+          "width": 1672,
+          "height": 941
+        }
+      ]
+    }
+  ]
+}

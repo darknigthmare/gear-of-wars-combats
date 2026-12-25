@@ -1,0 +1,101 @@
+{
+  "id": "boss_sire_g5",
+  "subject_id": "boss_sire_g5",
+  "name": "Sire — épreuve de capture",
+  "category": "boss",
+  "character_id": null,
+  "source_game": "Gears 5",
+  "catalog_target_game": "Gears 5",
+  "variant": "Sire Gears 5 — anatomie complète à documenter",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Complete G5 body isolated without a captured soldier, including hands, feet, face, back protrusions and restraints.",
+    "Reference geometry and skin materials unaffected by a modder resculpt/rig."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/boss_sire_g5_record.json",
+    "record_sha256": "bf3a604d21dc5f089897da1108e41ed70dcf8cc7e9283a709268c6162f270447",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://news.xbox.com/en-us/2019/08/09/gears-5-has-gone-gold-celebrate-with-our-full-achievement-list/",
+      "source_type": "official_xbox_game_announcement",
+      "current_access": "page_text",
+      "web_ref": "turn662182452view2",
+      "scope": "Sire, Interrupted achievement confirms G5 creature and teammate capture; no body geometry in text."
+    },
+    {
+      "page_url": "https://gamerdvr.com/games/gears-5/achievements/20",
+      "source_type": "official_xbox_achievement_image_linked_by_secondary_index",
+      "current_access": "image_search_result_then_failed_image_download",
+      "web_ref": "turn361031629image0",
+      "image_url": "https://images-eds.xboxlive.com/image?url=27S1DHqE.cHkmFg4nspsdz4NHzOI1Ocqmvl6cmvetxMPPQGEsEz2gkf6_ZL6hOUQLdn5hTwSx2SuH_nolvXpKKJpEgT82oAK2JQmxyAAZcnsVEEXmO2dqwil.Lr99Jzq1WyPPGeAn3FpsP6q9..OEA--",
+      "download_status": "HTTP 503; web open also unavailable",
+      "visually_inspected_v16": false,
+      "scope": "Image description from search is not promoted to visual inspection."
+    },
+    {
+      "page_url": "https://www.xboxachievements.com/forum/topic/476146-wip-gears-5-achievement-guide-road-map/",
+      "source_type": "secondary_achievement_guide",
+      "current_access": "search_result_text_then_failed_image_download",
+      "web_ref": "turn664681399search5",
+      "image_url": "https://www.xboxachievements.com/images/achievements/5279/178323-lo.jpg",
+      "download_status": "HTTP 404",
+      "visually_inspected_v16": false,
+      "scope": "Additional public achievement-image route did not return an image."
+    },
+    {
+      "page_url": "https://cults3d.com/en/3d-model/game/sire-gears-of-war-ot-miniature-stl",
+      "source_type": "fan_made_model_wrong_edition_excluded",
+      "current_access": "search_result_text",
+      "web_ref": "turn969008486search2",
+      "scope": "Author explicitly describes original-trilogy fan sculpt. It is not a final G5 model and is excluded."
+    }
+  ],
+  "reference_availability": "reference_research_pending",
+  "source_urls": [
+    "https://news.xbox.com/en-us/2019/08/09/gears-5-has-gone-gold-celebrate-with-our-full-achievement-list/",
+    "https://gamerdvr.com/games/gears-5/achievements/20",
+    "https://images-eds.xboxlive.com/image?url=27S1DHqE.cHkmFg4nspsdz4NHzOI1Ocqmvl6cmvetxMPPQGEsEz2gkf6_ZL6hOUQLdn5hTwSx2SuH_nolvXpKKJpEgT82oAK2JQmxyAAZcnsVEEXmO2dqwil.Lr99Jzq1WyPPGeAn3FpsP6q9..OEA--",
+    "https://www.xboxachievements.com/forum/topic/476146-wip-gears-5-achievement-guide-road-map/",
+    "https://www.xboxachievements.com/images/achievements/5279/178323-lo.jpg",
+    "https://cults3d.com/en/3d-model/game/sire-gears-of-war-ot-miniature-stl"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": false,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Complete G5 body isolated without a captured soldier, including hands, feet, face, back protrusions and restraints.",
+      "Reference geometry and skin materials unaffected by a modder resculpt/rig."
+    ]
+  }
+}

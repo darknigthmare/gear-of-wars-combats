@@ -1,0 +1,1601 @@
+{
+  "schema_version": "1.0",
+  "pass_name": "V16",
+  "review_date": "2026-12-14",
+  "scope": "17 costumes manquants de REPRISE_V15",
+  "status": "completed_bounded_reference_review",
+  "generated_images": 0,
+  "items": [
+    {
+      "id": "dom_skin_03",
+      "source_game": "Gears of War 2 (2008) — Xbox 360",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+          "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+          "source_type": "secondary_original_extracted_game_model_preview",
+          "scope": "Vue avant/arrière du modèle original Gears of War 2 Xbox 360, Dominic Santiago C.O.G. Armor, partagé par Ecelon. Identification d'édition explicite, aperçu faible résolution, corps entier.",
+          "access_v16": "failed_download",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "error": "HTTP Error 403: Forbidden",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/dom_g2_preview.png",
+            "reference_sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "id": "dom_skin_03",
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+          "source_type": "secondary_press_actual_game_comparison",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+          "dimensions": [
+            768,
+            432
+          ],
+          "bytes": 79621,
+          "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Dans la capture Gears 2, Dom est à DROITE; Marcus bandana au premier plan à gauche est exclu.",
+        "Dom : cheveux noirs courts, barbe courte/bouc; col et cuirasse COG gris métal, point bleu rond à son épaule gauche; manches courtes, bras charnus, pantalon clair visible par fragments."
+      ],
+      "unresolved": [
+        "Avant/arrière entier du modèle Xbox360 conservé en provenance V15 mais téléchargement V16 HTTP403.",
+        "Capture finale Gears2 vérifiée, mais visage petit, ceinture/bras partiellement masqués par le Lancer, jambes basses/pieds et dos hors champ."
+      ],
+      "web_citation_refs": [
+        "turn903784921view2",
+        "turn450354602search0"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body costume study of Dominic Santiago in his ordinary campaign COG armor from Gears of War 2, original Xbox360, 2008 (dom_skin_03). In the attached game screenshot Dom is the dark-haired man on the RIGHT. The large bandana-wearing man on the LEFT is Marcus and must not be copied. Match Dom's short dark hair, short dark goatee, rugged face, bulky worn gray COG cuirass, layered collar, blue round shoulder light and short sleeves with muscular exposed forearms. Remove the held Lancer for the neutral pose. The source only shows his upper body and small fragments of the trousers. Lower legs, feet, back and hidden belt details are not proved by this reference; keep any continuation restrained and provisional in the same original-2008 visual language. Do not mix in Gears3 sleeveless armor/long beard or later Gears5/remaster designs.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "baird_skin_02",
+      "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+      "review_date": "2026-12-14",
+      "status": "complete_prerelease_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+          "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+          "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+          "scope": "Entretien de Cliff Bleszinski du 16 juin 2006, images créditées Epic/Microsoft. La légende identifie de gauche à droite Baird, Cole, Marcus et Dom. Baird est visible en pied à gauche ; capture prépublication 1024 × 576, détails sombres et bras partiellement masqué. Il ne s'agit pas d'Ultimate Edition.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 80399,
+          "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/baird_2006_squad.jpg",
+            "reference_sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+          "image_url": "https://models.spriters-resource.com/media/preview_icons/299/302625.png?updated=1755500901",
+          "source_type": "secondary_original_extracted_game_model_preview",
+          "scope": "Nouvelle corroboration du modèle Xbox 360 original Gears of War, aperçu entier. Employée pour contrôle documentaire/visuel après production ; pas ajoutée aux entrées du générateur afin de reprendre le prompt et ses références originales sans changer leur rôle.",
+          "access_v16": "failed_download",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "error": "HTTP Error 403: Forbidden",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/baird_g1_preview.png",
+            "reference_sha256": "5fab105bc807d26bf23bbf3c99d74175a575fcef483d198f8c0730e0c460e9a7",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        }
+      ],
+      "visual_invariants": [
+        "Baird = homme blond à l’extrême GAUCHE, lunettes bleues sur le front; autres hommes exclus.",
+        "Corps entier en armure sombre originale, pantalon/plaques/bottes lourdes; palette discrète, lumière sombre et rifle masquant une partie du bras."
+      ],
+      "unresolved": [
+        "Capture de prépublication juin2006; non preuve de chaque détail final.",
+        "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+        "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+      ],
+      "web_citation_refs": [],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D game costume candidate.\nPrimary request: Damon Baird in his campaign armor from the ORIGINAL 2006 Gears of War, costume id baird_skin_02.\nReference role: This is an official Epic/Microsoft promotional group screenshot accompanying a June 2006 interview with Cliff Bleszinski. BAIRD is the BLOND man at the FAR LEFT of the image, wearing blue goggles on his forehead, with a rifle raised vertically beside his right shoulder. Cole, Marcus and Dom are the three other men to the right: do not include them or borrow their faces/outfits. Reproduce only that leftmost Baird, not his Ultimate Edition redesign or older Gears 4/5 look. The source shows him from head to boots.\nPreserve Baird's young adult fair rugged face with light stubble, short spiky blond hair, thick dark-framed blue goggles pushed onto his forehead, stout muscular Gears proportions and the worn very dark gray-green original COG armor. Faithfully keep the thick chest/abdominal plate shapes, rounded shoulder/chest fittings with small cool blue lights, bulky side utility pouches, dark worn trousers, thigh straps and plates, broad armored knees, heavy shin guards and thick-soled armored boots visible in the source. Avoid inventing decals, logos, extra colored trim or decorative parts. Match the subdued grimy 2006 palette and original silhouette. The small details are to follow the visible reference, not modern remaster armor. Do not copy Marcus's bandana or Cole's skin or Dom's face.\nChange the pose only: set the rifle aside and give Baird two empty hands in a calm static combat guard, knees slightly bent, arms separated from torso. Predominantly SIDE VIEW with a small front three-quarter angle, looking and pointing toes to screen RIGHT. No attack, violence or particles.\nRendering: crisp realistic hand-painted 2D game cutout, neutral even light for readable armor relief.\nComposition: exactly one complete figure from hair to both boot soles, no cropping, body uses only 75% of image height with at least 10% transparent padding on all sides.\nBackground: actual transparent alpha, opaque character, clean antialiased edges. No scene, floor, ground shadow, haze, halo, gradient, backplate, text, watermark, second person, turnaround, sprite sheet or animation.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Référence de prépublication juin2006, modèle final non confirmé.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "cole_skin_01",
+      "source_game": "Gears of War: Judgment (2013) — Xbox 360",
+      "review_date": "2026-12-14",
+      "status": "complete_primary_plus_promotional_reference_ready",
+      "sources": [
+        {
+          "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+          "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+          "source_type": "first_party_ui_artist_original_game_capture",
+          "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+          "dimensions": [
+            1400,
+            784
+          ],
+          "bytes": 173787,
+          "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/cole_judgment_ui.jpg",
+            "reference_sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+          "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+          "source_type": "secondary_original_promotional_render_rehosted",
+          "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+          "dimensions": [
+            1280,
+            1024
+          ],
+          "bytes": 584710,
+          "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/f809e6610dc2/references_v15/cole_judgment_wp.jpg",
+            "reference_sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        }
+      ],
+      "visual_invariants": [
+        "Cole jeune Judgment, cheveux très courts, visage sans barbe et peau brune.",
+        "Cuirasse sans manches gris-bleu à deux disques pectoraux, grosse boucle de ceinture circulaire/octogonale.",
+        "Protections asymétriques aux bras, pantalon clair et panneaux de cuisse sombres, genoux ronds, bottes blindées hautes.",
+        "Menu original Xbox 360 Rick Nath confirme l’édition; ne pas mélanger Kilo Squad Gears 5."
+      ],
+      "unresolved": [
+        "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+        "Visage et petits détails limités par résolution et lumière sombre."
+      ],
+      "web_citation_refs": [
+        "turn824086748search4"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Use case: stylized-concept.\nAsset: ONE static transparent full-body costume reference for Augustus Cole — Kilo Squad Judgment, costume id cole_skin_01.\nTarget edition: original Gears of War: Judgment (2013), young athletic Cole, not the Gears 5 Kilo Squad recreation. Reference 1 is the original Judgment character-selection screen published by its UI artist Rick Nath for People Can Fly / Epic; the standing figure on the RIGHT is Cole. Reference 2 is a full-body promotional Cole Judgment render published in March 2013, used for the larger silhouette and boots. Ignore every menu, thumbnail, title, flag and background.\nOutput exactly ONE full character. Preserve young Cole's short close-cut black hair, clean-shaven broad face, medium-dark skin, tall heavily muscular but athletic proportions. Match the original Judgment costume: sleeveless blue-gray steel cuirass with two large dark circular breast discs encircled by metal rings, narrow vertical center panel, small blue-white luminous blocks along the shoulder straps, thick ribbed waist undersuit, wide utility belt with large octagonal/circular center buckle, asymmetric strapped upper-arm guards, layered brown-gray forearm guards with metal patches, dark padded fingerless gloves, pale gray paneled trousers with dark thigh panels and holster/straps, rounded knee plates flowing into tall armored blue-gray shin guards and broad reinforced boots. Keep the relatively new uniform and visible material blocks of the reference. No cap, no gray beard, no Gears 3 or Gears 5 chest emblem replacement.\nPose: still neutral standing front three-quarter facing screen RIGHT, nose and toes toward right; both hands empty and relaxed down at sides. No rifle, no action, no animation.\nComposition: one whole figure from hair to boot soles; scale to 75% image height and leave 10% empty transparent margin around all sides. Do not crop feet or hair.\nRealistic original-game character proportions and materials, neutral readable studio light, actual transparent alpha. No environment, floor plane, smoke, halo, gradient, shadow cloud, watermark, UI or added text.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Référence complète exploitable; le futur rendu doit encore être comparé visuellement.",
+      "reference_availability": "suffisante"
+    },
+    {
+      "id": "anya_skin_01",
+      "source_game": "Gears of War 2",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153469-021.jpg",
+          "source_type": "secondary_press_comparison_actual_game_capture",
+          "scope": "Section Anya Stroud : capture de campagne Gears 2 inspectée, visage et uniforme jusqu'à la taille seulement.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anya_g2_capture.jpg",
+            "reference_sha256": "c904dbde7d051c6fc6091597714db42cb7466ea374a2af807c3b336943b92376",
+            "reference_dimensions": [
+              768,
+              432
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153471-021a.jpg",
+          "source_type": "secondary_press_comparison_wrong_edition_excluded",
+          "scope": "Capture Gears 1 inspectée uniquement pour distinguer les éditions ; elle ne sert pas de référence pour Gears 2 et ne montre pas les jambes.",
+          "excluded_from_target": true,
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anya_g1_capture.jpg",
+            "reference_sha256": "f3df24d5d62787bf2a0fe446ff9ecd7d0f774a426bb1a2d70fc9c0300fec3ec2",
+            "reference_dimensions": [
+              768,
+              432
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.engadget.com/2008-09-04-pax-08-lead-gow2-artist-and-writer-talk-lancer-polys-deaths-an.html",
+          "source_type": "developer_interview_via_press",
+          "scope": "Entretien de Pete Hayes : refonte d'Anya pour Gears 2.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false
+          }
+        },
+        {
+          "id": "anya_skin_01",
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153469-021.jpg",
+          "source_type": "secondary_press_comparison_actual_game_capture",
+          "historical_scope": "Section Anya Stroud : capture de campagne Gears 2 inspectée, visage et uniforme jusqu'à la taille seulement.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/anya_skin_01_partial_v16.jpg",
+          "dimensions": [
+            768,
+            432
+          ],
+          "bytes": 68932,
+          "sha256": "c904dbde7d051c6fc6091597714db42cb7466ea374a2af807c3b336943b92376",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Anya est la femme au centre-gauche, Marcus à droite exclu.",
+        "Cheveux blonds attachés avec mèches frontales; uniforme ajusté gris taupe, col haut fermé, fermeture asymétrique incurvée, petites épaulettes noires, manches trois-quarts et avant-bras sombres."
+      ],
+      "unresolved": [
+        "Aucune vue des jambes/chaussures ou du dos Gears2; petit texte de poitrine non lisible.",
+        "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3."
+      ],
+      "web_citation_refs": [
+        "turn903784921view2",
+        "turn702176331search8"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of Anya Stroud in her CONTROL uniform from Gears of War 2, original Xbox360 (anya_skin_01). In the attached actual Gears2 screenshot she is the blonde woman near the CENTER-LEFT; exclude Marcus on the right and every background soldier. Copy her tied blonde hair and short front strands, pale adult face, fitted gray-taupe high-collar uniform with its asymmetric curved front closure, compact dark shoulder pieces, elbow-length sleeves and dark forearm coverings. Preserve the modest uniform and normal adult proportions. The reference ends near her waist. Her lower outfit, footwear, rear construction and tiny chest lettering are unverified: any full-body continuation is a restrained provisional study, not a reconstruction certificate. No Gears1 face, Gears3 civilian outfit or COG battle cuirass.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/anya_skin_01_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "kait_skin_03",
+      "source_game": "Gears 5",
+      "review_date": "2026-12-14",
+      "status": "complete_primary_reference_ready",
+      "sources": [
+        {
+          "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+          "source_type": "first_party_art_director_production_turnaround",
+          "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+          "dimensions": [
+            1920,
+            1077
+          ],
+          "bytes": 269312,
+          "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/kait_hanbeck_3.jpg",
+            "reference_sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        }
+      ],
+      "visual_invariants": [
+        "Tatouage géométrique au bras anatomique gauche.",
+        "Holster à la cuisse anatomique droite.",
+        "Lunettes rondes, foulard sable, cheveux noirs attachés avec lien rouge.",
+        "Torse sans manches, cuirasse gris argent avec anneaux bleus, dos bleu ventilé, pantalon brun et longues bottes à boucles."
+      ],
+      "unresolved": [
+        "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+      ],
+      "web_citation_refs": [
+        "turn562793423view2"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Use case: stylized-concept.\nAsset type: ONE static transparent full-body 2D fighting-game costume reference.\nPrimary request: Kait Diaz, Desert Armor variant from Gears 5, costume id kait_skin_03.\nReference image: the attached OFFICIAL production turnaround by Aryan Hanbeck / The Coalition shows the same Desert Kait in three views. Match this exact final model, not Winter Kait or generic armored Kait. Use the three views for identity and equipment; output exactly ONE woman in ONE pose.\nPreserve her athletic adult proportions, face, swept short black hair and red braided hair cord, tied hair at back, gold ear jewelry, large round dark-lensed metal-rimmed goggles over the eyes, mustard-tan patterned neck scarf with its small tails. Sleeveless outfit with bare shoulders and arms, geometric tattoo around her ANATOMICAL LEFT upper arm, no tattoo on the right arm. Silver/dark-gray chest armor with blue circular ring details, COG center emblem, small blue shoulder lights and the exact blue backpack plate with central vertical vent. Pale sand undershirt, broad utilitarian belt with brown pouches and metal buckle, fitted dusty brown trousers, a side holster on her ANATOMICAL RIGHT thigh, correct side pouches/straps, knee guards and knee-high dark brown boots with multiple metal-buckled straps. Brown fingerless gloves and narrow wrist wraps. Match all visible asymmetries, materials and equipment placements, do not swap left/right, invent badges or add clothing.\nPose: calm neutral fighting guard, knees slightly flexed, body mostly in side view with a small front three-quarter angle, facing screen RIGHT. Keep the character's tattoo on her LEFT arm even if partly obscured from this right-facing camera. Both hands empty and held apart from the torso, no firearm or attack.\nDetailed realistic Gears skin, fabric and worn metal, crisp hand-painted 2D sprite rendering with neutral light and readable silhouette.\nComposition: one complete figure from hair to boot soles, including both hands. Figure occupies only 75% of canvas height, with at least 10% clean transparent padding on every side.\nActual transparent alpha background, opaque character with antialiased edges. No floor, environment, shadows outside the silhouette, fog, halo, gradient, title, letters, watermark, UI, second subject, turnaround or sprite sheet. One static pose only.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Référence complète exploitable; le futur rendu doit encore être comparé visuellement.",
+      "reference_availability": "suffisante"
+    },
+    {
+      "id": "raam_skin_02",
+      "source_game": "Gears of War 3 — RAAM’s Shadow",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://gamefragger.com/xbox/xbox_360/other_shooter/gears_of_war/gears_of_war_3/pictures/gears-of-war-3-raams-shadow-dlc-4-i10632",
+          "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+          "source_type": "publisher_press_image_republished",
+          "scope": "Galerie explicitement RAAM’s Shadow ; capture inspectée, tête/torse/bras visibles, bas du corps coupé.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/raam_shadow_press.jpg",
+            "reference_sha256": "9e7e2003fb0979ffcad42ecac2889a50935329704b80edb5e15359f94f2ccd91",
+            "reference_dimensions": [
+              1024,
+              576
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://yougoboomnow.wordpress.com/2011/12/14/gears-of-war-3-raams-shadow-dlc-review/",
+          "image_url": "https://i0.wp.com/images2.wikia.nocookie.net/__cb20111212124758/gearsofwar/images/3/35/RAAMonthefield.jpg",
+          "source_type": "secondary_gameplay_capture",
+          "scope": "Compte rendu du DLC daté du 14/12/2011 ; RAAM visible jusqu’aux cuisses/genoux, pieds hors champ.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/raam_shadow_secondary_field.jpg",
+            "reference_sha256": "960314e5a588c4c9ba89adef56289da42e0cf5620f872aabba5ec7f4adc3fb57",
+            "reference_dimensions": [
+              694,
+              758
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "id": "raam_skin_02",
+          "page_url": "https://gamefragger.com/xbox/xbox_360/other_shooter/gears_of_war/gears_of_war_3/pictures/gears-of-war-3-raams-shadow-dlc-4-i10632",
+          "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+          "source_type": "publisher_press_image_republished",
+          "historical_scope": "Galerie explicitement RAAM’s Shadow ; capture inspectée, tête/torse/bras visibles, bas du corps coupé.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/raam_skin_02_partial_v16.jpg",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 60330,
+          "sha256": "9e7e2003fb0979ffcad42ecac2889a50935329704b80edb5e15359f94f2ccd91",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Capture explicitement RAAM’sShadow, Gears3; tête nue grise fortement ridée, dents irrégulières.",
+        "Armure foncée rouge/noire très épaisse, haut col en deux grandes ailes à lamelles, épaulières triangulaires striées, quatre points ambrés au sternum, nombreuses boucles horizontales, gros brassards et tissu/panneau abdominal."
+      ],
+      "unresolved": [
+        "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+        "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod."
+      ],
+      "web_citation_refs": [],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of General RAAM specifically from Gears of War 3: RAAM's Shadow (raam_skin_02), using the attached publisher DLC screenshot as the exact upper-body guide. Preserve the bald craggy gray head, heavy irregular teeth, tall broad Locust proportions, dark red-black ribbed armor, towering split collar, layered angular shoulder plates, horizontal buckled straps, heavy vambraces and small amber chest lights as seen. Remove the knife and give empty hands. The image cuts off at his upper thighs, so lower legs, feet and back details are provisional and must not be treated as observed. Do not borrow the UltimateEdition or Gears5 RAAM redesign.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/raam_skin_02_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "myrrah_skin_02",
+      "source_game": "Gears 5",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+          "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+          "source_type": "official_developer_steam_announcement",
+          "scope": "Annonce Operation 3: Gridiron, auteur TC Octus, section QUEEN MYRRAH. Visuel officiel inspecté : tête/torse/bras, pas de jambes ni de pieds.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/myrrah_op3_steam.jpg",
+            "reference_sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+            "reference_dimensions": [
+              1920,
+              1080
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.gamesatlas.com/gears-5/characters/queen-myrrah",
+          "image_url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_queen-myrrah.webp",
+          "source_type": "secondary_catalog_portrait",
+          "scope": "Petit portrait 134×130 inspecté ; aucune information sur le corps complet.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/myrrah_gamesatlas.webp",
+            "reference_sha256": "543e2ce794e536212624dbace1f747ad45edc6153210e2b88143f76dc4feef99",
+            "reference_dimensions": [
+              134,
+              130
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "id": "myrrah_skin_02",
+          "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+          "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+          "source_type": "official_developer_steam_announcement",
+          "historical_scope": "Annonce Operation 3: Gridiron, auteur TC Octus, section QUEEN MYRRAH. Visuel officiel inspecté : tête/torse/bras, pas de jambes ni de pieds.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_skin_02_partial_v16.jpg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 748278,
+          "sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        },
+        {
+          "page_url": "https://www.youtube.com/watch?v=MSGAP5FOLAk",
+          "image_url": "https://i.ytimg.com/vi/MSGAP5FOLAk/maxresdefault.jpg",
+          "source_type": "secondary_showcase_thumbnail_only",
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_g5_showcase_thumbnail.jpg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "bytes": 161778,
+          "sha256": "531a5e2cb712d925626ba9c2ca17f22777345bd45112068aa21e42cbd26e5f07",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "scope": "Vignette tête/torse uniquement. Aucune frame du flux vidéo inspectée."
+        }
+      ],
+      "visual_invariants": [
+        "Queen Myrrah standard Gears5/Operation3, visage découvert dans casque à joyau/crête centrale rouge.",
+        "Casque métal argent vieilli bordé bronze, appendices pointus latéraux; large col métallisé complexe; cuir rouge vif cousu/lacé de fil ocre, épaulières rouges/argent à petit point rouge, manches cuir et longs brassards métal."
+      ],
+      "unresolved": [
+        "Visuel officiel coupé à la taille et main incomplète; dos, bas du costume, jambes et pieds non vérifiés.",
+        "Vignette GOWSeriesVideos ne complète pas le bas. Lecture navigateur du showcase essayée: flux resté readyState0/videoWidth0 après un rechargement; aucune frame vidéo inspectée."
+      ],
+      "web_citation_refs": [
+        "turn310856643youtube8"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create a full-body review candidate of QUEEN MYRRAH, standard Gears5 multiplayer costume introduced in Operation3 (myrrah_skin_02). The attached official QueenMyrrah artwork shows the exact upper costume. Preserve the exposed pale adult face and severe expression, aged silver/bronze helmet with central red crest jewel and pointed side projections, complex raised metal collar, red leather bodice with conspicuous ochre cross-stitching, layered silver/red shoulder shells with small red details, dark leather sleeves and long curved engraved metal forearm guards. Exclude the background figure, all lettering and arcade interface. The source ends at the waist; rear construction, skirt/leg arrangement, knees and shoes are unverified. Any lower continuation must be recorded as provisional and stay visually subordinate to the referenced upper costume. Do not replace with HeroicMyrrah, BlackSteel, Gears3 or UltimateEdition designs.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/myrrah_skin_02_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "browser_evidence": {
+        "url": "https://www.youtube.com/watch?v=MSGAP5FOLAk",
+        "metadata_loaded": true,
+        "duration_observed_seconds": 945,
+        "video_frames_inspected": 0,
+        "ready_state_after_reload": 0,
+        "video_width_after_reload": 0,
+        "manual_login_or_bypass": false,
+        "issue_report_id": "2971c802-9a7f-4da5-aabd-43f80ce709f1",
+        "result": "Flux resté en chargement, onglet marqué source puis activité fermée."
+      },
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "kantus_skin_02",
+      "source_game": "Gears Tactics (2020)",
+      "review_date": "2026-12-14",
+      "status": "complete_primary_reference_ready",
+      "sources": [
+        {
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+          "scope": "Rendu couleur du modèle complet : face et deux vues trois-quarts ; tenue, proportions, griffes et ourlet.",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+          "dimensions": [
+            1920,
+            1137
+          ],
+          "bytes": 474664,
+          "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/kantus_tactics_26092947.jpg",
+            "reference_sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+            "visually_inspected": true,
+            "visual_reference_used": true
+          }
+        },
+        {
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+          "scope": "Rendu couleur de profil droit et gauche complet : casque, dos et robe.",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+          "dimensions": [
+            1920,
+            2027
+          ],
+          "bytes": 842301,
+          "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/kantus_tactics_26092942.jpg",
+            "reference_sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+            "visually_inspected": true,
+            "visual_reference_used": true
+          }
+        },
+        {
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+          "scope": "Gros plans couleur du visage et du casque.",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+          "dimensions": [
+            1920,
+            1166
+          ],
+          "bytes": 545357,
+          "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/kantus_tactics_26093012.jpg",
+            "reference_sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+            "visually_inspected": true,
+            "visual_reference_used": true
+          }
+        }
+      ],
+      "visual_invariants": [
+        "Casque crêté brun violacé et bronze/laiton; grandes ouvertures orbitales, dentition irrégulière, mentonnière.",
+        "Deux anneaux métalliques pectoraux, épaules à relief osseux, bras musclés enveloppés de bandes sombres.",
+        "Robe sombre en panneaux articulés à bordures métalliques laiton, ourlets déchirés, larges pieds griffus.",
+        "Modèle Tactics de Ji Ruan; aucune substitution par Kantus Gears 2/3/5."
+      ],
+      "unresolved": [
+        "Les creux noirs des panneaux restent à surveiller en pose transformée."
+      ],
+      "web_citation_refs": [
+        "turn562793423view3"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Use the three attached production-model reference sheets as the authoritative visual guide for a single static full-body Kantus from GEARS TACTICS (2020), not a generic Kantus or a costume from another Gears edition. These are Ji Ruan's published Gears Tactics final character renders. Create one clean isolated game-asset reference render, with actual transparent alpha background. Exactly one Kantus, one pose, no duplicates or turnaround grid. Full silhouette from the tall crested helmet to every clawed toe and robe hem visible, generous clear padding around all extremities. Tall portrait composition. Standing calm battle-ready idle pose, body and face oriented toward screen RIGHT in a three-quarter side view, feet grounded, both arms separated enough to read the silhouette, hands empty and relaxed. Preserve the Tactics model's tall slender-but-muscular anatomy, elongated crested burgundy/brown helmet with tarnished brass trim and small central gold emblem, pale gray-purple craggy skin, orange-red eyes, exposed interlocking uneven ivory teeth, bony knobbled shoulder anatomy, two metal chest rings and buckles, black-gray wrappings on forearms, narrow waist, layered dark leathery robe and hanging panels with gold-brass borders, worn distressed hem, digitigrade-looking legs and large dark clawed feet. Use the front, three-quarter and side reference views to preserve costume construction and proportions; do not invent extra armor, weapons, glowing effects, spikes, insignia, or new color schemes. Render faithful dark realistic materials in clear neutral studio lighting with readable local detail, not theatrical shadows. No scene, floor, contact shadow outside the subject, text, watermark, logo, border, UI, labels, character name, card, or animation. The deliverable is a high-detail still candidate for manual fidelity review, not a claim of exact asset reproduction.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Référence complète exploitable; le futur rendu doit encore être comparé visuellement.",
+      "reference_availability": "suffisante"
+    },
+    {
+      "id": "theron_skin_01",
+      "source_game": "Gears of War (2006)",
+      "review_date": "2026-12-14",
+      "status": "source_unavailable_exact_edition_unresolved",
+      "sources": [
+        {
+          "page_url": "https://toynewsi.com/139-13381",
+          "image_url": "https://i.toynewsi.com/g/generated/NECA/Gears_Of_War/Series_02/Packaged%20Part%202/TheronHelmet__scaled_800.jpg",
+          "source_type": "licensed_figure_promotion",
+          "scope": "Photographie NECA2008 inspectée après génération : confirme la forte différence de casque et silhouette. Ne certifie pas les détails du modèle de jeu final2006.",
+          "access_v16": "failed_download",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "error": "HTTP Error 403: Forbidden",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/f809e6610dc2/references_v15/theron_neca2008_qa.jpg",
+            "reference_sha256": "d6c4a395fd9cf5b7eb78785728ee2c6026c210f7ad5e92f40ad2d80d2148aeb1",
+            "visually_inspected_for_output_review": true,
+            "visual_reference_used_for_generation": false
+          }
+        },
+        {
+          "page_url": "https://polycount.com/discussion/55616/gears-of-war-psp-character/p3",
+          "image_url": "https://www.icantbelieveitsnothighpoly.com/images/Sculpting_Anatoomy%20%20Studies/GOW_Characters/Theron_Guard/Original_Epic_TheronGuard.jpg",
+          "source_type": "secondary_rehost_claimed_original_epic_animset_screenshot",
+          "access_v16": "failed_download_http_503",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "scope": "Le texte distingue expressément modèleEpic et créationPSP; imageEpic non récupérée.",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "visual_invariants": [
+        "Theron Guard 2006 standard: éviter casque ouvert à haute crête du candidat archivé V15."
+      ],
+      "unresolved": [
+        "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+        "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+        "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+        "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé."
+      ],
+      "web_citation_refs": [
+        "turn903784921view0",
+        "turn383787188view0",
+        "turn881737850search9",
+        "turn270301804search0"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": null,
+      "recommended_reference_paths": [],
+      "reference_ready_for_review": false,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "reference_availability": "absente_pour_cible_exacte"
+    },
+    {
+      "id": "theron_skin_02",
+      "source_game": "Gears Tactics",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+          "source_type": "official_developer_enemy_blog",
+          "scope": "Theron Tactics tête/torse/jambes hautes ; cadre coupé avant les pieds, déjà inspecté en V12.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/theron_tactics_developer.png",
+            "reference_sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+            "reference_dimensions": [
+              1024,
+              1024
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.jeuxvideo.com/wikis-soluce-astuces/1235733/chapitre-5-contrebande.htm",
+          "image_url": "https://image.jeuxvideo.com/medias-md/159162/1591621646-4944-capture-d-ecran.jpg",
+          "source_type": "secondary_gameplay_capture",
+          "scope": "Introduction en jeu du Theron ; haut du corps, aucun pied visible. Nom local historique conservé, ce fichier est une introduction et non une carte.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_local_path": "/workspace/scratch/3c791759fb15/research_v12/theron_tactics_jvc_map.jpg",
+            "reference_sha256": "a7a8f439e6e43403faf903e37472d30f1e60d5a7eaaba279e6c5bf5d5b0c1782",
+            "reference_dimensions": [
+              768,
+              432
+            ],
+            "visual_reference_used": false
+          }
+        },
+        {
+          "id": "theron_skin_02",
+          "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+          "source_type": "official_developer_enemy_blog",
+          "historical_scope": "Theron Tactics tête/torse/jambes hautes ; cadre coupé avant les pieds, déjà inspecté en V12.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/theron_skin_02_partial_v16.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "bytes": 857313,
+          "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Le rendu officiel Tactics montre un Theron SANS CASQUE, tête nue grise ridée, dents longues et mâchoire large.",
+        "Très grand col en V rouge sombre à lamelles métalliques, épaulières triangulaires rouge/argent, multitude de boucles horizontales, poignets protégés et grands poings gris; ceinture/jupe blindée à chevrons."
+      ],
+      "unresolved": [
+        "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+        "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard."
+      ],
+      "web_citation_refs": [
+        "turn564687227view2",
+        "turn881737850search5"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of the THERON enemy from Gears Tactics (theron_skin_02). Copy the attached official developer render closely: this specific Theron is BAREHEADED with gray craggy skin, a broad jaw and irregular teeth. Preserve his very high split dark-red ribbed collar, angular red/silver shoulder armor, black-red chest plates with many horizontal buckles, exposed upper arms, thick armored bracers, gray hands, heavy layered waist and chevroned hanging armor panels. Do not add a helmet. Keep the shown armor silhouette and dark worn palette. The reference is cropped around the knees; lower shins, feet and back are provisional, not verified. Do not import the helmet or armor of the2006 Guard, Sentinel, PalaceGuard or UltimateEdition.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/theron_skin_02_partial_v16.png"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "tai_skin_02",
+      "source_game": "Gears of War: E-Day",
+      "review_date": "2026-12-14",
+      "status": "complete_primary_concept_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://news.xbox.com/en-us/2026/06/07/gears-of-war-eday-direct-xbox-games-showcase-2026/",
+          "source_type": "official_xbox_game_announcement",
+          "scope": "Annonce officielle confirmant Tai dans E-Day ; n'établit pas ici une vue finale complète du costume de campagne.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.artstation.com/artwork/ayy8E2",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+          "source_type": "first_party_artist_development_concept_not_final_model",
+          "scope": "Regin Wellander/MOOD Visuals, avec Laurine Tournois : concept de Tai E-Day en pied avant/arrière. L'image et son crédit identifient explicitement du concept art ; le modèle final n'est pas corroboré.",
+          "excluded_as_final_model": true,
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/tai_concept.jpg",
+            "reference_sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+            "reference_dimensions": [
+              1920,
+              1476
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://bananachu.artstation.com/projects/6vv0mw",
+          "source_type": "first_party_artist_head_concept_metadata",
+          "scope": "Kev Chu, Tai Kaliso Legacy Design : étude de tête/paintover de développement. Page repérée ; images non déclarées inspectées et aucun corps final établi.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_visually_inspected": false,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "name": "tai_eday_concept.jpg",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+          "dimensions": [
+            1920,
+            1476
+          ],
+          "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+          "bytes": 505101,
+          "ok": true,
+          "id": "tai_skin_02",
+          "page_url": "https://www.artstation.com/artwork/ayy8E2",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+          "source_type": "first_party_production_concept_not_final_model",
+          "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "scope": "Concept E-Day face/dos complet; modèle final non établi."
+        }
+      ],
+      "visual_invariants": [
+        "Deux vues du MÊME Tai, face/dos complètes.",
+        "Bras nus tatoués, cheveux noirs relevés et côtés rasés, tatouage facial asymétrique; énorme épaulière HAUTE sur son ÉPAULE DROITE anatomique.",
+        "Armure usée verte olive et métal argent, sangles cuir brun diagonales, petites lumières bleues au col/dos, plaque centrale large, ceinture lourde, protection cuisses à sangles et grosses genouillères/bottes."
+      ],
+      "unresolved": [
+        "Cette image est explicitement concept art, même si détaillée et complète.",
+        "Aucune preuve que chaque couture/tatouage/couleur est identique au modèle final E-Day."
+      ],
+      "web_citation_refs": [
+        "turn251613462search0",
+        "turn977034173search6"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body character costume study of Tai Kaliso based specifically on the attached official Gears of War E-Day CONCEPT by Regin Wellander and Laurine Tournois (tai_skin_02). The attachment contains front and back views of the SAME character; output ONE figure. Match the concept closely: massive muscular adult proportions, dark raised/tied hair with shaved sides, asymmetric facial tattoo and visible arm tattoos, olive-green and worn silver COG armor, the very tall blade-shaped shoulder plate on his anatomical RIGHT shoulder, compact opposite shoulder plate, brown diagonal chest/back harness, small blue collar/back lights, bare upper arms, heavy gloves/bracers, circular belt detail, strapped thigh panels, broad segmented knee/shin guards and enormous boots. Preserve the asymmetry and exact tattoo placement visible in the concept; do not mirror the giant shoulder plate. This is a concept-based candidate and does not establish the final shipped model.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’après concept primaire E-Day, pas modèle final.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "sam_skin_02",
+      "source_game": "Gears of War 4",
+      "review_date": "2026-12-14",
+      "status": "no_usable_exact_costume_reference_found",
+      "sources": [
+        {
+          "page_url": "https://gearsofwar.fandom.com/wiki/Samantha_Byrne",
+          "source_type": "secondary_character_index_search_metadata_only",
+          "scope": "Métadonnées de recherche sur la présence de Sam dans Gears 4 ; aucune vue finale complète inspectée. Cette source secondaire ne valide pas la tenue en pied.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_visually_inspected": false,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://maurymountain.artstation.com/projects/5Br2vE",
+          "source_type": "first_party_artist_wrong_edition_excluded",
+          "scope": "Projet explicitement intitulé Gears of War 3 Sam ; exclu de la cible Gears 4 vétérane. Aucun visuel de ce projet employé.",
+          "excluded_from_target": true,
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "reference_visually_inspected": false,
+            "visual_reference_used": false
+          }
+        }
+      ],
+      "visual_invariants": [],
+      "unresolved": [
+        "Aucune source finale complète ou partielle de la tenue vétérane/piloteGears4 téléchargée et inspectée dans cette passe.",
+        "SamGears3 deMauryMountain et skinsBlackSteel/V-DayGears4 sont exclus: autres tenues.",
+        "La présence deSam dansGears4 ne permet pas de déduire le corps/pantalon de cette tenue."
+      ],
+      "web_citation_refs": [],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": null,
+      "recommended_reference_paths": [],
+      "reference_ready_for_review": false,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "reference_availability": "absente_pour_cible_exacte"
+    },
+    {
+      "id": "gabe_skin_02",
+      "source_game": "Gears 5 — multijoueur Operation 5",
+      "review_date": "2026-12-14",
+      "status": "partial_launch_revision_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Annonce officielle du 12 octobre 2020 nommant Armored Gabe Diaz Skin pour Gears 5. Image inspectée : portrait jusqu’aux cuisses ; jambes, genoux et bottes non visibles.",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/10/GearsTactics_LaunchCele_Gabe_F2-5f8439943cc11-69cb11a657aca.jpg",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_g5_promo.jpg",
+            "reference_sha256": "0172a52c5954a8233cca2d63a85a38e695bf59c686c061c2b9f10c179f80e634",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://news.xbox.com/en-us/2020/11/17/gears-5-operation-5/",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Confirmation officielle de disponibilité Operation 5 ; image 1920 × 1080 inspectée, même cadrage promotionnel partiel et pas de vue en pied.",
+          "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2020/11/GearsTactics_LaunchCele_Gabe.jpg",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_operation5_promo.jpg",
+            "reference_sha256": "8a5edcbc52673567e0404ebbf60237ca0524d412193c7f3b231a404baecc47e8",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.youtube.com/watch?v=jBcbiPle1zg",
+          "source_type": "secondary_gameplay_thumbnail",
+          "scope": "Vignette secondaire SASxSH4DOWZ du 19 novembre 2020, Armored Gabe en jeu. Vignette seule inspectée, vidéo non accessible dans cette passe ; buste uniquement, ne complète pas les jambes.",
+          "source_author": "SASxSH4DOWZ",
+          "image_url": "https://i.ytimg.com/vi/jBcbiPle1zg/maxresdefault.jpg",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/gabe_g5_gameplay_thumbnail.jpg",
+            "reference_sha256": "248267654a404550c14efbf3a1810a01ef60daf5deb60514b4aa5dc009f93a7c",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.gearsofwar.com/en-nz/news/dev-blog-characters/",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Source initiale du catalogue et rendu en pied consacrés à Gears Tactics. Ne prouve pas à elle seule les détails du modèle multijoueur Gears 5 ; pas utilisée comme substitution d’édition.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1613412384&feed=steam_community_announcements",
+          "source_type": "first_party_publisher_patch_notes",
+          "scope": "Annonce officielle This Week in Gears du 1er février 2021 : Title Update 12.0.1 améliore le modèle et les textures de Gabe ; les références promotionnelles de lancement ne suffisent donc pas à valider la révision ultérieure. Aucun nouveau visuel complet inspecté dans cet article.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "id": "gabe_skin_02",
+          "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/10/GearsTactics_LaunchCele_Gabe_F2-5f8439943cc11-69cb11a657aca.jpg",
+          "source_type": "first_party_publisher_announcement",
+          "historical_scope": "Annonce officielle du 12 octobre 2020 nommant Armored Gabe Diaz Skin pour Gears 5. Image inspectée : portrait jusqu’aux cuisses ; jambes, genoux et bottes non visibles.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/gabe_skin_02_partial_v16.jpg",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "bytes": 111639,
+          "sha256": "0172a52c5954a8233cca2d63a85a38e695bf59c686c061c2b9f10c179f80e634",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "ArmoredGabe du visuel officiel Gears5 d’octobre2020, à GAUCHE des boîtes des jeux.",
+        "Cheveux foncés courts avec mèche haute centrale, visage large; armure bleu-gris et argent, grandes plaques épaules et plastron à disques, tubes/cadre au col, bandes bleues, manches courtes."
+      ],
+      "unresolved": [
+        "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+        "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+      ],
+      "web_citation_refs": [
+        "turn533577467search2",
+        "turn977034173search3"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create a full-body review candidate of Armored Gabe Diaz for Gears5 (gabe_skin_02), matching the attached official October2020 launch promotional render. He is the man on the LEFT; the game boxes are context only. Match his broad adult face, short dark high-center hair, massive blue-gray and silver COG armor with circular breast structures, heavy rounded shoulder plates, raised collar frame, small blue lights, short sleeves, broad belt and visible upper trousers/pouches. Remove the rifle. The source covers only head through upper thighs, and predates the February2021 model/texture revision: the lower legs, boots, back and later revision details remain provisional. Do not silently substitute the separate GearsTactics model or another Gabe skin.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/gabe_skin_02_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "deebee_skin_02",
+      "source_game": "Gears 5 — multijoueur",
+      "review_date": "2026-12-14",
+      "status": "partial_secondary_thumbnail_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://news.xbox.com/en-us/2019/10/16/all-new-heroes-and-villains-are-available-today-in-gears-5/",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Annonce The Coalition/Xbox Wire du 16 octobre 2019 confirmant DeeBee multijoueur. La planche promotionnelle de 300 × 168 pixels ne montre que des portraits de cartes, pas le corps entier.",
+          "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2019/10/Halifax_XboxWire_TU1.5_300x300.jpg",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_g5_promo.jpg",
+            "reference_sha256": "37b6be86d4ac72f74689c231a6c9f0a06f30749ebb5251bda2e473d1f08fe152",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.youtube.com/watch?v=exXSiSv26ps",
+          "source_type": "secondary_gameplay_thumbnail",
+          "scope": "Vignette secondaire de gameplay Shepherd DeeBee Gears 5, publiée le 22 octobre 2019 ; tête et buste, face à quatre capteurs bleus et blindage clair, jambes absentes. Vignette seule inspectée ; ne vaut pas inspection de la vidéo.",
+          "source_author": "SASxSH4DOWZ",
+          "image_url": "https://i.ytimg.com/vi/exXSiSv26ps/maxresdefault.jpg",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_g5_gameplay_thumbnail.jpg",
+            "reference_sha256": "de819f6f04ff0b488776a0e5a17536ab24c84d13a2a2027a6265feacb397a0bf",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.gamesatlas.com/gears-5/characters/deebee",
+          "source_type": "secondary_character_listing",
+          "scope": "Portrait secondaire 134 × 130 de DeeBee Gears 5, sans capture en pied disponible sur la page.",
+          "image_url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_deebee.webp",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_hivebusters/deebee_gamesatlas.webp",
+            "reference_sha256": "99818636fbecb3188665e47edc1f739415522c4b098182fce8e39e6b0d1cfdf4",
+            "visually_inspected": true,
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.gears5.com/whatsup-oct15-2019",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Lien de mise à jour officiel depuis Xbox Wire ; redirige désormais vers la page générale https://www.gearsofwar.com/en-us/games/gears-5/, sans modèle complet du DeeBee ciblé.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.artstation.com/artwork/LJO50",
+          "source_type": "first_party_other_edition_concept",
+          "scope": "Concept de Johnson Ting explicitement Gears of War 4 ; n’établit pas le modèle final multijoueur Gears 5 et n’est pas substitué à la référence manquante.",
+          "source_author": "Johnson Ting",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "visual_reference_used": false,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "id": "deebee_skin_02",
+          "page_url": "https://www.youtube.com/watch?v=exXSiSv26ps",
+          "image_url": "https://i.ytimg.com/vi/exXSiSv26ps/maxresdefault.jpg",
+          "source_type": "secondary_gameplay_thumbnail",
+          "historical_scope": "Vignette secondaire de gameplay Shepherd DeeBee Gears 5, publiée le 22 octobre 2019 ; tête et buste, face à quatre capteurs bleus et blindage clair, jambes absentes. Vignette seule inspectée ; ne vaut pas inspection de la vidéo.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/deebee_skin_02_partial_v16.jpg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "bytes": 167269,
+          "sha256": "de819f6f04ff0b488776a0e5a17536ab24c84d13a2a2027a6265feacb397a0bf",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Vignette du ShepherdDeeBee standard Gears5, quatre capteurs bleus en forme de goutte sur la face du robot, haut et bas symétriques; capteur bleu central supérieur.",
+        "Plaques argent clair/noires, gros disque pectoral sombre, lumières bleues aux clavicules, protections/manchons bleu foncé sur bras."
+      ],
+      "unresolved": [
+        "Vignette secondaire montée pourYouTube, vidéo non visionnée; palette/contraste peuvent être accentués.",
+        "Bas du torse, bassin, jambes/pieds et dos non documentés.",
+        "Ne pas ajouter carton, nœud papillon Nutcracker, rouille Reject ou infection Swarm."
+      ],
+      "web_citation_refs": [
+        "turn533577467search8"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of the STANDARD SHEPHERD DEEBEE multiplayer character from Gears5 (deebee_skin_02). The attached secondary gameplay thumbnail documents only the head and chest. Preserve the mechanical head with four teardrop-shaped blue face sensors in upper/lower pairs and a small top blue sensor, bright pale-metal side plates, dark recessed central face structure, silver-black COG-like chest with large dark circular breast structures, blue clavicle lights and dark-blue upper-arm coverings. Ignore the keychain/card duplicate, logos and thumbnail background. Avoid exaggerating saturation from the edited thumbnail. Waist, legs, feet and rear components are unverified and any continuation must remain a provisional study. Do not borrow CardboardShepherd, Nutcracker, Reject, infectedDeeBee or Gears4 concept details.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/deebee_skin_02_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "grenadier_skin_02",
+      "source_game": "Gears of War (2006)",
+      "review_date": "2026-12-14",
+      "status": "platform_identity_unresolved",
+      "sources": [],
+      "visual_invariants": [],
+      "unresolved": [
+        "HunterPC2007 connu enV15, mais aucune corroboration du maillage finalXbox3602006.",
+        "Aucune nouvelle imageV16 inspectée; Grunt, HunterPC et modèleUE non substitués."
+      ],
+      "web_citation_refs": [],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": null,
+      "recommended_reference_paths": [],
+      "reference_ready_for_review": false,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "reference_availability": "absente_pour_cible_exacte"
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "source_game": "Gears 5",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_edition_candidate_reference",
+      "sources": [
+        {
+          "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+          "image_url": "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e",
+          "source_type": "official_xbox_product_listing_and_artwork",
+          "scope": "Fiche Black Steel Anthony Carmine, Xbox Game Studios / The Coalition, sortie 2021-06-01, Works with Gears 5. Visuel inspecté : tête, torse et haut des cuisses avec fondu, pas de genoux ni de pieds.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_xbox.jpg",
+            "reference_sha256": "4a7e18109d553830f74e3f4edc7fae868abc1b722e0d19b109fbc0546c3bb9d8",
+            "reference_dimensions": [
+              1440,
+              2160
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.artstation.com/artwork/d8XBGe",
+          "original_artist_url": "https://secam_station.artstation.com/projects/d8XBGe",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/114/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-1.jpg?1679899926",
+          "source_type": "first_party_character_rigger_marketing_render",
+          "scope": "Sebastien Camrrubi, rig d'Anthony Black Steel pour The Coalition/Gears 5, rendu marketing © Microsoft 2021. Premier rendu inspecté, coupé aux cuisses.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_primary_1.jpg",
+            "reference_sha256": "11a631775f5b8aba0fd84813607274b14740de0e2ae5fdc9ec091f4a0432ba3b",
+            "reference_dimensions": [
+              1920,
+              1080
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "page_url": "https://www.artstation.com/artwork/d8XBGe",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/120/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679899931",
+          "source_type": "first_party_character_rigger_marketing_render",
+          "scope": "Second rendu de la même page officielle de l'artiste, inspecté en trois-quarts mais coupé en haut des cuisses ; aucune jambe complète.",
+          "visually_inspected_v16": false,
+          "used_for_generation_v16": false,
+          "access_v16": "historical_record_review_only",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_primary_2.jpg",
+            "reference_sha256": "281f8bd2b62c15fa8cbbadf5bbd598513a3abd558cb9fd0160dace5a0c42d9b8",
+            "reference_dimensions": [
+              1920,
+              1080
+            ],
+            "reference_visually_inspected": true,
+            "visual_reference_used": false
+          }
+        },
+        {
+          "id": "anthony_black_steel_g5",
+          "page_url": "https://www.artstation.com/artwork/d8XBGe",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/114/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-1.jpg?1679899926",
+          "source_type": "first_party_character_rigger_marketing_render",
+          "historical_scope": "Sebastien Camrrubi, rig d'Anthony Black Steel pour The Coalition/Gears 5, rendu marketing © Microsoft 2021. Premier rendu inspecté, coupé aux cuisses.",
+          "ok": true,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/anthony_black_steel_g5_partial_v16.jpg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 440819,
+          "sha256": "11a631775f5b8aba0fd84813607274b14740de0e2ae5fdc9ec091f4a0432ba3b",
+          "visually_inspected_v16": true,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "used_for_generation_v16": false,
+          "review_date": "2026-12-14"
+        }
+      ],
+      "visual_invariants": [
+        "Rendu primaire rigGears5 BlackSteelAnthony : casque noir facetté très anguleux, deux grands verres bleus clairs et module respiratoire vertical; cou humain visible.",
+        "Plastron noir glacé à facettes et deux grands disques, liserés lumineux bleus enV, épaules triangulaires facettées, tissu noir aux bras, brassards mécaniques, boucle facettée avec centre rond."
+      ],
+      "unresolved": [
+        "Rendu coupe aux cuisses; genoux, bottes, arrière et rendu des matériaux du bas absents.",
+        "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète."
+      ],
+      "web_citation_refs": [
+        "turn251613462search1",
+        "turn564687227view0"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of BLACK STEEL ANTHONY CARMINE specifically for Gears5 (anthony_black_steel_g5). Closely copy the attached production rigger marketing render: faceted black helmet with two broad pale-blue glowing eye lenses and vertical lower respirator, small human neck gap, glossy black polygonal cuirass with two dark circular chest discs, blue V-shaped illuminated trim, triangular faceted shoulder armor, dark fabric sleeves, mechanical black bracers/gloves and faceted belt buckle with a circular center. Preserve the black-metal versus dark-cloth material difference and avoid changing the blue lights to another esports palette. No graphic/logo/text. The reference stops at the upper thighs; knees, lower-leg armor, boots and back are unverified and any continuation is provisional. No substitution of Benjamin, Clayton, ChromeSteel or the Gears4BlackSteel variant.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/anthony_black_steel_g5_partial_v16.jpg"
+      ],
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "Candidat d’étude sur source partielle; zones non vues non validées.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "source_game": "Gears 5 — Operation 6",
+      "review_date": "2026-12-14",
+      "status": "partial_exact_costume_with_component_support",
+      "sources": [
+        {
+          "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+          "image_url": "https://clan.akamai.steamstatic.com/images/35210771/f8676389b44d26696c93a3a7f128e59b293c653d.png",
+          "source_type": "first_party_publisher_announcement",
+          "scope": "Annonce officielle Gears 5 Operation 6 du 1 mars 2021 ; skin Hivebuster Fahz nommé et illustré dans la carte Sergeant de la planche Tour of Duty. Le portrait montre surtout le torse.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_0.png",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "bytes": 3274189,
+          "sha256": "493be3d97a2424317ab74be2561cf5c0344588a733b0a6426f2a0279892b4e32",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/operation6_tour_of_duty_official.png",
+            "reference_sha256": "493be3d97a2424317ab74be2561cf5c0344588a733b0a6426f2a0279892b4e32",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://www.youtube.com/watch?v=53GczcfTpH0",
+          "image_url": "https://i.ytimg.com/vi/53GczcfTpH0/maxresdefault.jpg",
+          "source_type": "secondary_in_game_capture_thumbnail",
+          "scope": "Vignette de SASxSH4DOWZ, vidéo Hivebuster Fahz du 5 mars 2021 : modèle du costume en gros plan, torse et tête. Vidéo non visionnée intégralement, seule la vignette a été inspectée.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_1.jpg",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "bytes": 146534,
+          "sha256": "5f827cba8b452c20aa2f3f006e4946aebf7e4c34dd27b32c9ed489bb4e4eb0b7",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/fahz_gameplay_thumbnail.jpg",
+            "reference_sha256": "5f827cba8b452c20aa2f3f006e4946aebf7e4c34dd27b32c9ed489bb4e4eb0b7",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "page_url": "https://kend.artstation.com/projects/e0rE5D",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/020/582/718/large/kenneth-doyle-fahz.jpg?1568335553",
+          "source_type": "first_party_character_artist",
+          "scope": "Rendu en pied de Fahz par Kenneth Doyle, artiste du corps/textures. Modèle standard Gears 5 utilisé seulement pour identité, proportions et jambe droite prothétique, pas comme preuve de la tenue Hivebuster.",
+          "access_v16": "downloaded_and_visually_inspected",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_2.jpg",
+          "dimensions": [
+            1920,
+            2538
+          ],
+          "bytes": 517645,
+          "sha256": "ec7139ea7e60dcb74c9e01571b26cc9490639139165bd53191998a8a7fd45b37",
+          "historical_v15_metadata": {
+            "local_reference": "/workspace/scratch/3c791759fb15/research_v12_costumes/fahz_model_official.jpg",
+            "reference_sha256": "ec7139ea7e60dcb74c9e01571b26cc9490639139165bd53191998a8a7fd45b37",
+            "visually_inspected": true,
+            "visual_reference_used": true,
+            "accessed_date": "2026-11-27"
+          }
+        },
+        {
+          "name": "fahz_prosthesis_ben_day.jpg",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/020/582/837/large/ben-day-daybenjamin-fahzfoot-ingame.jpg?1568336095",
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_prosthesis_ben_day.jpg",
+          "dimensions": [
+            1920,
+            1013
+          ],
+          "sha256": "4a806dd1466ef3877eee0887adf00de6ba8544ce09b92af54010a04cc18a13f5",
+          "bytes": 276671,
+          "ok": true,
+          "id": "fahz_hivebuster_g5",
+          "page_url": "https://jdgmntday.artstation.com/projects/2xzwlg",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/582/837/large/ben-day-daybenjamin-fahzfoot-ingame.jpg?1568336095",
+          "source_type": "first_party_production_component_standard_fahz",
+          "source_author": "Ben Day / Kenneth Doyle — The Coalition",
+          "visually_inspected_v16": true,
+          "used_for_generation_v16": false,
+          "access_v16": "downloaded_native_and_visually_inspected",
+          "scope": "Prothèse standardGears5, détail géométrie/textures. Ne prouve pas le pantalon/bas du costumeHivebuster."
+        }
+      ],
+      "visual_invariants": [
+        "HautHivebuster : chemise bleu-gris à manches retroussées, gilet olive/graphite compact, deux disques pectoraux cerclés de métal, plaque centrale kaki pâle, petites lumières bleues.",
+        "Fahz : peau brune, cheveux foncés courts en crête, barbe noire, lunettes enveloppantes.",
+        "Prothèse mécanique de jambe/pied DROIT, boot normale à gauche; BenDay détaille pistons/rondelles/axes/plaques, pas le pantalonHivebuster."
+      ],
+      "unresolved": [
+        "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+        "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+        "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés."
+      ],
+      "web_citation_refs": [
+        "turn251613462view0"
+      ],
+      "generation_attempted": false,
+      "generated_png_count": 0,
+      "canonical_fidelity_validated": false,
+      "production_ready": false,
+      "recommended_prompt": "Create one full-body review candidate of HIVEBUSTER FAHZ from Gears5 (fahz_hivebuster_g5). Reference1 is the official Operation6 reward board: Fahz is the Hivebuster card at the TOP FAR RIGHT. Reference2 is a close-up secondary thumbnail of that exact costume. Match his brown skin, short dark mohawk, black beard, wraparound glasses, rolled-sleeve blue-gray henley shirt, compact olive/graphite vest, two exposed ringed breast discs and pale-khaki central shield plate with small blue strap lights. Do not copy the other characters on the board. Reference3 is the standardGears5 prosthetic-leg production detail by BenDay/KennethDoyle: use it only to preserve the mechanical RIGHT lower leg/foot and its industrial construction, not to infer the whole Hivebuster trousers. The exact Hivebuster hip equipment, trousers, knee pieces and left boot are not visible in the exact-costume references; a full-body continuation is provisional. No large blue campaign shoulderpads, no mirrored left prosthesis, no invented weapons.\nProduce exactly one complete, unarmed figure standing at rest, three-quarter facing screen RIGHT, with empty relaxed hands separated from the torso. Neutral readable studio lighting, realistic hand-painted game art, true transparent alpha background. Full head, fingers and both soles must fit with at least 10% transparent margin, figure no more than 75% of canvas height. No scenery, floor, shadow cloud, border, labels, logo, text, alternate view or animation. Preserve every actually visible version-specific feature from the attached source. This is a review candidate: unseen body regions remain provisional and must not be interpreted as verified 1:1 fidelity.",
+      "recommended_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_0.png",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_hivebuster_g5_1.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/fahz_prosthesis_ben_day.jpg"
+      ],
+      "historical_refusal": {
+        "pass_name": "V15",
+        "code": "moderation_blocked",
+        "stage": "output",
+        "new_attempt_in_this_research": false
+      },
+      "reference_ready_for_review": true,
+      "fidelity_1to1_certified": false,
+      "research_scope_note": "Cet agent recherche et inspecte des sources; aucune génération effectuée. Les éventuels appels V16 du parent ne sont pas inclus dans ce fichier.",
+      "candidate_limit_label": "HautHivebuster documenté; bas du costume non vérifié, prothèse standard comme détail séparé.",
+      "reference_availability": "partielle_ou_statut_final_non_etabli"
+    }
+  ],
+  "method": [
+    "Consultation des journaux V15 sans modification.",
+    "Recherches web ciblées et pages primaires de production privilégiées.",
+    "Téléchargement natif des références existantes autorisées et inspection visuelle via view_image, sans retouche.",
+    "Les refus historiques de génération sont de type moderation_blocked; aucune tentative de génération par cet agent.",
+    "Le statut ready ne certifie pas un futur PNG 1:1: il signifie seulement que les références de conception sont exploitables.",
+    "À la demande du parent, des sources partielles exactes sont préparées pour candidats transparents, avec zones non observées explicitement listées; elles ne ferment pas une exigence finale1:1."
+  ],
+  "prompt_usage_note": "Les prompts des sources partielles servent uniquement à des candidats d’étude avec leurs limites conservées dans la provenance. Ils ne constituent ni certification1:1, ni suggestion de contourner un refus. Refus historiques maintenus; aucun appel par cet agent.",
+  "summary": {
+    "targets_reviewed": 17,
+    "complete_final_reference_groups": [
+      "cole_skin_01",
+      "kait_skin_03",
+      "kantus_skin_02"
+    ],
+    "complete_prerelease_reference": [
+      "baird_skin_02"
+    ],
+    "complete_primary_concept_reference": [
+      "tai_skin_02"
+    ],
+    "partial_candidate_reference_groups": [
+      "dom_skin_03",
+      "anya_skin_01",
+      "raam_skin_02",
+      "myrrah_skin_02",
+      "theron_skin_02",
+      "gabe_skin_02",
+      "deebee_skin_02",
+      "anthony_black_steel_g5",
+      "fahz_hivebuster_g5"
+    ],
+    "no_usable_current_exact_reference": [
+      "theron_skin_01",
+      "sam_skin_02",
+      "grenadier_skin_02"
+    ],
+    "generated_by_this_agent": 0,
+    "certified_1to1_by_this_agent": 0,
+    "status_counts": {
+      "partial_exact_edition_candidate_reference": 6,
+      "complete_prerelease_candidate_reference": 1,
+      "complete_primary_plus_promotional_reference_ready": 1,
+      "complete_primary_reference_ready": 2,
+      "source_unavailable_exact_edition_unresolved": 1,
+      "complete_primary_concept_candidate_reference": 1,
+      "no_usable_exact_costume_reference_found": 1,
+      "partial_launch_revision_candidate_reference": 1,
+      "partial_secondary_thumbnail_candidate_reference": 1,
+      "platform_identity_unresolved": 1,
+      "partial_exact_costume_with_component_support": 1
+    },
+    "availability_counts": {
+      "suffisante": 3,
+      "partielle_ou_statut_final_non_etabli": 11,
+      "absente_pour_cible_exacte": 3
+    },
+    "baseline_scope_count_confirmed": 17,
+    "repository_files_modified_by_this_agent": 0
+  },
+  "related_files": {
+    "historical_generation_records": "/workspace/scratch/75cc2432ca95/references_v16/costumes_historical_records.json",
+    "historical_research_report": "/workspace/scratch/75cc2432ca95/references_v16/costumes_remaining_v15.json",
+    "initial_download_metadata": "/workspace/scratch/75cc2432ca95/references_v16/costumes_downloads.json",
+    "additional_download_metadata": "/workspace/scratch/75cc2432ca95/references_v16/costumes_additional_downloads.json",
+    "partial_download_metadata": "/workspace/scratch/75cc2432ca95/references_v16/costumes_partial_downloads.json"
+  },
+  "report_type": "source_research_only; image-generation outcomes recorded separately",
+  "generation_outcomes_location": "data/generation_v16/"
+}

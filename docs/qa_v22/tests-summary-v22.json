@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "pass": "V22",
+  "result": "pass",
+  "python": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests_passed": 35,
+    "log": "docs/qa_v22/python-tests-v22.log",
+    "log_sha256": "b9e26f3f96830b2dd063b792d6b60f99c35213fbb136572a4d40f75b99b5f60b"
+  },
+  "engine": {
+    "command": "node prototype/tests.cjs",
+    "tests_passed": 17,
+    "log": "docs/qa_v22/engine-tests-v22.log",
+    "log_sha256": "6cce8938972419eb960611349755809e4e810620193acba50d35903e4b139a0b"
+  },
+  "native_canvas": {
+    "check_groups_passed": 19,
+    "captures_exported": 24,
+    "report": "docs/qa_v22/render-report-v22.json",
+    "report_sha256": "b5e79db725e69b5f867dad0a669a7e972144909f5be557286c173b655a1ae075"
+  },
+  "scope": "Previously completed executions; this summary does not claim a browser, physical device, complete animation or canonical fidelity test."
+}

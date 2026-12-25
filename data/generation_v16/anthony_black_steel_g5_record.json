@@ -1,0 +1,144 @@
+{
+  "id": "anthony_black_steel_g5",
+  "subject_id": "anthony_black_steel_g5",
+  "name": "Anthony Carmine — Black Steel Anthony Carmine",
+  "category": "costume",
+  "character_id": "anthony_carmine",
+  "source_game": "Gears 5",
+  "catalog_target_game": "Gears 5",
+  "variant": "Black Steel Anthony Carmine — Gears 5, édition confirmée",
+  "variant_relation": "target_version_unconfirmed",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Rendu coupe aux cuisses; genoux, bottes, arrière et rendu des matériaux du bas absents.",
+    "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/anthony_black_steel_g5_record.json",
+    "record_sha256": "428d70f027e79ef3a4612ff38260a0d3422ab4bcf84bf13d3d1c6df08ffbc11f",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "costume_id": "anthony_black_steel_g5",
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e",
+      "source_type": "official_xbox_product_listing_and_artwork",
+      "scope": "Fiche Black Steel Anthony Carmine, Xbox Game Studios / The Coalition, sortie 2021-06-01, Works with Gears 5. Visuel inspecté : tête, torse et haut des cuisses avec fondu, pas de genoux ni de pieds.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_xbox.jpg",
+        "reference_sha256": "4a7e18109d553830f74e3f4edc7fae868abc1b722e0d19b109fbc0546c3bb9d8",
+        "reference_dimensions": [
+          1440,
+          2160
+        ],
+        "reference_visually_inspected": true,
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://www.artstation.com/artwork/d8XBGe",
+      "original_artist_url": "https://secam_station.artstation.com/projects/d8XBGe",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/114/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-1.jpg?1679899926",
+      "source_type": "first_party_character_rigger_marketing_render",
+      "scope": "Sebastien Camrrubi, rig d'Anthony Black Steel pour The Coalition/Gears 5, rendu marketing © Microsoft 2021. Premier rendu inspecté, coupé aux cuisses.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_primary_1.jpg",
+        "reference_sha256": "11a631775f5b8aba0fd84813607274b14740de0e2ae5fdc9ec091f4a0432ba3b",
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_visually_inspected": true,
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://www.artstation.com/artwork/d8XBGe",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/120/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679899931",
+      "source_type": "first_party_character_rigger_marketing_render",
+      "scope": "Second rendu de la même page officielle de l'artiste, inspecté en trois-quarts mais coupé en haut des cuisses ; aucune jambe complète.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "local_reference": "/workspace/scratch/3c791759fb15/research_v13_classic/anthony_g5_primary_2.jpg",
+        "reference_sha256": "281f8bd2b62c15fa8cbbadf5bbd598513a3abd558cb9fd0160dace5a0c42d9b8",
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_visually_inspected": true,
+        "visual_reference_used": false
+      }
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "page_url": "https://www.artstation.com/artwork/d8XBGe",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/061/040/114/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-1.jpg?1679899926",
+      "source_type": "first_party_character_rigger_marketing_render",
+      "historical_scope": "Sebastien Camrrubi, rig d'Anthony Black Steel pour The Coalition/Gears 5, rendu marketing © Microsoft 2021. Premier rendu inspecté, coupé aux cuisses.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/anthony_black_steel_g5_partial_v16.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bytes": 440819,
+      "sha256": "11a631775f5b8aba0fd84813607274b14740de0e2ae5fdc9ec091f4a0432ba3b",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "source_urls": [
+    "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+    "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e",
+    "https://www.artstation.com/artwork/d8XBGe",
+    "https://cdna.artstation.com/p/assets/images/images/061/040/114/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-1.jpg?1679899926",
+    "https://cdna.artstation.com/p/assets/images/images/061/040/120/large/sebastien-camrrubi-gears-5-anthony-carmine-black-steel-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679899931"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Rendu coupe aux cuisses; genoux, bottes, arrière et rendu des matériaux du bas absents.",
+      "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète."
+    ]
+  }
+}

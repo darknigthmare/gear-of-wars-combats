@@ -1,0 +1,216 @@
+{
+  "id": "stage_tomb_g5_floor",
+  "subject_id": "stage_tomb_g5",
+  "name": "Tomb — floor",
+  "category": "stage",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 Operation 6 — calque floor",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V10 adapte la vue spectateur inclinée en scène latérale ; distances, perspective et collisions ne sont pas une géométrie 1:1.",
+    "Les détails de sculpture, lierre, nuages, tracé des branches et surfaces cachées restent des reconstructions candidates.",
+    "Le fond vert visible derrière les grandes ouvertures ne reconstitue pas entièrement le jardin au-delà du portail.",
+    "Les PNG sont conservés sans retouche ; quelques franges de faible alpha existent aux branches et aux feuilles.",
+    "Le sol prolongé commence vers y432 logique, au lieu de la cible420 ; la couverture complète mesurée est atteinte dès y440 et reste continue au sol physique545.",
+    "La source de départ et la décomposition n’établissent aucune animation ni conformité canonique certifiée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v10/stage_tomb_g5_record.json",
+    "record_sha256": "b5f5b50d3a0a08b9053c87d7e8ac8cffc8e2c372fb00b47fe5f6828c7a3e789e",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche ni rééchantillonnage ; seule la normalisation Canvas intervient au rendu.",
+    "Deux sorties initiales non sauvegardées après saturation disque sont tracées séparément des PNG actifs et archives."
+  ],
+  "layer_id": "stage_tomb_g5_floor",
+  "layer_role": "floor",
+  "composition_id": "stage_tomb_g5_v19",
+  "z": 2,
+  "parallax_x": 0,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "source_master_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+  "source_review": "docs/references/stage_tomb_g5_review_v19.json",
+  "qa_selected_output_sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "tomb_floor_1",
+      "prompt": "Use case: stylized-concept / background-extraction.\nCreate ONE native PNG scenery layer for TOMB specifically in GEARS 5 OPERATION 6, for a 2D fighting stage. Image 1 is the project's existing registration master: retain its full wide 16:9 framing, exact landmark positions, level camera and scale. Image 2 is the real final-game production screenshot by Adam Bodden; use it for the original materials and sculptural details, not to change image 1's camera.\nLogical full-canvas coordinates are 1200 wide by 675 high. They are placement instructions and must NOT appear as numbers or labels. Do not zoom, crop, rotate or reframe. Keep the intricate weathered gray-green masonry, oxidized turquoise copper roofs, orange autumn ivy, wet pavement and murky green storm lighting of the master. Output only the requested layer, not a finished composite. Avoid any new architectural feature, any duplicated landmark, characters, HUD, text, credit band, logos or borders. Statues are inanimate weathered stone carvings, not living figures. Keep high-detail realistic 2D game scenery and native transparent alpha wherever requested.\nLayer FLOOR, transparent upper area plus a fully opaque lower continuous ground apron. Reproduce the master's wet worn rectangular gray-green stone paving, shallow puddle reflections and sparse orange leaves. Preserve the original paving scale and level lateral camera, with subdued reflections from green-gray sky and cyan left passage. The opaque stone floor must extend across the ENTIRE width from logical y420 through the bottom at y675; extend its far edge underneath building/monument bases so there are no transparent cracks or floor gaps during parallax. Above y410 the canvas is true transparent alpha; a short irregular stone far edge may occur only between y410 and420. The playing plane and all rows y420–675 are continuously filled pavement, with no holes, steps, pits or large obstacles. No architecture, walls, pillars, statues, monuments, shrubs, tree trunks, sky or vertical scenery. No horizon stripe, border or text. The floor is flat and continuous and is not a mound or diagonal perspective wedge.",
+      "prompt_sha256": "54b1cec6f6b5b1a96da265981fb12ce366c7a3faee3551f05e2367afac930a45",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/tomb_gears5_cemetery_master.png",
+          "repository_path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+          "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "existing_project_registration_master"
+        },
+        {
+          "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+          "source_author": "Adam Bodden — level artist, The Coalition",
+          "source_type": "primary_production_artist_final_game_spectator_screenshot",
+          "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+          "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+          "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-c1109a39-32fa-470d-ab72-0c86a9977e69.png",
+      "native_output_sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+      "blocking_error": null
+    },
+    {
+      "call_id": "tomb_floor_2",
+      "prompt": "Use case: precise-object-edit. The supplied image is the FLOOR LAYER of Tomb, Gears 5 Operation 6, with a transparent upper area. Make one targeted extension without changing the existing canvas, camera, scale or visible bottom paving.\nExtend the SAME wet rectangular stone paving UPWARD so that the floor occupies the BOTTOM 38 PERCENT of the entire image. Its upper edge must now sit at about 62 percent of the full canvas height: around pixel y584 on this 941px-tall canvas, corresponding to y420 on a logical675px canvas. Continue the existing gray-green pavement texture into the previously transparent band between y584 and the old upper edge around y730. Keep every lower paving slab, reflection, seam and leaf in its current position; do not move the original ground downward, resize it, or crop it. This is simply more of the same flat pavement behind the current pavement.\nThe floor must be fully opaque and continuously filled from x0 to the right edge at every row y584 through the bottom. Keep the entire upper62percent alpha-transparent, with only a narrow irregular natural stone edge near y584. No gaps or transparent holes in the lower38percent. Preserve the same realistic original-game material detail, worn gray/green stones, shallow subdued reflections and sparse orange leaves. No architecture, wall, tree, statue, arch, sky, fog, dirt mound, new object, shadow plane, labels or border. Return one true-alpha PNG on the exact same wide16:9 canvas with the extended floor at the correct height.",
+      "prompt_sha256": "4dc0a5aaabdc638f6bd91453300234a01a35e0077d91d9955ea01e8f8d0c6c9c",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-c1109a39-32fa-470d-ab72-0c86a9977e69.png",
+          "repository_path": "rejected_candidates/v19/tomb_floor_before_extension.png",
+          "sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc175cf4-a6d1-4144-be43-e5dee8655871.png",
+      "native_output_sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. The supplied image is the FLOOR LAYER of Tomb, Gears 5 Operation 6, with a transparent upper area. Make one targeted extension without changing the existing canvas, camera, scale or visible bottom paving.\nExtend the SAME wet rectangular stone paving UPWARD so that the floor occupies the BOTTOM 38 PERCENT of the entire image. Its upper edge must now sit at about 62 percent of the full canvas height: around pixel y584 on this 941px-tall canvas, corresponding to y420 on a logical675px canvas. Continue the existing gray-green pavement texture into the previously transparent band between y584 and the old upper edge around y730. Keep every lower paving slab, reflection, seam and leaf in its current position; do not move the original ground downward, resize it, or crop it. This is simply more of the same flat pavement behind the current pavement.\nThe floor must be fully opaque and continuously filled from x0 to the right edge at every row y584 through the bottom. Keep the entire upper62percent alpha-transparent, with only a narrow irregular natural stone edge near y584. No gaps or transparent holes in the lower38percent. Preserve the same realistic original-game material detail, worn gray/green stones, shallow subdued reflections and sparse orange leaves. No architecture, wall, tree, statue, arch, sky, fog, dirt mound, new object, shadow plane, labels or border. Return one true-alpha PNG on the exact same wide16:9 canvas with the extended floor at the correct height.",
+  "prompt_sha256": "4dc0a5aaabdc638f6bd91453300234a01a35e0077d91d9955ea01e8f8d0c6c9c",
+  "sources": [
+    {
+      "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+      "source_author": "Adam Bodden — level artist, The Coalition",
+      "source_type": "primary_production_artist_final_game_spectator_screenshot",
+      "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+      "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+      "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://abodden.artstation.com/projects/q9VOrP",
+    "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079"
+  ],
+  "reference_inputs": [
+    {
+      "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-c1109a39-32fa-470d-ab72-0c86a9977e69.png",
+      "repository_path": "rejected_candidates/v19/tomb_floor_before_extension.png",
+      "sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_type": "previous_native_generated_candidate_for_correction"
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc175cf4-a6d1-4144-be43-e5dee8655871.png",
+  "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+  "width": 1672,
+  "height": 941,
+  "byte_size": 1174242,
+  "image_metadata": {
+    "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+    "size_bytes": 1174242,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "fully_transparent_fraction": 0.635233,
+      "near_opaque_fraction_alpha_ge_240": 0.353776,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        605,
+        1672,
+        941
+      ],
+      "subject_margins_ltrb_px": [
+        0,
+        605,
+        0,
+        0
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Un seul monument en roue et une seule arche proche, deux lions et deux anges architecturaux conservés.",
+      "Les couches composées conservent le cadrage du master avec sol horizontal dégagé et ordre de profondeur cohérent."
+    ],
+    "remaining_checks": [
+      "Le master V10 adapte la vue spectateur inclinée en scène latérale ; distances, perspective et collisions ne sont pas une géométrie 1:1.",
+      "Les détails de sculpture, lierre, nuages, tracé des branches et surfaces cachées restent des reconstructions candidates.",
+      "Le fond vert visible derrière les grandes ouvertures ne reconstitue pas entièrement le jardin au-delà du portail.",
+      "Les PNG sont conservés sans retouche ; quelques franges de faible alpha existent aux branches et aux feuilles.",
+      "Le sol prolongé commence vers y432 logique, au lieu de la cible420 ; la couverture complète mesurée est atteinte dès y440 et reste continue au sol physique545.",
+      "La source de départ et la décomposition n’établissent aucune animation ni conformité canonique certifiée."
+    ],
+    "independent_review_repository": "docs/qa_v19/tomb_independent_review.json",
+    "independent_review_sha256": "39df0e95bfba436bb2b2daf0ae708ff7714c63f66632e523bfe01e3b887e85e2",
+    "independent_verdict": "accept_static_candidate",
+    "runtime_review": "docs/qa_v19/runtime_visual_review.json"
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/v19/tomb_floor_before_extension.png",
+      "sha256": "776079250319cfb5c1a1b505cac6286ba98a4f00c4a43030c6f4e8ff523ab8b1",
+      "call_id": "tomb_floor_1",
+      "reason": "Sol initial limité à la bande basse ; remplacé par le sol prolongé derrière les bases pour réduire les lacunes de raccord."
+    }
+  ]
+}

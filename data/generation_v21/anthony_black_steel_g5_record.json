@@ -1,0 +1,120 @@
+{
+  "id": "anthony_black_steel_g5",
+  "subject_id": "anthony_black_steel_g5",
+  "name": "Anthony Carmine — Black Steel Anthony Carmine",
+  "category": "costume",
+  "character_id": "anthony_carmine",
+  "costume_id": "anthony_black_steel_g5",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v21.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v20/anthony_black_steel_g5_record.json",
+    "record_sha256": "55936b96f37ea21e13fc4eac0833db0341df1ea93bf1488b54695c9c9a981d57",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Les deux rendus artiste restent coupés aux cuisses. La capture MVP V17 documente les genoux et les jambières, mais masque les pieds ; le dos et les matériaux sous l’effet doré restent non vérifiés.",
+    "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète.",
+    "Nouvelle capture : pieds occultes par un corps au premier plan, haut du corps contamine par un effet dore, vue dorsale absente. La silhouette des jambes gagne en preuve mais ne ferme pas la couverture integrale.",
+    "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération.",
+    "V21 : deux cartes officielles Xbox inspectées, arrêt aux cuisses. Gears5DB répertorie Armored Anthony standard, pas Black Steel."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.34958.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.d6e1e7b8-66ae-4563-b2cf-d89de2f1b6f6?h=270&q=90&w=480",
+      "source_type": "first_party_store_character_render",
+      "scope": "Carte officielle paysage Black Steel Anthony Gears 5 : casque et torse noir brillant à accents bleus ; fondu inférieur aux cuisses, aucun pied.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_landscape.jpg",
+      "sha256": "6d6c9661eb674523e1f0caedd3097d5aac8926a81b253ff0f2938ebaac33143b",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        480,
+        270
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_landscape.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e?h=265&q=90&w=177",
+      "source_type": "first_party_store_character_render",
+      "scope": "Carte officielle verticale nommée Black Steel Anthony Carmine, casque/torse et mains ; partie inférieure coupée/fondue avant les genoux et pieds.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_portrait.jpg",
+      "sha256": "706968479870f939483387d33e8e5b3bf237c2712dc2015f3b0f2138e2555afa",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        177,
+        265
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_portrait.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    }
+  ],
+  "research_leads": [
+    {
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_repository": "https://github.com/GearsOfWarDatabases/GoW5DB",
+      "source_type": "community_menu_capture_catalogue_metadata_only",
+      "repository_tree_sha": "0696153412b3f4a07937ec1891e904144ca72442",
+      "tree_truncated": false,
+      "page_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_characters.html",
+      "page_sha256": "29ad3548f0c78b4c56bb2a672e2ff8118d4c16160a17d546ae8232b534d8f2d0",
+      "tree_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+      "tree_file_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "Catalogue communautaire non affilié. Arbre et README de images/characters inspectés : crops de captures 1920×1080 ; corps recadré à 0.31,0,0.64,0.90. Seulement Anthony Armored et Fahz standard, Gabe absent ; aucune image exacte des trois variantes cherchées. Aucun dossier original 1920×1080 identifié dans l’arbre courant. Historique Git non inspecté."
+    }
+  ],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V21 sans appel de génération pour cette entrée. Les refus et recherches historiques restent dans leurs journaux.",
+    "Une pose frontale n’exige pas un dos vérifié ; ici le blocage concerne les surfaces indispensables visibles au cadre retenu ou l’édition exacte, et non le seul manque d’un dos."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Les deux rendus artiste restent coupés aux cuisses. La capture MVP V17 documente les genoux et les jambières, mais masque les pieds ; le dos et les matériaux sous l’effet doré restent non vérifiés.",
+      "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète.",
+      "Nouvelle capture : pieds occultes par un corps au premier plan, haut du corps contamine par un effet dore, vue dorsale absente. La silhouette des jambes gagne en preuve mais ne ferme pas la couverture integrale.",
+      "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération.",
+      "V21 : deux cartes officielles Xbox inspectées, arrêt aux cuisses. Gears5DB répertorie Armored Anthony standard, pas Black Steel."
+    ]
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "pass": "V21",
+  "date": "2026-12-14",
+  "reviewer": "/root/v21_costumes",
+  "reviewer_role": "runtime implementer; not an independent review",
+  "method": "Direct view_image inspection of all 22 existing Canvas captures in batches of at most three, without producing or modifying another image.",
+  "result": "pass",
+  "acceptance_scope": "Runtime composition and capture readability accepted with the stated reservations; canonical 1:1 fidelity is not certified.",
+  "runtime_stage_count": 11,
+  "native_png_count": 75,
+  "native_png_bytes": 102177108,
+  "captures_reviewed": [
+    {
+      "file": "canvas-ritual-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10",
+      "visually_inspected": true,
+      "observation_group": "ritual_duel_bosses"
+    },
+    {
+      "file": "canvas-ritual-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9a5f6c37b38c9343e10416437adbea61f2b1c74d0cef6a3d22722e5ca76b6ae7",
+      "visually_inspected": true,
+      "observation_group": "ritual_duel_bosses"
+    },
+    {
+      "file": "canvas-ritual-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "dbebbc1c0c9d31fdd5744b84a660686708dd4abce29ed9406dcedf38b31761f9",
+      "visually_inspected": true,
+      "observation_group": "ritual_duel_bosses"
+    },
+    {
+      "file": "canvas-ritual-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "201fbe0b816d953c7d19069f7484eac14641a6157072752741894e15b1f7c595",
+      "visually_inspected": true,
+      "observation_group": "ritual_fallback"
+    },
+    {
+      "file": "canvas-ritual-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "a0abf132937702a483917aed04f9ec5e623d0b00007e4661075829dbffec5602",
+      "visually_inspected": true,
+      "observation_group": "ritual_parallax"
+    },
+    {
+      "file": "canvas-ritual-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "713919bac7248fa70488fbeb2a530e549b6d89b3f87a77a0f7dc584cc587376b",
+      "visually_inspected": true,
+      "observation_group": "ritual_parallax"
+    },
+    {
+      "file": "canvas-clocktower-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9",
+      "visually_inspected": true,
+      "observation_group": "clocktower_duel_bosses"
+    },
+    {
+      "file": "canvas-clocktower-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "00d8445437f01bd8ac738f5fad0f07eff26e970fe2be8e96a0ffb06f1cc9bc14",
+      "visually_inspected": true,
+      "observation_group": "clocktower_duel_bosses"
+    },
+    {
+      "file": "canvas-clocktower-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9733cab7ad3fde19857fd6a13aa79cce6aedb0453c370bb6819fde0fafd0e3a1",
+      "visually_inspected": true,
+      "observation_group": "clocktower_duel_bosses"
+    },
+    {
+      "file": "canvas-clocktower-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "25fd7c48d1b01ba3c772d08cdfdaeff68a466ce89526e8b6fda9fce527e12407",
+      "visually_inspected": true,
+      "observation_group": "clocktower_fallback"
+    },
+    {
+      "file": "canvas-clocktower-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "98793dfa490021749123a476e6ed2229f921bbffe62a420f4aa99a03124735eb",
+      "visually_inspected": true,
+      "observation_group": "clocktower_parallax"
+    },
+    {
+      "file": "canvas-clocktower-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "a8f121a0bee21090578e96d84ed8c96ece8dfd888c67ae2d4f2945dd4a8de43f",
+      "visually_inspected": true,
+      "observation_group": "clocktower_parallax"
+    },
+    {
+      "file": "canvas-existing-stage_ephyra-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "f334d890a72ac324784f9859012d604242adf9451898158b64cbf4bf7bdc146a",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_gridlock_gow4-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "6c7a0c1bc7697d9ff0690483be8e504dca632dbd52704a59fcaa332aa1b7ce4f",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_regency_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3fd5036bc42bc0bb5dcd93ea955a406d617740efc1d9eef48da9d19a4d6e2dea",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_nexus_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1c938886171f24e50c32741effc3363afde4c9bf392877df78d255c9efc4ce58",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_vasgar_airport-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "57450a6583c7ae26fd1f61345d5aab93dabe24bc8097fe6bb7b899512d0a71bb",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_river_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c0b8d4a91ce579a5678f803594b7a4a057326d387128186c3b4f9998e7036911",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_tomb_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1d02a908710295fab4db78e457708aa22ebdc3532ec7edeea4e9750d51c21132",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_village_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c36da979c3a4b8f147225e5989a914ca0fdf5007e1aab67a53a686d31d303568",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-existing-stage_dawn_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0b2e51c57098a211966e653833fe261856a27ad6cacade1eecf1d4b1e679ece3",
+      "visually_inspected": true,
+      "observation_group": "existing"
+    },
+    {
+      "file": "canvas-clocktower-square-layout.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "dcbed1334c7facb5323a0607b278e99c2f9b8fe2beb49293d107c0ca9aad10cb",
+      "visually_inspected": true,
+      "observation_group": "square"
+    }
+  ],
+  "observations": {
+    "ritual_duel_bosses": "Arbre gauche, arbre droit, idole et flammes basses restent visibles. Les fougères des coins ne recouvrent pas la piste centrale. Marcus, RAAM, Berserker et Raven restent lisibles ; les repères dorés et la zone annoncée de Raven restent au-dessus du décor.",
+    "ritual_parallax": "Aux deux extrêmes inspectés, pas de trou de fond ni de large contour opaque visible. La piste reste continue et les éléments proches restent aux bords. Cette observation est limitée aux deux captures, sans validation temporelle dans un navigateur.",
+    "ritual_fallback": "Le master propre à Ritual remplace la totalité des six plans. Son cadrage fixe et le traitement de secours plus sombre restent distincts de la composition par plans ; les combattants et les indications restent lisibles.",
+    "clocktower_duel_bosses": "Horloge, arche, ville lointaine, petit dôme, arbre et lion droit restent visibles. Aucun grand halo opaque observé. Les fleurs restent aux coins. Les deux boss et leurs repères se distinguent du fond ; le rotor de Raven reste une illustration fixe.",
+    "clocktower_parallax": "Aux deux extrêmes inspectés, pas de doublage évident de la silhouette du petit dôme ni de trou de fond. Les écarts fins de séparation des plans restent une réserve de production. Les fleurs proches ne recouvrent pas la piste centrale.",
+    "clocktower_fallback": "Le master propre à Clocktower remplace la totalité des six plans. Le traitement de secours plus sombre et sa ligne de sol restent lisibles avec les combattants ; aucune substitution par Ephyra visible.",
+    "square": "Le cadre 16:9 est centré dans le Canvas carré, avec bandes supérieure et inférieure. Les figures, le lion et les indications restent dans le cadre. Ceci contrôle le Canvas natif, sans établir le comportement responsive CSS.",
+    "existing": "Le décor sélectionné et les deux figures sont présents. Aucun bloc de fond manquant ni nouveau masque opaque évident dans cette capture. La préservation des sources et du chemin de rendu antérieur est établie séparément par les SHA et runtime_change_scope_v21.json."
+  },
+  "stage_overrides": {
+    "stage_ritual_g5": {
+      "backgroundLayerOrder": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "foregroundOpacity": 1
+    },
+    "stage_clocktower_g5": {
+      "backgroundLayerOrder": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "foregroundOpacity": 1
+    }
+  },
+  "previous_nine_stage_behavior_preserved": true,
+  "previous_sixty_one_pngs_byte_identical": true,
+  "engine_byte_identical_to_v20": true,
+  "physical_floor_y": 545,
+  "vertical_parallax": false,
+  "new_stage_registration_offsets": 0,
+  "reservations": [
+    "La ligne des pieds à y545 est une adaptation 2D. Les murs, jardinières et piédestaux peints derrière les acteurs ne sont pas la topologie de collision des cartes originales. Selon leur position, les acteurs peuvent sembler devant ou sur ces formes décoratives.",
+    "Les 22 captures sont des images Canvas natif issues de la VM, pas une ouverture réelle du HTML dans un navigateur. Les captures de revue 800px ne certifient pas des contours parfaits à la résolution native.",
+    "Aucune validation responsive HTML/CSS, tactile réel, manette physique, mémoire réelle du navigateur ou animation complète des sprites n’est revendiquée.",
+    "La fidélité aux œuvres et les écarts de reconstruction des calques restent consignés dans les revues de sources et journaux de génération. Cette revue runtime ne transforme pas ces réserves en certification 1:1.",
+    "Les masters de secours et la composition des six plans diffèrent visuellement ; le repli atomique conserve le décor choisi et le comportement mécanique existant."
+  ],
+  "automated_evidence": {
+    "engine_tests_passed": 17,
+    "engine_tests_failed": 0,
+    "canvas_check_groups_passed": 17,
+    "canvas_result": "pass",
+    "bundle_result": "pass",
+    "standalone_native_png_hashes_verified": 75
+  },
+  "delivery": {
+    "standard_file": "prototype/Gears_Combats_Prototype.html",
+    "standard_bytes": 65033,
+    "standard_sha256": "21eeedb620fa2432a9529077478f93220fda553ee0a2a9b72c768dac3cded57a",
+    "standard_requires_native_assets_tree": true,
+    "standalone_bytes_verified": 136298941,
+    "standalone_sha256_verified": "a6b3b6f333d67ce2fdd49abf62a6839183eee571e0f8a7d18cfbf1a6482867c7",
+    "standalone_retained_locally": false,
+    "standalone_removed_after_successful_validation": true,
+    "standalone_rebuild_command": "node prototype/build.mjs --standalone"
+  },
+  "independent_runtime_review": {
+    "file": "docs/qa_v21/root_visual_review.json",
+    "sha256": "aef0536076d92d3956f00b4dec7bb1cf28f5621894d2ac9dfc7eeea1424f7361",
+    "reviewer": "/root",
+    "captures_reviewed": 7
+  },
+  "evidence_reports": [
+    {
+      "file": "docs/qa_v21/render-report-v21.json",
+      "sha256": "5692b7e10d629a815b41ce9a934fc18fcc719eb232bcfa9b034e986bd3d0a2d1"
+    },
+    {
+      "file": "docs/qa_v21/build-report-v21.json",
+      "sha256": "974611b101d6aa832d3dc764eefd77c473cf73d8287c19f0e18681d3c453fa8e"
+    },
+    {
+      "file": "docs/qa_v21/engine-tests-v21.json",
+      "sha256": "d24daf5ae3b99f4a3a2f7143886ca3897bdf1a4ede29a3ade50ef2445b8dec7b"
+    },
+    {
+      "file": "docs/qa_v21/runtime_change_scope_v21.json",
+      "sha256": "f47236c99222f0ff53ea359f630d45165f44aa2bd5ce8c368d88fef21850d405"
+    },
+    {
+      "file": "docs/qa_v21/legacy_bundle_cleanup_v21.json",
+      "sha256": "79ff15274a06de63d2f2706864c10189142088895d54e568d81e3107fbb55d7c"
+    },
+    {
+      "file": "docs/qa_v21/standalone_cleanup_v21.json",
+      "sha256": "ccd36299235d051bd79705a5478b73bc4e948c03546ccdc67ecab78b23c5f168"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "prototype/app.js",
+      "sha256": "f4a8e5659e26462b76197320185ac800822a59871869e6e3e89c6780ebd9e5ff"
+    },
+    {
+      "file": "prototype/index.html",
+      "sha256": "bae4b3d469c0992de81f2946a88ea3e5075250c7e02ec4a47491a044d04b6621"
+    },
+    {
+      "file": "prototype/asset-map.json",
+      "sha256": "a9f09cc6535f562e3901fff48782d342b175f71fd87473219a73bda01822e616"
+    },
+    {
+      "file": "prototype/engine.js",
+      "sha256": "f13d3697811e68b3cfe87d53b45ec90f301297f1c25af538e4b3f4b1c94b3dd6"
+    },
+    {
+      "file": "prototype/build.mjs",
+      "sha256": "de92288b81acaa4e87f459529707431ff1e48b7736162be634a8f3119088d800"
+    },
+    {
+      "file": "prototype/qa-v21-render.cjs",
+      "sha256": "dac142848be9672de28ccdaebd3eecd05e863854119aaff337ea58c3b67c67df"
+    },
+    {
+      "file": "prototype/qa-v21-bundle.cjs",
+      "sha256": "9837048afe43a7ee5dc7d52c3fb1cb59cc1a69f8b78e744497aa4bcb547163b4"
+    },
+    {
+      "file": "prototype/README.md",
+      "sha256": "1c7c3e63febf126d309f001c592345f5bfc7a7ec2a4ac6987f2d72ed05092309"
+    }
+  ],
+  "canonical_fidelity_validated": false,
+  "real_browser_opened": false,
+  "production_png_pixels_modified": false,
+  "additional_large_artifacts_created_for_review": false
+}

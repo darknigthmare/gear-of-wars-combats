@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-14",
+  "pass": "V20",
+  "baseline_commit": "4191d5b783ebf91b770af1d4689e3ffcf60385b2",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "historical_png_bytes_unchanged",
+      "result": "passed",
+      "files": 310
+    },
+    {
+      "check": "historical_qa_files_unchanged",
+      "result": "passed",
+      "files": 58,
+      "versions": [
+        "V16",
+        "V17",
+        "V18",
+        "V19"
+      ]
+    },
+    {
+      "check": "all_registered_png_hashes",
+      "result": "passed",
+      "active": 224,
+      "archived": 42
+    },
+    {
+      "check": "inventory_counts_consistent",
+      "result": "passed"
+    },
+    {
+      "check": "fidelity_and_animation_status_not_promoted",
+      "result": "passed"
+    },
+    {
+      "check": "generation_provenance_and_native_bytes",
+      "result": "passed",
+      "journals": 21,
+      "calls": 21,
+      "active_outputs": 14,
+      "archived_outputs": 6,
+      "research_only": 6,
+      "refused_subjects": [
+        "lucas_reyes"
+      ],
+      "scripted_pixel_edits": false
+    },
+    {
+      "check": "unpersisted_outputs_excluded_from_deliverables",
+      "result": "passed",
+      "actual_call_statuses": {
+        "generated": 20,
+        "refused": 1
+      }
+    },
+    {
+      "check": "new_asset_audit_matches_journals",
+      "result": "passed"
+    },
+    {
+      "check": "external_reference_inputs_preserved",
+      "result": "passed",
+      "new_reference_files": 2,
+      "reused_reference_files": 7,
+      "counted_as_generated_assets": false
+    },
+    {
+      "check": "gallery_embedded_inventory_matches",
+      "result": "passed"
+    },
+    {
+      "check": "legacy_inventory_asset_paths_match",
+      "result": "passed"
+    },
+    {
+      "command": "node --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "node --check prototype/app.js",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s tests -v",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 35
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/validate_data.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "design_data_cross_references",
+      "result": "passed",
+      "acceptance_scenarios_executed": false
+    },
+    {
+      "command": "node prototype/tests.cjs",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 17
+    },
+    {
+      "check": "canvas_report_matches_current_sources",
+      "result": "passed",
+      "report": "docs/qa_v20/render-report-v20.json",
+      "execution": "existing_native_canvas_execution_verified_by_source_and_output_hashes"
+    },
+    {
+      "check": "canvas_native_images_and_captures_unchanged",
+      "result": "passed",
+      "images": 61,
+      "captures": 13,
+      "check_groups": 15
+    },
+    {
+      "check": "independent_visual_evidence_current",
+      "result": "passed",
+      "reports": 9,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "check": "offline_bundle_build_report_matches_current_files",
+      "result": "passed",
+      "images": 61,
+      "html_bytes": 59258,
+      "report": "docs/qa_v20/build-report-v20.json"
+    },
+    {
+      "check": "offline_data_scripts_fit_transport",
+      "result": "passed",
+      "scripts": 17,
+      "largest_bytes": 8165046
+    },
+    {
+      "check": "standalone_bytes_and_reconstruction_verified",
+      "result": "passed",
+      "bytes": 110480365
+    },
+    {
+      "check": "combat_engine_unchanged",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/build_bible_markdown.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "bible_source_hashes",
+      "result": "passed",
+      "inputs": 20,
+      "chapters": 13
+    },
+    {
+      "check": "bible_local_links",
+      "result": "passed",
+      "missing": []
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 21,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 57,
+    "catalog_characters_missing": 4,
+    "character_png_files": 66,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 75,
+    "costumes_without_explicit_reference": 10,
+    "costume_png_files": 38,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 84,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 48,
+    "stages_with_six_layer_candidates": 8,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 224,
+    "unique_active_png_sha256": 224,
+    "archived_png_files": 42,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "artifacts": {
+    "production/coverage.json": "a19095afb589de6f5f1f2f9ef1fa28c43aac295982cf9a87769b5450196e9873",
+    "production/asset_manifest.json": "0b08cf34b8070a9d31e415bb335d63cb26d58383c68f6370cbb3f35d41b9c84c",
+    "Galerie_Personnages.html": "6f1fe426a07dd89f33b67f9105e02abba9b2e14a73e68bf60f86f3a2204eef42",
+    "prototype/app.js": "53f1ff94a1f5c212bdf7203e4dcc2e82c032626e0cd4e6f91276e59fd246d1c9",
+    "prototype/Gears_Combats_Prototype.html": "83413cc1c0ae0c61611675cf8ef9ad0980ab5255525e503465dea852e1d87590",
+    "docs/production/VISUAL_QA_V20.json": "6ac698ee10398631298d5d93092b0af1b9a6bf12a22d0c9b2a71e9ae8ce52741",
+    "docs/production/GAPS_AUDIT_V20.json": "0b27f637860d63fb570bb9d4749170a0e297e67073da0a192a757dadb05f0a02",
+    "livrables/Gears_of_War_Combats_Bible_v20.md": "f47accd7df1e8b71cfeeb3d352be77488baed513939bb9e342aef562bb7d630a",
+    "src/consolidate_inventory.py": "e229ecfff08840ea09fc109e1cdc91569823d1f192ddc2da288853f15fec97d4",
+    "src/build_bible_markdown.py": "3e7e34785b9373f03e58aa63073ab60fd011e53f5cf915928dc276a67259c48d"
+  },
+  "limitations": [
+    "No 1:1 fidelity certification or completed animation set.",
+    "Myrrah and DeeBee are static costume references, not newly playable fighters.",
+    "Lucas Reyes output refused; no PNG and no retry after this V20 refusal.",
+    "All 20 returned images were preserved natively; no generated output was lost in V20.",
+    "10 costumes, 4 characters, 4 bosses and 3 projectiles still lack an attributed reference.",
+    "26 of 34 catalog stages still lack a complete separated six-role candidate pack.",
+    "Native Canvas QA completed; HTML/CSS responsive browser UI and physical gamepad not revalidated.",
+    "Forty extension acceptance scenarios documented but not executed."
+  ]
+}

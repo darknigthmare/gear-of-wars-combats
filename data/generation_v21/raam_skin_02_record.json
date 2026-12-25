@@ -1,0 +1,93 @@
+{
+  "id": "raam_skin_02",
+  "subject_id": "raam_skin_02",
+  "name": "Général RAAM — RAAM’s Shadow à documenter séparément",
+  "category": "costume",
+  "character_id": "raam",
+  "costume_id": "raam_skin_02",
+  "source_game": "Gears of War 3 — RAAM’s Shadow",
+  "variant": "Gears of War 3 — RAAM’s Shadow",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v21.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v18/raam_skin_02_record.json",
+    "record_sha256": "c024efecadc9773c9389e68c08d67762fd71a1084a9094797c55bccb43d60b6b",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+    "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod.",
+    "V21 : présentation primaire GDC sur les destructions, sans vue de costume à la page réellement inspectée. Le corps RAAM des autres éditions reste exclu."
+  ],
+  "sources": [
+    {
+      "page_url": "https://media.gdcvault.com/gdc2012/slides/Missing%20Presentations/Francois_Antoine_PushingforLargeScale.pdf",
+      "source_type": "first_party_epic_artist_gdc_presentation",
+      "source_author": "François Antoine, Senior FX Artist, Epic Games",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012.pdf",
+      "sha256": "dc5c1e40f1ff22384a0f535bb79e085a0b6d943affc5c86e0e0f2fdb6c4f7597",
+      "pages": 28,
+      "text_inspected": true,
+      "visually_inspected_pages_zero_based": [
+        2
+      ],
+      "page_render_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012_page3.png",
+      "page_render_sha256": "072b4471cbee6a31f9de433190a164cf47bec1294b9190dc67bb5dfd45b1830a",
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "result": "Présentation sur les effets de destruction de RAAM’s Shadow. La page 3 réellement rendue est noire, sans personnage. Les métadonnées et le texte ne constituent pas une preuve de tenue ; aucune autre page n’a été inspectée visuellement."
+    }
+  ],
+  "research_leads": [
+    {
+      "page_url": "https://media.gdcvault.com/gdc2012/slides/Missing%20Presentations/Francois_Antoine_PushingforLargeScale.pdf",
+      "source_type": "first_party_epic_artist_gdc_presentation",
+      "source_author": "François Antoine, Senior FX Artist, Epic Games",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012.pdf",
+      "sha256": "dc5c1e40f1ff22384a0f535bb79e085a0b6d943affc5c86e0e0f2fdb6c4f7597",
+      "pages": 28,
+      "text_inspected": true,
+      "visually_inspected_pages_zero_based": [
+        2
+      ],
+      "page_render_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012_page3.png",
+      "page_render_sha256": "072b4471cbee6a31f9de433190a164cf47bec1294b9190dc67bb5dfd45b1830a",
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "result": "Présentation sur les effets de destruction de RAAM’s Shadow. La page 3 réellement rendue est noire, sans personnage. Les métadonnées et le texte ne constituent pas une preuve de tenue ; aucune autre page n’a été inspectée visuellement."
+    }
+  ],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V21 sans appel de génération pour cette entrée. Les refus et recherches historiques restent dans leurs journaux.",
+    "Une pose frontale n’exige pas un dos vérifié ; ici le blocage concerne les surfaces indispensables visibles au cadre retenu ou l’édition exacte, et non le seul manque d’un dos."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+      "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod.",
+      "V21 : présentation primaire GDC sur les destructions, sans vue de costume à la page réellement inspectée. Le corps RAAM des autres éditions reste exclu."
+    ]
+  }
+}

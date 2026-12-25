@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "pass": "V20",
+  "review_date": "2026-12-14",
+  "reviewer": "v20_stages",
+  "independent_of_costume_generation": true,
+  "generation_calls_by_reviewer": 0,
+  "status": "completed_independent_costume_visual_and_alpha_review",
+  "result": "accept_two_static_candidates_with_documented_limits",
+  "scope": "Comparaison indépendante de deux PNG finaux avec six références originales réutilisées, plus inspection de l’archive DeeBee initiale et de deux planches Canvas sur trois fonds. Aucun actif, journal de génération, inventaire ou code du prototype modifié.",
+  "source_provenance_note": "Les six fichiers sources préservés ont été réellement ouverts et inspectés ; leurs dimensions et SHA sont contrôlés ici. URLs et qualification des sources proviennent des journaux existants et ne constituent pas une nouvelle vérification web de ces pages.",
+  "items": [
+    {
+      "name": "Reine Myrrah — Apparence multijoueur Gears 5 Operation 3",
+      "source_fidelity_observations": [
+        "Les deux images du trailer montrent la tête, les jambes, les bottes et les deux pendants longs ; le portrait promotionnel rend lisibles les matières et coutures du buste.",
+        "Le candidat conserve la coiffe ouverte à pointes latérales et crête rouge, l’armure ouvragée, le cuir bordeaux fermé à coutures dorées, les genouillères rondes, les petites incrustations rouges des bottes et les deux pendants terminés par des anneaux ouverts.",
+        "La silhouette adulte et les grandes proportions restent cohérentes avec ces vues. Tête entière, deux mains, deux jambes, pointes de la coiffe et deux semelles sont contenues dans le cadre ; aucun membre supplémentaire ou fusion majeure observé."
+      ],
+      "limitations": [
+        "Le visage, notamment joues, mâchoire et expression, reste approximatif ; les angles et éclairages différents empêchent une correspondance exacte avec le portrait. Les gravures, coutures, épaisseurs de plaques et terminaisons des pendants ne sont pas certifiées.",
+        "L’arme masque une partie du ventre, de la ceinture et des mains dans le trailer. Les mains ouvertes du candidat et les volumes ainsi révélés sont interprétés ; le dos et le dessous des bottes ne sont pas documentés.",
+        "Marges haut/bas de 5,924 % et 7,878 %, inférieures aux 10 % demandés. Le corps reste intégralement visible ; cadrage accepté uniquement comme candidat statique."
+      ],
+      "alpha_findings": [
+        "Les compositions respectant l’alpha sur trois fonds ne montrent ni halo opaque ni fond peint. Les six échantillons de la lueur RGB extérieure ont alpha 0.",
+        "Résidus très faibles conservés : alpha maximal 9/255 au-delà de 4 px du masque alpha ≥ 128, puis 1/255 au-delà de 16 px. Les pixels non nuls de bord ont tous alpha 1/255 ; aucun n’est une partie coupée du personnage.",
+        "Opacité maximale 254/255 ; aucun nettoyage ou changement des octets natifs."
+      ],
+      "verdict": "accept_static_candidate_with_documented_limits",
+      "verdict_reasons": [
+        "Édition, grandes masses et matériaux compatibles avec les trois références inspectées.",
+        "Silhouette complète et alpha fonctionnel sur les trois fonds ; aucun défaut bloquant pour une référence statique."
+      ],
+      "blocking_defects": [],
+      "id": "myrrah_skin_02",
+      "source_images_visually_inspected": true,
+      "native_output_visually_inspected": true,
+      "native_file_bytes_unchanged": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "animation_validated": false,
+      "correction_required_before_static_candidate_assignment": false,
+      "metrics": {
+        "id": "myrrah_skin_02",
+        "path": "assets/costumes_v20/myrrah_skin_02.png",
+        "sha256": "a6739d98732ec804a60c779796f5976868ea7f4b06b61025f4e82d2e47e893c7",
+        "byte_size": 2001344,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "fully_decoded": true,
+        "journal_hash_match": true,
+        "original_native_output_sha_match": true,
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1119270,
+        "fully_transparent_fraction": 0.7116127,
+        "subject_bbox_alpha_ge128": [
+          201,
+          91,
+          797,
+          1415
+        ],
+        "subject_margins_ltrb_px": [
+          201,
+          91,
+          227,
+          121
+        ],
+        "subject_margins_top_bottom_percent": [
+          5.924,
+          7.878
+        ],
+        "subject_height_percent": 86.198,
+        "border_nonzero_pixels": {
+          "top": 0,
+          "bottom": 31,
+          "left": 7,
+          "right": 0
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "residue_outside_subject": {
+          "beyond_4_pixels": {
+            "alpha_max": 9,
+            "pixels_alpha_ge1": 13710,
+            "pixels_alpha_ge16": 0
+          },
+          "beyond_16_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 1176,
+            "pixels_alpha_ge16": 0
+          }
+        },
+        "background_samples": [
+          {
+            "xy": [
+              160,
+              700
+            ],
+            "rgba": [
+              35,
+              31,
+              29,
+              0
+            ]
+          },
+          {
+            "xy": [
+              220,
+              500
+            ],
+            "rgba": [
+              28,
+              27,
+              24,
+              0
+            ]
+          },
+          {
+            "xy": [
+              810,
+              600
+            ],
+            "rgba": [
+              60,
+              54,
+              50,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              80
+            ],
+            "rgba": [
+              57,
+              49,
+              46,
+              0
+            ]
+          },
+          {
+            "xy": [
+              900,
+              700
+            ],
+            "rgba": [
+              21,
+              17,
+              16,
+              0
+            ]
+          },
+          {
+            "xy": [
+              500,
+              1500
+            ],
+            "rgba": [
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "source_pixels_modified": false,
+        "references": [
+          {
+            "path": "production/reference_inputs/v17/myrrah_g5_op3_t82.png",
+            "sha256": "3742f3c53fb75bd78b254d6a4f2ff0d004c0e87df297ffc310169f5cf3476e3f",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+            "image_url": null,
+            "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+            "source_timestamp_seconds": 82,
+            "source_type": "official_publisher_trailer_via_press_mirror",
+            "visually_inspected": true
+          },
+          {
+            "path": "production/reference_inputs/v17/myrrah_g5_op3_t83.png",
+            "sha256": "9a065637cc76132d0b74b9744d072d420d2e6f4ec450880a44f0f1524352bac4",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://www.gameswelt.ch/gears-5/video/operation-3-gridiron-trailer-301889",
+            "image_url": null,
+            "media_url": "https://stream.video.gameswelt.ch/2020/03/14anv10vij/p/1080p.mp4",
+            "source_timestamp_seconds": 83,
+            "source_type": "official_publisher_trailer_via_press_mirror",
+            "visually_inspected": true
+          },
+          {
+            "path": "production/reference_inputs/v17/myrrah_skin_02_partial_v16.jpg",
+            "sha256": "ba2c6716d23baf584adb2611d055bb925d0ecf58036a7df4bd8b237fae0ccecf",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2984138620239158127",
+            "image_url": "https://i.imgur.com/zvgA2Qd.jpg",
+            "media_url": null,
+            "source_timestamp_seconds": null,
+            "source_type": "official_developer_steam_announcement",
+            "visually_inspected": true
+          }
+        ]
+      },
+      "canvas_background_review": {
+        "id": "myrrah_skin_02",
+        "path": "docs/qa_v20/myrrah_skin_02_alpha_backgrounds.png",
+        "sha256": "363b7c9fe29b25a817a060c9e12ed0bef3a1eccf17e0a1110215f3d27ca10dcd",
+        "bytes": 486033,
+        "dimensions": [
+          1536,
+          804
+        ],
+        "source": "assets/costumes_v20/myrrah_skin_02.png",
+        "source_sha256": "a6739d98732ec804a60c779796f5976868ea7f4b06b61025f4e82d2e47e893c7",
+        "source_bytes_unchanged": true,
+        "renderer": "@napi-rs/canvas",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checkerboard"
+        ],
+        "source_scale": 0.5,
+        "source_pixels_modified": false,
+        "qa_artifact_only": true,
+        "visually_inspected": true,
+        "large_visible_halo_after_correct_alpha_composition": false
+      }
+    },
+    {
+      "name": "DeeBee standard — Multijoueur Gears 5 Operation 1",
+      "source_fidelity_observations": [
+        "Le DeeBee est la deuxième silhouette du plan 22 s, à gauche du plan de jeu 30 s et la quatrième silhouette du plan 70 s. Les plans 22/70 s confirment les jambes et les chaussures ; le plan 30 s confirme les matières du haut du corps.",
+        "Le candidat garde les quatre grands capteurs en goutte et le petit capteur central, les pistons du cou, les deux mécanismes pectoraux circulaires, le tissu bleu-gris des bras et cuisses, la ceinture mécanique, les gros genoux articulés et les chaussures fermées.",
+        "Les grandes proportions restent compatibles avec les vues complètes. Tête, deux mains avec doigts, deux jambes et deux semelles visibles, sans coupe du cadrage.",
+        "La comparaison avec l’archive initiale et le plan 30 s confirme la suppression des grands peignes lumineux sur le dessus des épaules. Les petits indicateurs des clavicules sont conservés ; les doigts et mains ont désormais une gaine bleu-gris, avec le matériel métallique des poignets conservé."
+      ],
+      "correction_verification": {
+        "initial_archive_path": "rejected_candidates/costumes_v20/deebee_skin_02_initial.png",
+        "initial_archive_visually_inspected": true,
+        "unsupported_shoulder_top_light_combs_removed": true,
+        "neutral_metal_shoulder_tops": true,
+        "small_front_clavicle_indicators_preserved": true,
+        "blue_grey_hand_and_finger_covering_present": true,
+        "metal_wrist_hardware_retained": true,
+        "no_major_pose_or_framing_drift_observed": true
+      },
+      "limitations": [
+        "Les petits points lumineux visibles sur la main du plan 30 s ne sont pas reproduits de façon lisible sur les mains finales. La forme exacte des gants, les articulations internes, coutures, rivets et détails des tibias restent à comparer ; la pose sans arme expose des surfaces non documentées.",
+        "Les sources en pied montrent des feux rouges, tandis que le plan de jeu montre des capteurs et indicateurs bleus. Les feux bleus des chaussures sont une harmonisation déclarée de la palette ; leur couleur n’est pas directement validée par une source en pied bleue.",
+        "Le dos, les paumes complètes et le dessous des semelles ne sont pas vérifiés. Marges haut/bas de 6,120 % et 7,227 %, inférieures à la cible de 10 %, avec corps intégralement contenu."
+      ],
+      "alpha_findings": [
+        "Les trois compositions ne montrent ni grand halo opaque ni plan de fond. Les six échantillons de la lueur RGB extérieure sont alpha 0.",
+        "Résidus très faibles conservés : alpha maximal 5/255 au-delà de 4 px du masque alpha ≥ 128, puis 1/255 au-delà de 16 px. Les pixels de bord non nuls sont tous alpha 1/255.",
+        "Opacité maximale 254/255 ; aucun pixel natif modifié pour cette revue."
+      ],
+      "verdict": "accept_static_candidate_with_documented_limits",
+      "verdict_reasons": [
+        "Silhouette et matériaux de la bonne variante compatibles avec les trois sources inspectées.",
+        "Les deux corrections demandées sont présentes ; aucune anomalie de corps entier ou d’alpha bloquant l’usage comme référence statique."
+      ],
+      "blocking_defects": [],
+      "id": "deebee_skin_02",
+      "source_images_visually_inspected": true,
+      "native_output_visually_inspected": true,
+      "native_file_bytes_unchanged": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "animation_validated": false,
+      "correction_required_before_static_candidate_assignment": false,
+      "metrics": {
+        "id": "deebee_skin_02",
+        "path": "assets/costumes_v20/deebee_skin_02.png",
+        "sha256": "0f0d11eef10eda206530cb22fc2ae0b24966a1bff3762a184e402b1957444462",
+        "byte_size": 1698869,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "fully_decoded": true,
+        "journal_hash_match": true,
+        "original_native_output_sha_match": true,
+        "alpha_min": 0,
+        "alpha_max": 254,
+        "fully_transparent_pixels": 1168347,
+        "fully_transparent_fraction": 0.74281502,
+        "subject_bbox_alpha_ge128": [
+          253,
+          94,
+          744,
+          1425
+        ],
+        "subject_margins_ltrb_px": [
+          253,
+          94,
+          280,
+          111
+        ],
+        "subject_margins_top_bottom_percent": [
+          6.12,
+          7.227
+        ],
+        "subject_height_percent": 86.654,
+        "border_nonzero_pixels": {
+          "top": 0,
+          "bottom": 13,
+          "left": 18,
+          "right": 0
+        },
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "residue_outside_subject": {
+          "beyond_4_pixels": {
+            "alpha_max": 5,
+            "pixels_alpha_ge1": 8479,
+            "pixels_alpha_ge16": 0
+          },
+          "beyond_16_pixels": {
+            "alpha_max": 1,
+            "pixels_alpha_ge1": 235,
+            "pixels_alpha_ge16": 0
+          }
+        },
+        "background_samples": [
+          {
+            "xy": [
+              160,
+              700
+            ],
+            "rgba": [
+              21,
+              21,
+              22,
+              0
+            ]
+          },
+          {
+            "xy": [
+              220,
+              500
+            ],
+            "rgba": [
+              35,
+              36,
+              38,
+              0
+            ]
+          },
+          {
+            "xy": [
+              810,
+              600
+            ],
+            "rgba": [
+              25,
+              25,
+              27,
+              0
+            ]
+          },
+          {
+            "xy": [
+              512,
+              80
+            ],
+            "rgba": [
+              70,
+              68,
+              73,
+              0
+            ]
+          },
+          {
+            "xy": [
+              900,
+              700
+            ],
+            "rgba": [
+              7,
+              7,
+              8,
+              0
+            ]
+          },
+          {
+            "xy": [
+              500,
+              1500
+            ],
+            "rgba": [
+              15,
+              15,
+              15,
+              0
+            ]
+          }
+        ],
+        "source_pixels_modified": false,
+        "references": [
+          {
+            "path": "production/reference_inputs/v18/deebee_g5_op1_t22.png",
+            "sha256": "ae5d45f4a0afc8c50bccd106f02b22f6fcccff181085e7809f3d2c99a8eac66e",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+            "image_url": null,
+            "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+            "source_timestamp_seconds": 22,
+            "source_type": "first_party_official_trailer_mirrored_by_press",
+            "visually_inspected": true
+          },
+          {
+            "path": "production/reference_inputs/v18/deebee_g5_op1_t30.png",
+            "sha256": "1246283e6e5dd002909d93b05f990327bc2801eab5d1f080f33783db78167095",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+            "image_url": null,
+            "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+            "source_timestamp_seconds": 30,
+            "source_type": "first_party_official_trailer_mirrored_by_press",
+            "visually_inspected": true
+          },
+          {
+            "path": "production/reference_inputs/v18/deebee_g5_op1_t70.png",
+            "sha256": "36440fd450c3a5568abde8528b5ce5d6787437612380ae100ca3ff867f5d73fc",
+            "journal_hash_match": true,
+            "dimensions": [
+              1920,
+              1080
+            ],
+            "fully_decoded": true,
+            "page_url": "https://www.gameswelt.ch/gears-5/video/operation-1-characters-trailer-299458",
+            "image_url": null,
+            "media_url": "https://stream.video.gameswelt.ch/2019/10/bnk8uvozq/p/1080p.mp4",
+            "source_timestamp_seconds": 70,
+            "source_type": "first_party_official_trailer_mirrored_by_press",
+            "visually_inspected": true
+          }
+        ]
+      },
+      "canvas_background_review": {
+        "id": "deebee_skin_02",
+        "path": "docs/qa_v20/deebee_skin_02_alpha_backgrounds.png",
+        "sha256": "f4f0803eb2ec6f2be9327fdeadff77bbcea60bde757f84dc88d6ab0e30b10577",
+        "bytes": 375280,
+        "dimensions": [
+          1536,
+          804
+        ],
+        "source": "assets/costumes_v20/deebee_skin_02.png",
+        "source_sha256": "0f0d11eef10eda206530cb22fc2ae0b24966a1bff3762a184e402b1957444462",
+        "source_bytes_unchanged": true,
+        "renderer": "@napi-rs/canvas",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checkerboard"
+        ],
+        "source_scale": 0.5,
+        "source_pixels_modified": false,
+        "qa_artifact_only": true,
+        "visually_inspected": true,
+        "large_visible_halo_after_correct_alpha_composition": false
+      }
+    }
+  ],
+  "accepted": 2,
+  "rejected": 0,
+  "blocking_defects": [],
+  "all_source_reference_hashes_match": true,
+  "all_native_output_hashes_match": true,
+  "native_pixels_modified": false,
+  "production_assets_modified": false,
+  "review_outputs_written": [
+    "docs/qa_v20/costumes_independent_review.json",
+    "docs/qa_v20/myrrah_skin_02_alpha_backgrounds.png",
+    "docs/qa_v20/deebee_skin_02_alpha_backgrounds.png"
+  ],
+  "method": [
+    "Inspection view_image des six références locales, des deux PNG finaux, de l’archive DeeBee initiale et des deux planches Canvas.",
+    "Pillow en lecture seule : décodage complet, SHA256, alpha et marges. Distances euclidiennes au masque alpha ≥ 128 pour mesurer les résidus, calculées en mémoire uniquement.",
+    "Rendu de contrôle @napi-rs/canvas sur fond clair, sombre et damier à échelle 0,5 ; les planches sont des preuves QA, jamais des images de production.",
+    "Égalité des SHA des actifs avec leurs journaux et sorties natives contrôlée. Les PNG natifs sont restés inchangés après rendu."
+  ],
+  "remaining_limits": [
+    "Revue statique seulement : aucune animation, vue opposée, collision, comportement runtime ou préparation production validé.",
+    "Aucune conformité canonique ou fidélité 1:1 certifiée ; les occlusions et la définition des références bornent le verdict."
+  ]
+}

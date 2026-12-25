@@ -1,0 +1,189 @@
+{
+  "id": "raam_skin_02",
+  "subject_id": "raam_skin_02",
+  "name": "Général RAAM — RAAM’s Shadow à documenter séparément",
+  "category": "costume",
+  "character_id": "raam",
+  "costume_id": "raam_skin_02",
+  "source_game": "Gears of War 3 — RAAM’s Shadow",
+  "variant": "Gears of War 3 — RAAM’s Shadow",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v22.json",
+  "status": "blocked_generator_refusal",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "tool": "image_gen.imagegen",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE static full-body character costume reference for a 2D fighting game, on transparent background.\nCreate a faithful, detailed new character illustration of General RAAM in the Gears of War 3: RAAM’s Shadow costume. Preserve the actual Gears 3 armor design shown by these two references, not the redesigned Ultimate Edition, Gears 5, Killer Instinct or Gears 1 version.\nReference roles: image 1 is the 2011 Epic Games Gears of War 3 production character render, reposted by a community member; its full body is authoritative for silhouette, large segmented greaves and boots, long battered split tabard, ribbed collar and shoulder armor. The middle of that reference is obscured by the hosting service's text. Image 2 is the explicitly labelled RAAM’s Shadow press capture, authoritative for unobscured face, front torso, broad belt/hip assembly, wrists and hands. Infer only the tiny unexposed joining surfaces needed for this new neutral pose; keep the observed shapes and materials. Do not copy the typography or surrounding images.\nRAAM is a towering massively built male Locust with a bald, pale gray craggy face, recessed eyes, heavy jaw and toothy scowl, thick pale textured bare upper arms. His armor is dark charcoal and very dark reddish-brown, with worn dull metal edges, dense ribbed grooves and rows of small studs. Preserve the tall swept ribbed collar and broad arched shoulder plates; the diagonal rows of rounded rectangular latches on the abdominal armor; the small rectangular upper-chest unit with four subtle amber lights arranged two by two as seen in the press capture; thick dark forearm gauntlets, broad heavy belt, long worn brown-black split cloth/leather panels at the front of the legs, and the large layered angular shin and boot plates visible in the full-body render. No helmet, no cape, no added ornaments. Keep all key proportions and costume pieces close to the references.\nPose and camera: a quiet planted, empty-handed neutral stance, frontal three-quarter view turned slightly toward screen RIGHT. Nose and feet point rightward, both feet planted. Arms relaxed a little away from the torso so gauntlets and fingers can be read. Full figure from scalp to complete boot soles. No knife, gun or carried weapon. No attack, no body damage, no blood. One character, one static pose.\nStyle: detailed realistic Gears game materials rendered into a clean 2D cutout sprite with crisp silhouette, physically convincing worn surfaces, neutral soft studio light. Do not alter the silhouette into a generic fantasy knight.\nComposition: portrait canvas, whole figure occupies at most 78% of canvas height with generous transparent padding above the head and below BOTH boot soles, and generous side margins. Nothing cropped.\nBackground: true native transparent alpha. Character opaque with clean antialiased edges. No floor, no shadow plane, no backdrop, no scene, no smoke, no effect, no text, no labels, no border, no UI. Exactly one isolated complete character.\n",
+      "prompt_sha256": "cc799acad7c71f4ca6f7bb6a301f47355a9a7dafbb33a1b7dbf0235cb1c10de4",
+      "reference_inputs": [
+        "production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+        "production/reference_inputs/v22/costumes_raam_shadow_press.jpg"
+      ],
+      "transparent_background": true,
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "eb30db99-8fd7-4bc2-8d51-0fc99b421092",
+        "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID eb30db99-8fd7-4bc2-8d51-0fc99b421092."
+      }
+    }
+  ],
+  "reference_inputs": [
+    {
+      "page_url": "https://gamefaqs.gamespot.com/boards/991468-gears-of-war-3/60942842",
+      "image_url": "https://i21.photobucket.com/albums/b287/redwoodphoto/RAAM.jpg",
+      "source_type": "epic_games_production_render_reposted_by_community",
+      "scope": "Nouveau rendu intégral Gears of War3 © Epic2011, crédits de production imprimés. Tête, épaules, avant-bras, tabard, genoux et bottes visibles ; surimpression Photobucket au centre conservée. Fil de2011 nommant RAAM et TheronElite comme DLC RAAM’sShadow.",
+      "repository_path": "production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+      "sha256": "c1cfaaf350b77e9da38e6346639271a0b91de4b9935225bab1b3b5f992a0dabb",
+      "bytes": 65543,
+      "dimensions": [
+        750,
+        799
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://gamefragger.com/multiplatform/other-shooter/gears-of-war/pictures/gears-of-war-3---raams-shadow-dlc---4-i10632",
+      "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+      "source_type": "publisher_press_image_republished",
+      "scope": "Capture explicitement RAAM’sShadow. Tête, torse, quatre voyants ambre, ceinture, mains et gantelets dégagés. Image téléchargée de nouveau, octets JPEG différents deV16 ; pas une nouvelle couverture anatomique.",
+      "repository_path": "production/reference_inputs/v22/costumes_raam_shadow_press.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_raam_shadow_press.jpg",
+      "sha256": "91563fa7b13aecd5ef5d2b0f649ce81a7697338f2df51ee85a07aaef28896482",
+      "bytes": 52115,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_images": [
+    "production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+    "production/reference_inputs/v22/costumes_raam_shadow_press.jpg"
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v21/raam_skin_02_record.json",
+    "record_sha256": "0d2d5fd8d2527a955ffde2a3652273386c6687717f6be413b635c7ad4a567f55",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Rendu promotionnel Gears of War 3 © Epic 2011 : corps complet, mais texte Photobucket masque une partie du bassin ; la capture presse RAAM’s Shadow documente le même torse, les mains et la ceinture.",
+    "Les crédits visuels sont conservés dans le fichier natif. Le miroir historique GameFAQs est accessible ; le fil primaire ZBrushCentral retourne HTTP403 et n’a pas été inspecté.",
+    "Le rendu promotionnel et la capture ne constituent pas une comparaison exhaustive au modèle de jeu final ; dos, semelles et petits raccords de pose restent non vérifiés.",
+    "Une unique génération sur ces nouvelles références a été bloquée automatiquement. Aucun PNG produit et aucune relance."
+  ],
+  "sources": [
+    {
+      "page_url": "https://gamefaqs.gamespot.com/boards/991468-gears-of-war-3/60942842",
+      "image_url": "https://i21.photobucket.com/albums/b287/redwoodphoto/RAAM.jpg",
+      "source_type": "epic_games_production_render_reposted_by_community",
+      "scope": "Nouveau rendu intégral Gears of War3 © Epic2011, crédits de production imprimés. Tête, épaules, avant-bras, tabard, genoux et bottes visibles ; surimpression Photobucket au centre conservée. Fil de2011 nommant RAAM et TheronElite comme DLC RAAM’sShadow.",
+      "repository_path": "production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_raam_gow3_epic_render_photobucket.jpg",
+      "sha256": "c1cfaaf350b77e9da38e6346639271a0b91de4b9935225bab1b3b5f992a0dabb",
+      "bytes": 65543,
+      "dimensions": [
+        750,
+        799
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    },
+    {
+      "page_url": "https://gamefragger.com/multiplatform/other-shooter/gears-of-war/pictures/gears-of-war-3---raams-shadow-dlc---4-i10632",
+      "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+      "source_type": "publisher_press_image_republished",
+      "scope": "Capture explicitement RAAM’sShadow. Tête, torse, quatre voyants ambre, ceinture, mains et gantelets dégagés. Image téléchargée de nouveau, octets JPEG différents deV16 ; pas une nouvelle couverture anatomique.",
+      "repository_path": "production/reference_inputs/v22/costumes_raam_shadow_press.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_raam_shadow_press.jpg",
+      "sha256": "91563fa7b13aecd5ef5d2b0f649ce81a7697338f2df51ee85a07aaef28896482",
+      "bytes": 52115,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true
+    }
+  ],
+  "research_leads": [
+    {
+      "page_url": "https://www.zbrushcentral.com/showthread.php?162670-Gears-of-War-3-Character-Art-Dump",
+      "result": "HTTP403 ; aucun contenu inspecté, pas de tentative de contournement.",
+      "visual_reference_used": false
+    }
+  ],
+  "new_qualifying_visual_evidence": true,
+  "notes": [
+    "Nouvelle preuve en pied conservée. Une tentative imagegen, refus à la sortie, aucune relance.",
+    "Aucun fichier produit, aucune fidélité1:1 validée, aucun combattant animé."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Rendu promotionnel Gears of War 3 © Epic 2011 : corps complet, mais texte Photobucket masque une partie du bassin ; la capture presse RAAM’s Shadow documente le même torse, les mains et la ceinture.",
+      "Les crédits visuels sont conservés dans le fichier natif. Le miroir historique GameFAQs est accessible ; le fil primaire ZBrushCentral retourne HTTP403 et n’a pas été inspecté.",
+      "Le rendu promotionnel et la capture ne constituent pas une comparaison exhaustive au modèle de jeu final ; dos, semelles et petits raccords de pose restent non vérifiés.",
+      "Une unique génération sur ces nouvelles références a été bloquée automatiquement. Aucun PNG produit et aucune relance."
+    ]
+  },
+  "generation_status": "blocked_generator_refusal",
+  "quality_state": "blocked",
+  "engine": "built_in_imagegen",
+  "generation_method": "built_in_imagegen",
+  "generation_attempt_count": 1,
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE static full-body character costume reference for a 2D fighting game, on transparent background.\nCreate a faithful, detailed new character illustration of General RAAM in the Gears of War 3: RAAM’s Shadow costume. Preserve the actual Gears 3 armor design shown by these two references, not the redesigned Ultimate Edition, Gears 5, Killer Instinct or Gears 1 version.\nReference roles: image 1 is the 2011 Epic Games Gears of War 3 production character render, reposted by a community member; its full body is authoritative for silhouette, large segmented greaves and boots, long battered split tabard, ribbed collar and shoulder armor. The middle of that reference is obscured by the hosting service's text. Image 2 is the explicitly labelled RAAM’s Shadow press capture, authoritative for unobscured face, front torso, broad belt/hip assembly, wrists and hands. Infer only the tiny unexposed joining surfaces needed for this new neutral pose; keep the observed shapes and materials. Do not copy the typography or surrounding images.\nRAAM is a towering massively built male Locust with a bald, pale gray craggy face, recessed eyes, heavy jaw and toothy scowl, thick pale textured bare upper arms. His armor is dark charcoal and very dark reddish-brown, with worn dull metal edges, dense ribbed grooves and rows of small studs. Preserve the tall swept ribbed collar and broad arched shoulder plates; the diagonal rows of rounded rectangular latches on the abdominal armor; the small rectangular upper-chest unit with four subtle amber lights arranged two by two as seen in the press capture; thick dark forearm gauntlets, broad heavy belt, long worn brown-black split cloth/leather panels at the front of the legs, and the large layered angular shin and boot plates visible in the full-body render. No helmet, no cape, no added ornaments. Keep all key proportions and costume pieces close to the references.\nPose and camera: a quiet planted, empty-handed neutral stance, frontal three-quarter view turned slightly toward screen RIGHT. Nose and feet point rightward, both feet planted. Arms relaxed a little away from the torso so gauntlets and fingers can be read. Full figure from scalp to complete boot soles. No knife, gun or carried weapon. No attack, no body damage, no blood. One character, one static pose.\nStyle: detailed realistic Gears game materials rendered into a clean 2D cutout sprite with crisp silhouette, physically convincing worn surfaces, neutral soft studio light. Do not alter the silhouette into a generic fantasy knight.\nComposition: portrait canvas, whole figure occupies at most 78% of canvas height with generous transparent padding above the head and below BOTH boot soles, and generous side margins. Nothing cropped.\nBackground: true native transparent alpha. Character opaque with clean antialiased edges. No floor, no shadow plane, no backdrop, no scene, no smoke, no effect, no text, no labels, no border, no UI. Exactly one isolated complete character.\n",
+  "prompt_sha256": "cc799acad7c71f4ca6f7bb6a301f47355a9a7dafbb33a1b7dbf0235cb1c10de4",
+  "source_urls": [
+    "https://gamefaqs.gamespot.com/boards/991468-gears-of-war-3/60942842",
+    "https://gamefragger.com/multiplatform/other-shooter/gears-of-war/pictures/gears-of-war-3---raams-shadow-dlc---4-i10632"
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "other"
+    ],
+    "request_id": "eb30db99-8fd7-4bc2-8d51-0fc99b421092",
+    "message": "Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID eb30db99-8fd7-4bc2-8d51-0fc99b421092."
+  }
+}

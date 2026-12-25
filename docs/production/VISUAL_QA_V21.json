@@ -1,0 +1,1212 @@
+{
+  "schema_version": 2,
+  "pass": "V21",
+  "date": "2026-12-14",
+  "status": "reviewed_static_candidates_with_documented_fidelity_limits",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "new_active_images": 13,
+  "new_archived_revisions": 5,
+  "native_source_pixels_modified": false,
+  "reports_sha256": {
+    "docs/references/characters_review_v21.json": "eddfed39032820d924b0339a1275ac99c202592220842980f714ee2c6694b4c3",
+    "docs/references/costumes_review_v21.json": "750f34dc956bfb284b29dc5e41185205ab2c397b3b9e24463b935ee7fc55c756",
+    "docs/references/stage_ritual_g5_review_v21.json": "67da2ef62afee32f4471a6808cf1ac8683259c2787523c124f3bd5dadcf1658e",
+    "docs/references/stage_clocktower_g5_review_v21.json": "7a8a962679d844ed6c245f5e700097a3bd7cb325588f5222ff5ed787cacca9f0",
+    "docs/qa_v21/stages_independent_review.json": "8d0bbe32a7eecce182221b5f57bb7a8c4f1819285a8d9a649f7b7144f33ed74b",
+    "docs/qa_v21/root_visual_review.json": "aef0536076d92d3956f00b4dec7bb1cf28f5621894d2ac9dfc7eeea1424f7361",
+    "docs/qa_v21/render-report-v21.json": "5692b7e10d629a815b41ce9a934fc18fcc719eb232bcfa9b034e986bd3d0a2d1",
+    "docs/qa_v21/build-report-v21.json": "974611b101d6aa832d3dc764eefd77c473cf73d8287c19f0e18681d3c453fa8e",
+    "docs/qa_v21/runtime_visual_review.json": "6fe51a7860ea4e37a4c48b33248db916dd07e118ff570214ddb3e869f986eb93",
+    "docs/qa_v21/runtime_change_scope_v21.json": "f47236c99222f0ff53ea359f630d45165f44aa2bd5ce8c368d88fef21850d405",
+    "docs/qa_v21/engine-tests-v21.json": "d24daf5ae3b99f4a3a2f7143886ca3897bdf1a4ede29a3ade50ef2445b8dec7b",
+    "docs/qa_v21/legacy_bundle_cleanup_v21.json": "79ff15274a06de63d2f2706864c10189142088895d54e568d81e3107fbb55d7c",
+    "docs/qa_v21/standalone_cleanup_v21.json": "ccd36299235d051bd79705a5478b73bc4e948c03546ccdc67ecab78b23c5f168",
+    "docs/qa_v21/ritual_transport_incident.json": "9ee87c1cc2d3df84a77d653b8c602b53122ca17f6af9eb1f7580efbc86de38ea"
+  },
+  "runtime_capture_count": 22,
+  "runtime_native_images": 75,
+  "decoded_png_count": 75,
+  "runtime_check_groups": 17,
+  "prototype_tests": 17,
+  "prototype_stages": 11,
+  "local_asset_script_count": 0,
+  "previous_v20_png_bytes_preserved": 61,
+  "source_engine_unchanged_from_v20": true,
+  "browser_css_responsive_validation": false,
+  "real_file_browser_validation": false,
+  "physical_gamepad_validation": false,
+  "real_touch_validation": false,
+  "actual_browser_memory_profiled": false,
+  "image_metrics": [
+    {
+      "id": "stage_clocktower_g5_architecture",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+      "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+      "width": 1672,
+      "height": 941,
+      "metadata": {
+        "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+        "size_bytes": 1552764,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.546564,
+          "near_opaque_fraction_alpha_ge_240": 0.401957,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            0,
+            1007,
+            837
+          ],
+          "subject_margins_ltrb_px": [
+            0,
+            0,
+            665,
+            104
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_clocktower_g5_far",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/far.png",
+      "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+      "width": 1671,
+      "height": 941,
+      "metadata": {
+        "sha256": "ca42edb926727c956f21f86171ff14a219d4c983fbdcc5443bce09f4e847226a",
+        "size_bytes": 1549638,
+        "width": 1671,
+        "height": 941,
+        "mode": "RGB",
+        "format": "PNG",
+        "alpha": null,
+        "has_transparency": false,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_ritual_g5_far",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/far.png",
+      "sha256": "ad13073a81096b4a3ffb9a2e73a99c5f60e1a8d1c26de8e5ec4e82f46b970e05",
+      "width": 1671,
+      "height": 941,
+      "metadata": {
+        "sha256": "ad13073a81096b4a3ffb9a2e73a99c5f60e1a8d1c26de8e5ec4e82f46b970e05",
+        "size_bytes": 1667368,
+        "width": 1671,
+        "height": 941,
+        "mode": "RGB",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": null,
+        "has_transparency": false
+      }
+    },
+    {
+      "id": "stage_clocktower_g5_foreground",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/foreground.png",
+      "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+      "width": 1672,
+      "height": 941,
+      "metadata": {
+        "sha256": "cb593c7ec3abd3007b620f96245e07fd83730f71f6dc86c600d972089992a322",
+        "size_bytes": 148494,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.977709,
+          "near_opaque_fraction_alpha_ge_240": 0.00649,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            820,
+            1672,
+            941
+          ],
+          "subject_margins_ltrb_px": [
+            0,
+            820,
+            0,
+            0
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_clocktower_g5_mid",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/mid.png",
+      "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+      "width": 1672,
+      "height": 940,
+      "metadata": {
+        "sha256": "2b8c3cb1da4d08e95e18f25999b6c69444e43a46e6ac3a1e88eb5fcdfbf6049b",
+        "size_bytes": 1280419,
+        "width": 1672,
+        "height": 940,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.668002,
+          "near_opaque_fraction_alpha_ge_240": 0.219361,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            0,
+            1672,
+            832
+          ],
+          "subject_margins_ltrb_px": [
+            0,
+            0,
+            0,
+            108
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_ritual_g5_architecture",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/architecture.png",
+      "sha256": "10b7a6bdbf77d543b88da503bca6edd444bf108c6bd28c0480d64257bf2d2238",
+      "width": 1670,
+      "height": 941,
+      "metadata": {
+        "sha256": "10b7a6bdbf77d543b88da503bca6edd444bf108c6bd28c0480d64257bf2d2238",
+        "size_bytes": 2856339,
+        "width": 1670,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.165273279159004,
+          "near_opaque_fraction_alpha_ge_240": 0.44480454606196745,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            0,
+            1670,
+            787
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 253,
+            "fraction_alpha_ge_240": 0.5491017964071856
+          },
+          "430": {
+            "min": 0,
+            "max": 253,
+            "fraction_alpha_ge_240": 0.548502994011976
+          },
+          "440": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.5508982035928144
+          },
+          "450": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.5443113772455089
+          },
+          "545": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.481437125748503
+          },
+          "570": {
+            "min": 0,
+            "max": 3,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "600": {
+            "min": 0,
+            "max": 2,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "674": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "stage_clocktower_g5_horizon",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+      "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+      "width": 1672,
+      "height": 941,
+      "metadata": {
+        "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+        "size_bytes": 624461,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.797389,
+          "near_opaque_fraction_alpha_ge_240": 0.181554,
+          "subject_bbox_alpha_ge_128": [
+            101,
+            231,
+            1571,
+            737
+          ],
+          "subject_margins_ltrb_px": [
+            101,
+            231,
+            101,
+            204
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_ritual_g5_mid",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/mid.png",
+      "sha256": "f52020a1453c92527b01ce35dbf9cfaa51226a2d2d84b7b0460e69cf1219a382",
+      "width": 1672,
+      "height": 941,
+      "metadata": {
+        "sha256": "f52020a1453c92527b01ce35dbf9cfaa51226a2d2d84b7b0460e69cf1219a382",
+        "size_bytes": 284424,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.9369346465380919,
+          "near_opaque_fraction_alpha_ge_240": 0.04855811032750459,
+          "subject_bbox_alpha_ge_128": [
+            266,
+            528,
+            1179,
+            782
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.022129186602870814
+          },
+          "430": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.061004784688995214
+          },
+          "440": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.09090909090909091
+          },
+          "450": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.08732057416267942
+          },
+          "545": {
+            "min": 0,
+            "max": 253,
+            "fraction_alpha_ge_240": 0.5149521531100478
+          },
+          "570": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "600": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "674": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "stage_ritual_g5_horizon",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/horizon.png",
+      "sha256": "3686389bde0e862590816d09727bc2442f4022d2741f875a5a910f6aa83b8358",
+      "width": 1672,
+      "height": 941,
+      "metadata": {
+        "sha256": "3686389bde0e862590816d09727bc2442f4022d2741f875a5a910f6aa83b8358",
+        "size_bytes": 929924,
+        "width": 1672,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 255,
+          "fully_transparent_fraction": 0.7032329701173037,
+          "near_opaque_fraction_alpha_ge_240": 0.2717777077221118,
+          "subject_bbox_alpha_ge_128": [
+            38,
+            136,
+            1660,
+            762
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.6142344497607656
+          },
+          "430": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.6543062200956937
+          },
+          "440": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.7332535885167464
+          },
+          "450": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.81877990430622
+          },
+          "545": {
+            "min": 0,
+            "max": 255,
+            "fraction_alpha_ge_240": 0.05741626794258373
+          },
+          "570": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "600": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "674": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "jermad",
+      "path": "assets/characters_v21/jermad.png",
+      "sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+      "width": 1024,
+      "height": 1536,
+      "metadata": {
+        "sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+        "size_bytes": 2079965,
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.6725349426269531,
+          "opaque_fraction": 0.0,
+          "near_opaque_fraction_alpha_ge_240": 0.3026288350423177,
+          "faint_alpha_1_to_15_fraction": 0.017243703206380207,
+          "bbox_alpha_ge_1": [
+            55,
+            9,
+            970,
+            1454
+          ],
+          "bbox_alpha_ge_16": [
+            122,
+            183,
+            900,
+            1403
+          ],
+          "bbox_alpha_ge_128": [
+            123,
+            184,
+            899,
+            1402
+          ],
+          "subject_margins_ltrb_px": [
+            123,
+            184,
+            125,
+            134
+          ],
+          "bbox_alpha_ge_240": [
+            123,
+            184,
+            899,
+            1402
+          ],
+          "subject_bbox_alpha_ge_128": [
+            123,
+            184,
+            899,
+            1402
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_clocktower_g5_floor",
+      "path": "assets/stage_layers_v21/stage_clocktower_g5/floor.png",
+      "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+      "width": 1671,
+      "height": 941,
+      "metadata": {
+        "sha256": "76098c8a0597fe47c57992e257fa078e2b4d8fd09d878b2396f59098c6f32ff9",
+        "size_bytes": 1268334,
+        "width": 1671,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.623324,
+          "near_opaque_fraction_alpha_ge_240": 0.354977,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            605,
+            1671,
+            941
+          ],
+          "subject_margins_ltrb_px": [
+            0,
+            605,
+            0,
+            0
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      }
+    },
+    {
+      "id": "stage_ritual_g5_floor",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/floor.png",
+      "sha256": "6f51e9ac12c8e14ca64b582679cc1763afbdabe247d4d9b009a8aded7ab92cc5",
+      "width": 1670,
+      "height": 941,
+      "metadata": {
+        "sha256": "6f51e9ac12c8e14ca64b582679cc1763afbdabe247d4d9b009a8aded7ab92cc5",
+        "size_bytes": 1321923,
+        "width": 1670,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.6211839869676163,
+          "near_opaque_fraction_alpha_ge_240": 0.3564299668463286,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            601,
+            1670,
+            941
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "430": {
+            "min": 0,
+            "max": 38,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "440": {
+            "min": 247,
+            "max": 252,
+            "fraction_alpha_ge_240": 1.0
+          },
+          "450": {
+            "min": 252,
+            "max": 253,
+            "fraction_alpha_ge_240": 1.0
+          },
+          "545": {
+            "min": 251,
+            "max": 254,
+            "fraction_alpha_ge_240": 1.0
+          },
+          "570": {
+            "min": 251,
+            "max": 253,
+            "fraction_alpha_ge_240": 1.0
+          },
+          "600": {
+            "min": 252,
+            "max": 253,
+            "fraction_alpha_ge_240": 1.0
+          },
+          "674": {
+            "min": 252,
+            "max": 254,
+            "fraction_alpha_ge_240": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": "stage_ritual_g5_foreground",
+      "path": "assets/stage_layers_v21/stage_ritual_g5/foreground.png",
+      "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+      "width": 1671,
+      "height": 941,
+      "metadata": {
+        "sha256": "e3dd4c9c91af7be507add3bba34710fa82d21082f92bb396eb252d832cc421fe",
+        "size_bytes": 118275,
+        "width": 1671,
+        "height": 941,
+        "mode": "RGBA",
+        "format": "PNG",
+        "technical_status": "image_decoded_and_alpha_measured",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.9836264182837693,
+          "near_opaque_fraction_alpha_ge_240": 0.007877075395682172,
+          "subject_bbox_alpha_ge_128": [
+            0,
+            854,
+            1671,
+            941
+          ]
+        },
+        "has_transparency": true,
+        "alpha_row_samples": {
+          "420": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "430": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "440": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "450": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "545": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "570": {
+            "min": 0,
+            "max": 1,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "600": {
+            "min": 0,
+            "max": 0,
+            "fraction_alpha_ge_240": 0.0
+          },
+          "674": {
+            "min": 0,
+            "max": 254,
+            "fraction_alpha_ge_240": 0.2357869539198085
+          }
+        }
+      }
+    }
+  ],
+  "static_stage_review": {
+    "pass": "V21",
+    "reviewer": "/root/v21_characters",
+    "review_date": "2026-12-14",
+    "scope": "Independent static composition/source review; runtime common QA remains root responsibility. No production PNG edits.",
+    "stages": [
+      {
+        "stage": "stage_ritual_g5",
+        "reviewer": "/root/v21_characters",
+        "review_date": "2026-12-14",
+        "result": "acceptable_static_layer_candidate_with_documented_limits",
+        "inputs": [
+          {
+            "role": "registration_master",
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v10/ritual_gears5_courtyard_master.png",
+            "sha256": "26655df657daf1720314068f4d82491edd92164c21e6f50a523d495627220134",
+            "visually_inspected": true
+          },
+          {
+            "role": "primary_game_reference",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_boyd_courtyard.jpg",
+            "sha256": "419136470e5a2c3ed72e676e908adc830b53c05169e480a8e97105ebe0db1ba7",
+            "visually_inspected": true
+          },
+          {
+            "role": "architecture2_composite",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_composite_floor_before_horizon_architecture2.png",
+            "sha256": "1443419b8f5127c5208a747bf3ef77d79de4cc616e5f6dd9fad66e5b87d1937d",
+            "visually_inspected": true
+          },
+          {
+            "role": "mid3_fg1_composite",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/ritual/ritual_composite_floor_before_horizon_mid3_fg1.png",
+            "sha256": "b30ebcbffacdc2d913a7de1d07d01cccdffe2a61a63a1c9083ceb18779a35c4c",
+            "visually_inspected": true
+          }
+        ],
+        "selected_mid_native": {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-39d3ddb8-aa14-45a1-a1da-c1fbe7d18e6d.png",
+          "sha256": "f52020a1453c92527b01ce35dbf9cfaa51226a2d2d84b7b0460e69cf1219a382",
+          "alpha_ge128_bbox_native": [
+            266,
+            528,
+            1179,
+            782
+          ],
+          "logical_canvas": [
+            1200,
+            675
+          ],
+          "logical_top": 378.7460148777896,
+          "logical_bottom_exclusive": 560.9458023379384
+        },
+        "recommended_draw_order": [
+          "far",
+          "floor",
+          "horizon",
+          "architecture",
+          "mid",
+          "foreground"
+        ],
+        "recommended_foreground_opacity": 1,
+        "findings": [
+          {
+            "severity": "blocking_omission_resolved",
+            "finding": "Initial architecture omitted the leafy tree at right. Architecture2 visibly restores it while preserving the left torch and large idol."
+          },
+          {
+            "severity": "blocking_order_error_resolved",
+            "finding": "The floor-before-horizon order preserves distant flames/shrine instead of covering them with an elevated pavement."
+          },
+          {
+            "severity": "scale_error_improved_with_residue",
+            "finding": "Initial full-frame midgroup had its highest spiked tip at about361.5logical pixels; the master visually places it around390-400. Mid3 lowers it to378.75, keeps bases near560.95 and reduces the oversized impression. Residual height difference of roughly11-21logical pixels and slightly thickened spikes remain."
+          },
+          {
+            "severity": "rendering_opacity_issue_resolved",
+            "finding": "The foreground consists of the two lower-corner fern clumps; opacity0.12 nearly erases them. Controlled Canvas at opacity1 restores them without covering the central fighting lane. No extra image generation needed for these corner ferns."
+          },
+          {
+            "severity": "passed_static_composite",
+            "finding": "No large opaque alpha halo or broken base seam visible in selected mid3/architecture2/fg1 composite; lower lane remains continuous."
+          },
+          {
+            "severity": "fidelity_limit",
+            "finding": "Small fern population at the arch feet, some stone reliefs, paving topology and prop proportions differ from master/primary scene. The master is itself a 2D adaptation; this is not canonical1:1 certification."
+          }
+        ],
+        "new_image_correction_recommended": false,
+        "recommendation": "Integrate mid3, archive mid2, document residual height/point thickness and do no fourth mid call solely for the remaining small mismatch.",
+        "native_pixels_modified": false,
+        "canonical_fidelity_validated": false,
+        "fidelity_1to1_certified": false
+      },
+      {
+        "pass": "V21",
+        "stage": "stage_clocktower_g5",
+        "reviewer": "/root/v21_characters",
+        "review_date": "2026-12-14",
+        "result": "acceptable_static_layer_candidate_with_documented_limits",
+        "inputs": [
+          {
+            "role": "registration_master",
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stages_v9/clocktower_gears5_master.png",
+            "sha256": "b97db88ba5866082ba8f6eb187bb07cb210b9bc3eb18f3b6290fb59b4d00a332",
+            "visually_inspected": true
+          },
+          {
+            "role": "primary_game_reference",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_mike_tam_overlay.jpg",
+            "sha256": "55d32431c19da0e7a34413e7b42f7ae54ea01f13a4992e497b301a92bf117a94",
+            "visually_inspected": true
+          },
+          {
+            "role": "secondary_loading_image",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_g5_database_loading.jpg",
+            "sha256": "d18aaca7bfd36310a49b987b8952dfa3f6673283a4ccfdbdc16dbab49cbb420c",
+            "visually_inspected": true
+          },
+          {
+            "role": "rejected_draw_order_preview",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_composite.png",
+            "sha256": "2a026df79032e6eceb06e5d8f300ea21dfd224523faa89f0280b09d2150d203b",
+            "visually_inspected": true
+          },
+          {
+            "role": "selected_draw_order_preview",
+            "path": "/workspace/scratch/75cc2432ca95/references_v21/clocktower/clocktower_composite_floor_before_horizon.png",
+            "sha256": "72d89242238b388e0b1227ab945852aeb415ffc80c4003bbf7fbad2bcc236e14",
+            "visually_inspected": true
+          },
+          {
+            "role": "architecture_layer",
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v21/stage_clocktower_g5/architecture.png",
+            "sha256": "242033230d442b55be14ce4e2cccfa07e395d3b3f123df7cfa0890f6c934c083",
+            "visually_inspected": true
+          },
+          {
+            "role": "horizon_layer",
+            "path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v21/stage_clocktower_g5/horizon.png",
+            "sha256": "c91e14a87f4c70efbd20792075abc826854b746f005288f6a9219756a8ce9803",
+            "visually_inspected": true
+          }
+        ],
+        "recommended_draw_order": [
+          "far",
+          "floor",
+          "horizon",
+          "architecture",
+          "mid",
+          "foreground"
+        ],
+        "findings": [
+          {
+            "severity": "blocking_order_error_resolved",
+            "finding": "Drawing floor after horizon produced an implausibly raised continuous pavement behind statues and masked background facades. Drawing floor before horizon resolves this visible defect."
+          },
+          {
+            "severity": "passed_static_composite",
+            "finding": "No large opaque blue/grey halo is visible around architecture in the selected normal composite. Raw RGBA RGB preview fringe colors alone are insufficient to reject the native layer."
+          },
+          {
+            "severity": "documented_isolation_limit",
+            "finding": "The small left domed building is visibly present in both architecture and horizon. At neutral registration the two overlap without obvious duplicated silhouettes; layer separation is not exact."
+          },
+          {
+            "severity": "targeted_remaining_verification",
+            "finding": "Common runtime QA should inspect the left dome and architectural edges at parallax extremes. app.js uses horizon0.15 and architecture0.36 with reference offset limited to10, so differential displacement magnitude is about2.1logical pixels. No independent extreme render was performed in this review."
+          },
+          {
+            "severity": "fidelity_limit",
+            "finding": "Clocktower, facade arch, colonnade, statues, tree and night palette agree with the V9 adaptation. Fine relief, clock detail, foliage and central/floor geometry remain reinterpreted. The primary screenshot minimap occludes much of the center; the alternate loading view cannot certify those hidden surfaces."
+          }
+        ],
+        "new_image_correction_recommended": false,
+        "canonical_fidelity_validated": false,
+        "fidelity_1to1_certified": false,
+        "native_pixels_modified": false,
+        "prototype_modified": false,
+        "browser_activity_open": false
+      }
+    ],
+    "native_pixels_modified": false,
+    "fidelity_1to1_certified": false,
+    "runtime_extreme_parallax_checked_in_this_review": false
+  },
+  "root_runtime_review": {
+    "pass": "V21",
+    "date": "2026-12-14",
+    "reviewer": "/root",
+    "method": "view_image of seven actual Canvas runtime captures; separate direct review of both static final composites",
+    "runtime_captures": [
+      {
+        "file": "canvas-ritual-duel.png",
+        "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-clocktower-duel.png",
+        "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-clocktower-parallax-left.png",
+        "sha256": "98793dfa490021749123a476e6ed2229f921bbffe62a420f4aa99a03124735eb",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-clocktower-parallax-right.png",
+        "sha256": "a8f121a0bee21090578e96d84ed8c96ece8dfd888c67ae2d4f2945dd4a8de43f",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-ritual-berserker.png",
+        "sha256": "9a5f6c37b38c9343e10416437adbea61f2b1c74d0cef6a3d22722e5ca76b6ae7",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-clocktower-raven.png",
+        "sha256": "9733cab7ad3fde19857fd6a13aa79cce6aedb0453c370bb6819fde0fafd0e3a1",
+        "visually_inspected": true
+      },
+      {
+        "file": "canvas-clocktower-square-layout.png",
+        "sha256": "dcbed1334c7facb5323a0607b278e99c2f9b8fe2beb49293d107c0ca9aad10cb",
+        "visually_inspected": true
+      }
+    ],
+    "findings": [
+      "Ritual tree, idol, distant flames and floor remain visible behind duel and Berserker; foreground corners do not mask the central lane.",
+      "Clocktower city remains visible with floor-before-horizon order; no large opaque halo observed.",
+      "Clocktower left dome does not present an obvious doubled silhouette at the two inspected parallax extremes; imperfect isolation remains documented.",
+      "Raven weakpoint and attack telegraph are visible; square Canvas preserves a centered 16:9 scene with top/bottom letterbox.",
+      "Physical floor y545 remains an adaptation: decorative walls and pedestals in the background are not an original collision map."
+    ],
+    "canonical_fidelity_validated": false,
+    "real_browser_opened": false,
+    "all_22_captures_claimed_by_root": false,
+    "native_pixels_modified": false
+  },
+  "runtime_review": "docs/qa_v21/runtime_visual_review.json",
+  "runtime_captures": [
+    {
+      "file": "canvas-ritual-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10"
+    },
+    {
+      "file": "canvas-ritual-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9a5f6c37b38c9343e10416437adbea61f2b1c74d0cef6a3d22722e5ca76b6ae7"
+    },
+    {
+      "file": "canvas-ritual-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "dbebbc1c0c9d31fdd5744b84a660686708dd4abce29ed9406dcedf38b31761f9"
+    },
+    {
+      "file": "canvas-ritual-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "201fbe0b816d953c7d19069f7484eac14641a6157072752741894e15b1f7c595"
+    },
+    {
+      "file": "canvas-ritual-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "a0abf132937702a483917aed04f9ec5e623d0b00007e4661075829dbffec5602"
+    },
+    {
+      "file": "canvas-ritual-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "713919bac7248fa70488fbeb2a530e549b6d89b3f87a77a0f7dc584cc587376b"
+    },
+    {
+      "file": "canvas-clocktower-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9"
+    },
+    {
+      "file": "canvas-clocktower-berserker.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "00d8445437f01bd8ac738f5fad0f07eff26e970fe2be8e96a0ffb06f1cc9bc14"
+    },
+    {
+      "file": "canvas-clocktower-raven.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "9733cab7ad3fde19857fd6a13aa79cce6aedb0453c370bb6819fde0fafd0e3a1"
+    },
+    {
+      "file": "canvas-clocktower-fallback.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "25fd7c48d1b01ba3c772d08cdfdaeff68a466ce89526e8b6fda9fce527e12407"
+    },
+    {
+      "file": "canvas-clocktower-parallax-left.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "98793dfa490021749123a476e6ed2229f921bbffe62a420f4aa99a03124735eb"
+    },
+    {
+      "file": "canvas-clocktower-parallax-right.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "a8f121a0bee21090578e96d84ed8c96ece8dfd888c67ae2d4f2945dd4a8de43f"
+    },
+    {
+      "file": "canvas-existing-stage_ephyra-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "f334d890a72ac324784f9859012d604242adf9451898158b64cbf4bf7bdc146a"
+    },
+    {
+      "file": "canvas-existing-stage_gridlock_gow4-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "6c7a0c1bc7697d9ff0690483be8e504dca632dbd52704a59fcaa332aa1b7ce4f"
+    },
+    {
+      "file": "canvas-existing-stage_regency_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3fd5036bc42bc0bb5dcd93ea955a406d617740efc1d9eef48da9d19a4d6e2dea"
+    },
+    {
+      "file": "canvas-existing-stage_nexus_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1c938886171f24e50c32741effc3363afde4c9bf392877df78d255c9efc4ce58"
+    },
+    {
+      "file": "canvas-existing-stage_vasgar_airport-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "57450a6583c7ae26fd1f61345d5aab93dabe24bc8097fe6bb7b899512d0a71bb"
+    },
+    {
+      "file": "canvas-existing-stage_river_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c0b8d4a91ce579a5678f803594b7a4a057326d387128186c3b4f9998e7036911"
+    },
+    {
+      "file": "canvas-existing-stage_tomb_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "1d02a908710295fab4db78e457708aa22ebdc3532ec7edeea4e9750d51c21132"
+    },
+    {
+      "file": "canvas-existing-stage_village_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c36da979c3a4b8f147225e5989a914ca0fdf5007e1aab67a53a686d31d303568"
+    },
+    {
+      "file": "canvas-existing-stage_dawn_g5-duel.png",
+      "dimensions": [
+        800,
+        450
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "0b2e51c57098a211966e653833fe261856a27ad6cacade1eecf1d4b1e679ece3"
+    },
+    {
+      "file": "canvas-clocktower-square-layout.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "runtime_canvas_dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "dcbed1334c7facb5323a0607b278e99c2f9b8fe2beb49293d107c0ca9aad10cb"
+    }
+  ],
+  "build_summary": {
+    "file": "prototype/Gears_Combats_Prototype.html",
+    "bytes": 65033,
+    "sha256": "21eeedb620fa2432a9529077478f93220fda553ee0a2a9b72c768dac3cded57a",
+    "distribution": "native-assets",
+    "native_asset_count": 75,
+    "native_asset_bytes": 102177108,
+    "relative_image_dependencies": true,
+    "standalone": {
+      "file": "prototype/Gears_Combats_Prototype_Standalone.html",
+      "verification_file": "/dev/shm/gears-v21-bundle-qa-agamcwh4/Gears_Combats_Prototype_Standalone.html",
+      "temporary_verification_file": true,
+      "bytes": 136298941,
+      "sha256": "a6b3b6f333d67ce2fdd49abf62a6839183eee571e0f8a7d18cfbf1a6482867c7",
+      "ignored_by_git": true,
+      "build_command": "node prototype/build.mjs --standalone",
+      "verification": "exact source framing plus canonical base64 decoded in bounded chunks; byte counts and SHA-256 of all 75 PNGs match their native sources",
+      "verified_native_png_hashes": 75,
+      "retained_locally": false,
+      "temporary_file_removed_after_validation": true,
+      "delivery": "reconstructible with node prototype/build.mjs --standalone; no standalone file retained in this pass"
+    },
+    "legacy_scripts_removed_after_sha_verification": 17,
+    "legacy_script_bytes_removed": 110422832
+  },
+  "limits": [
+    "Jermad is a complete static reference supported partly by a secondary model-port preview; fine geometry, materials and unseen surfaces are not certified.",
+    "Ritual retains residual scale and fern/relief differences; Clocktower retains a dome shared by two layers and interpreted central architecture.",
+    "The new floor-before-horizon render order fixes visible background occlusion without changing production PNG pixels.",
+    "The physical floor is an adaptation for the prototype, not a reconstruction of original collision topology.",
+    "The current standard bundle requires its native assets hierarchy. The standalone was verified temporarily, then removed; reconstruction is documented.",
+    "Three intended Ritual requests from the interrupted cell have indeterminate execution, separate from 19 confirmed results.",
+    "Native Canvas and VM evidence does not establish a real browser, CSS, touch, physical controller or browser-memory validation."
+  ]
+}

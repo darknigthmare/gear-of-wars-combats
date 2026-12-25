@@ -1,0 +1,439 @@
+{
+  "id": "tai_skin_02",
+  "subject_id": "tai_skin_02",
+  "name": "Tai Kaliso — E-Day sur références officielles",
+  "category": "costume",
+  "character_id": "tai",
+  "source_game": "Gears of War: E-Day",
+  "catalog_target_game": "E-Day sur références officielles",
+  "variant": "Gears of War: E-Day — concept officiel Regin Wellander / Laurine Tournois; modèle final non établi",
+  "variant_relation": "concept_reference",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "generated_reference_pending_validation",
+  "generation_status": "generated_reference_pending_validation",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "engine": "built_in_imagegen",
+  "has_image": true,
+  "asset_path": "assets/costumes_v16/tai_skin_02.png",
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "correction_required",
+  "reference_limitations": [
+    "Cette image est explicitement concept art, même si détaillée et complète.",
+    "Aucune preuve que chaque couture/tatouage/couleur est identique au modèle final E-Day.",
+    "Tatouages du visage et des bras toujours réinterprétés après correction; tracé exact non validé, correction requise."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/tai_skin_02_record.json",
+    "record_sha256": "e26aff6378571309d5e48e13a76ea0afe60f55a0cee47f6e72dff8a673ddd741",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1."
+  ],
+  "costume_id": "tai_skin_02",
+  "prompt": "Use case: stylized-concept. Create ONE standalone transparent full-body 2D game costume candidate of TAI KALISO, directly based on the provided official Gears of War: E-Day CONCEPT sheet by Regin Wellander and Laurine Tournois. Treat it as this exact concept design, not as a claim about a final released game model. Reference front and back belong to the same person: output one single figure only, predominantly side view with a slight front three-quarter angle facing screen RIGHT, calm neutral ready stance with empty hands separated from the torso. Preserve Tai's stocky extremely muscular build, medium brown skin, short black central mohawk with shaved sides, black goatee and mustache, and the visible dark tribal tattoos on the side of his forehead, face and bare upper and lower arms. Match the precise asymmetry: a very tall angular olive-green metal guard on his anatomical RIGHT shoulder, ordinary lower shoulder armor on his anatomical LEFT, blue light vents by the left collar. Thick scarred olive and dark steel armor, two circular chest fittings, crossed brown leather bandoliers with pouches, armored grey-green waist plate and broad round belt buckle, right thigh holster, dark brown trousers, green thigh plates and straps, very large green shin armor and broad heavy boots. Preserve the reference's irregular armor plates, exposed arms, hand protection and material color relationships. Do not copy any title or artist credit, do not introduce a different Gears costume, and do not reverse the tall shoulder guard. Render as a crisp realistic hand-painted 2D cutout with neutral even light, no action and no effects. Single complete character from hair to both boot soles, both hands intact. Figure occupies at most 78 percent of the portrait canvas height, at least 10 percent empty transparent padding above and below, ample transparent side margins. True transparent RGBA outside the silhouette, opaque figure with narrow edge antialiasing. No background, environment, floor, cast shadow, haze, gradient, frame, text, logo, watermark, duplicate views or sprite sheet. This is one static concept-based costume reference, not an animation.",
+  "prompt_sha256": "71ba44e74977fd2648dbf55550988c9dcf6ac1215f156335fa2ad27aaabb0ce6",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": null,
+  "reference_inputs": [
+    {
+      "page_url": "https://www.artstation.com/artwork/ayy8E2",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+      "source_type": "first_party_production_concept_not_final_model",
+      "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+      "scope": "Concept E-Day face/dos complet; modèle final non établi.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+      "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1476
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.artstation.com/artwork/ayy8E2",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+      "source_type": "first_party_production_concept_not_final_model",
+      "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+      "scope": "Concept E-Day face/dos complet; modèle final non établi.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+      "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1476
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept. Create ONE standalone transparent full-body 2D game costume candidate of TAI KALISO, directly based on the provided official Gears of War: E-Day CONCEPT sheet by Regin Wellander and Laurine Tournois. Treat it as this exact concept design, not as a claim about a final released game model. Reference front and back belong to the same person: output one single figure only, predominantly side view with a slight front three-quarter angle facing screen RIGHT, calm neutral ready stance with empty hands separated from the torso. Preserve Tai's stocky extremely muscular build, medium brown skin, short black central mohawk with shaved sides, black goatee and mustache, and the visible dark tribal tattoos on the side of his forehead, face and bare upper and lower arms. Match the precise asymmetry: a very tall angular olive-green metal guard on his anatomical RIGHT shoulder, ordinary lower shoulder armor on his anatomical LEFT, blue light vents by the left collar. Thick scarred olive and dark steel armor, two circular chest fittings, crossed brown leather bandoliers with pouches, armored grey-green waist plate and broad round belt buckle, right thigh holster, dark brown trousers, green thigh plates and straps, very large green shin armor and broad heavy boots. Preserve the reference's irregular armor plates, exposed arms, hand protection and material color relationships. Do not copy any title or artist credit, do not introduce a different Gears costume, and do not reverse the tall shoulder guard. Render as a crisp realistic hand-painted 2D cutout with neutral even light, no action and no effects. Single complete character from hair to both boot soles, both hands intact. Figure occupies at most 78 percent of the portrait canvas height, at least 10 percent empty transparent padding above and below, ample transparent side margins. True transparent RGBA outside the silhouette, opaque figure with narrow edge antialiasing. No background, environment, floor, cast shadow, haze, gradient, frame, text, logo, watermark, duplicate views or sprite sheet. This is one static concept-based costume reference, not an animation.",
+      "prompt_sha256": "71ba44e74977fd2648dbf55550988c9dcf6ac1215f156335fa2ad27aaabb0ce6",
+      "reference_inputs": [
+        {
+          "page_url": "https://www.artstation.com/artwork/ayy8E2",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783",
+          "source_type": "first_party_production_concept_not_final_model",
+          "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+          "scope": "Concept E-Day face/dos complet; modèle final non établi.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+          "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1476
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-0aa18c50-efd0-469b-91f6-ef7cd2d4155a.png",
+      "blocking_error": null
+    },
+    {
+      "kind": "framing_and_detail_correction",
+      "prompt": "Edit the supplied single transparent Tai Kaliso sprite (FIRST image) using the supplied official Gears of War: E-Day CONCEPT sheet (SECOND image) as the exact visual reference for his tattoos. Retain the same single full-body three-quarter pose, overall body, anatomical RIGHT tall shoulder plate and right thigh holster, opposite left collar blue vent, armor, straps, boots, colors and texture style. Correct only the face and visible arm tattoo shapes and placements toward the specific dark flowing tribal marks in the concept; do not extend the face tattoo into unmarked skin regions, do not mirror the tattoo, do not add new symbols. Preserve facial identity and skin anatomy. Also recompose this one existing figure smaller, centered at about 76 percent of the portrait canvas height, with at least 10 percent fully transparent empty space above the hair and below both complete boot soles, and ample transparent side margins. Keep all fingers and toes complete. True RGBA transparent alpha outside the silhouette, opaque body and narrow antialiased edge. Remove stray exterior haze or low-alpha specks. Output ONE figure, not the two-view concept sheet. No environment, floor, cast shadow, backdrop, gradient, text, logo, border or second figure. This remains a costume candidate based on the provided concept, not a final-model certification.",
+      "prompt_sha256": "f708be7f734064b9b51b93d590eb48728a7126284aad5453718a76418adb84e5",
+      "reference_images": [
+        "/workspace/scratch/75cc2432ca95/generated_images/exec-0aa18c50-efd0-469b-91f6-ef7cd2d4155a.png",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg"
+      ],
+      "reference_sha256": [
+        "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+        "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1"
+      ],
+      "result": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+      "blocking_error": null
+    }
+  ],
+  "source_urls": [
+    "https://www.artstation.com/artwork/ayy8E2",
+    "https://cdnb.artstation.com/p/assets/images/images/103/404/973/large/regin-wellander-gears-of-war-e-day-mood-tai-01.jpg?1792585783"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+  "sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+  "byte_size": 1927576,
+  "width": 1024,
+  "height": 1536,
+  "image_metadata": {
+    "sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+    "size_bytes": 1927576,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.688123,
+      "near_opaque_fraction_alpha_ge_240": 0.291974,
+      "subject_bbox_alpha_ge_128": [
+        212,
+        180,
+        825,
+        1391
+      ],
+      "subject_margins_ltrb_px": [
+        212,
+        180,
+        199,
+        145
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "independent_review": {
+      "schema_version": "1.0",
+      "pass_name": "V16",
+      "review_date": "2026-12-14",
+      "id": "tai_skin_02",
+      "review_type": "refinement_comparison_visual_and_alpha",
+      "previous_qa": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v16/tai_qa.json",
+        "sha256": "d8ba8bb6f4a2988bb2161b99263016840c55ae865809d21c2d3063c4d702e9c6",
+        "modified": false
+      },
+      "initial_output": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-0aa18c50-efd0-469b-91f6-ef7cd2d4155a.png",
+        "sha256": "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+        "framing": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            170,
+            64,
+            872,
+            1486
+          ],
+          "margins_ltrb_px": [
+            170,
+            64,
+            152,
+            50
+          ],
+          "margins_ltrb_percent": [
+            16.602,
+            4.167,
+            14.844,
+            3.255
+          ],
+          "subject_height_percent": 92.578
+        }
+      },
+      "refined_output": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+        "mode": "RGBA",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "bytes": 1927576,
+        "sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_fraction": 0.6881230672200521,
+        "fully_opaque_fraction": 0.0,
+        "edge_alpha_gt8_count": 0,
+        "bboxes_by_alpha_threshold": {
+          "0": {
+            "bbox": [
+              41,
+              27,
+              1002,
+              1520
+            ],
+            "margins_ltrb_px": [
+              41,
+              27,
+              22,
+              16
+            ],
+            "height_fraction": 0.972005
+          },
+          "8": {
+            "bbox": [
+              211,
+              177,
+              826,
+              1392
+            ],
+            "margins_ltrb_px": [
+              211,
+              177,
+              198,
+              144
+            ],
+            "height_fraction": 0.791016
+          },
+          "32": {
+            "bbox": [
+              212,
+              178,
+              826,
+              1392
+            ],
+            "margins_ltrb_px": [
+              212,
+              178,
+              198,
+              144
+            ],
+            "height_fraction": 0.790365
+          },
+          "128": {
+            "bbox": [
+              212,
+              180,
+              825,
+              1391
+            ],
+            "margins_ltrb_px": [
+              212,
+              180,
+              199,
+              145
+            ],
+            "height_fraction": 0.788411
+          },
+          "250": {
+            "bbox": [
+              213,
+              190,
+              822,
+              1390
+            ],
+            "margins_ltrb_px": [
+              213,
+              190,
+              202,
+              146
+            ],
+            "height_fraction": 0.78125
+          }
+        }
+      },
+      "reference": {
+        "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/tai_eday_concept.jpg",
+        "page_url": "https://www.artstation.com/artwork/ayy8E2",
+        "source_author": "Regin Wellander / Laurine Tournois — MOODVisuals",
+        "source_type": "first_party_production_concept_not_final_model",
+        "dimensions": [
+          1920,
+          1476
+        ],
+        "sha256": "7319cd04387b50722792fe69c33ac2b64554549b6b8766f8fd544a07ace618d1",
+        "visually_inspected": true
+      },
+      "choice": "keep_refined_as_concept_candidate_archive_initial",
+      "preferred_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-68ed6425-5daa-4104-9df7-9ee143b59847.png",
+      "preferred_sha256": "7348457595f53f9c5f3b784d0fb8ebee9c981d23c08826e3ea2dcb7c008a54a9",
+      "reason": "Le cadrage est sensiblement amélioré, sans inversion de la grande épaulière ou régression majeure d’armure/anatomie. Le gain ne permet pas de valider les tatouages 1:1.",
+      "framing_comparison": {
+        "initial": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            170,
+            64,
+            872,
+            1486
+          ],
+          "margins_ltrb_px": [
+            170,
+            64,
+            152,
+            50
+          ],
+          "margins_ltrb_percent": [
+            16.602,
+            4.167,
+            14.844,
+            3.255
+          ],
+          "subject_height_percent": 92.578
+        },
+        "refined": {
+          "alpha_threshold": ">128",
+          "bbox": [
+            212,
+            180,
+            825,
+            1391
+          ],
+          "margins_ltrb_px": [
+            212,
+            180,
+            199,
+            145
+          ],
+          "margins_ltrb_percent": [
+            20.703,
+            11.719,
+            19.434,
+            9.44
+          ],
+          "subject_height_percent": 78.841
+        },
+        "improved": true,
+        "strict_ten_percent_padding_all_sides_met": false,
+        "remaining_gap": "Au seuil alpha > 128, marge basse de 145 px = 9,440 % : il manque environ 9 px pour 10 %. La figure occupe 78,841 % de la hauteur ; le prompt de correction visait environ 76 %.",
+        "requested_initial_maximum_height_percent": 78,
+        "requested_refinement_approximate_height_percent": 76,
+        "refined_height_delta_from_target_percentage_points": 2.841
+      },
+      "visual_comparison": [
+        {
+          "area": "Asymétrie",
+          "result": "préservée",
+          "detail": "Grande épaulière haute sur la droite anatomique, holster cuisse droite, petite épaulière/lumière bleue et brassard opposés du bon côté. Aucun miroir détecté."
+        },
+        {
+          "area": "Armure et anatomie",
+          "result": "pas de régression majeure observée",
+          "detail": "Les volumes, sangles diagonales, matériaux olive/argent/cuir brun, ceinture et bottes restent cohérents avec le candidat initial et le concept. Un seul corps entier, deux bras/deux jambes, mains visibles; pas d’anomalie majeure constatée. De petits détails de plaques/sangles/visage varient entre les deux rendus."
+        },
+        {
+          "area": "Tatouages",
+          "result": "toujours interprétés, amélioration de fidélité non démontrée",
+          "detail": "La correction conserve de larges boucles très marquées sur le visage et le bras droit. Leur topologie, épaisseur et couverture ne reproduisent pas exactement le concept, dont les motifs de bras sont plus irréguliers et anguleux. Le visage reste plus densément orné. Ne pas déclarer les tatouages corrigés 1:1."
+        },
+        {
+          "area": "Cadrage",
+          "result": "amélioration nette mais cible stricte incomplète",
+          "detail": "Hauteur apparente réduite de 92,578 % à 78,841 %; marges verticales passées de 64/50 px à 180/145 px. Toutes les extrémités sont entières. Le seuil des 10 % est dépassé en haut mais légèrement manqué en bas."
+        },
+        {
+          "area": "Alpha",
+          "result": "transparence conservée",
+          "detail": "RGBA 1024 × 1536, alpha 0–254. 68,812 % de pixels entièrement transparents contre 58,368 % initialement. Aucun pixel alpha>8 sur les bords. Des résidus très faibles ≤ 8 restent autour du sujet; aucun canal alpha à 255, comme sur l’initial. Ces limites ne constituent pas une preuve de fond opaque."
+        }
+      ],
+      "checks": {
+        "all_three_images_visually_inspected": true,
+        "full_body_visible": true,
+        "right_shoulder_asymmetry_preserved": true,
+        "major_anatomical_regression_observed": false,
+        "tattoo_exactness_validated": false,
+        "framing_improved": true,
+        "alpha_present": true,
+        "source_is_concept_only": true
+      },
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "accepted_as_final_edition_model": false,
+      "production_ready": false,
+      "image_usable_for_concept_review": true,
+      "recommendation": "Garder la correction comme candidat concept retenu et conserver le premier PNG en archive. Documenter les tatouages interprétés et les marges encore légèrement sous la consigne stricte; aucune nouvelle génération nécessaire pour cette décision de sélection.",
+      "image_generations_performed_by_reviewer": 0,
+      "image_edits_performed_by_reviewer": 0,
+      "repository_files_modified_by_reviewer": 0,
+      "prompt_target_correction_note": "Le premier rapport recommandait 75 % sur la base du prompt préparatoire. Les textes réellement envoyés demandent au maximum 78 % initialement, puis environ 76 % pour la correction. La première revue est conservée; les mesures restent inchangées."
+    },
+    "remaining_checks": [
+      "Cette image est explicitement concept art, même si détaillée et complète.",
+      "Aucune preuve que chaque couture/tatouage/couleur est identique au modèle final E-Day.",
+      "Tatouages du visage et des bras toujours réinterprétés après correction; tracé exact non validé, correction requise.",
+      "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+      "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+    ]
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/costumes_v16/tai_skin_02_initial.png",
+      "subject_id": "tai_skin_02",
+      "reason": "Première sortie V16 conservée hors sélection active après correction de cadrage et des tatouages.",
+      "sha256": "58ff63eeadfa1999de1a21bf3fcd0a19d034e2aaec3b32101f3694409918323d",
+      "active_replacement": "assets/costumes_v16/tai_skin_02.png"
+    }
+  ]
+}

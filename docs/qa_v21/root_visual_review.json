@@ -1,0 +1,54 @@
+{
+  "pass": "V21",
+  "date": "2026-12-14",
+  "reviewer": "/root",
+  "method": "view_image of seven actual Canvas runtime captures; separate direct review of both static final composites",
+  "runtime_captures": [
+    {
+      "file": "canvas-ritual-duel.png",
+      "sha256": "4146cb99377216efe2ff687629ba8c6e5aea82bd6654310f965929d88c620c10",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-clocktower-duel.png",
+      "sha256": "ff8657005a1e21d9b4e047d874dfe2e38e399edc828026d63803563a67f072f9",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-clocktower-parallax-left.png",
+      "sha256": "98793dfa490021749123a476e6ed2229f921bbffe62a420f4aa99a03124735eb",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-clocktower-parallax-right.png",
+      "sha256": "a8f121a0bee21090578e96d84ed8c96ece8dfd888c67ae2d4f2945dd4a8de43f",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-ritual-berserker.png",
+      "sha256": "9a5f6c37b38c9343e10416437adbea61f2b1c74d0cef6a3d22722e5ca76b6ae7",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-clocktower-raven.png",
+      "sha256": "9733cab7ad3fde19857fd6a13aa79cce6aedb0453c370bb6819fde0fafd0e3a1",
+      "visually_inspected": true
+    },
+    {
+      "file": "canvas-clocktower-square-layout.png",
+      "sha256": "dcbed1334c7facb5323a0607b278e99c2f9b8fe2beb49293d107c0ca9aad10cb",
+      "visually_inspected": true
+    }
+  ],
+  "findings": [
+    "Ritual tree, idol, distant flames and floor remain visible behind duel and Berserker; foreground corners do not mask the central lane.",
+    "Clocktower city remains visible with floor-before-horizon order; no large opaque halo observed.",
+    "Clocktower left dome does not present an obvious doubled silhouette at the two inspected parallax extremes; imperfect isolation remains documented.",
+    "Raven weakpoint and attack telegraph are visible; square Canvas preserves a centered 16:9 scene with top/bottom letterbox.",
+    "Physical floor y545 remains an adaptation: decorative walls and pedestals in the background are not an original collision map."
+  ],
+  "canonical_fidelity_validated": false,
+  "real_browser_opened": false,
+  "all_22_captures_claimed_by_root": false,
+  "native_pixels_modified": false
+}

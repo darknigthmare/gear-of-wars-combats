@@ -1,0 +1,84 @@
+{
+  "id": "projectile_torque_bow_bolt_g3",
+  "subject_id": "projectile_torque_bow_bolt_g3",
+  "name": "Torque Bow — carreau",
+  "category": "projectile",
+  "character_id": null,
+  "source_game": "Gears of War 3",
+  "catalog_target_game": "Gears of War 3",
+  "variant": "Gears of War 3 — carreau Torque Bow ; géométrie complète non vérifiée",
+  "variant_relation": "target_version_candidate",
+  "purpose": "projectile_static",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Complete detached G3 bolt silhouette with nose, body and base visible; no extrapolation from launcher."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/projectile_torque_bow_bolt_g3_record.json",
+    "record_sha256": "8338e59bb5702e1f7b14893528a185b52501496fff0c3a68faf15fdf28083032",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "projectile_id": "projectile_torque_bow_bolt_g3",
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://primagames.com/eguides/gears-war-3-eguide/multiplayer/multiplayer-arsenal/power-weapons",
+      "source_type": "official_licensed_guide_text_target_edition",
+      "current_access": "search_result_text",
+      "web_ref": "turn501038423search1",
+      "scope": "Identifies G3 Torque Bow bolts and charge behavior, not complete detached-bolt geometry."
+    },
+    {
+      "page_url": "https://primagames.com/eguides/gears-war-3-eguide/weapons/power-weapons",
+      "source_type": "official_licensed_guide_text_and_launcher_render",
+      "current_access": "search_result_text_and_historical_V15_record",
+      "web_ref": "turn501038423search3",
+      "scope": "Historical image is entire launcher, not isolated bolt; no newly inspected full ammunition geometry."
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=-eZ4pEf-5Y4",
+      "source_type": "community_gameplay_metadata_only",
+      "current_access": "search_result_text",
+      "web_ref": "turn501038423youtube12",
+      "scope": "All Weapons Showcase lists Torque Bow at 02:52. Video not watched or recovered in V16; not visual evidence."
+    }
+  ],
+  "reference_availability": "reference_research_pending",
+  "source_urls": [
+    "https://primagames.com/eguides/gears-war-3-eguide/multiplayer/multiplayer-arsenal/power-weapons",
+    "https://primagames.com/eguides/gears-war-3-eguide/weapons/power-weapons",
+    "https://www.youtube.com/watch?v=-eZ4pEf-5Y4"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": false,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Complete detached G3 bolt silhouette with nose, body and base visible; no extrapolation from launcher."
+    ]
+  }
+}

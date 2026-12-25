@@ -1,0 +1,490 @@
+{
+  "id": "kantus_skin_02",
+  "subject_id": "kantus_skin_02",
+  "name": "Kantus — Kantus Gears Tactics",
+  "category": "costume",
+  "character_id": "kantus",
+  "source_game": "Gears Tactics (2020)",
+  "catalog_target_game": "Kantus Gears Tactics",
+  "variant": "Kantus — modèle final Gears Tactics publié par Ji Ruan",
+  "variant_relation": "target_version_candidate",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "generated_reference_pending_validation",
+  "generation_status": "generated_reference_pending_validation",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "engine": "built_in_imagegen",
+  "has_image": true,
+  "asset_path": "assets/costumes_v16/kantus_skin_02.png",
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "manual_validation_required",
+  "reference_limitations": [
+    "Les creux noirs des panneaux restent à surveiller en pose transformée."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/kantus_skin_02_record.json",
+    "record_sha256": "44463544fcca6e8530a714b68756cdbb727d623343f281fe4145102e2b69778a",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1."
+  ],
+  "costume_id": "kantus_skin_02",
+  "prompt": "Use the three attached production-model reference sheets as the authoritative visual guide for a single static full-body Kantus from GEARS TACTICS (2020), not a generic Kantus or a costume from another Gears edition. These are Ji Ruan's published Gears Tactics final character renders. Create one clean isolated game-asset reference render, with actual transparent alpha background. Exactly one Kantus, one pose, no duplicates or turnaround grid. Full silhouette from the tall crested helmet to every clawed toe and robe hem visible, generous clear padding around all extremities. Tall portrait composition. Standing calm battle-ready idle pose, body and face oriented toward screen RIGHT in a three-quarter side view, feet grounded, both arms separated enough to read the silhouette, hands empty and relaxed. Preserve the Tactics model's tall slender-but-muscular anatomy, elongated crested burgundy/brown helmet with tarnished brass trim and small central gold emblem, pale gray-purple craggy skin, orange-red eyes, exposed interlocking uneven ivory teeth, bony knobbled shoulder anatomy, two metal chest rings and buckles, black-gray wrappings on forearms, narrow waist, layered dark leathery robe and hanging panels with gold-brass borders, worn distressed hem, digitigrade-looking legs and large dark clawed feet. Use the front, three-quarter and side reference views to preserve costume construction and proportions; do not invent extra armor, weapons, glowing effects, spikes, insignia, or new color schemes. Render faithful dark realistic materials in clear neutral studio lighting with readable local detail, not theatrical shadows. No scene, floor, contact shadow outside the subject, text, watermark, logo, border, UI, labels, character name, card, or animation. The deliverable is a high-detail still candidate for manual fidelity review, not a claim of exact asset reproduction.",
+  "prompt_sha256": "8173a896ab2b3feeea23a843a66954bbb7c0172e2e1721864d0c37f348e970a2",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+    "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": true,
+  "reference_inputs": [
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Rendu couleur du modèle complet : face et deux vues trois-quarts ; tenue, proportions, griffes et ourlet.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+      "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1137
+      ],
+      "format": "JPEG"
+    },
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Rendu couleur de profil droit et gauche complet : casque, dos et robe.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+      "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        2027
+      ],
+      "format": "JPEG"
+    },
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Gros plans couleur du visage et du casque.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+      "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1166
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Rendu couleur du modèle complet : face et deux vues trois-quarts ; tenue, proportions, griffes et ourlet.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+      "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1137
+      ],
+      "format": "JPEG"
+    },
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Rendu couleur de profil droit et gauche complet : casque, dos et robe.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+      "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        2027
+      ],
+      "format": "JPEG"
+    },
+    {
+      "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+      "source_type": "production_artist_final_model",
+      "source_author": "Ji Ruan",
+      "scope": "Gros plans couleur du visage et du casque.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+      "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1166
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use the three attached production-model reference sheets as the authoritative visual guide for a single static full-body Kantus from GEARS TACTICS (2020), not a generic Kantus or a costume from another Gears edition. These are Ji Ruan's published Gears Tactics final character renders. Create one clean isolated game-asset reference render, with actual transparent alpha background. Exactly one Kantus, one pose, no duplicates or turnaround grid. Full silhouette from the tall crested helmet to every clawed toe and robe hem visible, generous clear padding around all extremities. Tall portrait composition. Standing calm battle-ready idle pose, body and face oriented toward screen RIGHT in a three-quarter side view, feet grounded, both arms separated enough to read the silhouette, hands empty and relaxed. Preserve the Tactics model's tall slender-but-muscular anatomy, elongated crested burgundy/brown helmet with tarnished brass trim and small central gold emblem, pale gray-purple craggy skin, orange-red eyes, exposed interlocking uneven ivory teeth, bony knobbled shoulder anatomy, two metal chest rings and buckles, black-gray wrappings on forearms, narrow waist, layered dark leathery robe and hanging panels with gold-brass borders, worn distressed hem, digitigrade-looking legs and large dark clawed feet. Use the front, three-quarter and side reference views to preserve costume construction and proportions; do not invent extra armor, weapons, glowing effects, spikes, insignia, or new color schemes. Render faithful dark realistic materials in clear neutral studio lighting with readable local detail, not theatrical shadows. No scene, floor, contact shadow outside the subject, text, watermark, logo, border, UI, labels, character name, card, or animation. The deliverable is a high-detail still candidate for manual fidelity review, not a claim of exact asset reproduction.",
+      "prompt_sha256": "8173a896ab2b3feeea23a843a66954bbb7c0172e2e1721864d0c37f348e970a2",
+      "reference_inputs": [
+        {
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "scope": "Rendu couleur du modèle complet : face et deux vues trois-quarts ; tenue, proportions, griffes et ourlet.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+          "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1137
+          ],
+          "format": "JPEG"
+        },
+        {
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "scope": "Rendu couleur de profil droit et gauche complet : casque, dos et robe.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+          "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            2027
+          ],
+          "format": "JPEG"
+        },
+        {
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan",
+          "scope": "Gros plans couleur du visage et du casque.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+          "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1166
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+      "blocking_error": null
+    },
+    {
+      "kind": "framing_and_detail_correction",
+      "prompt": "Edit the supplied Kantus sprite only to correct its framing. Preserve exactly the same character identity, single three-quarter right-facing pose, anatomy, facial features, helmet, shoulder surface, two chest rings, robe panels and edging, shin protection, fingers, toes, colors and texture details. Do not redesign any part. Recompose this complete existing figure centered at about 78 percent of the portrait canvas height, with at least 10 percent fully transparent empty padding above the helmet and below both complete feet, and ample transparent side margins. Keep all extremities intact and the feet on the same baseline. The output must be a clean RGBA sprite on actual transparent alpha outside its existing silhouette, with opaque character interiors and only narrow edge antialiasing. No environment, no backdrop, no gradient or haze outside the character, no cast shadow, no border, no labels, no duplicate views. This is the same existing sprite with safer transparent margins, not a new character design.",
+      "prompt_sha256": "b17680246ca66eb18a95f26863fe0fa102593eabf0fb484648f804ad78f86dc9",
+      "reference_images": [
+        "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png"
+      ],
+      "reference_sha256": [
+        "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594"
+      ],
+      "result": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+      "blocking_error": null
+    }
+  ],
+  "source_urls": [
+    "https://darkmummy.artstation.com/projects/xza2QW",
+    "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+    "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+    "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+  "sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+  "byte_size": 2144342,
+  "width": 1024,
+  "height": 1536,
+  "image_metadata": {
+    "sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+    "size_bytes": 2144342,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.651746,
+      "near_opaque_fraction_alpha_ge_240": 0.320606,
+      "subject_bbox_alpha_ge_128": [
+        199,
+        128,
+        859,
+        1431
+      ],
+      "subject_margins_ltrb_px": [
+        199,
+        128,
+        165,
+        105
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "independent_review": {
+      "asset": "kantus_skin_02",
+      "review_version": "V16",
+      "candidate_revision": "padding_correction",
+      "review_kind": "independent_visual_comparison",
+      "candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "pixels_total": 1572864,
+        "fully_transparent_pixels": 1025108,
+        "fully_transparent_fraction": 0.6517461140950521,
+        "alpha_atleast128": 511027,
+        "alpha_atleast250": 490947,
+        "bbox_alpha1": [
+          0,
+          55,
+          1008,
+          1536
+        ],
+        "bbox_alpha8": [
+          199,
+          127,
+          860,
+          1432
+        ],
+        "bbox_alpha128": [
+          199,
+          128,
+          859,
+          1431
+        ],
+        "margins_alpha128": {
+          "left": 199,
+          "top": 128,
+          "right": 165,
+          "bottom": 105
+        },
+        "subject_height_fraction_alpha128": 0.8483072916666666,
+        "border_max_alpha": {
+          "top": 0,
+          "bottom": 1,
+          "left": 1,
+          "right": 0
+        },
+        "corner_samples": {
+          "0,0": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "1023,0": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "0,1535": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "1023,1535": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "0,768": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "1023,768": [
+            9,
+            7,
+            6,
+            0
+          ],
+          "512,40": [
+            16,
+            13,
+            8,
+            0
+          ],
+          "512,1496": [
+            18,
+            17,
+            17,
+            0
+          ]
+        }
+      },
+      "references": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_0.jpg",
+          "dimensions": [
+            1920,
+            1137
+          ],
+          "sha256": "08d9b931caed01395db988205cd09a7391dcbcafe50b5d558f29c4e784dde49d",
+          "usage": "full_body_three_views",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/026/092/947/large/ji-ruan-kantus-c-a.jpg?1587850582",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_1.jpg",
+          "dimensions": [
+            1920,
+            2027
+          ],
+          "sha256": "16bb1fe6a00ab737d8ce23da82bd146f2e2c1245d28e685ada0689beface3f1c",
+          "usage": "side_profile_details",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/092/942/large/ji-ruan-kantus-g-a.jpg?1587850556",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kantus_skin_02_2.jpg",
+          "dimensions": [
+            1920,
+            1166
+          ],
+          "sha256": "226879b9d5b1ff63955ed8b770d5837ee451f5b22455d7034d51462ce95e9367",
+          "usage": "helmet_face_closeups",
+          "page_url": "https://darkmummy.artstation.com/projects/xza2QW",
+          "image_url": "https://cdna.artstation.com/p/assets/images/images/026/093/012/large/ji-ruan-kantus-b-a.jpg?1587850844",
+          "source_type": "production_artist_final_model",
+          "source_author": "Ji Ruan"
+        }
+      ],
+      "compared_to_candidate": {
+        "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "sha256": "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594"
+      },
+      "source_page": "https://darkmummy.artstation.com/projects/xza2QW",
+      "source_type": "production_artist_final_model",
+      "status": "preferred_reference_candidate",
+      "one_to_one_certified": false,
+      "mandatory_correction": false,
+      "selection": {
+        "retain": "corrected",
+        "selected_candidate_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-fc69446b-0d4f-4ac0-b370-8f4ee0abe97c.png",
+        "selected_candidate_sha256": "ec0f442aaa9b7dc2194ed61efd01301a3db95f71b8d505a61b10863b0c8ed263",
+        "replaces_for_selection_only": "/workspace/scratch/75cc2432ca95/generated_images/exec-fba37be6-e277-401f-b810-2c1088be2d26.png",
+        "reason_fr": "La correction conserve les invariants visuels de la version initiale et résout le manque de marges verticales. La première revue est conservée comme entrée historique distincte."
+      },
+      "summary_fr": "Retenir le Kantus corrigé. Les principales formes du heaume, du visage, des épaules organiques, des anneaux pectoraux, de la robe, des protections tibiales et des pieds sont conservées. Le sujet occupe maintenant 84,83 % de la hauteur avec 128 px au-dessus et 105 px en dessous au seuil alpha >=128. Aucune nouvelle dérive majeure observée. La retouche a réinterprété de petits reliefs et textures; elle ne constitue pas un simple redimensionnement pixel-identique et ne prouve pas une fidélité 1:1.",
+      "observations": [
+        {
+          "area": "preservation",
+          "severity": "informational",
+          "finding_fr": "Même vue 3/4, même architecture du heaume, même palette bordeaux/laiton, mêmes deux anneaux pectoraux et même ouverture centrale de la robe. Les griffes, longues bandes effrangées et petites protections bordeaux/dorées au haut des tibias restent présentes. Pas de suppression d’un élément source majeur détectée.",
+          "confidence": "high"
+        },
+        {
+          "area": "minor_changes",
+          "severity": "minor",
+          "finding_fr": "Petits reliefs des épaules, irrégularités des dents, coutures et usure des panneaux ont été légèrement réinterprétés; le contraste et le laiton sont un peu plus présents. Ce sont des limites de fidélité fine déjà applicables au candidat initial, sans changement majeur d’identité ou de tenue.",
+          "confidence": "high"
+        },
+        {
+          "area": "framing",
+          "severity": "resolved",
+          "finding_fr": "BBox alpha >=128 : (199,128,859,1431), soit marges gauche/haut/droite/bas 199/128/165/105 px. Hauteur du sujet 1303 px (84,83 %) contre 1520 px (98,96 %) précédemment. Aucun élément essentiel coupé.",
+          "confidence": "high"
+        },
+        {
+          "area": "transparency",
+          "severity": "informational",
+          "finding_fr": "Transparence réelle confirmée : 65,17 % des pixels totalement transparents. Le seuil alpha >=8 donne encore des marges 127 px en haut et 104 px en bas. Les résidus aux bords gauche et bas sont alpha 1 seulement. Le fond apparent de l’aperçu RGB n’est pas un fond opaque.",
+          "confidence": "high"
+        }
+      ],
+      "candidate_modified": false,
+      "source_files_modified": false,
+      "repository_modified": false,
+      "correction_prompt_en": null
+    },
+    "remaining_checks": [
+      "Les creux noirs des panneaux restent à surveiller en pose transformée.",
+      "Pose statique en trois quarts à vérifier pour les orientations moteur; pas d’animations.",
+      "Détails fins, surfaces cachées et correspondance exacte des couleurs à valider."
+    ]
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/costumes_v16/kantus_skin_02_initial.png",
+      "subject_id": "kantus_skin_02",
+      "reason": "Première sortie V16 conservée hors sélection active après correction de cadrage.",
+      "sha256": "b8912217db6ac01ebb415798826ebc1fea4d8c393499ea8d9422f22f7a404594",
+      "active_replacement": "assets/costumes_v16/kantus_skin_02.png"
+    }
+  ]
+}

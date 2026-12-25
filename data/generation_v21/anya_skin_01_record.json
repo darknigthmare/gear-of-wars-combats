@@ -1,0 +1,79 @@
+{
+  "id": "anya_skin_01",
+  "subject_id": "anya_skin_01",
+  "name": "Anya Stroud — Contrôle Gears of War 2",
+  "category": "costume",
+  "character_id": "anya",
+  "costume_id": "anya_skin_01",
+  "source_game": "Gears of War 2",
+  "variant": "Gears of War 2",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v21.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v20/anya_skin_01_record.json",
+    "record_sha256": "992c96780d6b865609a0c02d69f5c1d437e33307abaa2b20135ff6867c244375",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+    "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+    "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+    "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+    "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+    "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+    "V21 : aucune nouvelle vue en pied GOW2 inspectée ; les costumes civils GOW3/GOW5 ne peuvent pas combler ses jambes invisibles."
+  ],
+  "sources": [],
+  "research_leads": [
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "result": "Page de comparaison relue, rubrique Anya : mêmes captures historiques GOW1/GOW2, aucun nouvel angle en pied inspecté V21. Les sources historiques partielles restent distinctes des costumes GOW3/5.",
+      "image_visually_inspected_in_v21": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "page_url": "https://www.engadget.com/2008-09-04-pax-08-lead-gow2-artist-and-writer-talk-lancer-polys-deaths-an.html",
+      "source_type": "developer_interview_search_result",
+      "result": "Résultat de recherche de l’entretien Epic PAX2008 : Anya a été largement retravaillée pour GOW2. Métadonnées/texte uniquement ; aucun corps complet obtenu.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V21 sans appel de génération pour cette entrée. Les refus et recherches historiques restent dans leurs journaux.",
+    "Une pose frontale n’exige pas un dos vérifié ; ici le blocage concerne les surfaces indispensables visibles au cadre retenu ou l’édition exacte, et non le seul manque d’un dos."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+      "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+      "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+      "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+      "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+      "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+      "V21 : aucune nouvelle vue en pied GOW2 inspectée ; les costumes civils GOW3/GOW5 ne peuvent pas combler ses jambes invisibles."
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "id": "theron_skin_02",
+  "subject_id": "theron_skin_02",
+  "name": "Garde Theron — Garde Theron Gears Tactics",
+  "category": "costume",
+  "character_id": "theron",
+  "costume_id": "theron_skin_02",
+  "source_game": "Gears Tactics",
+  "variant": "Gears Tactics",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v21.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v19/theron_skin_02_record.json",
+    "record_sha256": "3682fe4b4fa2d2167b429a162d2f1605241e16959da3272fcb5ee9d2cf4e8c0c",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+    "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+    "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos.",
+    "V21 : le rendu officiel et la capture Windows Central couvrent tête/torse, mais aucune cheville ni botte. Les trois images Adobe examinées montrent des décors."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "source_type": "first_party_developer_character_render",
+      "scope": "Rendu officiel du Theron Tactics réinspecté : tête découverte, grand col rouge riveté, torse, mains, pans et genoux. L’image se termine avant les chevilles et les pieds.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_tactics_primary.png",
+      "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "reused_previous_pass_reference": true,
+      "new_image_bytes": false,
+      "repository_path": "production/reference_inputs/v21/costumes_theron_tactics_primary.png",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.windowscentral.com/list-enemies-and-monsters-gears-tactics",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HacgKGkhub9XuPmQ55DGM8.jpg",
+      "source_type": "press_authored_game_capture",
+      "scope": "Capture de jeu publiée et créditée Windows Central, 30 avril 2020 : tête, col, épaules, torse et Torque Bow visibles ; cadrage coupé au bassin. Elle n’apporte pas les jambes et chaussures.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_windowscentral.jpg",
+      "sha256": "0fd766cb70ed7d902a84409a032aae5ba11c411201bcf785af329d560b166afa",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_theron_windowscentral.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1f74e83b6f264e7010933cfae010f8c373b0a82fc.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Vue urbaine côtière, concept par Malte Langheim ; aucun Theron.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_49.jpg",
+      "sha256": "ba5749f6065e9a77e4c132b10da99b29cc96ff0708340866b3d6e7f250a42e40",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        426
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_49.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1e75a9cb0026af493eeceaec2254766157d61b15b.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Rue et architecture éclairée, crédit Fabio Sibil ; aucun Theron.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_50.jpg",
+      "sha256": "b2259f610adcaf749c1ecbe7feeaef2fe9795c11f4ad0994d9d4bc0d912b9d7f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        445
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_50.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_12df4adcb6921354aebbe4db55ac8602764ab341a.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Façade COG et statues, crédit Akash Dholakia ; aucun modèle Theron exploitable.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_51.jpg",
+      "sha256": "af4f03da344719bb0ec93cf3e1d4198c1193f93a4ef7e9e83d80fabe8d48ff4b",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        426
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_51.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "hardlink_native_bytes",
+      "local_path_available_at_v21_archive": true
+    }
+  ],
+  "research_leads": [
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "result": "Entretien primaire équipe Splash Damage lu ; trois illustrations 49/50/51 inspectées, toutes de décors, pas de vue Theron.",
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "page_url": "https://primagames.com/gaming/gears-tactics-locust-horde-enemy-units-guide",
+      "result": "Page texte ouverte ; images de la rubrique Theron non exposées par la récupération. Aucun nouveau visuel inspecté ici.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+      "result": "Piste historique retrouvée dans les recherches : l’échec V19 reste documenté ; aucun lecteur relancé ni vidéo téléchargée en V21.",
+      "candidate_timestamp_seconds": [
+        170,
+        184
+      ],
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V21 sans appel de génération pour cette entrée. Les refus et recherches historiques restent dans leurs journaux.",
+    "Une pose frontale n’exige pas un dos vérifié ; ici le blocage concerne les surfaces indispensables visibles au cadre retenu ou l’édition exacte, et non le seul manque d’un dos."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+      "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+      "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos.",
+      "V21 : le rendu officiel et la capture Windows Central couvrent tête/torse, mais aucune cheville ni botte. Les trois images Adobe examinées montrent des décors."
+    ]
+  }
+}

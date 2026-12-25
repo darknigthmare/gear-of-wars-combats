@@ -1,0 +1,255 @@
+{
+  "id": "stage_galangi_beach_floor",
+  "subject_id": "stage_galangi_beach",
+  "name": "Galangi — plage · floor",
+  "category": "stage",
+  "source_game": "Gears 5 — Hivebusters",
+  "variant": "Galangi plage — calque floor",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continuer les personnages, costumes et stages manquants avec une fidélité 1:1 visée.",
+  "purpose": "stage_layer",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+    "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+    "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+    "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+    "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+    "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+    "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+    "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v11/stage_galangi_beach_record.json",
+    "record_sha256": "076688f394ebff870d2613bb26d2ca8148b72fb300899baf0a43d90f1648b1eb"
+  },
+  "layer_id": "stage_galangi_beach_floor",
+  "layer_role": "floor",
+  "composition_id": "stage_galangi_beach_v22",
+  "z": 1,
+  "parallax_x": 0,
+  "parallax_y": 0,
+  "registration_offset_y": 0,
+  "logical_canvas": [
+    1200,
+    675
+  ],
+  "floor_anchor_y": 545,
+  "render_opacity": 1,
+  "source_master_path": "assets/stages_v11/stage_galangi_beach.png",
+  "source_review": "docs/references/stage_galangi_beach_review_v22.json",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "galangi_floor_1",
+      "prompt": "Use case: precise-object-edit. Asset type: one independently registered layer for the 2D fighting-game stage Galangi beach, Gears 5 Hivebusters.\nInput image 1 is the existing stage master: authoritative composition, camera, scale and object positions. Input image 2 is the inspected production cinematic screenshot by Bruno Afonseca: corroborates coastal rock, beige sand, jungle palm species, charred stumps and the muted lighting; do not copy its oblique camera, characters, green venom, credits or logo.\nPreserve the exact wide 16:9 master framing. Think in fixed logical coordinates 1200x675 mapped to the whole image. No crop, zoom, recentering, new perspective, collage or sprite sheet. Realistic detailed game environment materials matching the master. No characters, weapons, HUD, writing, borders or watermark. This is a layer extraction/reconstruction of the existing lateral adaptation, not a new composition.\nProduce ONLY the FLOOR layer on true transparent background. Keep the master's broad compacted pale beige sand apron across the entire width, flat and continuous from logical y455 to y675. Preserve the sand tone, subtle granular texture, small shallow natural color variations and standing-height camera. The rear edge should gently feather between y440 and y455, and be completely opaque continuously from y460 to the bottom, including every pixel along physical fighting line y545. Everything above y440 is transparent. Remove every trunk, stump, flame, large rock, surf, palm, root and fallen log. Avoid deep grooves, steps, pits, stones or shadows that look like obstacles. Remove the isolated tiny leaf fragments in the very bottom corners for assignment to the foreground layer; otherwise preserve subtle sand grain. Do not make a thin strip at the very bottom. No scene/background above the apron.",
+      "prompt_sha256": "88014e723d9e449ba1ca9989cc114e42392e025a566ba94d7451ad88a5c252e3",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+          "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+          "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "primary_production_cinematic_screenshot",
+          "page_url": "https://bruno.artstation.com/projects/L3BZev",
+          "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+          "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+          "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+          "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+          "bytes": 79759,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14",
+          "preserved_native_reference": true,
+          "historical_reference_rearchived": true,
+          "limitations": [
+            "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+          ]
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-a4eb67d2-1274-4fee-998f-86736add1f85.png",
+      "native_output_sha256": "124a5a9fbf43fd314db11ff3a0161fdff7101d9e2e3a78d2213922490d8c89b4",
+      "repository_output": "rejected_candidates/stage_layers_v22/stage_galangi_beach/floor_initial_rear_gap.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    },
+    {
+      "call_id": "galangi_floor_2",
+      "prompt": "Use case: precise-object-edit. Correct ONE floor layer for a 2D game. Image1 is the edit target, native transparent sand layer. Image2 is registration context only, the full Galangi beach master. Keep the exact full wide16:9 frame and native layout of image1. Change only the rear extent of the sand: extend the same continuous flat pale beige sand texture UPWARD behind all the other scene layers. In logical1200x675 coordinates the top of the opaque sand must now reach y390 across the ENTIRE width; a narrow feather is allowed y370-389, and the region y0-369 must be genuinely transparent. All rows y390-675 must be fully covered by sand with continuous alpha, including physical foot line y545. Preserve existing texture, scale, tone and positions below y455. This extra rear apron will be hidden behind the rocks/trees and closes a gap; do not draw any rocks, roots, tree, fire, surf, objects, ground obstacles or dark edge. Do not retain an empty dark band between the rear sand and the bottom strip. No crop, zoom, recentering, perspective change, new lighting, text, frame or watermark. One 16:9 PNG on true transparent background.",
+      "prompt_sha256": "d80ba6eebfa21c158888f878fe055c2293b39a4db13c034419628670f5fc0b53",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "role": "edit_target",
+          "repository_path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/floor_initial_rear_gap.png",
+          "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v22/stage_galangi_beach/floor.png",
+          "sha256": "124a5a9fbf43fd314db11ff3a0161fdff7101d9e2e3a78d2213922490d8c89b4",
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        },
+        {
+          "role": "registration_master",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+          "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+          "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+          "visually_inspected": true,
+          "generated_reference": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "accessed_date": "2026-12-14"
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-b64fe315-e104-4c94-957f-8ba9b371d650.png",
+      "native_output_sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+      "repository_output": "assets/stage_layers_v22/stage_galangi_beach/floor.png",
+      "blocking_error": null,
+      "output_visually_inspected": true
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stage_layers_v22/stage_galangi_beach/floor.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: precise-object-edit. Correct ONE floor layer for a 2D game. Image1 is the edit target, native transparent sand layer. Image2 is registration context only, the full Galangi beach master. Keep the exact full wide16:9 frame and native layout of image1. Change only the rear extent of the sand: extend the same continuous flat pale beige sand texture UPWARD behind all the other scene layers. In logical1200x675 coordinates the top of the opaque sand must now reach y390 across the ENTIRE width; a narrow feather is allowed y370-389, and the region y0-369 must be genuinely transparent. All rows y390-675 must be fully covered by sand with continuous alpha, including physical foot line y545. Preserve existing texture, scale, tone and positions below y455. This extra rear apron will be hidden behind the rocks/trees and closes a gap; do not draw any rocks, roots, tree, fire, surf, objects, ground obstacles or dark edge. Do not retain an empty dark band between the rear sand and the bottom strip. No crop, zoom, recentering, perspective change, new lighting, text, frame or watermark. One 16:9 PNG on true transparent background.",
+  "prompt_sha256": "d80ba6eebfa21c158888f878fe055c2293b39a4db13c034419628670f5fc0b53",
+  "sources": [
+    {
+      "role": "primary_production_cinematic_screenshot",
+      "page_url": "https://bruno.artstation.com/projects/L3BZev",
+      "image_url": "https://cdn.artstation.com/p/thumbnails/000/220/494/thumb.jpg",
+      "artist": "Bruno Afonseca — cinématiques et VFX de Hivebusters",
+      "repository_path": "production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/galangi_beach_bruno_cinematic.jpg",
+      "sha256": "9e9740767eef76fdca27cfa865a5f8438b097a337124303045a737bac72af437",
+      "bytes": 79759,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14",
+      "preserved_native_reference": true,
+      "historical_reference_rearchived": true,
+      "limitations": [
+        "Capture de caméra oblique avec personnages, effets de venin et bande de crédits ; la géométrie frontale du master reste une adaptation."
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://bruno.artstation.com/projects/L3BZev"
+  ],
+  "reference_inputs": [
+    {
+      "role": "edit_target",
+      "repository_path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/floor_initial_rear_gap.png",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/assets/stage_layers_v22/stage_galangi_beach/floor.png",
+      "sha256": "124a5a9fbf43fd314db11ff3a0161fdff7101d9e2e3a78d2213922490d8c89b4",
+      "generated_reference": true,
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14"
+    },
+    {
+      "role": "registration_master",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/galangi/master.png",
+      "repository_path": "assets/stages_v11/stage_galangi_beach.png",
+      "sha256": "9463b4086c5cbe1d7cb55afe4ecb4d3e7bd9500638548afcbeea46cd14f4c7c5",
+      "visually_inspected": true,
+      "generated_reference": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "accessed_date": "2026-12-14"
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-b64fe315-e104-4c94-957f-8ba9b371d650.png",
+  "qa_selected_output_sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+  "sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+  "width": 1671,
+  "height": 941,
+  "byte_size": 1502186,
+  "image_metadata": {
+    "sha256": "571367e700f51b9c7689f3d44d9914f60b57503a30e4e75d70100eb122dc6507",
+    "size_bytes": 1502186,
+    "width": 1671,
+    "height": 941,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.5010140478539008,
+      "near_opaque_fraction_alpha_ge_240": 0.4656689631400442,
+      "subject_bbox_alpha_ge_128": [
+        0,
+        488,
+        1671,
+        941
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stage_layers_v22/stage_galangi_beach/floor_initial_rear_gap.png",
+      "sha256": "124a5a9fbf43fd314db11ff3a0161fdff7101d9e2e3a78d2213922490d8c89b4",
+      "reason": "Le premier composite montrait une bande vide entre les rochers et le sable."
+    }
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "composition_visually_inspected": true,
+    "reviewer": "root_generator_static_review",
+    "canonical_fidelity_validated": false,
+    "observations": [
+      "Les deux souches, le palmier courbe gauche, les rochers côtiers et les palmiers droits restent présents.",
+      "Le raccord arrière du sable est fermé dans le composite final.",
+      "Le palmier moyen du centre droit n’est plus dupliqué dans horizon."
+    ],
+    "remaining_checks": [
+      "Le master V11 est une adaptation latérale de la capture cinématique oblique ; ni caméra ni topologie du niveau original ne sont reproduites à 1:1.",
+      "Le ciel, le sous-bois caché et le sable étendu derrière les objets sont reconstruits. Les silhouettes fines des feuillages et les matériaux diffèrent du master.",
+      "Le premier essai de sol laissait une bande vide ; le second ferme cette bande, mais sa texture fine a également varié malgré la demande de conservation.",
+      "Une première correction d’horizon a supprimé le mauvais palmier ; une seconde correction repart du premier horizon et retire le palmier du centre droit.",
+      "Les deux fumées restent statiques et plus localisées que dans le master ; les fragments de feuilles du premier plan sont légèrement réinterprétés.",
+      "Les faibles résidus alpha natifs sont conservés ; aucun détourage, recadrage ou recoloriage de PNG de production par script.",
+      "Aucune certification de fidélité canonique 1:1, animation complète ou reproduction des collisions originales.",
+      "Une fine limite périphérique de quelques pixels peut apparaître à l’extrême de parallaxe ; les calques gardent leur cadre sans marge supplémentaire."
+    ],
+    "independent_review": {
+      "path": "docs/qa_v22/galangi_independent_review.json",
+      "sha256": "6cf46fd2e937e6c2bf9b58111090229c74ca7e85b00ffada0bcdbd61bd9803d2",
+      "reviewer": "v22_characters"
+    }
+  }
+}

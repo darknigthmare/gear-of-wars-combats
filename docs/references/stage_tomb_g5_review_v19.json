@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "pass": "V19",
+  "date": "2026-12-14",
+  "subject_id": "stage_tomb_g5",
+  "source_game": "Gears 5 — Operation 6",
+  "source": {
+    "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+    "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+    "source_author": "Adam Bodden — level artist, The Coalition",
+    "source_type": "primary_production_artist_final_game_spectator_screenshot",
+    "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+    "local_path": "/workspace/scratch/75cc2432ca95/references_v19/stages_tomb/adam_bodden_gears5_tomb_007.jpg",
+    "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+    "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "accessed_date": "2026-12-14",
+    "visually_inspected": true,
+    "visual_reference_used": true,
+    "preserved_native_reference": true
+  },
+  "registration_master": {
+    "path": "assets/stages_v10/tomb_gears5_cemetery_master.png",
+    "sha256": "4c47c4d71c0a095cf96eddd9b5e2c86e7043b084a5073342d362ca74eed339b3",
+    "source_edition_verified": true
+  },
+  "status": "six_layer_candidate_reviewed",
+  "actual_generation_calls": 9,
+  "active_pngs": 6,
+  "archived_pngs": 1,
+  "generated_outputs_not_persisted": 2,
+  "refusals": 0,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "source_pixels_modified": false,
+  "layers": [
+    {
+      "layer_id": "stage_tomb_g5_far",
+      "layer_role": "far",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+      "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+      "z": 0,
+      "parallax_x": 0.04,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_tomb_g5_horizon",
+      "layer_role": "horizon",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+      "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+      "z": 1,
+      "parallax_x": 0.15,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_tomb_g5_architecture",
+      "layer_role": "architecture",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+      "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+      "z": 3,
+      "parallax_x": 0.36,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_tomb_g5_mid",
+      "layer_role": "mid",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+      "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+      "z": 4,
+      "parallax_x": 0.65,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_tomb_g5_floor",
+      "layer_role": "floor",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+      "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+      "z": 2,
+      "parallax_x": 0,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "layer_id": "stage_tomb_g5_foreground",
+      "layer_role": "foreground",
+      "asset_path": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+      "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+      "z": 5,
+      "parallax_x": 1.12,
+      "parallax_y": 0,
+      "registration_offset_y": 0,
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "composition_review": {
+    "method": "Canvas render of unchanged native PNGs",
+    "logical_canvas": [
+      1200,
+      675
+    ],
+    "floor_y": 545,
+    "vertical_parallax": false,
+    "layers": [
+      {
+        "role": "far",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/far.png",
+        "sha256": "d3dd27dbeaff3d379ea33493d5a9d9723814555422d90bdd3246eef6b8cef6b4",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "horizon",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/horizon.png",
+        "sha256": "7b9d9ec37f7eaa76056750cea05a39935adf3b1d65d0c6390d1388d88e743771",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "floor",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/floor.png",
+        "sha256": "e4d27deb0f7cdc3b9323517dd75bdb8ff4184d34fbcd98ad5e9ed733cc299fe5",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "architecture",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/architecture.png",
+        "sha256": "d56e10bafd4bc46c1d8e0857ce3766a48c5422e5b8f1c04140b3269abc09ae8f",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "mid",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/mid.png",
+        "sha256": "4604227675538c1dd8ba2027c2a1db523a035674429c79ba073d8f7f4398b32a",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      },
+      {
+        "role": "foreground",
+        "file": "assets/stage_layers_v19/stage_tomb_g5/foreground.png",
+        "sha256": "08eabf80ce9a3fbe7e4b56db3ff6989b1a86925bcc5f7883ba3e57ec87ecf249",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "offset_y": 0
+      }
+    ],
+    "coverage_excludes_far_and_foreground": {
+      "420": {
+        "alpha_min": 1,
+        "pixels_below128": 65,
+        "pixels_below240": 137
+      },
+      "430": {
+        "alpha_min": 1,
+        "pixels_below128": 65,
+        "pixels_below240": 136
+      },
+      "440": {
+        "alpha_min": 248,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "450": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "480": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "500": {
+        "alpha_min": 255,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "520": {
+        "alpha_min": 254,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "530": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "545": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "600": {
+        "alpha_min": 252,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      },
+      "674": {
+        "alpha_min": 251,
+        "pixels_below128": 0,
+        "pixels_below240": 0
+      }
+    },
+    "output": {
+      "file": "tomb_composite.png",
+      "sha256": "0a7d759bfd1faadb5a64786c5a493f327269917c052cc27e847e28e2d01b31fc"
+    },
+    "native_pixels_modified": false,
+    "canonical_fidelity_validated": false
+  },
+  "review_observations": [
+    "Composition inspectée par root : arcade bleue à gauche, portail à droite, roue et arche de lierre uniques ; pas de doublon de monument.",
+    "Le sol étendu soutient les monuments ; aucune marche ni grand obstacle ajouté dans la bande de combat.",
+    "Ciel et arrière-plan plus dramatiques et moins détaillés derrière les grilles que le screenshot ; ce sont des écarts conservés, non une validation1:1."
+  ],
+  "limits": [
+    "Le master V10 adapte la vue spectateur inclinée en scène latérale ; distances, perspective et collisions ne sont pas une géométrie 1:1.",
+    "Les détails de sculpture, lierre, nuages, tracé des branches et surfaces cachées restent des reconstructions candidates.",
+    "Le fond vert visible derrière les grandes ouvertures ne reconstitue pas entièrement le jardin au-delà du portail.",
+    "Les PNG sont conservés sans retouche ; quelques franges de faible alpha existent aux branches et aux feuilles.",
+    "Le sol prolongé commence vers y432 logique, au lieu de la cible420 ; la couverture complète mesurée est atteinte dès y440 et reste continue au sol physique545.",
+    "La source de départ et la décomposition n’établissent aucune animation ni conformité canonique certifiée."
+  ],
+  "runtime_review": "docs/qa_v19/runtime_visual_review.json",
+  "native_save_incident": {
+    "affected_calls": [
+      "tomb_architecture_1",
+      "tomb_mid_1"
+    ],
+    "cause": "workspace full; two zero-byte native output files observed",
+    "resolution": "Freed reproducible files and deduplicated byte-identical copies; repeated the same two generation requests and verified valid complete PNGs.",
+    "lost_outputs_counted_as_deliverables": false
+  },
+  "independent_review": "docs/qa_v19/tomb_independent_review.json"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "prescott",
+  "subject_id": "prescott",
+  "character_id": "prescott",
+  "name": "Armored Prescott",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "target_variant": "Operation6 Drop2 Armored Prescott, not G3 Chairman coat",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v22.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "sources": [
+    {
+      "file_name": "gow5db_prescott.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v21/gow5db_prescott.jpg",
+      "bytes": 218380,
+      "sha256": "a919df733752444880374459f1854b7eae6c39e5e0a5301a79445afa955084aa",
+      "dimensions": [
+        633,
+        972
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/prescott.jpg",
+      "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_author": "GearsOfWarDatabases; community screenshot of the Gears5 game menu",
+      "source_type": "secondary_game_menu_screenshot",
+      "view": "Head through knees/upper shins; footwear cropped",
+      "complete_body_including_feet": false,
+      "qualification": "New game screenshot; no missing feet resolved",
+      "repository_path": "production/reference_inputs/v21/gow5db_prescott.jpg",
+      "reused_visual_evidence": true,
+      "repository_source_sha256_verified": true,
+      "visually_reinspected_in_pass": "V22"
+    },
+    {
+      "file_name": "prescott_g5_artist_rigging.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v21/prescott_g5_artist_rigging.jpg",
+      "bytes": 406471,
+      "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "source_type": "primary_production_rigging_showcase",
+      "view": "1920x1080 gameplay-like render, profile head and torso with Longshot; lower legs outside frame",
+      "complete_body_including_feet": false,
+      "url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+      "repository_path": "production/reference_inputs/v21/prescott_g5_artist_rigging.jpg",
+      "reused_visual_evidence": true,
+      "repository_source_sha256_verified": true,
+      "visually_reinspected_in_pass": "V22",
+      "source_page": "https://secam_station.artstation.com/projects/q9ydPz",
+      "source_author": "Sebastien Camrrubi / The Coalition"
+    },
+    {
+      "file_name": "prescott_g5_official_reveal.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v21/prescott_g5_official_reveal.jpg",
+      "bytes": 67193,
+      "sha256": "92f72bc9d3b93e5d5ff6a3ae34318c106bbfe775d33cd5392db718ed451b8b51",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "source_type": "primary_publisher_reveal",
+      "view": "1024x576 version of same composition as the artist rigging still; not a new angle",
+      "complete_body_including_feet": false,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg",
+      "repository_path": "production/reference_inputs/v21/prescott_g5_official_reveal.jpg",
+      "reused_visual_evidence": true,
+      "repository_source_sha256_verified": true,
+      "visually_reinspected_in_pass": "V22",
+      "source_page": "https://store.steampowered.com/news/posts/?appids=1097840&feed=steam_community_announcements",
+      "source_author": "The Coalition / Xbox Game Studios"
+    },
+    {
+      "file_name": "prescott_storyboard_level2_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v22/characters/prescott_storyboard_level2_M0.jpg",
+      "bytes": 48897,
+      "sha256": "731f2d27c1d9bb530d7ae769c5b21ebc174c7d9eeb2d5bc231fba60e1160e5d0",
+      "dimensions": [
+        800,
+        450
+      ],
+      "mode": "RGB",
+      "format": "JPEG",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "source_pixels_modified": false,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "repository_path": "production/reference_inputs/v22/prescott_g5_gameplay_storyboard_m0.jpg",
+      "url": "https://i.ytimg.com/sb/4gIN-wvXwxU/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCJ3I2IMG&sigh=rs$AOn4CLD0mHS68Ll5xCoJlE0GY-YQK5qaGQ",
+      "source_page": "https://www.youtube.com/watch?v=4gIN-wvXwxU",
+      "source_author": "GOWSeriesVideos, gameplay showcase linked by Sebastien Camrrubi in his production portfolio",
+      "source_type": "secondary_gameplay_public_storyboard_linked_by_production_artist",
+      "view": "5x5 public native storyboard,160x90 tiles,10-second interval, first sheet; small team lineup around10s and rear gameplay views",
+      "complete_body_including_feet": false,
+      "reused_visual_evidence": false,
+      "repository_source_sha256_verified": true,
+      "qualification": "Exact G5 Armored Prescott showcase, but individual character and boot shapes are too small to establish footwear detail. Not passed to image generation."
+    }
+  ],
+  "reference_inputs": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "historical_generation_refusal_retried": false,
+  "reference_limitations": [
+    "Complete lower legs and both boots remain insufficiently observed at useful resolution.",
+    "The new public storyboard contains only160x90-pixel tiles. It documents the existence of additional views, but does not close the footwear reference gap.",
+    "The browser page loaded with controls but the video remained black with no decoded frame; no screenshot of the model was obtained.",
+    "A normal public video section download reached the media server and received HTTP403. No cookies, credentials, proxy changes, manual client override or disabled TLS verification were used.",
+    "The unseen back is not itself a blocker for a planned front static pose. No G3 or Tactics footwear is substituted for the exact G5 variant."
+  ],
+  "new_evidence": [
+    "New publicly exposed native storyboard from the exact Gears5 Armored Prescott showcase; lower-body information remains too small.",
+    "Live YouTube page and public metadata identify the1326-second GOWSeriesVideos showcase linked by the production rigger."
+  ],
+  "previous_attempt": {
+    "pass": "V21",
+    "record_path": "data/generation_v21/prescott_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "notes": [
+    "No generation call for Prescott in V22.",
+    "Research continues from exact edition-specific references without claiming that unseen boots were resolved.",
+    "The existing V21 sources were reinspected from preserved repository files; none were overwritten."
+  ],
+  "research_leads_v22": [
+    {
+      "url": "https://secam_station.artstation.com/projects/q9ydPz",
+      "result": "Search service page accessible, confirms production rigger and links showcase. Ordinary urllib/curl local retrieval ends in TLS EOF; no certificate verification disabled.",
+      "web_ref": "turn984035144view0"
+    },
+    {
+      "url": "https://www.artstation.com/projects/q9ydPz.json",
+      "result": "HTTP403; no alternate API bypass attempted."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4gIN-wvXwxU",
+      "result": "Public page fetch returnedplayabilityStatus OK; native storyboardM0 fetched and inspected. Browser player remained without decoded image; public clip download failed at media HTTP403. No source pixels from a high-resolution fullbody clip obtained.",
+      "web_ref": "turn175735862youtube24"
+    }
+  ],
+  "reference_availability": "partial_views_lower_legs_not_confirmed",
+  "source_urls": [
+    "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+    "https://secam_station.artstation.com/projects/q9ydPz",
+    "https://store.steampowered.com/news/posts/?appids=1097840&feed=steam_community_announcements",
+    "https://www.youtube.com/watch?v=4gIN-wvXwxU"
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "reason_no_image": "Exact boots are not readable in the newly obtained views.",
+    "fidelity_1to1_certified": false,
+    "production_ready": false
+  }
+}

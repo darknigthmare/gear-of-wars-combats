@@ -1,0 +1,757 @@
+{
+  "schema_version": 1,
+  "pass_name": "V19",
+  "review_date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "status": "bounded_costume_production_and_reference_gap_review_complete",
+  "scope": "Reprise contrôlée de trois costumes à références complètes inspectées ; recherche ciblée de cinq costumes sous-documentés. Deux candidats statiques conservés, une révision de cadrage archivée, un refus. Aucun changement de catalogue ou de prototype par cet agent.",
+  "baseline_report": {
+    "path": "docs/references/remaining_costumes_review_v18.json",
+    "sha256": "b77f1f8147826ef1fbd6185ca56e2f335368304ca8e6da5c0195e4949ee94a78"
+  },
+  "generation_attempts_by_this_agent": 4,
+  "generated_images_by_this_agent": 3,
+  "selected_images_by_this_agent": 2,
+  "archived_images_by_this_agent": 1,
+  "generator_refusals_by_this_agent": 1,
+  "items": [
+    {
+      "id": "dom_skin_03",
+      "source_game": "Gears of War 2 (2008) — Xbox 360",
+      "baseline_status": "complete_exact_original_model_preview_recovered",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Dans la capture Gears 2, Dom est à DROITE; Marcus bandana au premier plan à gauche est exclu.",
+        "Dom : cheveux noirs courts, barbe courte/bouc; col et cuirasse COG gris métal, point bleu rond à son épaule gauche; manches courtes, bras charnus, pantalon clair visible par fragments.",
+        "Modele original complet : cuirasse gris metal compacte avec deux petits voyants bleus superieurs, bras en manches courtes laissant biceps nus, longs gantelets a stries.",
+        "Ceinture lourde et panneaux protecteurs courts autour des hanches, pantalon clair gris-beige, grandes genouilleres grises avec motifs en arceaux, bottes brun ocre usees avec semelles epaisses.",
+        "Dos : blocs de cuirasse et sangles horizontales, petit panneau de tissu clair entre hanches, deux sangles transversales par jambes au-dessus des bottes."
+      ],
+      "unresolved": [
+        "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+        "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+        "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+        "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee.",
+        "Candidat généré uniquement à partir de ces sources : le petit aperçu ne permet pas de confirmer tous les rivets, coutures, textures, attaches, détails faciaux ou mains à la résolution de sortie.",
+        "Un angle trois-quarts avant droite seulement ; aucun dos généré ni animation contrôlée.",
+        "Marges alpha≥128 haut6,8% et bas7,0%, inférieures à la demande de10% ; cheveux, doigts et deux semelles restent visibles et ne sont pas coupés.",
+        "Alpha réel avec67,3% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), traces de faible alpha hors silhouette et quelques pixels de bord. Aucun nettoyage par script effectué."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png"
+      ],
+      "inherited_references_reinspected_in_v19": true,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [],
+      "v19_status": "generated_reference_pending_validation",
+      "generation_attempt_count_this_pass": 1,
+      "generation_record": "data/generation_v19/dom_skin_03_record.json",
+      "sources": [
+        {
+          "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+          "source_type": "secondary_original_extracted_game_model_preview",
+          "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/dom_g2_preview.png",
+          "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            750,
+            650
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/dom_g2_preview.png",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        },
+        {
+          "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+          "source_type": "secondary_press_actual_game_comparison",
+          "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/dom_skin_03_partial_v16.jpg",
+          "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            768,
+            432
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v17/dom_skin_03_partial_v16.jpg",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        },
+        {
+          "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+          "source_type": "secondary_player_capture_of_original_final_game",
+          "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+          "source_timestamp_seconds": 138,
+          "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t138.png",
+          "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            640,
+            360
+          ],
+          "format": "PNG",
+          "repository_path": "production/reference_inputs/v17/anya_dom_g2_intro_t138.png",
+          "preserved_native_reference": true,
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut."
+        }
+      ],
+      "asset_path": "assets/costumes_v19/dom_skin_03.png",
+      "selected_output_sha256": "41f797e02b8777d6749478979fc506df763253275283572ace5b004a336f345b",
+      "historical_last_generation_attempt": {
+        "record": "data/generation_v17/dom_skin_03_record.json",
+        "record_sha256": "c2b90727c1d6389e048bb2483727507a8148f98fd4357585ec492d7e0b51b947",
+        "status": "blocked_generator_refusal",
+        "generation_attempt_count": 1,
+        "refused_steps": [
+          {
+            "status": "refused",
+            "blocking_error": {
+              "code": "moderation_blocked",
+              "stage": "output",
+              "request_id": "5a904b92-e594-4721-89a4-4022390e75c8",
+              "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 5a904b92-e594-4721-89a4-4022390e75c8.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+            }
+          }
+        ]
+      },
+      "blocking_error": null,
+      "qa": {
+        "reference_review_completed": true,
+        "reference_visually_inspected": true,
+        "output_visually_inspected": true,
+        "reviewer": "v19_costumes production agent",
+        "independent_review_required": true,
+        "canonical_fidelity_validated": false,
+        "production_ready": false,
+        "full_body_visible": true,
+        "both_boot_soles_visible": true,
+        "transparent_alpha_present": true,
+        "visual_observations": [
+          "Un seul Dom adulte aux cheveux courts noirs, barbe courte et carrure large, en cuirasse grise usée avec symbole COG central et petits points bleus.",
+          "Bras supérieurs exposés, longs gantelets foncés, ceinture lourde et panneaux courts de hanche, pantalon gris-beige, genouillères concentriques et bottes ocre conformes aux grandes masses du modèle source.",
+          "Tête, deux mains vides, jambes et deux semelles entièrement visibles ; pose statique orientée vers la droite.",
+          "Les grandes masses du costume Gears2 sont présentes ; la petite résolution des sources ne permet pas de valider la reconstruction fine."
+        ],
+        "native_byte_copy_verified": true,
+        "remaining_checks": [
+          "Source secondaire de modele extrait, identification precise et correspondance SHA historique, mais pas une certification editeur de la reconstruction generee.",
+          "Apercu750x650 contenant deux petits personnages (~275px de hauteur chacun) : details tres fins de visage, sangles, coutures et materiaux limites par resolution.",
+          "La capture reelle du jeu confirme visage et haut du costume ; des differences d eclairage entre preview et jeu sont normales et ne prouvent pas de variante.",
+          "Dessous des semelles et angles lateraux tres fins non vus; aucune animation complete verifiee.",
+          "Candidat généré uniquement à partir de ces sources : le petit aperçu ne permet pas de confirmer tous les rivets, coutures, textures, attaches, détails faciaux ou mains à la résolution de sortie.",
+          "Un angle trois-quarts avant droite seulement ; aucun dos généré ni animation contrôlée.",
+          "Marges alpha≥128 haut6,8% et bas7,0%, inférieures à la demande de10% ; cheveux, doigts et deux semelles restent visibles et ne sont pas coupés.",
+          "Alpha réel avec67,3% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), traces de faible alpha hors silhouette et quelques pixels de bord. Aucun nettoyage par script effectué."
+        ]
+      }
+    },
+    {
+      "id": "cole_skin_01",
+      "source_game": "Gears of War: Judgment (2013) — Xbox 360",
+      "baseline_status": "complete_primary_plus_promotional_reference_ready",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Cole jeune Judgment, cheveux très courts, visage sans barbe et peau brune.",
+        "Cuirasse sans manches gris-bleu à deux disques pectoraux, grosse boucle de ceinture circulaire/octogonale.",
+        "Protections asymétriques aux bras, pantalon clair et panneaux de cuisse sombres, genoux ronds, bottes blindées hautes.",
+        "Menu original Xbox 360 Rick Nath confirme l’édition; ne pas mélanger Kilo Squad Gears 5."
+      ],
+      "unresolved": [
+        "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+        "Visage et petits détails limités par résolution et lumière sombre.",
+        "Le visage, les microdétails de cuir et la géométrie des petites attaches sont des approximations génératives à vérifier ; aucune correspondance exacte 1:1 certifiée.",
+        "Vue frontale trois-quarts à droite seulement ; aucun dos généré ni angle opposé contrôlé.",
+        "Correction de cadrage native retenue : silhouette alpha≥128 de y174 à y1404, marges haut11,3% et bas8,6%. Les petits détails de surface peuvent varier par rapport au premier PNG.",
+        "Alpha réel avec73,5% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), quelques résidus de faible alpha hors silhouette. Le RGB de fond conservé sous alpha0 ne constitue pas un fond opaque."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg"
+      ],
+      "inherited_references_reinspected_in_v19": true,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [],
+      "v19_status": "generated_reference_pending_validation",
+      "generation_attempt_count_this_pass": 2,
+      "generation_record": "data/generation_v19/cole_skin_01_record.json",
+      "sources": [
+        {
+          "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+          "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+          "source_type": "first_party_ui_artist_original_game_capture",
+          "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_0.jpg",
+          "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1400,
+            784
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+          "repository_path": "production/reference_inputs/v19/cole_skin_01_0.jpg",
+          "preserved_native_reference": true
+        },
+        {
+          "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+          "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+          "source_type": "secondary_original_promotional_render_rehosted",
+          "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/cole_skin_01_1.jpg",
+          "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1280,
+            1024
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+          "repository_path": "production/reference_inputs/v19/cole_skin_01_1.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "asset_path": "assets/costumes_v19/cole_skin_01.png",
+      "selected_output_sha256": "185c3ad784e732a1df485b46fd7c88067b1fb21e221c713f796d43a91e9f71df",
+      "historical_last_generation_attempt": {
+        "record": "data/generation_v16/cole_skin_01_record.json",
+        "record_sha256": "6ee6889c5bceb6b7c18af35f6d0b3baad872b366cda697a55e90477fec0838ed",
+        "status": "blocked_generator_refusal",
+        "generation_attempt_count": 1,
+        "refused_steps": [
+          {
+            "status": "refused",
+            "blocking_error": {
+              "code": "moderation_blocked",
+              "stage": "output",
+              "categories": [
+                "other"
+              ],
+              "request_id": "99d6a3ac-9320-4890-85d2-c2c5d7660e3a",
+              "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 99d6a3ac-9320-4890-85d2-c2c5d7660e3a.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+            }
+          }
+        ]
+      },
+      "blocking_error": null,
+      "qa": {
+        "reference_review_completed": true,
+        "reference_visually_inspected": true,
+        "output_visually_inspected": true,
+        "reviewer": "v19_costumes production agent",
+        "independent_review_required": true,
+        "canonical_fidelity_validated": false,
+        "production_ready": false,
+        "full_body_visible": true,
+        "both_boot_soles_visible": true,
+        "transparent_alpha_present": true,
+        "visual_observations": [
+          "Un seul Cole, jeune visage sans barbe, cheveux courts noirs et proportions musclées ; tête, mains et deux bottes intégralement visibles.",
+          "Cuirasse Judgment à deux disques pectoraux noirs, petits éclairages bleus, pantalon clair, grandes genouillères et jambières bleutées présents.",
+          "Vue générale vers la droite, mains vides ; pas de texte, menu, arme ni décor dans le canal alpha.",
+          "Révision retenue pour le cadrage : pose, gros éléments et placement gauche/droite du PNG initial conservés visuellement, sans miroir visible."
+        ],
+        "native_byte_copy_verified": true,
+        "remaining_checks": [
+          "Le rendu promo touche le bord du pied droit; la capture UI complète cette silhouette.",
+          "Visage et petits détails limités par résolution et lumière sombre.",
+          "Le visage, les microdétails de cuir et la géométrie des petites attaches sont des approximations génératives à vérifier ; aucune correspondance exacte 1:1 certifiée.",
+          "Vue frontale trois-quarts à droite seulement ; aucun dos généré ni angle opposé contrôlé.",
+          "Correction de cadrage native retenue : silhouette alpha≥128 de y174 à y1404, marges haut11,3% et bas8,6%. Les petits détails de surface peuvent varier par rapport au premier PNG.",
+          "Alpha réel avec73,5% de pixels totalement transparents ; intérieur proche de l’opacité (max254/255), quelques résidus de faible alpha hors silhouette. Le RGB de fond conservé sous alpha0 ne constitue pas un fond opaque."
+        ]
+      }
+    },
+    {
+      "id": "kait_skin_03",
+      "source_game": "Gears 5",
+      "baseline_status": "complete_primary_reference_ready",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Tatouage géométrique au bras anatomique gauche.",
+        "Holster à la cuisse anatomique droite.",
+        "Lunettes rondes, foulard sable, cheveux noirs attachés avec lien rouge.",
+        "Torse sans manches, cuirasse gris argent avec anneaux bleus, dos bleu ventilé, pantalon brun et longues bottes à boucles."
+      ],
+      "unresolved": [
+        "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg"
+      ],
+      "inherited_references_reinspected_in_v19": true,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [],
+      "v19_status": "blocked_generator_refusal",
+      "generation_attempt_count_this_pass": 1,
+      "generation_record": "data/generation_v19/kait_skin_03_record.json",
+      "sources": [
+        {
+          "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+          "source_type": "first_party_art_director_production_turnaround",
+          "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+          "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1077
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V19",
+          "visual_inspection_date": "2026-12-14",
+          "visual_review_scope_v19": "Planche primaire de production Desert Kait Gears 5, trois vues complètes réinspectées V19.",
+          "repository_path": "production/reference_inputs/v19/kait_skin_03_0.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "asset_path": null,
+      "selected_output_sha256": null,
+      "historical_last_generation_attempt": {
+        "record": "data/generation_v16/kait_skin_03_record.json",
+        "record_sha256": "2a5c20bd64480cf8f6b5d56f2f0ae1b109fcfd6d80132f30d6e083cd3c016cd5",
+        "status": "blocked_generator_refusal",
+        "generation_attempt_count": 1,
+        "refused_steps": [
+          {
+            "status": "refused",
+            "blocking_error": {
+              "code": "moderation_blocked",
+              "stage": "output",
+              "categories": [
+                "other"
+              ],
+              "request_id": "1f4c018c-022d-4421-a146-0068e5434d72",
+              "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1f4c018c-022d-4421-a146-0068e5434d72.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+            }
+          }
+        ]
+      },
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "other"
+        ],
+        "request_id": "1732a049-5f40-4a7a-af31-49a967a38d36",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1732a049-5f40-4a7a-af31-49a967a38d36.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      },
+      "qa": {
+        "reference_review_completed": true,
+        "reference_visually_inspected": true,
+        "output_visually_inspected": false,
+        "remaining_checks": [
+          "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+        ]
+      }
+    },
+    {
+      "id": "baird_skin_02",
+      "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+      "baseline_status": "complete_prerelease_candidate_reference",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Baird = homme blond à l’extrême GAUCHE, lunettes bleues sur le front; autres hommes exclus.",
+        "Corps entier en armure sombre originale, pantalon/plaques/bottes lourdes; palette discrète, lumière sombre et rifle masquant une partie du bras."
+      ],
+      "unresolved": [
+        "Capture de prépublication juin2006; non preuve de chaque détail final.",
+        "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+        "Arme/ombre cachent certains volumes, bras, coutures et bottes."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg"
+      ],
+      "inherited_references_reinspected_in_v19": false,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [
+        {
+          "id": "baird_skin_02",
+          "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+          "download_url": "https://models.spriters-resource.com/media/assets/299/302625.zip?updated=1755500901",
+          "source_type": "secondary_extracted_original_xbox360_game_model_listing",
+          "result": "Catalogue web du modèle final original identifié et liste des fichiers lisible ; téléchargement local de la page et du zip HTTP403. Navigateur arrêté sur vérification Cloudflare puis rendu de page planté. Aucun modèle ou aperçu téléchargé ni visuellement inspecté.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "baird_skin_02",
+          "page_url": "https://models.spriters-resource.com/pc_computer/gearsofwar/asset/290790/",
+          "result": "Piste d’aperçu PC2007 trouvée en recherche ; exclue comme preuve exacte Xbox3602006. Non téléchargée et non inspectée.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "baird_skin_02",
+          "page_url": "https://stevivor.com/news/screenshots-gears-4s-protagonists-ultimate-editions-baird/",
+          "result": "Article ouvert : Ultimate Edition2015, édition différente. Exclu des références de costume2006.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        }
+      ],
+      "v19_status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "sources": [],
+      "asset_path": null,
+      "research_conclusion": "Recherche V19 effectuée ; aucune nouvelle image de l’édition exacte ne résout les zones manquantes. Aucun appel de génération et aucun remplacement par une autre édition."
+    },
+    {
+      "id": "theron_skin_01",
+      "source_game": "Gears of War (2006)",
+      "baseline_status": "source_unavailable_exact_edition_unresolved",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Theron Guard 2006 standard: éviter casque ouvert à haute crête du candidat archivé V15."
+      ],
+      "unresolved": [
+        "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+        "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+        "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+        "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé."
+      ],
+      "inherited_reference_paths": [],
+      "inherited_references_reinspected_in_v19": false,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": false,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [
+        {
+          "id": "theron_skin_01",
+          "page_url": null,
+          "result": "Recherche sans nouveau modèle final original qualifiant. Figurines, fichiers de cosplay, modèles d’impression et ports Gears3/Judgment ne valident pas le costume2006. La planche PalaceGuardGears2 reste exclue.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        }
+      ],
+      "v19_status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "sources": [],
+      "asset_path": null,
+      "research_conclusion": "Recherche V19 effectuée ; aucune nouvelle image de l’édition exacte ne résout les zones manquantes. Aucun appel de génération et aucun remplacement par une autre édition."
+    },
+    {
+      "id": "theron_skin_02",
+      "source_game": "Gears Tactics",
+      "baseline_status": "partial_exact_edition_candidate_reference",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Le rendu officiel Tactics montre un Theron SANS CASQUE, tête nue grise ridée, dents longues et mâchoire large.",
+        "Très grand col en V rouge sombre à lamelles métalliques, épaulières triangulaires rouge/argent, multitude de boucles horizontales, poignets protégés et grands poings gris; ceinture/jupe blindée à chevrons."
+      ],
+      "unresolved": [
+        "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+        "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+        "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/theron_skin_02_partial_v16.png"
+      ],
+      "inherited_references_reinspected_in_v19": false,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [
+        {
+          "id": "theron_skin_02",
+          "page_url": "https://www.gearsofwar.com/en-nz/news/dev-blog-enemies/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+          "result": "Page primaire Tactics du22avril2020 retrouvée ; le même rendu partiel était déjà conservé enV16. Pas de nouvelle vue complète des pieds.",
+          "image_visually_inspected_in_v19": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "theron_skin_02",
+          "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+          "candidate_timestamp_seconds": [
+            170,
+            184
+          ],
+          "result": "Vidéo déjà citée comme pisteV17. Essai navigateur V19 : lecteur noir readyState0/videoWidth0, rechargement sans frame observée. Aucune capture produite.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "theron_skin_02",
+          "page_url": "https://simonharvey.artstation.com/projects/VdANe8",
+          "result": "Crédit primaire de cinématiques Tactics retrouvé ; images non récupérées (requête locale403), aucune nouvelle vue inspectée.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        }
+      ],
+      "v19_status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "sources": [],
+      "asset_path": null,
+      "research_conclusion": "Recherche V19 effectuée ; aucune nouvelle image de l’édition exacte ne résout les zones manquantes. Aucun appel de génération et aucun remplacement par une autre édition."
+    },
+    {
+      "id": "gabe_skin_02",
+      "source_game": "Gears 5 — multijoueur Operation 5",
+      "baseline_status": "partial_launch_revision_candidate_reference",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "ArmoredGabe du visuel officiel Gears5 d’octobre2020, à GAUCHE des boîtes des jeux.",
+        "Cheveux foncés courts avec mèche haute centrale, visage large; armure bleu-gris et argent, grandes plaques épaules et plastron à disques, tubes/cadre au col, bandes bleues, manches courtes."
+      ],
+      "unresolved": [
+        "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+        "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/gabe_skin_02_partial_v16.jpg"
+      ],
+      "inherited_references_reinspected_in_v19": false,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [
+        {
+          "id": "gabe_skin_02",
+          "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+          "result": "Annonce primaire de lancement du12octobre2020 confirmée. Source déjà connue, haut du corps seulement ; pas de nouvelle couverture des pieds.",
+          "image_visually_inspected_in_v19": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "gabe_skin_02",
+          "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+          "result": "Annonce officielle de correctif février2021 confirmant amélioration du modèle ; version finale après correctif toujours non documentée en pied.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        },
+        {
+          "id": "gabe_skin_02",
+          "page_url": "https://www.artstation.com/artwork/YezN5K",
+          "result": "Piste primaire Gears5 Classes Screen Design. Web retourne coque de connexion ; navigateur charge titre/navigation sans image de costume exploitable. Aucun asset récupéré ou visuellement vérifié.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        }
+      ],
+      "v19_status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "sources": [],
+      "asset_path": null,
+      "research_conclusion": "Recherche V19 effectuée ; aucune nouvelle image de l’édition exacte ne résout les zones manquantes. Aucun appel de génération et aucun remplacement par une autre édition."
+    },
+    {
+      "id": "anya_skin_01",
+      "source_game": "Gears of War 2",
+      "baseline_status": "partial_exact_edition_candidate_reference",
+      "review_pass": "V19",
+      "review_date": "2026-12-14",
+      "visual_invariants": [
+        "Anya est la femme au centre-gauche, Marcus à droite exclu.",
+        "Cheveux blonds attachés avec mèches frontales; uniforme ajusté gris taupe, col haut fermé, fermeture asymétrique incurvée, petites épaulettes noires, manches trois-quarts et avant-bras sombres.",
+        "Les images reelles Gears2 confirment le tissu gris-taupe a fines cotes, fermeture frontale incurvee, col droit, epaulettes sombres, manches courtes de veste et longs avant-bras/gants noirs, large ceinture noire.",
+        "Cheveux blond fonce attaches en chignon compact ; badge COG circulaire blanc/bleute sur l epaule puis insigne anguleux dessous ; haut du dos gris uniforme."
+      ],
+      "unresolved": [
+        "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+        "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+        "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+        "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+        "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales."
+      ],
+      "inherited_reference_paths": [
+        "/workspace/scratch/75cc2432ca95/references_v16/costumes/anya_skin_01_partial_v16.jpg",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t136.png",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t152.png",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_dom_g2_intro_t160.png",
+        "/workspace/scratch/75cc2432ca95/references_v17/costumes/anya_g2_intro_tail_t0.png"
+      ],
+      "inherited_references_reinspected_in_v19": false,
+      "v19_new_visual_evidence": [],
+      "reference_ready_for_review": true,
+      "canonical_fidelity_validated": false,
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "research_leads": [
+        {
+          "id": "anya_skin_01",
+          "page_url": "https://open.video/%40jasonsvideogamessource-com/v/gears-of-war-2-1-2-desperation-anya-a-lead-on-jane-doe-dom-hospital-tai-introduction-cutscene-2",
+          "result": "Piste de vidéo trouvée en recherche seulement, sans ouverture ni frame inspectée. Ne confirme pas les chaussures ou jambes.",
+          "image_visually_inspected": false,
+          "new_qualifying_visual_evidence": false
+        }
+      ],
+      "v19_status": "reference_research_pending",
+      "generation_attempt_count_this_pass": 0,
+      "sources": [],
+      "asset_path": null,
+      "research_conclusion": "Recherche V19 effectuée ; aucune nouvelle image de l’édition exacte ne résout les zones manquantes. Aucun appel de génération et aucun remplacement par une autre édition."
+    }
+  ],
+  "research_leads": [
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+      "download_url": "https://models.spriters-resource.com/media/assets/299/302625.zip?updated=1755500901",
+      "source_type": "secondary_extracted_original_xbox360_game_model_listing",
+      "result": "Catalogue web du modèle final original identifié et liste des fichiers lisible ; téléchargement local de la page et du zip HTTP403. Navigateur arrêté sur vérification Cloudflare puis rendu de page planté. Aucun modèle ou aperçu téléchargé ni visuellement inspecté.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://models.spriters-resource.com/pc_computer/gearsofwar/asset/290790/",
+      "result": "Piste d’aperçu PC2007 trouvée en recherche ; exclue comme preuve exacte Xbox3602006. Non téléchargée et non inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://stevivor.com/news/screenshots-gears-4s-protagonists-ultimate-editions-baird/",
+      "result": "Article ouvert : Ultimate Edition2015, édition différente. Exclu des références de costume2006.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-nz/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "result": "Page primaire Tactics du22avril2020 retrouvée ; le même rendu partiel était déjà conservé enV16. Pas de nouvelle vue complète des pieds.",
+      "image_visually_inspected_in_v19": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+      "candidate_timestamp_seconds": [
+        170,
+        184
+      ],
+      "result": "Vidéo déjà citée comme pisteV17. Essai navigateur V19 : lecteur noir readyState0/videoWidth0, rechargement sans frame observée. Aucune capture produite.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://simonharvey.artstation.com/projects/VdANe8",
+      "result": "Crédit primaire de cinématiques Tactics retrouvé ; images non récupérées (requête locale403), aucune nouvelle vue inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_01",
+      "page_url": null,
+      "result": "Recherche sans nouveau modèle final original qualifiant. Figurines, fichiers de cosplay, modèles d’impression et ports Gears3/Judgment ne valident pas le costume2006. La planche PalaceGuardGears2 reste exclue.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://www.gearsofwar.com/en-us/news/gabe-diaz-in-gears-5/",
+      "result": "Annonce primaire de lancement du12octobre2020 confirmée. Source déjà connue, haut du corps seulement ; pas de nouvelle couverture des pieds.",
+      "image_visually_inspected_in_v19": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://store.steampowered.com/news/posts/?appids=1097840&enddate=1615235906&feed=steam_community_announcements",
+      "result": "Annonce officielle de correctif février2021 confirmant amélioration du modèle ; version finale après correctif toujours non documentée en pied.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://www.artstation.com/artwork/YezN5K",
+      "result": "Piste primaire Gears5 Classes Screen Design. Web retourne coque de connexion ; navigateur charge titre/navigation sans image de costume exploitable. Aucun asset récupéré ou visuellement vérifié.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://open.video/%40jasonsvideogamessource-com/v/gears-of-war-2-1-2-desperation-anya-a-lead-on-jane-doe-dom-hospital-tai-introduction-cutscene-2",
+      "result": "Piste de vidéo trouvée en recherche seulement, sans ouverture ni frame inspectée. Ne confirme pas les chaussures ou jambes.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "summary": {
+    "selected_costumes": [
+      "cole_skin_01",
+      "dom_skin_03"
+    ],
+    "refused_costumes": [
+      "kait_skin_03"
+    ],
+    "costumes_without_new_qualifying_evidence": [
+      "baird_skin_02",
+      "theron_skin_01",
+      "theron_skin_02",
+      "gabe_skin_02",
+      "anya_skin_01"
+    ],
+    "new_visual_source_files_downloaded_by_this_agent": 0,
+    "existing_visual_source_files_reinspected": 6,
+    "native_pngs_preserved_without_programmatic_editing": 3,
+    "active_animation_sets_produced": 0,
+    "catalog_corrections_required": [
+      "Cole doit rester identifié comme modèle original Xbox360 Judgment2013, pas Kilo Squad Gears5.",
+      "Dom doit rester identifié comme costume original Xbox360 Gears22008, avec réserve de résolution de l’aperçu extrait.",
+      "Kait DesertGears5 conserve un refus V19 distinct de ses refus V16 ; pas de PNG pour cette variante.",
+      "L’archive Cole initial ne doit pas compter comme costume actif.",
+      "Baird2006 reste provisoire de prépublication ; GabeG5 reste non vérifié après le correctif de février2021 ; aucun changement d’édition pour combler les lacunes."
+    ]
+  },
+  "source_snapshot_manifest": "production/reference_inputs/v19/manifest.json",
+  "independent_review": "docs/qa_v19/costumes_independent_review.json"
+}

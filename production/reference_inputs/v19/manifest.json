@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "pass": "V19",
+  "date": "2026-12-14",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "native_reference_files": 14,
+  "reused_previous_pass_reference_files": 3,
+  "reference_files": [
+    {
+      "page_url": "https://abodden.artstation.com/projects/q9VOrP",
+      "image_url": "https://cdna.artstation.com/p/assets/images/images/037/854/040/large/adam-bodden-gears5-tomb-007.jpg?1621491079",
+      "source_author": "Adam Bodden — level artist, The Coalition",
+      "source_type": "primary_production_artist_final_game_spectator_screenshot",
+      "scope": "Tomb, Gears 5 Operation 6, same screenshot 007 used by the V10 registration master.",
+      "repository_path": "production/reference_inputs/v19/adam_bodden_gears5_tomb_007.jpg",
+      "sha256": "401fce45e62155a1c2d38c2d3ad509b2ebf2a3e517ff029499b94a99d6eea874",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "bytes": 691303,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "page_url": "https://www.behance.net/gallery/12788173/Gears-of-War-Judgment",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_opt_1/e2109512788173.5e59381303df1.jpg",
+      "source_type": "first_party_ui_artist_original_game_capture",
+      "scope": "Écran de sélection Augustus Cole (Judgment), modèle entier, publié par Rick Nath, concepteur UI pour PCF/Epic. Portfolio publié décembre 2013 ; édition Xbox 360 explicite.",
+      "sha256": "6b334c134d42024f1b796d5c8b32870d61b810c9e05fd62d11f1cbc2f49882a4",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1400,
+        784
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_0.jpg",
+      "preserved_native_reference": true,
+      "bytes": 173787,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "page_url": "https://betoarce.blogspot.com/2013/03/gears-of-war-judgement-kilo-squad.html",
+      "image_url": "https://1.bp.blogspot.com/-yCLd6HqUgM8/UUixiF9wPII/AAAAAAAAdWM/xOuP6-1taLE/s1600/gears_judgement_CTrain_WP.jpg",
+      "source_type": "secondary_original_promotional_render_rehosted",
+      "scope": "Rendu promotionnel Cole Judgment entier, publication mars 2013 antérieure à Gears 5 ; silhouette conforme à la capture primaire du menu original.",
+      "sha256": "0f2312ab48f170f0777cb421687d37f657791943dbf34af3d87e5e623cc30cf6",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1280,
+        1024
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Deux références Judgment original, réinspectées visuellement V19 : modèle complet du menu Xbox 360 puis rendu promotionnel 2013.",
+      "repository_path": "production/reference_inputs/v19/cole_skin_01_1.jpg",
+      "preserved_native_reference": true,
+      "bytes": 584710,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "gary_g4_teaser_2p2s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 2.2,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "0ccc6f527206cef7a9b04bfc00b07a03838ad4a9aab8f2ae8c05352061710188",
+      "bytes": 849724,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Gary at a distance during Gears 4 teaser gameplay, 2.2s",
+      "visible_parts": [
+        "whole silhouette at small scale",
+        "some leg and shoe contours"
+      ],
+      "missing_or_insufficient_parts": [
+        "leg occlusion by foreground Swarm character",
+        "boot detail too small/dark",
+        "waist hidden by weapon"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_2p2s.png",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "gary_g4_teaser_3s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 3,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "6256ac6ee8789131e8d90b96697054a3bb22abf3570a9d17f0565ff14d3b999c",
+      "bytes": 976179,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Front action view at 3.0s, Gary held by Swarm opponent",
+      "visible_parts": [
+        "head and vest",
+        "one straight lower leg and boot",
+        "part of trousers"
+      ],
+      "missing_or_insufficient_parts": [
+        "other leg occluded",
+        "foot detail softened by motion/compression",
+        "clean back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_3s.png",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "gary_g4_teaser_7s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gary_g4_coub_teaser_excerpt.mp4",
+      "source_time_seconds": 7,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "d85e0c8a62cf3b4bb8c6feaff9bb663f00026d457e3de415eeab233988035bb4",
+      "bytes": 1117046,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "source_page": "https://coub.com/view/orrzi",
+      "source_author": "Dr.Junkenstein, 2017-01-18, excerpt of Gears of War 4 Tenth Anniversary Gear Pack teaser; underlying game imagery The Coalition",
+      "source_type": "secondary_trailer_excerpt",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Oblique side/back vest view at 7.0s during confrontation with DeeBee",
+      "visible_parts": [
+        "ushanka volume",
+        "oblique upper vest with white lettering",
+        "shoulder strap",
+        "bare arm"
+      ],
+      "missing_or_insufficient_parts": [
+        "lower body",
+        "feet",
+        "complete rear vest view",
+        "legible full lettering"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "edition_validation": "2016 Gears 4 anniversary footage, Gary mask/ushanka/blue vest and anniversary weapon skins; Coub source link points to YouTube --sokrpDrlY. Official Xbox article confirms anniversary Gary and teaser, but this reupload is not promoted to a direct publisher file.",
+      "repository_path": "production/reference_inputs/v19/gary_g4_teaser_7s.png",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "gary_g4_wiki_lancer.jpg",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/e/e0/GaryCarmine.jpg/revision/latest?cb=20161124230334",
+      "dimensions": [
+        916,
+        1070
+      ],
+      "mode": "RGB",
+      "bytes": 182170,
+      "sha256": "fc531083ad871009fa41b0705950a370639959238b458fbabdef2864008e90aa",
+      "source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+      "source_author": "Game render by The Coalition, reproduced by Gears of War Wiki; upload author unverified",
+      "source_type": "secondary_wiki_in_game_render",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Front three-quarter torso and upper thighs with Lancer; November 2016 image timestamp",
+      "visible_parts": [
+        "ushanka and blue goggles",
+        "skull face covering",
+        "open blue vest",
+        "tattoo on anatomical right upper arm",
+        "arm band on anatomical left",
+        "gloves and upper trousers"
+      ],
+      "missing_or_insufficient_parts": [
+        "knees",
+        "lower legs and feet",
+        "back",
+        "waist partly occluded by Lancer"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/gary_g4_wiki_lancer.jpg",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "jermad_g5_gamesatlas.webp",
+      "url": "https://www.gamesatlas.com/images/jch-optimize/ng/images_gears5_characters_jermad.webp",
+      "dimensions": [
+        134,
+        130
+      ],
+      "mode": "RGBA",
+      "bytes": 4876,
+      "sha256": "b1637ae3660613bbb9ee04a8c33237b6c132466aa881bb86531a35ebd21cd5ee",
+      "source_page": "https://www.gamesatlas.com/gears-5/characters/jermad",
+      "source_author": "Games Atlas; game render by The Coalition",
+      "source_type": "secondary_database_thumbnail",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "134x130 head-and-shoulders thumbnail; rejected as no useful improvement",
+      "visible_parts": [
+        "head",
+        "shoulders"
+      ],
+      "missing_or_insufficient_parts": [
+        "entire lower body",
+        "feet",
+        "back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_gamesatlas.webp",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "jermad_g5_op2_62s.png",
+      "source_video_file": "/workspace/scratch/75cc2432ca95/references_v19/characters/gears5_op2_gamespot.mp4",
+      "source_time_seconds": 62,
+      "extraction": "ffmpeg native-resolution decoded video frame; no crop, resize, enhancement or compositing",
+      "sha256": "9cdb6a48f4ccc5250871420bac95966d2acc4fb41fcb5b731aa8902974a8bec3",
+      "bytes": 716196,
+      "dimensions": [
+        960,
+        540
+      ],
+      "mode": "RGB",
+      "source_page": "https://www.gamespot.com/videos/gears-5-operation-2-free-for-all-gameplay-features/2300-6451723/",
+      "source_author": "The Coalition / Xbox official Operation 2 trailer, mirrored by GameSpot; page by Ben Janca, 2019-12-04",
+      "source_type": "official_trailer_content_on_third_party_host",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "Video Tool then native frame export and view_image",
+      "view": "Jermad stands on cover beside Locust Drone at 62.0s; same presentation scene used by the already known official promotion",
+      "visible_parts": [
+        "helmet",
+        "scarf",
+        "torso",
+        "gauntlets",
+        "skirt and knee plates",
+        "front/top of boot tips"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete footwear and sole silhouettes hidden by cover lip",
+        "back",
+        "clean unarmed waist"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_op2_62s.png",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "jermad_g5_spanishwiki.png",
+      "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/b/ba/Jermad_Gears5.png/revision/latest?cb=20200301054452&path-prefix=es",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 137952,
+      "sha256": "26c6619ee2278209316fdefc015c2f42d13b146e5c774827e4c5cb0d648c6215",
+      "source_page": "https://gearsofwar.fandom.com/es/wiki/Jermad",
+      "source_author": "Game render by The Coalition, reproduced by GearsPedia; exact upload author unverified",
+      "source_type": "secondary_wiki_in_game_render",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Unarmed front three-quarter torso through upper thighs, larger than V18 torso image",
+      "visible_parts": [
+        "helmet and red monocle",
+        "brown scarf",
+        "red shoulder accents",
+        "gauntlets",
+        "belt and upper skirt"
+      ],
+      "missing_or_insufficient_parts": [
+        "knees",
+        "lower legs",
+        "both feet",
+        "back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_spanishwiki.png",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "jermad_g5_twitter_action_a.jpg",
+      "url": "https://pbs.twimg.com/media/EL2YqA5WsAAd00M.jpg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGB",
+      "bytes": 149987,
+      "sha256": "3408a2abf0a25d2a7de8c31b18f1236fbd1cd5f13b37fcbf5428d9e47130b6f8",
+      "source_page": "https://x.com/MM_CtOs/status/1206288215793164293",
+      "source_author": "MatiazBlue (@MM_CtOs), December 2019 player capture",
+      "source_type": "secondary_player_in_game_capture",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Close execution angle; leaning torso and back-mounted weapon",
+      "visible_parts": [
+        "head profile",
+        "scarf",
+        "arms",
+        "part of back"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete foot silhouettes",
+        "fine lower-leg design",
+        "complete unobstructed back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_twitter_action_a.jpg",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "file_name": "jermad_g5_twitter_action_b.jpg",
+      "url": "https://pbs.twimg.com/media/EL2YqA7X0AEu0NH.jpg",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "mode": "RGB",
+      "bytes": 134266,
+      "sha256": "07abb44244b95f5dfa8b0c7a708d089d74ba5a759bd312577d93ae4655d5a56a",
+      "source_page": "https://x.com/MM_CtOs/status/1206288215793164293",
+      "source_author": "MatiazBlue (@MM_CtOs), December 2019 player capture",
+      "source_type": "secondary_player_in_game_capture",
+      "retrieval_date": "2026-12-14",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Kneeling front three-quarter action image with foreground body/gore",
+      "visible_parts": [
+        "head",
+        "scarf",
+        "torso",
+        "front skirt with square metal plates",
+        "part of thighs and knee armor"
+      ],
+      "missing_or_insufficient_parts": [
+        "complete foot silhouettes",
+        "fine lower-leg design",
+        "complete unobstructed back"
+      ],
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": false,
+      "repository_path": "production/reference_inputs/v19/jermad_g5_twitter_action_b.jpg",
+      "preserved_native_reference": true,
+      "used_for_generation": false,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "repository_path": "production/reference_inputs/v19/julius_peters_gears5_river_08.jpg",
+      "sha256": "f0213217fb05fe1cadd22567ccacb25d18aaa0d9eb128d0a60bb55dca6b6b872",
+      "dimensions": [
+        1920,
+        1013
+      ],
+      "format": "JPEG",
+      "page_url": "https://dvids.artstation.com/projects/3dmRZA",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/032/192/169/large/julius-peters-gears-5-river-08.jpg?1605725891",
+      "source_author": "Julius Peters, Splash Damage",
+      "source_type": "primary_production_artist_final_game_environment_screenshot",
+      "scope": "Vue 08, intérieur de la taverne River Gears5 ; seule vue source utilisée, mêmes arches/fenêtres/extérieur. Ni concept ni autre édition.",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "preserved_native_reference": true,
+      "bytes": 360741,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": true
+    },
+    {
+      "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+      "source_type": "first_party_art_director_production_turnaround",
+      "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+      "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Planche primaire de production Desert Kait Gears 5, trois vues complètes réinspectées V19.",
+      "repository_path": "production/reference_inputs/v19/kait_skin_03_0.jpg",
+      "preserved_native_reference": true,
+      "bytes": 269312,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": true
+    }
+  ],
+  "reused_reference_files": [
+    {
+      "page_url": "https://open.video/@jasonsvideogamessource-com/v/gears-of-war-2-myrrah-creator-of-the-locust-jacinto-narration-marcus-fenix-opening-cutscene",
+      "source_type": "secondary_player_capture_of_original_final_game",
+      "media_url": "https://streaming.open.video/contents/UMng7APIZaAk/1750113864/index.m3u8",
+      "source_timestamp_seconds": 138,
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "sha256": "b79aca2f2ff516b389fe6170ccb55b1059322259fd26adb64369aeda50245932",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        640,
+        360
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/anya_dom_g2_intro_t138.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut.",
+      "bytes": 337630,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": false
+    },
+    {
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar2/asset/296746/",
+      "source_type": "secondary_original_extracted_game_model_preview",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/294/296746.png?updated=1755499447",
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "sha256": "d3501e0804be0a49e020017be885e6689672e0c3817d7253e9a387b38cf4528d",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        750,
+        650
+      ],
+      "format": "PNG",
+      "repository_path": "production/reference_inputs/v17/dom_g2_preview.png",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut.",
+      "bytes": 125401,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": false
+    },
+    {
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "source_type": "secondary_press_actual_game_comparison",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/gamespot/images/2008/features/hardware/thengears/2153465-020.jpg",
+      "scope": "15 costumes encore sans image apres V16 ; recherche seule, aucun changement de depot",
+      "sha256": "c28f28bfc2cec2cc5d375fac4d51daec4f76a1b27a855b845dbb06c1609e87af",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        768,
+        432
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v17/dom_skin_03_partial_v16.jpg",
+      "preserved_native_reference": true,
+      "visually_reinspected_in_pass": "V19",
+      "visual_inspection_date": "2026-12-14",
+      "visual_review_scope_v19": "Aperçu du modèle extrait original Gears 2 avant/arrière et deux captures du jeu original réinspectés V19. Chaque personnage du modèle ne mesure qu’environ275px de haut.",
+      "bytes": 79621,
+      "used_for_generation": true,
+      "new_snapshot_in_v19": false
+    }
+  ],
+  "generated_assets": false,
+  "source_pixels_modified": false,
+  "note": "Les captures vidéo sont décodées à leur résolution native ; les fichiers vidéos sources ne sont pas inclus. Provenance, temps et empreintes des médias restent dans la revue."
+}

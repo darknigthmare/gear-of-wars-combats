@@ -1,0 +1,88 @@
+{
+  "id": "theron_skin_01",
+  "subject_id": "theron_skin_01",
+  "name": "Garde Theron — Garde Theron Gears of War 2006",
+  "category": "costume",
+  "source_game": "Gears of War (2006)",
+  "variant": "Gears of War (2006)",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "176418c81b0c0eb22ae5c2a07f4568eb3d1c6c2c",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+    "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+    "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+    "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v16/theron_skin_01_record.json",
+    "record_sha256": "33de591d10e3a32944b79086b47cb463634a4ddf70c910f7428e827512c25a0c",
+    "status": "reference_research_pending"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable.",
+    "Aucun nouvel appel de génération V17 ; la portée exacte de la recherche nouvelle ou héritée est indiquée dans le rapport de sources."
+  ],
+  "character_id": "theron",
+  "costume_id": "theron_skin_01",
+  "source_review": "docs/references/remaining_costumes_review_v17.json",
+  "reference_availability": "absente_pour_cible_exacte",
+  "sources": [
+    {
+      "page_url": "https://toynewsi.com/139-13381",
+      "image_url": "https://i.toynewsi.com/g/generated/NECA/Gears_Of_War/Series_02/Packaged%20Part%202/TheronHelmet__scaled_800.jpg",
+      "source_type": "licensed_figure_promotion",
+      "scope": "Photographie NECA2008 inspectée après génération : confirme la forte différence de casque et silhouette. Ne certifie pas les détails du modèle de jeu final2006.",
+      "access_v16": "failed_download",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "error": "HTTP Error 403: Forbidden",
+      "historical_v15_metadata": {
+        "reference_local_path": "/workspace/scratch/f809e6610dc2/references_v15/theron_neca2008_qa.jpg",
+        "reference_sha256": "d6c4a395fd9cf5b7eb78785728ee2c6026c210f7ad5e92f40ad2d80d2148aeb1",
+        "visually_inspected_for_output_review": true,
+        "visual_reference_used_for_generation": false
+      }
+    },
+    {
+      "page_url": "https://polycount.com/discussion/55616/gears-of-war-psp-character/p3",
+      "image_url": "https://www.icantbelieveitsnothighpoly.com/images/Sculpting_Anatoomy%20%20Studies/GOW_Characters/Theron_Guard/Original_Epic_TheronGuard.jpg",
+      "source_type": "secondary_rehost_claimed_original_epic_animset_screenshot",
+      "access_v16": "failed_download_http_503",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "scope": "Le texte distingue expressément modèleEpic et créationPSP; imageEpic non récupérée.",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "source_urls": [
+    "https://toynewsi.com/139-13381",
+    "https://i.toynewsi.com/g/generated/NECA/Gears_Of_War/Series_02/Packaged%20Part%202/TheronHelmet__scaled_800.jpg",
+    "https://polycount.com/discussion/55616/gears-of-war-psp-character/p3",
+    "https://www.icantbelieveitsnothighpoly.com/images/Sculpting_Anatoomy%20%20Studies/GOW_Characters/Theron_Guard/Original_Epic_TheronGuard.jpg"
+  ],
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "engine": null,
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "quality_state": "research_or_generation_pending",
+  "qa": {
+    "output_visually_inspected": false,
+    "remaining_checks": [
+      "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+      "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+      "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+      "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé."
+    ]
+  }
+}

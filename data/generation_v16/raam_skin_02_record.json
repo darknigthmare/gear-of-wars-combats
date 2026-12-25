@@ -1,0 +1,121 @@
+{
+  "id": "raam_skin_02",
+  "subject_id": "raam_skin_02",
+  "name": "Général RAAM — RAAM’s Shadow à documenter séparément",
+  "category": "costume",
+  "character_id": "raam",
+  "source_game": "Gears of War 3 — RAAM’s Shadow",
+  "catalog_target_game": "RAAM’s Shadow à documenter séparément",
+  "variant": "RAAM du DLC RAAM’s Shadow (2011)",
+  "variant_relation": "target_version_unconfirmed",
+  "purpose": "reference_fullbody",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "reference_research_pending",
+  "generation_status": "reference_research_pending",
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "engine": null,
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "reference_research_pending",
+  "reference_limitations": [
+    "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+    "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v13/raam_skin_02_record.json",
+    "record_sha256": "7453076ab38fffc45b39c5151766f720dc73b511b7e5b7ef895b7432f33c495b",
+    "status": "reference_research_pending"
+  },
+  "source_review": "docs/references/remaining_costumes_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Recherche bornée achevée : la référence exacte complète reste insuffisante. Aucun appel de génération dans cette passe pour cette entrée."
+  ],
+  "costume_id": "raam_skin_02",
+  "prompt": null,
+  "reference_images": [],
+  "reference_inputs": [],
+  "sources": [
+    {
+      "page_url": "https://gamefragger.com/xbox/xbox_360/other_shooter/gears_of_war/gears_of_war_3/pictures/gears-of-war-3-raams-shadow-dlc-4-i10632",
+      "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+      "source_type": "publisher_press_image_republished",
+      "scope": "Galerie explicitement RAAM’s Shadow ; capture inspectée, tête/torse/bras visibles, bas du corps coupé.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/raam_shadow_press.jpg",
+        "reference_sha256": "9e7e2003fb0979ffcad42ecac2889a50935329704b80edb5e15359f94f2ccd91",
+        "reference_dimensions": [
+          1024,
+          576
+        ],
+        "visual_reference_used": false
+      }
+    },
+    {
+      "page_url": "https://yougoboomnow.wordpress.com/2011/12/14/gears-of-war-3-raams-shadow-dlc-review/",
+      "image_url": "https://i0.wp.com/images2.wikia.nocookie.net/__cb20111212124758/gearsofwar/images/3/35/RAAMonthefield.jpg",
+      "source_type": "secondary_gameplay_capture",
+      "scope": "Compte rendu du DLC daté du 14/12/2011 ; RAAM visible jusqu’aux cuisses/genoux, pieds hors champ.",
+      "visually_inspected_v16": false,
+      "used_for_generation_v16": false,
+      "access_v16": "historical_record_review_only",
+      "historical_v15_metadata": {
+        "reference_local_path": "/workspace/scratch/3c791759fb15/research_v13_enemies/raam_shadow_secondary_field.jpg",
+        "reference_sha256": "960314e5a588c4c9ba89adef56289da42e0cf5620f872aabba5ec7f4adc3fb57",
+        "reference_dimensions": [
+          694,
+          758
+        ],
+        "visual_reference_used": false
+      }
+    },
+    {
+      "id": "raam_skin_02",
+      "page_url": "https://gamefragger.com/xbox/xbox_360/other_shooter/gears_of_war/gears_of_war_3/pictures/gears-of-war-3-raams-shadow-dlc-4-i10632",
+      "image_url": "https://gamefragger.com/images/pictures/10632L.jpg",
+      "source_type": "publisher_press_image_republished",
+      "historical_scope": "Galerie explicitement RAAM’s Shadow ; capture inspectée, tête/torse/bras visibles, bas du corps coupé.",
+      "ok": true,
+      "path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/raam_skin_02_partial_v16.jpg",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "bytes": 60330,
+      "sha256": "9e7e2003fb0979ffcad42ecac2889a50935329704b80edb5e15359f94f2ccd91",
+      "visually_inspected_v16": true,
+      "access_v16": "downloaded_native_and_visually_inspected",
+      "used_for_generation_v16": false,
+      "review_date": "2026-12-14"
+    }
+  ],
+  "reference_availability": "partielle_ou_statut_final_non_etabli",
+  "source_urls": [
+    "https://gamefragger.com/xbox/xbox_360/other_shooter/gears_of_war/gears_of_war_3/pictures/gears-of-war-3-raams-shadow-dlc-4-i10632",
+    "https://gamefragger.com/images/pictures/10632L.jpg",
+    "https://yougoboomnow.wordpress.com/2011/12/14/gears-of-war-3-raams-shadow-dlc-review/",
+    "https://i0.wp.com/images2.wikia.nocookie.net/__cb20111212124758/gearsofwar/images/3/35/RAAMonthefield.jpg"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+      "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod."
+    ]
+  }
+}

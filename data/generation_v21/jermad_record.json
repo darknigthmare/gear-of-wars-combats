@@ -1,0 +1,566 @@
+{
+  "id": "jermad",
+  "subject_id": "jermad",
+  "character_id": "jermad",
+  "name": "Krav Jermad",
+  "category": "character",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "target_variant": "Base Operation 2 December 2019 Jermad, not Collector/Chrome Steel",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "purpose": "reference_fullbody",
+  "source_review": "docs/references/characters_review_v21.json",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/characters_v21/jermad.png",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "jermad_v21_01",
+      "status": "generated",
+      "prompt": "Use case: stylized-concept. Asset type: one static full-body character reference for the Gears of War Combats project. Create ONE faithful realistic 2D game sprite of Krav Jermad in his base Gears 5 Operation 2 appearance. Image 1 is the complete full-body reference: preserve its exact front three-quarter standing A-pose, body proportions, visible anatomy, asymmetric armor, cloth panels, hands, knees and both boots. Keep the same viewing direction and relaxed empty hands; do not mirror the design. Image 2 is a screenshot of the base character in Gears 5 and governs the brown cloth, rough worn metal and orange-red light colors. Image 3 is an official Gears 5 scene corroborating the base variant and leg-armor shapes. Reproduce the segmented steel helmet with one circular orange-red central lens, exposed rough lower face, ragged brown shoulder wrap and long hanging cloth, stacked riveted abdominal plates, the asymmetrical shoulder plates, layered forearm guards, exposed mottled Locust skin, belt with its orange-red illuminated segments, paired rows of small metal plates down the split front cloth, ribbed leg wrappings, sculpted knee armor, large worn armored boots and their source-visible toe and sole outlines. Use the complete first reference for all lower-body geometry; do not extrapolate new footwear. Keep the original shapes and plate layout, with natural worn surfaces and readable neutral studio lighting. Match the restrained brown and steel appearance of the actual base character screenshot, without glossy chrome recoloring. Full figure from helmet to both soles, centered in a tall portrait canvas, occupying about 76 percent of the canvas height with at least 10 percent clear transparent space above and below and generous space around both hands. The background must be genuinely transparent alpha, with no background, floor, shadow patch, lettering, label, logo, frame, extra view or other figure. No weapon, no extra accessories, no alternate costume, no Collector or Chrome Steel details, no invented back view. This is a static reference asset, not a turnaround.",
+      "prompt_sha256": "71b3a2b1362028cf6f456166a075d45bbe43d5060bab99fa2185be24bc42caeb",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "file_name": "jermad_deviantart_indexed_preview.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/jermad_deviantart_indexed_preview.jpg",
+          "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a72903b2-49fb-43db-9525-1eff69a9f7fe/dfp616g-0ef009a2-52cb-4031-8b21-05c832aa9b49.png/v1/fill/w_670%2Ch_1192%2Cq_70%2Cstrp/jermad_models__gears_5__by_thoracichen3811_dfp616g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTkyMCIsInBhdGgiOiJcL2ZcL2E3MjkwM2IyLTQ5ZmItNDNkYi05NTI1LTFlZmY2OWE5ZjdmZVwvZGZwNjE2Zy0wZWYwMDlhMi01MmNiLTQwMzEtOGIyMS0wNWM4MzJhYTliNDkucG5nIiwid2lkdGgiOiI8PTEwODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sqrxSXjT8NyAt2d1_b80SzAnGd9vTLHfgSH3drUOm_k",
+          "source_page": "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+          "source_author": "ThoracicHen3811; secondary port of The Coalition game model",
+          "source_type": "secondary_claimed_game_model_port_public_preview",
+          "view": "Complete front three-quarter A-pose with both boots and empty hands",
+          "sha256": "2515ab0fd0060e2a379cb1454edf8b90374e8a5507a71def473f4dd309d92470",
+          "bytes": 112682,
+          "dimensions": [
+            670,
+            1192
+          ],
+          "format": "JPEG",
+          "mode": "RGB",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "repository_path": "production/reference_inputs/v21/jermad_deviantart_indexed_preview.jpg",
+          "preserved_native_reference": true,
+          "repository_source_sha256_verified": true,
+          "reused_visual_evidence": false
+        },
+        {
+          "file_name": "gow5db_jermad-krav-jermad.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/gow5db_jermad-krav-jermad.jpg",
+          "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/jermad-krav-jermad.jpg",
+          "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+          "source_author": "GearsOfWarDatabases; community screenshot of Gears5",
+          "source_type": "secondary_game_menu_screenshot",
+          "view": "Head through knees; boots cropped, weapon over waist",
+          "sha256": "2bc3f465ca3b23d92ec978d534deebbb845f4efe7c85a5e26846f8345d551b72",
+          "bytes": 222251,
+          "dimensions": [
+            633,
+            972
+          ],
+          "format": "JPEG",
+          "mode": "RGB",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_pixels_modified": false,
+          "repository_path": "production/reference_inputs/v21/gow5db_jermad-krav-jermad.jpg",
+          "preserved_native_reference": true,
+          "repository_source_sha256_verified": true,
+          "reused_visual_evidence": false
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+          "file_name": "jermad_g5_official_scene.jpg",
+          "image_url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+          "source_type": "primary_publisher_in_game_promotional_scene",
+          "retrieval_date": "2026-12-14",
+          "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+          "bytes": 396890,
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Small approximately 200x330px Jermad figure at left: pose, waist strips, thigh and knee plates; feet partly hidden by ledge and pose",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": true,
+          "url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+          "visual_reference_used": true,
+          "visually_reinspected_in_pass": "V21",
+          "repository_path": "production/reference_inputs/v21/jermad_g5_official_scene.jpg",
+          "source_author": "The Coalition / Xbox Game Studios",
+          "source_page": "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+          "preserved_native_reference": true,
+          "repository_source_sha256_verified": true,
+          "repository_snapshot_created_in_pass": "V21",
+          "reused_visual_evidence": true
+        }
+      ],
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-621b0f09-1115-4819-8e74-122c3f2ebdd5.png",
+      "native_output_sha256": "89c7034a4bc1a79e80b42ea1c24d5854f9c7b00dbd3da39069219a0f12833414",
+      "archive_path": "rejected_candidates/characters_v21/jermad_initial_background_padding.png",
+      "image_metadata": {
+        "sha256": "89c7034a4bc1a79e80b42ea1c24d5854f9c7b00dbd3da39069219a0f12833414",
+        "size_bytes": 2485634,
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.5407327016194662,
+          "opaque_fraction": 0.0,
+          "near_opaque_fraction_alpha_ge_240": 0.4234396616617839,
+          "bbox_alpha_ge_1": [
+            0,
+            32,
+            1016,
+            1520
+          ],
+          "bbox_alpha_ge_128": [
+            54,
+            66,
+            962,
+            1512
+          ],
+          "bbox_alpha_ge_240": [
+            55,
+            67,
+            961,
+            1511
+          ]
+        },
+        "has_transparency": true
+      },
+      "output_visually_inspected": true,
+      "visual_review": "Complete source-compatible A-pose, hands and both boots. Subject bbox alpha>=128 is[54,66,962,1512], so bottom padding24px is insufficient. Real transparency exists; low-alpha residue is distinct from hidden background RGB. Archived for framing correction.",
+      "repository_output": "rejected_candidates/characters_v21/jermad_initial_background_padding.png"
+    },
+    {
+      "call_id": "jermad_v21_02_extraction_padding",
+      "status": "generated",
+      "prompt": "Use case: background-extraction. Edit this existing single Krav Jermad sprite only to make a clean transparent cutout with safe production framing. Preserve the same entire character, pose, proportions, silhouette, detailed face and central orange lens, brown ragged cloth, all armor plates and rivets, exposed Locust skin, hands, belt lights, knees, wrappings and the exact two armored boots. Do not redesign any costume detail or mirror the figure. Reframe the COMPLETE existing figure smaller, centered on a tall portrait canvas: character height about 75 percent, with roughly 12 percent fully transparent empty space above the helmet and 12 percent below the lowest boot sole, plus generous left and right clearance around the hands. Remove all background, brown/black gradient, glow cloud, floor and shadow patch. All unused canvas and every gap between arms, body and legs must be genuinely transparent alpha, with clean natural antialiased contours and a solid readable character interior. Keep the existing realistic game shading on the character itself. One figure only, no text, label, logo or extra views. This is only an extraction and framing correction of the supplied sprite.",
+      "prompt_sha256": "1c52f5e4ea208d4724ba87347e9cf1d8ee670d39ca4ad6415febd30e7ba7131c",
+      "transparent_background_requested": true,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-621b0f09-1115-4819-8e74-122c3f2ebdd5.png",
+          "sha256": "89c7034a4bc1a79e80b42ea1c24d5854f9c7b00dbd3da39069219a0f12833414",
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "format": "PNG",
+          "repository_path": "rejected_candidates/characters_v21/jermad_initial_background_padding.png"
+        }
+      ],
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-ed0064ac-c74d-4dd4-bd9d-f90d0d5ddd3b.png",
+      "native_output_sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+      "image_metadata": {
+        "sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+        "size_bytes": 2079965,
+        "width": 1024,
+        "height": 1536,
+        "mode": "RGBA",
+        "format": "PNG",
+        "alpha": {
+          "min": 0,
+          "max": 254,
+          "fully_transparent_fraction": 0.6725349426269531,
+          "opaque_fraction": 0.0,
+          "near_opaque_fraction_alpha_ge_240": 0.3026288350423177,
+          "faint_alpha_1_to_15_fraction": 0.017243703206380207,
+          "bbox_alpha_ge_1": [
+            55,
+            9,
+            970,
+            1454
+          ],
+          "bbox_alpha_ge_16": [
+            122,
+            183,
+            900,
+            1403
+          ],
+          "bbox_alpha_ge_128": [
+            123,
+            184,
+            899,
+            1402
+          ],
+          "subject_margins_ltrb_px": [
+            123,
+            184,
+            125,
+            134
+          ],
+          "bbox_alpha_ge_240": [
+            123,
+            184,
+            899,
+            1402
+          ]
+        },
+        "has_transparency": true,
+        "technical_status": "image_decoded_and_alpha_measured"
+      },
+      "output_visually_inspected": true,
+      "visual_review": "Complete source-compatible A-pose, both boots and separated hands maintained. More generous framing; background RGB still contains a dark gradient but alpha measured separately to distinguish invisible color from visible pixels. Corrected result remains a reference pending manual fidelity validation.",
+      "repository_output": "assets/characters_v21/jermad.png"
+    }
+  ],
+  "prompt": "Use case: stylized-concept. Asset type: one static full-body character reference for the Gears of War Combats project. Create ONE faithful realistic 2D game sprite of Krav Jermad in his base Gears 5 Operation 2 appearance. Image 1 is the complete full-body reference: preserve its exact front three-quarter standing A-pose, body proportions, visible anatomy, asymmetric armor, cloth panels, hands, knees and both boots. Keep the same viewing direction and relaxed empty hands; do not mirror the design. Image 2 is a screenshot of the base character in Gears 5 and governs the brown cloth, rough worn metal and orange-red light colors. Image 3 is an official Gears 5 scene corroborating the base variant and leg-armor shapes. Reproduce the segmented steel helmet with one circular orange-red central lens, exposed rough lower face, ragged brown shoulder wrap and long hanging cloth, stacked riveted abdominal plates, the asymmetrical shoulder plates, layered forearm guards, exposed mottled Locust skin, belt with its orange-red illuminated segments, paired rows of small metal plates down the split front cloth, ribbed leg wrappings, sculpted knee armor, large worn armored boots and their source-visible toe and sole outlines. Use the complete first reference for all lower-body geometry; do not extrapolate new footwear. Keep the original shapes and plate layout, with natural worn surfaces and readable neutral studio lighting. Match the restrained brown and steel appearance of the actual base character screenshot, without glossy chrome recoloring. Full figure from helmet to both soles, centered in a tall portrait canvas, occupying about 76 percent of the canvas height with at least 10 percent clear transparent space above and below and generous space around both hands. The background must be genuinely transparent alpha, with no background, floor, shadow patch, lettering, label, logo, frame, extra view or other figure. No weapon, no extra accessories, no alternate costume, no Collector or Chrome Steel details, no invented back view. This is a static reference asset, not a turnaround.",
+  "prompt_sha256": "71b3a2b1362028cf6f456166a075d45bbe43d5060bab99fa2185be24bc42caeb",
+  "sources": [
+    {
+      "file_name": "jermad_deviantart_indexed_preview.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/jermad_deviantart_indexed_preview.jpg",
+      "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a72903b2-49fb-43db-9525-1eff69a9f7fe/dfp616g-0ef009a2-52cb-4031-8b21-05c832aa9b49.png/v1/fill/w_670%2Ch_1192%2Cq_70%2Cstrp/jermad_models__gears_5__by_thoracichen3811_dfp616g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTkyMCIsInBhdGgiOiJcL2ZcL2E3MjkwM2IyLTQ5ZmItNDNkYi05NTI1LTFlZmY2OWE5ZjdmZVwvZGZwNjE2Zy0wZWYwMDlhMi01MmNiLTQwMzEtOGIyMS0wNWM4MzJhYTliNDkucG5nIiwid2lkdGgiOiI8PTEwODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sqrxSXjT8NyAt2d1_b80SzAnGd9vTLHfgSH3drUOm_k",
+      "source_page": "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+      "source_author": "ThoracicHen3811; secondary port of The Coalition game model",
+      "source_type": "secondary_claimed_game_model_port_public_preview",
+      "view": "Complete front three-quarter A-pose with both boots and empty hands",
+      "sha256": "2515ab0fd0060e2a379cb1454edf8b90374e8a5507a71def473f4dd309d92470",
+      "bytes": 112682,
+      "dimensions": [
+        670,
+        1192
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/jermad_deviantart_indexed_preview.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    },
+    {
+      "file_name": "gow5db_jermad-krav-jermad.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/gow5db_jermad-krav-jermad.jpg",
+      "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/jermad-krav-jermad.jpg",
+      "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_author": "GearsOfWarDatabases; community screenshot of Gears5",
+      "source_type": "secondary_game_menu_screenshot",
+      "view": "Head through knees; boots cropped, weapon over waist",
+      "sha256": "2bc3f465ca3b23d92ec978d534deebbb845f4efe7c85a5e26846f8345d551b72",
+      "bytes": 222251,
+      "dimensions": [
+        633,
+        972
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/gow5db_jermad-krav-jermad.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+      "file_name": "jermad_g5_official_scene.jpg",
+      "image_url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+      "source_type": "primary_publisher_in_game_promotional_scene",
+      "retrieval_date": "2026-12-14",
+      "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+      "bytes": 396890,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Small approximately 200x330px Jermad figure at left: pose, waist strips, thigh and knee plates; feet partly hidden by ledge and pose",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": true,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+      "visual_reference_used": true,
+      "visually_reinspected_in_pass": "V21",
+      "repository_path": "production/reference_inputs/v21/jermad_g5_official_scene.jpg",
+      "source_author": "The Coalition / Xbox Game Studios",
+      "source_page": "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "repository_snapshot_created_in_pass": "V21",
+      "reused_visual_evidence": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "file_name": "jermad_deviantart_indexed_preview.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/jermad_deviantart_indexed_preview.jpg",
+      "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a72903b2-49fb-43db-9525-1eff69a9f7fe/dfp616g-0ef009a2-52cb-4031-8b21-05c832aa9b49.png/v1/fill/w_670%2Ch_1192%2Cq_70%2Cstrp/jermad_models__gears_5__by_thoracichen3811_dfp616g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTkyMCIsInBhdGgiOiJcL2ZcL2E3MjkwM2IyLTQ5ZmItNDNkYi05NTI1LTFlZmY2OWE5ZjdmZVwvZGZwNjE2Zy0wZWYwMDlhMi01MmNiLTQwMzEtOGIyMS0wNWM4MzJhYTliNDkucG5nIiwid2lkdGgiOiI8PTEwODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sqrxSXjT8NyAt2d1_b80SzAnGd9vTLHfgSH3drUOm_k",
+      "source_page": "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+      "source_author": "ThoracicHen3811; secondary port of The Coalition game model",
+      "source_type": "secondary_claimed_game_model_port_public_preview",
+      "view": "Complete front three-quarter A-pose with both boots and empty hands",
+      "sha256": "2515ab0fd0060e2a379cb1454edf8b90374e8a5507a71def473f4dd309d92470",
+      "bytes": 112682,
+      "dimensions": [
+        670,
+        1192
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/jermad_deviantart_indexed_preview.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    },
+    {
+      "file_name": "gow5db_jermad-krav-jermad.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/gow5db_jermad-krav-jermad.jpg",
+      "url": "https://gearsofwardatabases.github.io/GoW5DB/images/characters/jermad-krav-jermad.jpg",
+      "source_page": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_author": "GearsOfWarDatabases; community screenshot of Gears5",
+      "source_type": "secondary_game_menu_screenshot",
+      "view": "Head through knees; boots cropped, weapon over waist",
+      "sha256": "2bc3f465ca3b23d92ec978d534deebbb845f4efe7c85a5e26846f8345d551b72",
+      "bytes": 222251,
+      "dimensions": [
+        633,
+        972
+      ],
+      "format": "JPEG",
+      "mode": "RGB",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "source_pixels_modified": false,
+      "repository_path": "production/reference_inputs/v21/gow5db_jermad-krav-jermad.jpg",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "reused_visual_evidence": false
+    },
+    {
+      "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+      "file_name": "jermad_g5_official_scene.jpg",
+      "image_url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+      "source_type": "primary_publisher_in_game_promotional_scene",
+      "retrieval_date": "2026-12-14",
+      "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+      "bytes": 396890,
+      "dimensions": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "visually_inspected": true,
+      "inspection_method": "view_image",
+      "view": "Small approximately 200x330px Jermad figure at left: pose, waist strips, thigh and knee plates; feet partly hidden by ledge and pose",
+      "complete_body_including_feet": false,
+      "reused_reference_from_previous_pass": true,
+      "url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+      "visual_reference_used": true,
+      "visually_reinspected_in_pass": "V21",
+      "repository_path": "production/reference_inputs/v21/jermad_g5_official_scene.jpg",
+      "source_author": "The Coalition / Xbox Game Studios",
+      "source_page": "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+      "preserved_native_reference": true,
+      "repository_source_sha256_verified": true,
+      "repository_snapshot_created_in_pass": "V21",
+      "reused_visual_evidence": true
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "The complete body image is a secondary Blender port preview, not a production-artist rendering. Exact game geometry/material equivalence is not independently certified.",
+    "Base colors and upper-body armor are corroborated with an actual Gears5 menu screenshot and official Operation2 scene; the public port preview is more reflective.",
+    "Back and sole underside are not documented. The chosen static front pose keeps unseen surfaces out of view.",
+    "The lower-body source is a public 670x1192 JPEG preview; fine texture and small rivet detail are not 1:1 certified."
+  ],
+  "previous_attempt": {
+    "pass": "V20",
+    "record_path": "data/generation_v20/jermad_record.json",
+    "status": "reference_research_pending",
+    "has_image": false
+  },
+  "historical_generation_refusal_retried": false,
+  "quality_state": "manual_validation_required",
+  "rejected_candidates": [
+    {
+      "path": "rejected_candidates/characters_v21/jermad_initial_background_padding.png",
+      "sha256": "89c7034a4bc1a79e80b42ea1c24d5854f9c7b00dbd3da39069219a0f12833414",
+      "reason": "Insufficient requested framing: subject bottom margin24px, top66px; native alpha contains faint residues. Archived unchanged after one targeted extraction/padding correction."
+    }
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-ed0064ac-c74d-4dd4-bd9d-f90d0d5ddd3b.png",
+  "sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+  "width": 1024,
+  "height": 1536,
+  "byte_size": 2079965,
+  "image_metadata": {
+    "sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+    "size_bytes": 2079965,
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "format": "PNG",
+    "alpha": {
+      "min": 0,
+      "max": 254,
+      "fully_transparent_fraction": 0.6725349426269531,
+      "opaque_fraction": 0.0,
+      "near_opaque_fraction_alpha_ge_240": 0.3026288350423177,
+      "faint_alpha_1_to_15_fraction": 0.017243703206380207,
+      "bbox_alpha_ge_1": [
+        55,
+        9,
+        970,
+        1454
+      ],
+      "bbox_alpha_ge_16": [
+        122,
+        183,
+        900,
+        1403
+      ],
+      "bbox_alpha_ge_128": [
+        123,
+        184,
+        899,
+        1402
+      ],
+      "subject_margins_ltrb_px": [
+        123,
+        184,
+        125,
+        134
+      ],
+      "bbox_alpha_ge_240": [
+        123,
+        184,
+        899,
+        1402
+      ],
+      "subject_bbox_alpha_ge_128": [
+        123,
+        184,
+        899,
+        1402
+      ]
+    },
+    "has_transparency": true,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "new_evidence": [
+    "New complete public preview of a secondary base-Krav model port includes both feet and source A-pose.",
+    "Native Gears5 menu screenshot corroborates the exact base outfit and rough brown/steel palette.",
+    "Official Operation2 still reinspected; upper body, knee forms, ribbed wrappings and visible toe shapes agree at the available resolution."
+  ],
+  "notes": [
+    "One native generation plus one extraction/framing correction; every generated PNG retained unchanged.",
+    "The selected source-compatible static pose does not expose or invent a back view.",
+    "Native alpha maximum254 retained; no scripted detourage, crop, resizing, recoloring or recomposition.",
+    "Fullbody source remains a secondary port preview; this is a reference candidate, not an exact-canonical or playable fighter certification."
+  ],
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "inspection_method": "imagegen native result visually inspected; local view_image invoked and alpha metadata measured",
+    "subject": "Base Krav brown cloth, circular orange-red monocle, asymmetrical lit shoulder, layered abdomen and forearms, red-lit belt, split plated front cloth, ribbed leg wrappings and two armored boots maintained in source-compatible A-pose.",
+    "framing": "Corrected silhouette alpha>=128 occupies y184..1402 of1536; all fingers, helmet and both soles included. Left/top/right/bottom margins123/184/125/134px.",
+    "transparency": "Native RGBA alpha0..254; 67.2535% fully transparent, faint alpha1..15 fraction1.7244%. Controlled Canvas rendering on light/dark/checker shows no large opaque halo or background; fine residue remains.",
+    "remaining_checks": [
+      "Secondary port geometry/materials not certified against the original game mesh.",
+      "No animations or source turnaround exist for this reference.",
+      "Fine plate, cloth, hand and boot details remain nonidentical according to independent review.",
+      "Controlled Canvas check passes readability on light/dark/checker; native low-alpha residue still precludes certifying a perfect cutout."
+    ],
+    "reference_pixels_modified": false,
+    "output_pixels_modified": false,
+    "fidelity_1to1_certified": false,
+    "production_ready": false,
+    "independent_review": {
+      "reviewer": "/root/v21_costumes",
+      "review_date": "2026-12-14",
+      "reference_images": [
+        "references_v21/characters/jermad_deviantart_indexed_preview.jpg",
+        "references_v21/characters/gow5db_jermad-krav-jermad.jpg"
+      ],
+      "output_path": "generated_images/exec-ed0064ac-c74d-4dd4-bd9d-f90d0d5ddd3b.png",
+      "result": "acceptable_static_reference_with_reservations",
+      "positive_findings": [
+        "Complete silhouette and both shoes/sole outlines, no cropping.",
+        "Brown torn wrap and hanging cloth, paired front plates, belt with hanging attachments, orange-lens helmet and three illuminated shoulder lamellae agree in the available views.",
+        "No obvious borrowed alternate costume on inspected views."
+      ],
+      "remaining_fidelity_limits": [
+        "Metal is browner and relief is reinterpreted.",
+        "Central eye highlight is stronger.",
+        "Cloth folds/length and small plates or tibia buckles differ.",
+        "Feet provenance remains a secondary model port.",
+        "Body and face are not certified 1:1."
+      ],
+      "alpha_note": "Initial raw preview seemed to contain a halo; subsequent controlled Canvas compositing is recorded separately rather than treating hidden RGB as opaque background.",
+      "reference_repository_paths": [
+        "production/reference_inputs/v21/jermad_deviantart_indexed_preview.jpg",
+        "production/reference_inputs/v21/gow5db_jermad-krav-jermad.jpg"
+      ]
+    },
+    "canvas_alpha_review": {
+      "render_path": "/workspace/scratch/75cc2432ca95/references_v21/characters/jermad_alpha_review_v21.png",
+      "render_sha256": "888f875e8e889a95dc3f127ebbd0dfad396f7c745af7e68ac8b7b375b079fed3",
+      "native_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-ed0064ac-c74d-4dd4-bd9d-f90d0d5ddd3b.png",
+      "native_sha256": "cdb80f2e9c45d14bc5b9d385fc33e37f59446e3c45678c92421599e93259aee2",
+      "source_pixels_modified": false,
+      "render_method": "Canvas2D @napi-rs/canvas drawImage of unchanged native RGBA over light/dark/checker backgrounds; no cropping or color correction",
+      "browser_activity_open": false,
+      "chromium_attempt": "Launch failed because /usr/lib/chromium/chromium is absent; no page opened; cleanup completed",
+      "visually_inspected": true,
+      "visual_result": "Figure is readable over light, dark and checker backgrounds. No large opaque halo or brown backdrop visible in the controlled Canvas display. Some low-alpha residue remains numerically; no claim of perfect detourage.",
+      "native_reference_preserved": true
+    }
+  },
+  "reference_availability": "secondary_fullbody_corroborated_by_game_capture_and_primary_scene",
+  "source_urls": [
+    "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+    "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+    "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/"
+  ],
+  "preservation": {
+    "asset_saved": true,
+    "method": "hardlink",
+    "native_output_retained": true,
+    "source_pixels_modified": false,
+    "output_pixels_modified": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/characters_v21/jermad_initial_background_padding.png",
+      "sha256": "89c7034a4bc1a79e80b42ea1c24d5854f9c7b00dbd3da39069219a0f12833414",
+      "reason": "Insufficient requested framing: subject bottom margin24px, top66px; native alpha contains faint residues. Archived unchanged after one targeted extraction/padding correction."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "pass": "V19",
+  "date": "2026-12-14",
+  "reviewer": "v19_stage_pack",
+  "status": "completed_native_canvas_runtime_review",
+  "result": "pass_with_documented_limits",
+  "reviewed_capture_count": 13,
+  "captures": [
+    {
+      "file": "canvas-river-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "c72a2ed72a6845c2cf9ef09760bfad50e3c42583b4e25f4b2df4f0a148765d19",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Les deux combattants gardent une silhouette lisible et leurs pieds restent sur le sol physique.",
+        "Le premier plan épars laisse la bande de déplacement et les indications basses dégagées."
+      ]
+    },
+    {
+      "file": "canvas-river-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "21a116a348509f112de580ff4926424f4b9727a211875bb7e0522648c356a1a4",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le boss, son signal doré et le texte FAIBLESSE restent visibles sur le décor.",
+        "La base de son illustration ne traverse pas de trou de sol."
+      ]
+    },
+    {
+      "file": "canvas-river-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "df9c51a9f5cbd6d7fe33d3c0048a3c1a9e85779ff2aa49c7ceaf6f63eca33ba1",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le rotor reste fixe comme auparavant ; le marqueur MOTEUR EXPOSÉ vise la zone visible du moteur.",
+        "Le cercle de bombardement et son décompte sont lisibles sur le plancher/dallage."
+      ]
+    },
+    {
+      "file": "canvas-river-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "b74c9e52464eb4392b91e2ef3d2f15b6f1004177c1fa970c36280f3e7f34d42e",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le master de la même scène est utilisé sans calques partiels ni substitution par Ephyra.",
+        "Le rendu de secours conserve le voile sombre, la grille et les éléments procéduraux historiques ; son aspect diffère volontairement du pack en calques."
+      ]
+    },
+    {
+      "file": "canvas-river-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "3a7da277e3f2eda4d4e7b07310aa2f1b3fd0fb5a2c29c6ffad2a10bfdf0bf43f",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le déplacement du décor reste modéré ; le sol et les pieds ne dérivent pas verticalement.",
+        "Aucune ouverture de transparence gênante n’est visible dans la bande de combat."
+      ]
+    },
+    {
+      "file": "canvas-river-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "d902e704538ac8bdccf64975ea803c46db8570c7441f4aa0e466ccb00d979b98",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le second extrême de parallaxe conserve les raccords utiles et le sol fixe.",
+        "Le combattant placé à droite conserve une silhouette lisible."
+      ]
+    },
+    {
+      "file": "canvas-tomb-duel.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "02ff63206884775ed1e0669538b42e67e337a7fb99613b25a65afa5c2fdfe7e2",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Les deux combattants gardent une silhouette lisible et leurs pieds restent sur le sol physique.",
+        "Le premier plan épars laisse la bande de déplacement et les indications basses dégagées."
+      ]
+    },
+    {
+      "file": "canvas-tomb-berserker.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "2480822a0186fdf47b09b26ec8052ea3c207ab695c07737742ca7aa21583d5ce",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le boss, son signal doré et le texte FAIBLESSE restent visibles sur le décor.",
+        "La base de son illustration ne traverse pas de trou de sol."
+      ]
+    },
+    {
+      "file": "canvas-tomb-raven.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "e4c289a1645d748b3975ea8531fb1309a364bbd18f00d77804045960eff7342a",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le rotor reste fixe comme auparavant ; le marqueur MOTEUR EXPOSÉ vise la zone visible du moteur.",
+        "Le cercle de bombardement et son décompte sont lisibles sur le plancher/dallage."
+      ]
+    },
+    {
+      "file": "canvas-tomb-fallback.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "52ce36490a0f6687365928358158a03babff0b05e1bf35846302a59818fa7b45",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le master de la même scène est utilisé sans calques partiels ni substitution par Ephyra.",
+        "Le rendu de secours conserve le voile sombre, la grille et les éléments procéduraux historiques ; son aspect diffère volontairement du pack en calques."
+      ]
+    },
+    {
+      "file": "canvas-tomb-parallax-left.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "5c4935af11de7f75c57bdf38a7db5112ec5eb30639b94fb99bd24b528d494f17",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le déplacement du décor reste modéré ; le sol et les pieds ne dérivent pas verticalement.",
+        "Aucune ouverture de transparence gênante n’est visible dans la bande de combat."
+      ]
+    },
+    {
+      "file": "canvas-tomb-parallax-right.png",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "sha256": "fa73ab09b0fc3c886572a4cc0d7fc7e833abaadb706d33763fe544f0c55706a9",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le second extrême de parallaxe conserve les raccords utiles et le sol fixe.",
+        "Le combattant placé à droite conserve une silhouette lisible."
+      ]
+    },
+    {
+      "file": "canvas-tomb-square-layout.png",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "sha256": "72813d202f025030c2bcd0ec2c067b7d42b8c26e4795e41e61bcfd3e8d51ad21",
+      "visually_inspected": true,
+      "reviewer": "v19_stage_pack",
+      "result": "pass_with_documented_limits",
+      "observations": [
+        "Le canevas logique reste centré dans une sortie carrée, avec des bandes unies en haut et en bas.",
+        "Cette capture Canvas ne constitue pas un contrôle du HTML/CSS responsive dans un navigateur."
+      ]
+    }
+  ],
+  "render_report": "docs/qa_v19/render-report-v19.json",
+  "render_report_sha256": "1e566e44c4a9ffc88675189bd31ec088b4df2ce310c4b91dac4c6b513ea9fe71",
+  "build_report": "docs/qa_v19/build-report-v19.json",
+  "build_report_sha256": "110e87619ed306734340e215ba060a20ede73ae5e2f21c05ead43dd2a9de6bd3",
+  "stage_choices": [
+    "stage_ephyra",
+    "stage_gridlock_gow4",
+    "stage_regency_g5",
+    "stage_nexus_g5",
+    "stage_vasgar_airport",
+    "stage_river_g5",
+    "stage_tomb_g5"
+  ],
+  "native_embedded_png_count": 47,
+  "previous_v18_png_bytes_preserved": 33,
+  "prototype_tests": {
+    "command": "node prototype/tests.cjs",
+    "passed": 17,
+    "failed": 0
+  },
+  "runtime_check_groups": 13,
+  "checks": [
+    "Ordre des six calques et absence de mélange entre compositions.",
+    "Aucun changement des cinq décors précédents ni du décalage statique −55 de Vasgar.",
+    "Sol fixe y545 ; aucune parallaxe verticale ; arrêt du mouvement décoratif demandé.",
+    "Six cas de calque manquant testés par nouveau stage : repli atomique sur le bon master.",
+    "Master manquant : décor de secours, sans substitution par Ephyra.",
+    "Commutateur de sprites indépendant du décor ; conservation du combat au changement de stage.",
+    "47 PNG embarqués identiques aux sources ; 33 anciens identiques au rapport V18.",
+    "Monofichier et paquet reconstruits exactement avec les mêmes octets."
+  ],
+  "limits": [
+    "Exécution Canvas native et VM JavaScript, sans ouverture réelle de fichier local dans un navigateur.",
+    "Responsive HTML/CSS, tactile réel et manette physique non validés par ce contrôle.",
+    "Adaptation en calques de vues de production ; aucune conformité canonique 1:1 certifiée.",
+    "Les sprites de combattants restent des poses fixes existantes ; aucun nouveau combattant jouable ni animation complète.",
+    "Les imperfections de cadrage, contours et matières sont suivies dans les revues de références de River et Tomb."
+  ],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "native_source_pixels_modified": false,
+  "historical_qa_files_modified": false,
+  "code_or_asset_change_required": false
+}

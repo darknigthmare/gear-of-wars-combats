@@ -1,0 +1,221 @@
+{
+  "id": "stage_vasgar_airport_master",
+  "subject_id": "stage_vasgar_airport",
+  "name": "Vasgar — hall de billetterie, Gears 5",
+  "category": "stage",
+  "source_game": "Gears 5",
+  "variant": "Gears 5",
+  "variant_relation": "target_version_candidate",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "1e59a898b5ad535390ae0dde09e9441f820c3e22",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "stage_master",
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "reference_limitations": [
+    "Une seule vue de production ancre le cadrage : Vasgar 03 de William Taylor-Parker.",
+    "Le tablier de combat est mis à plat ; la marge derrière la ligne y545 reste faible dans le master corrigé et ne valide pas une géométrie 1:1.",
+    "Le master V11 est conservé comme alternative historique, issue de plusieurs cadrages ; ses portiques ne sont pas repris ici."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v11/stage_vasgar_airport_record.json",
+    "record_sha256": "b252cd078930681afdef83b98177866496a4af430bf13b30bee8dffb031ae0a1",
+    "status": "generated_reference_pending_validation"
+  },
+  "notes": [
+    "PNG natif conservé sans retouche, recomposition ou rééchantillonnage par script.",
+    "Une référence candidate ne certifie pas la fidélité exacte ni un combattant jouable."
+  ],
+  "source_review": "docs/references/stages_review_v18.json",
+  "historical_alternative_path": "assets/stages_v11/vasgar_airport_gears5_terminal_master.png",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 2,
+  "generation_steps": [
+    {
+      "call_id": "v18_vasgar_master_01",
+      "prompt": "Use case: stylized-concept.\nAsset type: ONE opaque widescreen 16:9 master background for Gears of War Combats, a detailed 2D fighting-game environment.\nInput image 1 is the SOLE spatial and architectural reference: William Taylor-Parker's final Gears 5 multiplayer Vasgar image 03, the ruined ticket hall viewed from ground level. Recreate this specific visible shot faithfully. Do not combine other Vasgar areas, other camera angles, or the earlier generated master.\nKeep the reference camera and asymmetric spatial relationships: the immense pale stone pier on the left, its gold geometric lattice and balcony, the broken patterned gold ceiling with its distinct openings to grey-brown cloudy sky, the central distant ticket kiosk crowned by exactly ONE angular golden winged bird emblem on its circular support, the red sand mound at center-right, the narrow ticket booth on the right, and the low baggage cart and masonry railings visible in this same shot. Keep the bird and its pedestal attached, the hall depth, the architectural silhouettes, relative sides, materials and warm directional light. The damaged roof remains overhead; do not turn the view into a clean frontal symmetrical facade. Small source signage panels and pictograms may remain in their observed positions; do not invent wording.\nStyle: highly detailed, realistic painted 2D game environment with the same weathered cream stone, bronze-gold patterned trim, dark broken roof, warm dusty atmosphere and deep red sand. Preserve the reference's identity and severe ruin, without redesigning ornaments, vehicles or architecture.\nOnly permitted geometric adaptation: make the frontmost lower band into one continuous unobstructed level fighting surface of worn paving and compact red sand. On a logical 1200 by 675 canvas the actor floor anchor is y545; keep substantial props, carts, steep sand and projecting rubble behind that line. The final band from y545 to the bottom is flat and readable. This is a declared 2D combat-floor adaptation, not a reconstruction of level collision. Retain the camera and architecture above this band as closely as possible.\nOne coherent complete image, landscape 16:9, full canvas opaque. No collage, inset, panels or alpha cutout. Do not add security checkpoint scanner gates, an armored vehicle or tank, a second bird, extra kiosks, new facades, invented machinery, characters, enemies, weapons, HUD, labels, captions, portfolio credit strip or watermark. The reference footer is not part of the environment. Produce exactly one master image.",
+      "prompt_sha256": "990f4230912a825aaf90b0415b6d569bf2af91cc2fccd3587874a56fe5363852",
+      "transparent_background_requested": false,
+      "reference_inputs": [
+        {
+          "page_url": "https://willtparker.com/projects/d8QvdK",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+          "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-e13dc61d-6258-44d2-81f2-e3ae9241619c.png",
+      "native_output_sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+      "blocking_error": null
+    },
+    {
+      "call_id": "vasgar_master_floor_clearance",
+      "prompt": "Use case: precise-object-edit.\nAsset type: ONE corrected opaque 16:9 master stage for a detailed 2D fighting game.\nInput image 1 is the generated Vasgar ticket-hall master to correct. Input image 2 is the SOLE canonical environment reference, William Taylor-Parker's Gears 5 Vasgar image 03. Preserve the existing master's architectural identity and this one source camera; do not combine another place or viewpoint.\nTARGETED CORRECTION ONLY: the existing master puts the unobstructed combat floor too low. Expand the clear foreground stone-and-compacted-red-sand apron to roughly the lower 28 percent of the frame. Use a logical 1200 by 675 canvas for layout: every base of every background prop, baggage cart, balustrade, ticket booth, large crystal/shard, rubble pile, raised dune and rear architectural support must terminate at or ABOVE y510 (75.56 percent of frame height). The entire full-width band y530 through y675 (78.52 percent to the bottom) MUST be one completely clear, continuous, flat, level, traversable paving surface. The actual character contact line is y545; absolutely no obstacle or raised object may cross this line anywhere in the image. No steps, ledges, curbs, large stones, crystals, cart wheels, railings, dune ridges or projecting debris anywhere in that lower clear band. Fine embedded cracks, flat paving joints, dust and flush compact sand are fine.\nMove or reproject only the lower prop bases and rear-to-front floor transition enough to satisfy this clearance. Retain the same background objects and their left/right ordering, placing them farther back above y510; do not solve the problem by shifting the whole architectural scene upward or changing its camera. Keep the immense pale left pier, golden geometric lattice and balcony, distinctive broken patterned roof and its sky openings, exactly ONE central winged bird emblem ATTACHED to its kiosk support, the red sand mound center-right, the narrow right ticket booth, and the low left baggage cart. Preserve their visual identity, materials, architectural silhouettes, warm directional lighting and source perspective. Preserve the hall's asymmetry and depth.\nKeep the rendered style identical: weathered cream stone, gold-bronze ornament, dark shattered patterned vault, grey-brown clouds and dusty warm atmosphere. This foreground flattening is an explicitly declared game-layout adaptation. Do not invent extra doors, a new facade, machinery, or anything from another Vasgar view. No security scanner gates, no armored vehicle, no second bird. No actors, weapons, HUD, captions, guide lines, coordinate markers, debug overlays, portfolio footer or watermark. Exactly ONE coherent full-frame opaque landscape image, no panels or collage.",
+      "prompt_sha256": "b0fde2c95aa11022495f1cc7504ba18f263b08d3c2b7de9a7f9db4d6d5bfde9f",
+      "transparent_background_requested": false,
+      "reference_inputs": [
+        {
+          "local_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e13dc61d-6258-44d2-81f2-e3ae9241619c.png",
+          "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "source_type": "previous_native_generated_candidate_for_correction",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "format": "PNG"
+        },
+        {
+          "page_url": "https://willtparker.com/projects/d8QvdK",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+          "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+          "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+          "preserved_native_reference": true
+        }
+      ],
+      "status": "generated",
+      "native_output": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+      "native_output_sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "blocking_error": null
+    }
+  ],
+  "engine": "built_in_imagegen",
+  "status": "generated_reference_pending_validation",
+  "has_image": true,
+  "asset_path": "assets/stages_v18/vasgar_gears5_ticket_hall_master.png",
+  "quality_state": "manual_validation_required",
+  "prompt": "Use case: stylized-concept.\nAsset type: ONE opaque widescreen 16:9 master background for Gears of War Combats, a detailed 2D fighting-game environment.\nInput image 1 is the SOLE spatial and architectural reference: William Taylor-Parker's final Gears 5 multiplayer Vasgar image 03, the ruined ticket hall viewed from ground level. Recreate this specific visible shot faithfully. Do not combine other Vasgar areas, other camera angles, or the earlier generated master.\nKeep the reference camera and asymmetric spatial relationships: the immense pale stone pier on the left, its gold geometric lattice and balcony, the broken patterned gold ceiling with its distinct openings to grey-brown cloudy sky, the central distant ticket kiosk crowned by exactly ONE angular golden winged bird emblem on its circular support, the red sand mound at center-right, the narrow ticket booth on the right, and the low baggage cart and masonry railings visible in this same shot. Keep the bird and its pedestal attached, the hall depth, the architectural silhouettes, relative sides, materials and warm directional light. The damaged roof remains overhead; do not turn the view into a clean frontal symmetrical facade. Small source signage panels and pictograms may remain in their observed positions; do not invent wording.\nStyle: highly detailed, realistic painted 2D game environment with the same weathered cream stone, bronze-gold patterned trim, dark broken roof, warm dusty atmosphere and deep red sand. Preserve the reference's identity and severe ruin, without redesigning ornaments, vehicles or architecture.\nOnly permitted geometric adaptation: make the frontmost lower band into one continuous unobstructed level fighting surface of worn paving and compact red sand. On a logical 1200 by 675 canvas the actor floor anchor is y545; keep substantial props, carts, steep sand and projecting rubble behind that line. The final band from y545 to the bottom is flat and readable. This is a declared 2D combat-floor adaptation, not a reconstruction of level collision. Retain the camera and architecture above this band as closely as possible.\nOne coherent complete image, landscape 16:9, full canvas opaque. No collage, inset, panels or alpha cutout. Do not add security checkpoint scanner gates, an armored vehicle or tank, a second bird, extra kiosks, new facades, invented machinery, characters, enemies, weapons, HUD, labels, captions, portfolio credit strip or watermark. The reference footer is not part of the environment. Produce exactly one master image.",
+  "prompt_sha256": "990f4230912a825aaf90b0415b6d569bf2af91cc2fccd3587874a56fe5363852",
+  "sources": [
+    {
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "reference_inputs": [
+    {
+      "page_url": "https://willtparker.com/projects/d8QvdK",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302",
+      "scope": "V18 stage reference audit and production plans; no generated assets or source-code edits performed by this audit.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v18/vasgar_03.jpg",
+      "preserved_native_reference": true
+    }
+  ],
+  "source_urls": [
+    "https://willtparker.com/projects/d8QvdK",
+    "https://cdnb.artstation.com/p/assets/images/images/030/531/927/large/william-taylor-parker-mp-vasgar-3.jpg?1600881302"
+  ],
+  "original_output_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+  "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+  "width": 1672,
+  "height": 941,
+  "byte_size": 2859372,
+  "image_metadata": {
+    "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+    "size_bytes": 2859372,
+    "width": 1672,
+    "height": 941,
+    "mode": "RGB",
+    "format": "PNG",
+    "alpha": null,
+    "has_transparency": false,
+    "technical_status": "image_decoded_and_alpha_measured"
+  },
+  "qa": {
+    "reference_visually_inspected": true,
+    "output_visually_inspected": true,
+    "independent_review": {
+      "selected_path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+      "selected_sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+      "reviewer": "root_independent_of_generating_agent",
+      "source_path": "/workspace/scratch/75cc2432ca95/references_v18/stages/vasgar_03.jpg",
+      "source_sha256": "b4af79ddc38c143e4e97d3bc233d7c3a217fa5353e2de5324af516d8238c1a57",
+      "source_page": "https://willtparker.com/projects/d8QvdK",
+      "source_visually_inspected": true,
+      "output_visually_inspected": true,
+      "status": "accepted_static_master_candidate_with_clearance_reserve",
+      "findings": [
+        "Cadrage de la seule vue Vasgar03, architecture asymétrique et oiseau unique conservés ; aucun portique/blindé ajouté.",
+        "Le premier master intersectait la ligne physique545 ; la correction dégage cette ligne mais conserve une faible marge de quelques pixels.",
+        "La cible prévisionnelle des bases≤510 n’est pas atteinte dans le master ; le master reste un fallback statique candidat, non une géométrie 1:1."
+      ],
+      "versions": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-e13dc61d-6258-44d2-81f2-e3ae9241619c.png",
+          "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+          "status": "archived_floor_clearance_failed"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/generated_images/exec-7192b676-f429-4c5a-9409-fd6d77d0a9d6.png",
+          "sha256": "d9915e7b2eb5dfd196aec6366f6a656d55abc8e04c57c0f7d2dddb8bdca29834",
+          "status": "selected"
+        }
+      ],
+      "canonical_fidelity_validated": false
+    },
+    "remaining_checks": [
+      "Une seule vue de production ancre le cadrage : Vasgar 03 de William Taylor-Parker.",
+      "Le tablier de combat est mis à plat ; la marge derrière la ligne y545 reste faible dans le master corrigé et ne valide pas une géométrie 1:1.",
+      "Le master V11 est conservé comme alternative historique, issue de plusieurs cadrages ; ses portiques ne sont pas repris ici."
+    ],
+    "canonical_fidelity_validated": false,
+    "production_ready": false
+  },
+  "archived_outputs": [
+    {
+      "path": "rejected_candidates/stages_v18/vasgar_ticket_hall_master_revision_1.png",
+      "sha256": "79b6f3ddbeaf05ab63d09321b71a153e7f3714efe2a53047a33fd63efe5c394d",
+      "call_id": "v18_vasgar_master_01",
+      "reason": "Version non retenue après comparaison ciblée ; raisons détaillées dans la revue visuelle V18."
+    }
+  ]
+}

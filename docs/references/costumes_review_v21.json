@@ -1,0 +1,1051 @@
+{
+  "schema_version": 1,
+  "pass_name": "V21",
+  "review_date": "2026-12-14",
+  "baseline_commit": "992ad14cfd9a581290c38acc3c842e64fd14d8fb",
+  "baseline_report": "docs/references/costumes_review_v20.json",
+  "status": "completed_with_documented_limits",
+  "scope": "Dix costumes encore manquants ; reprise identique Kait et recherches ciblées sans substitution d’édition. Aucune nouvelle image retenue.",
+  "generation_attempts_by_this_agent": 1,
+  "generated_images_by_this_agent": 0,
+  "selected_images_by_this_agent": 0,
+  "archived_images_by_this_agent": 0,
+  "generator_refusals_by_this_agent": 1,
+  "items": [
+    {
+      "id": "kait_skin_03",
+      "source_game": "Gears 5",
+      "status": "blocked_generator_refusal",
+      "record_path": "data/generation_v21/kait_skin_03_record.json",
+      "sources": [
+        {
+          "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+          "source_type": "first_party_art_director_production_turnaround",
+          "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+          "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1077
+          ],
+          "format": "JPEG",
+          "visually_reinspected_in_pass": "V21",
+          "visual_inspection_date": "2026-12-14",
+          "repository_path": "production/reference_inputs/v19/kait_skin_03_0.jpg",
+          "preserved_native_reference": true,
+          "visual_review_scope_v21": "Planche primaire de production Desert Kait Gears5 à trois vues complètes réellement réinspectée avant l’unique appel V21.",
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        }
+      ],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 1,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Aucun angle strictement latéral de tête; adaptation de pose à contrôler."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "baird_skin_02",
+      "source_game": "Gears of War (2006) — capture promotionnelle de prépublication",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/baird_skin_02_record.json",
+      "sources": [
+        {
+          "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+          "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+          "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+          "scope": "Capture de prépublication juin 2006 réinspectée : Baird en pied à gauche, avec arme et ombres ; la date ne prouve toujours pas le modèle final Xbox 360.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+          "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+          "dimensions": [
+            1024,
+            576
+          ],
+          "format": "JPEG",
+          "visually_inspected": true,
+          "visually_reinspected_in_pass": "V21",
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "reused_previous_pass_reference": true,
+          "repository_path": "production/reference_inputs/v21/costumes_baird_skin_02_0.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/134578/",
+          "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/134578.jpg",
+          "source_type": "contemporary_press_review_game_screenshot",
+          "scope": "Marcus vu de dos ; aucun Baird dans cette vue.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_134578.jpg",
+          "sha256": "4a59657edd6aaf9215af14eaddf4ef0323d5404b2058fe232ee7489c48749b82",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_wp_full_134578.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125383/",
+          "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/125383.jpg",
+          "source_type": "contemporary_press_review_game_screenshot",
+          "scope": "Marcus avec bandana, tir devant le torse ; aucun Baird.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_125383.jpg",
+          "sha256": "b51b6888a7a75e83c751288acbd96b20c27bb1b1dfd8b5a99b807157de36658d",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            800,
+            450
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_wp_full_125383.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139063/",
+          "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/139063.jpg",
+          "source_type": "contemporary_press_review_game_screenshot",
+          "scope": "Marcus et Dom derrière des couverts ; aucun Baird.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_139063.jpg",
+          "sha256": "a0f3f4a89b5e1dfd193ff7a2bb88d39d115d92e458743d47a10d3927a99ad6f1",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_wp_full_139063.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139061/",
+          "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/139061.jpg",
+          "source_type": "contemporary_press_review_game_screenshot",
+          "scope": "Marcus et Dom accroupis ; personnage locuste au fond trop petit et occulté pour une tenue complète.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_139061.jpg",
+          "sha256": "033dae2a25f99eaf4f8b3cb719c616b3b3d55b29d86045233b87e7f19dbdf673",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_wp_full_139061.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125385/",
+          "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/125385.jpg",
+          "source_type": "contemporary_press_review_game_screenshot",
+          "scope": "Locuste armé dans le cadre, bas des jambes coupé ; aucun Baird.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_125385.jpg",
+          "sha256": "90bb3a783c3bbe54a626110d5a03ddb83afdba7fad484817e71f6bd6a4d6711b",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            800,
+            450
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_wp_full_125385.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        }
+      ],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Capture de prépublication juin2006; non preuve de chaque détail final.",
+        "Aperçu du modèle final Xbox360302625 inaccessibleHTTP403 enV16.",
+        "Arme/ombre cachent certains volumes, bras, coutures et bottes.",
+        "Aucune nouvelle preuve du costume final Xbox3602006 et aucun alias existant recevable. La capture de juin2006 ne devient pas une preuve du modèle final par réutilisation."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "theron_skin_02",
+      "source_game": "Gears Tactics",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/theron_skin_02_record.json",
+      "sources": [
+        {
+          "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+          "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+          "source_type": "first_party_developer_character_render",
+          "scope": "Rendu officiel du Theron Tactics réinspecté : tête découverte, grand col rouge riveté, torse, mains, pans et genoux. L’image se termine avant les chevilles et les pieds.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_tactics_primary.png",
+          "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "format": "PNG",
+          "reused_previous_pass_reference": true,
+          "new_image_bytes": false,
+          "repository_path": "production/reference_inputs/v21/costumes_theron_tactics_primary.png",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://www.windowscentral.com/list-enemies-and-monsters-gears-tactics",
+          "image_url": "https://cdn.mos.cms.futurecdn.net/HacgKGkhub9XuPmQ55DGM8.jpg",
+          "source_type": "press_authored_game_capture",
+          "scope": "Capture de jeu publiée et créditée Windows Central, 30 avril 2020 : tête, col, épaules, torse et Torque Bow visibles ; cadrage coupé au bassin. Elle n’apporte pas les jambes et chaussures.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_windowscentral.jpg",
+          "sha256": "0fd766cb70ed7d902a84409a032aae5ba11c411201bcf785af329d560b166afa",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_theron_windowscentral.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+          "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1f74e83b6f264e7010933cfae010f8c373b0a82fc.jpg?format=jpg&optimize=medium&width=750",
+          "source_type": "first_party_developer_interview_art",
+          "scope": "Vue urbaine côtière, concept par Malte Langheim ; aucun Theron.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_49.jpg",
+          "sha256": "ba5749f6065e9a77e4c132b10da99b29cc96ff0708340866b3d6e7f250a42e40",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            750,
+            426
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_adobe_49.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+          "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1e75a9cb0026af493eeceaec2254766157d61b15b.jpg?format=jpg&optimize=medium&width=750",
+          "source_type": "first_party_developer_interview_art",
+          "scope": "Rue et architecture éclairée, crédit Fabio Sibil ; aucun Theron.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_50.jpg",
+          "sha256": "b2259f610adcaf749c1ecbe7feeaef2fe9795c11f4ad0994d9d4bc0d912b9d7f",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            750,
+            445
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_adobe_50.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+          "image_url": "https://www.adobe.com/products/substance3d/magazine/media_12df4adcb6921354aebbe4db55ac8602764ab341a.jpg?format=jpg&optimize=medium&width=750",
+          "source_type": "first_party_developer_interview_art",
+          "scope": "Façade COG et statues, crédit Akash Dholakia ; aucun modèle Theron exploitable.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_51.jpg",
+          "sha256": "af4f03da344719bb0ec93cf3e1d4198c1193f93a4ef7e9e83d80fabe8d48ff4b",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            750,
+            426
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_adobe_51.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        }
+      ],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Rendu jusqu’aux genoux; chevilles/pieds et dos absents.",
+        "Ne pas ajouter casque du Theron2006/UE ou ornements PalaceGuard.",
+        "V18 : trailer officiel Five Badass Things montre Theron à 44 et 45 secondes, mais cadré aux cuisses et éclairé par des flammes. Aucun pied ni bas de jambe qualifiant obtenu dans les frames réellement inspectées. Les échantillons ne prouvent pas l’absence du modèle ailleurs dans les vidéos.",
+        "V21 : le rendu officiel et la capture Windows Central couvrent tête/torse, mais aucune cheville ni botte. Les trois images Adobe examinées montrent des décors."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "source_game": "Gears 5",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/anthony_black_steel_g5_record.json",
+      "sources": [
+        {
+          "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+          "image_url": "https://store-images.s-microsoft.com/image/apps.34958.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.d6e1e7b8-66ae-4563-b2cf-d89de2f1b6f6?h=270&q=90&w=480",
+          "source_type": "first_party_store_character_render",
+          "scope": "Carte officielle paysage Black Steel Anthony Gears 5 : casque et torse noir brillant à accents bleus ; fondu inférieur aux cuisses, aucun pied.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_landscape.jpg",
+          "sha256": "6d6c9661eb674523e1f0caedd3097d5aac8926a81b253ff0f2938ebaac33143b",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            480,
+            270
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_landscape.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        },
+        {
+          "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+          "image_url": "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e?h=265&q=90&w=177",
+          "source_type": "first_party_store_character_render",
+          "scope": "Carte officielle verticale nommée Black Steel Anthony Carmine, casque/torse et mains ; partie inférieure coupée/fondue avant les genoux et pieds.",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_portrait.jpg",
+          "sha256": "706968479870f939483387d33e8e5b3bf237c2712dc2015f3b0f2138e2555afa",
+          "accessed_date": "2026-12-14",
+          "visually_inspected": true,
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "dimensions": [
+            177,
+            265
+          ],
+          "format": "JPEG",
+          "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_portrait.jpg",
+          "preserved_native_reference": true,
+          "preservation_method": "existing_native_reference",
+          "local_path_available_at_v21_archive": true
+        }
+      ],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Les deux rendus artiste restent coupés aux cuisses. La capture MVP V17 documente les genoux et les jambières, mais masque les pieds ; le dos et les matériaux sous l’effet doré restent non vérifiés.",
+        "Deuxième rendu de la même page reste partiel. Le storyboard historique ne vaut pas revue vidéo complète.",
+        "Nouvelle capture : pieds occultes par un corps au premier plan, haut du corps contamine par un effet dore, vue dorsale absente. La silhouette des jambes gagne en preuve mais ne ferme pas la couverture integrale.",
+        "La page et ses métadonnées ont été vérifiées, mais aucune frame vidéo n’a pu être inspectée. Cette piste ne résout pas les chaussures ou le dos et n’est pas un input de génération.",
+        "V21 : deux cartes officielles Xbox inspectées, arrêt aux cuisses. Gears5DB répertorie Armored Anthony standard, pas Black Steel."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "source_game": "Gears 5 — Operation 6",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/fahz_hivebuster_g5_record.json",
+      "sources": [],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+        "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+        "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+        "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération.",
+        "V21 : Gears5DB répertorie Fahz standard uniquement. Le portfolio de sa prothèse ne prouve pas les pantalons/chaussures de la variante Hivebuster."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "gabe_skin_02",
+      "source_game": "Gears 5 — multijoueur Operation 5",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/gabe_skin_02_record.json",
+      "sources": [],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Source promotionnelle de lancement2020, modèle amélioré au TU12.0.1 de février2021 non vérifié visuellement.",
+        "Lancer masque abdomen/bras; cadrage coupe cuisses et ne montre ni genoux ni bottes/dos.",
+        "V21 : Gabe absent du catalogue Gears5DB inspecté ; aucun nouveau modèle final Gears5 après TU12.0.1 observé."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "anya_skin_01",
+      "source_game": "Gears of War 2",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/anya_skin_01_record.json",
+      "sources": [],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Bas des jambes, chaussures et dos complet non documentés ; le haut du dos est visible dans les nouvelles captures Gears 2. Le petit texte de poitrine reste non lisible.",
+        "Ne pas remplacer par Anya Gears1, CivilianGears3, armureGears3 ou port UT3.",
+        "V17 : les nouvelles frames restent coupees a la taille/haut des cuisses ; bas des jambes, chaussures et silhouettes de pied non observes.",
+        "La video YouTube Act5 jdbcnK_r0is a charge ses metadonnees (duree63s), mais apres un rechargement le lecteur reste noir, readyState0/videoWidth0 : aucune frame observee.",
+        "Le dessin en pied Fandom est explicitement marque CONCEPT ART; ses cheveux courts detaches et ses manches different du modele final Gears2 observe. Il reste exclu des inputs recommandes et ne valide pas les chaussures finales.",
+        "La piste V19 est désormais ouverte en lecture web : titre et transcription confirmés. Le téléchargement natif de la page a reçu HTTP403 ; aucune frame ni URL de flux native n’a été obtenue. La transcription ne prouve pas les jambes ou les chaussures.",
+        "V21 : aucune nouvelle vue en pied GOW2 inspectée ; les costumes civils GOW3/GOW5 ne peuvent pas combler ses jambes invisibles."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "raam_skin_02",
+      "source_game": "Gears of War 3 — RAAM’s Shadow",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/raam_skin_02_record.json",
+      "sources": [
+        {
+          "page_url": "https://media.gdcvault.com/gdc2012/slides/Missing%20Presentations/Francois_Antoine_PushingforLargeScale.pdf",
+          "source_type": "first_party_epic_artist_gdc_presentation",
+          "source_author": "François Antoine, Senior FX Artist, Epic Games",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012.pdf",
+          "sha256": "dc5c1e40f1ff22384a0f535bb79e085a0b6d943affc5c86e0e0f2fdb6c4f7597",
+          "pages": 28,
+          "text_inspected": true,
+          "visually_inspected_pages_zero_based": [
+            2
+          ],
+          "page_render_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012_page3.png",
+          "page_render_sha256": "072b4471cbee6a31f9de433190a164cf47bec1294b9190dc67bb5dfd45b1830a",
+          "visual_reference_used": false,
+          "new_qualifying_visual_evidence": false,
+          "result": "Présentation sur les effets de destruction de RAAM’s Shadow. La page 3 réellement rendue est noire, sans personnage. Les métadonnées et le texte ne constituent pas une preuve de tenue ; aucune autre page n’a été inspectée visuellement."
+        }
+      ],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "Cadre coupé au haut des cuisses; jambes/pieds, dos et attaches basses non documentés.",
+        "Ne pas importer silencieusement le corps de RAAM Gears1, UE, Gears5 ou port Garry’sMod.",
+        "V21 : présentation primaire GDC sur les destructions, sans vue de costume à la page réellement inspectée. Le corps RAAM des autres éditions reste exclu."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "theron_skin_01",
+      "source_game": "Gears of War (2006)",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/theron_skin_01_record.json",
+      "sources": [],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "V15 généré écarté pour casque ouvert/crête et armure non conformes; aucune réutilisation proposée.",
+        "FigurineNECA2008 deToyNewsI inaccessibleHTTP403 enV16; source sous licence mais non preuve d’un modèle jeu2006 exact.",
+        "PolycountOctober2008 cite Original_Epic_TheronGuard dans AnimSetEditor; contenu original indisponible au webV16; le remake PSP du post est exclu.",
+        "La plancheGDC2009 est PalaceGuardGears2, non TheronGuard2006; aucun changement d’édition proposé.",
+        "V21 : piste Epic GDC2009 relative au Palace Guard GOW2 exclue ; aucune nouvelle image du Theron final2006."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": true
+    },
+    {
+      "id": "grenadier_skin_02",
+      "source_game": "Gears of War (2006)",
+      "status": "reference_research_pending",
+      "record_path": "data/generation_v21/grenadier_skin_02_record.json",
+      "sources": [],
+      "new_qualifying_visual_evidence": false,
+      "generation_attempt_count_this_pass": 0,
+      "has_image": false,
+      "asset_path": null,
+      "unresolved": [
+        "HunterPC2007 connu enV15, mais aucune corroboration du maillage finalXbox3602006.",
+        "Aucune nouvelle imageV16 inspectée; Grunt, HunterPC et modèleUE non substitués.",
+        "V21 : aucune recherche dédiée nouvelle à ce costume ; limites V18 conservées, aucune image ni appel attribué à cette entrée."
+      ],
+      "fidelity_1to1_certified": false,
+      "production_ready": false,
+      "dedicated_research_performed_this_pass": false
+    }
+  ],
+  "research_leads": [
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://models.spriters-resource.com/xbox_360/gearsofwar/asset/302625/",
+      "image_url": "https://models.spriters-resource.com/media/preview_icons/299/302625.png?updated=1755500901",
+      "result": "Une tentative de récupération de l’aperçu V21 échoue HTTP 403 ; aucun octet d’image ni capture obtenu. Pas de nouvelle tentative après ce résultat.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "result": "Article ouvert intégralement : comparaisons Marcus/Dom, Anya et Locust ; pas de rubrique ni visuel identifié comme Baird. Aucun input de génération.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785-xbox-360-review-gears-of-war/",
+      "result": "Page et 24 vignettes natives inspectées (la première est une couverture de roman, les 23 suivantes sont des vues de jeu). Cinq agrandissements liés ont été récupérés et inspectés : Marcus/Dom et un Locuste, aucun Baird en pied vérifiable. Les autres images de la galerie n’ont pas été inspectées.",
+      "thumbnail_manifest_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/worthplaying_thumbs_manifest.json",
+      "thumbnail_manifest_sha256": "ec6c97eb2a0d179188f9ac8d46c8869afb1de7ec3c29cf97c4cadae0acf6c1bf",
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "baird_skin_02",
+      "source_record_paths": [
+        "data/costume_asset_links_v7.json",
+        "data/generation_v10/baird_skin_01_record.json",
+        "data/generation_v10/baird_skin_04_record.json",
+        "data/generation_v12/baird_skin_02_record.json"
+      ],
+      "result": "Audit d’alias : Baird base corrigé V3 = campagne GOW3 sans manches, costume01 = Judgment2013, costume04 = DB Industries Gears5. Aucun PNG existant attesté campagne finale Xbox3602006.",
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "result": "Entretien primaire équipe Splash Damage lu ; trois illustrations 49/50/51 inspectées, toutes de décors, pas de vue Theron.",
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://primagames.com/gaming/gears-tactics-locust-horde-enemy-units-guide",
+      "result": "Page texte ouverte ; images de la rubrique Theron non exposées par la récupération. Aucun nouveau visuel inspecté ici.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "theron_skin_02",
+      "page_url": "https://www.youtube.com/watch?v=6sjDDwzKuvg",
+      "result": "Piste historique retrouvée dans les recherches : l’échec V19 reste documenté ; aucun lecteur relancé ni vidéo téléchargée en V21.",
+      "candidate_timestamp_seconds": [
+        170,
+        184
+      ],
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "anthony_black_steel_g5",
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_repository": "https://github.com/GearsOfWarDatabases/GoW5DB",
+      "source_type": "community_menu_capture_catalogue_metadata_only",
+      "repository_tree_sha": "0696153412b3f4a07937ec1891e904144ca72442",
+      "tree_truncated": false,
+      "page_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_characters.html",
+      "page_sha256": "29ad3548f0c78b4c56bb2a672e2ff8118d4c16160a17d546ae8232b534d8f2d0",
+      "tree_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+      "tree_file_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "Catalogue communautaire non affilié. Arbre et README de images/characters inspectés : crops de captures 1920×1080 ; corps recadré à 0.31,0,0.64,0.90. Seulement Anthony Armored et Fahz standard, Gabe absent ; aucune image exacte des trois variantes cherchées. Aucun dossier original 1920×1080 identifié dans l’arbre courant. Historique Git non inspecté."
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_repository": "https://github.com/GearsOfWarDatabases/GoW5DB",
+      "source_type": "community_menu_capture_catalogue_metadata_only",
+      "repository_tree_sha": "0696153412b3f4a07937ec1891e904144ca72442",
+      "tree_truncated": false,
+      "page_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_characters.html",
+      "page_sha256": "29ad3548f0c78b4c56bb2a672e2ff8118d4c16160a17d546ae8232b534d8f2d0",
+      "tree_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+      "tree_file_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "Catalogue communautaire non affilié. Arbre et README de images/characters inspectés : crops de captures 1920×1080 ; corps recadré à 0.31,0,0.64,0.90. Seulement Anthony Armored et Fahz standard, Gabe absent ; aucune image exacte des trois variantes cherchées. Aucun dossier original 1920×1080 identifié dans l’arbre courant. Historique Git non inspecté."
+    },
+    {
+      "id": "fahz_hivebuster_g5",
+      "page_url": "https://jdgmntday.artstation.com/projects/2xzwlg",
+      "source_type": "first_party_artist_portfolio_metadata",
+      "result": "Recherche retrouve la prothèse Fahz conçue par Ben Day et texturée par Kenneth Doyle. Cette page ne confirme pas le costume Hivebuster ; aucune nouvelle image de variante inspectée.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "gabe_skin_02",
+      "page_url": "https://gearsofwardatabases.github.io/GoW5DB/characters/",
+      "source_repository": "https://github.com/GearsOfWarDatabases/GoW5DB",
+      "source_type": "community_menu_capture_catalogue_metadata_only",
+      "repository_tree_sha": "0696153412b3f4a07937ec1891e904144ca72442",
+      "tree_truncated": false,
+      "page_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_characters.html",
+      "page_sha256": "29ad3548f0c78b4c56bb2a672e2ff8118d4c16160a17d546ae8232b534d8f2d0",
+      "tree_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+      "tree_file_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false,
+      "visual_reference_used": false,
+      "result": "Catalogue communautaire non affilié. Arbre et README de images/characters inspectés : crops de captures 1920×1080 ; corps recadré à 0.31,0,0.64,0.90. Seulement Anthony Armored et Fahz standard, Gabe absent ; aucune image exacte des trois variantes cherchées. Aucun dossier original 1920×1080 identifié dans l’arbre courant. Historique Git non inspecté."
+    },
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://www.gamespot.com/articles/then-and-now-gears-of-war-2/1100-6202581/",
+      "result": "Page de comparaison relue, rubrique Anya : mêmes captures historiques GOW1/GOW2, aucun nouvel angle en pied inspecté V21. Les sources historiques partielles restent distinctes des costumes GOW3/5.",
+      "image_visually_inspected_in_v21": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "anya_skin_01",
+      "page_url": "https://www.engadget.com/2008-09-04-pax-08-lead-gow2-artist-and-writer-talk-lancer-polys-deaths-an.html",
+      "source_type": "developer_interview_search_result",
+      "result": "Résultat de recherche de l’entretien Epic PAX2008 : Anya a été largement retravaillée pour GOW2. Métadonnées/texte uniquement ; aucun corps complet obtenu.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    },
+    {
+      "id": "raam_skin_02",
+      "page_url": "https://media.gdcvault.com/gdc2012/slides/Missing%20Presentations/Francois_Antoine_PushingforLargeScale.pdf",
+      "source_type": "first_party_epic_artist_gdc_presentation",
+      "source_author": "François Antoine, Senior FX Artist, Epic Games",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012.pdf",
+      "sha256": "dc5c1e40f1ff22384a0f535bb79e085a0b6d943affc5c86e0e0f2fdb6c4f7597",
+      "pages": 28,
+      "text_inspected": true,
+      "visually_inspected_pages_zero_based": [
+        2
+      ],
+      "page_render_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012_page3.png",
+      "page_render_sha256": "072b4471cbee6a31f9de433190a164cf47bec1294b9190dc67bb5dfd45b1830a",
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "result": "Présentation sur les effets de destruction de RAAM’s Shadow. La page 3 réellement rendue est noire, sans personnage. Les métadonnées et le texte ne constituent pas une preuve de tenue ; aucune autre page n’a été inspectée visuellement."
+    },
+    {
+      "id": "theron_skin_01",
+      "page_url": "https://cdn2.unrealengine.com/Resources/files/GDC09_Smedberg_RenderingTechniques-1415210295.pdf#page=10",
+      "source_type": "first_party_epic_presentation_search_result",
+      "result": "Résultat de recherche : crédit Original Theron Model Kevin Lanning/Chris Perna, mais image annoncée Palace Guard modèle/modification GOW2. Aucun PDF ni image de cette présentation inspecté V21 ; ne qualifie pas le Theron final2006.",
+      "image_visually_inspected": false,
+      "new_qualifying_visual_evidence": false
+    }
+  ],
+  "summary": {
+    "new_costume_candidates": 0,
+    "new_native_output_images": 0,
+    "new_refusals": 1,
+    "new_qualifying_fullbody_sources": 0,
+    "dedicated_research_subjects": 8,
+    "baseline_only_subjects": [
+      "grenadier_skin_02"
+    ],
+    "resumed_unchanged_request": [
+      "kait_skin_03"
+    ],
+    "historical_refusals_recounted_as_new": false,
+    "script_pixel_processing": false
+  },
+  "research_only_subjects": [
+    "baird_skin_02",
+    "theron_skin_02",
+    "anthony_black_steel_g5",
+    "fahz_hivebuster_g5",
+    "gabe_skin_02",
+    "anya_skin_01",
+    "raam_skin_02",
+    "theron_skin_01",
+    "grenadier_skin_02"
+  ],
+  "new_external_reference_files": [
+    {
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/134578/",
+      "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/134578.jpg",
+      "source_type": "contemporary_press_review_game_screenshot",
+      "scope": "Marcus vu de dos ; aucun Baird dans cette vue.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_134578.jpg",
+      "sha256": "4a59657edd6aaf9215af14eaddf4ef0323d5404b2058fe232ee7489c48749b82",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_134578.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125383/",
+      "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/125383.jpg",
+      "source_type": "contemporary_press_review_game_screenshot",
+      "scope": "Marcus avec bandana, tir devant le torse ; aucun Baird.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_125383.jpg",
+      "sha256": "b51b6888a7a75e83c751288acbd96b20c27bb1b1dfd8b5a99b807157de36658d",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        800,
+        450
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_125383.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139063/",
+      "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/139063.jpg",
+      "source_type": "contemporary_press_review_game_screenshot",
+      "scope": "Marcus et Dom derrière des couverts ; aucun Baird.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_139063.jpg",
+      "sha256": "a0f3f4a89b5e1dfd193ff7a2bb88d39d115d92e458743d47a10d3927a99ad6f1",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_139063.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/139061/",
+      "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/139061.jpg",
+      "source_type": "contemporary_press_review_game_screenshot",
+      "scope": "Marcus et Dom accroupis ; personnage locuste au fond trop petit et occulté pour une tenue complète.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_139061.jpg",
+      "sha256": "033dae2a25f99eaf4f8b3cb719c616b3b3d55b29d86045233b87e7f19dbdf673",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_139061.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://worthplaying.com/article/2006/11/15/reviews/37785/images/125385/",
+      "image_url": "https://worthplaying.com/wpimages/g/e/gearsofwar/125385.jpg",
+      "source_type": "contemporary_press_review_game_screenshot",
+      "scope": "Locuste armé dans le cadre, bas des jambes coupé ; aucun Baird.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/wp_full_125385.jpg",
+      "sha256": "90bb3a783c3bbe54a626110d5a03ddb83afdba7fad484817e71f6bd6a4d6711b",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        800,
+        450
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_wp_full_125385.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.gearsofwar.com/en-us/news/dev-blog-enemies/",
+      "image_url": "https://live.cdn.gearsofwar.com/gearsofwar/sites/3/2020/04/c2fcd853880fcada1996def87bfd8bea45d0ee83-69cb0ddd936f3.png",
+      "source_type": "first_party_developer_character_render",
+      "scope": "Rendu officiel du Theron Tactics réinspecté : tête découverte, grand col rouge riveté, torse, mains, pans et genoux. L’image se termine avant les chevilles et les pieds.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_tactics_primary.png",
+      "sha256": "64cb74388fa94283b21d4b2e4b3d284dc39dd42cd01ff2dae35778557c3c10ce",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "reused_previous_pass_reference": true,
+      "new_image_bytes": false,
+      "repository_path": "production/reference_inputs/v21/costumes_theron_tactics_primary.png",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.windowscentral.com/list-enemies-and-monsters-gears-tactics",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/HacgKGkhub9XuPmQ55DGM8.jpg",
+      "source_type": "press_authored_game_capture",
+      "scope": "Capture de jeu publiée et créditée Windows Central, 30 avril 2020 : tête, col, épaules, torse et Torque Bow visibles ; cadrage coupé au bassin. Elle n’apporte pas les jambes et chaussures.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/theron_windowscentral.jpg",
+      "sha256": "0fd766cb70ed7d902a84409a032aae5ba11c411201bcf785af329d560b166afa",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_theron_windowscentral.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1f74e83b6f264e7010933cfae010f8c373b0a82fc.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Vue urbaine côtière, concept par Malte Langheim ; aucun Theron.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_49.jpg",
+      "sha256": "ba5749f6065e9a77e4c132b10da99b29cc96ff0708340866b3d6e7f250a42e40",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        426
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_49.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_1e75a9cb0026af493eeceaec2254766157d61b15b.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Rue et architecture éclairée, crédit Fabio Sibil ; aucun Theron.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_50.jpg",
+      "sha256": "b2259f610adcaf749c1ecbe7feeaef2fe9795c11f4ad0994d9d4bc0d912b9d7f",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        445
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_50.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.adobe.com/products/substance3d/magazine/destroyed-beauty-texturing-gears-tactics-with-splash-damage.html",
+      "image_url": "https://www.adobe.com/products/substance3d/magazine/media_12df4adcb6921354aebbe4db55ac8602764ab341a.jpg?format=jpg&optimize=medium&width=750",
+      "source_type": "first_party_developer_interview_art",
+      "scope": "Façade COG et statues, crédit Akash Dholakia ; aucun modèle Theron exploitable.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/adobe_51.jpg",
+      "sha256": "af4f03da344719bb0ec93cf3e1d4198c1193f93a4ef7e9e83d80fabe8d48ff4b",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        750,
+        426
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_adobe_51.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.34958.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.d6e1e7b8-66ae-4563-b2cf-d89de2f1b6f6?h=270&q=90&w=480",
+      "source_type": "first_party_store_character_render",
+      "scope": "Carte officielle paysage Black Steel Anthony Gears 5 : casque et torse noir brillant à accents bleus ; fondu inférieur aux cuisses, aucun pied.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_landscape.jpg",
+      "sha256": "6d6c9661eb674523e1f0caedd3097d5aac8926a81b253ff0f2938ebaac33143b",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        480,
+        270
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_landscape.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://www.xbox.com/en-US/games/store/black-steel-anthony-carmine/9MTRK6Z1RQWN",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.20136.13802737660705705.0c524e52-1ff4-4412-9713-2015e81ba653.ae9be2a1-83cc-40f3-ae71-4fff40076b5e?h=265&q=90&w=177",
+      "source_type": "first_party_store_character_render",
+      "scope": "Carte officielle verticale nommée Black Steel Anthony Carmine, casque/torse et mains ; partie inférieure coupée/fondue avant les genoux et pieds.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/anthony_xbox_portrait.jpg",
+      "sha256": "706968479870f939483387d33e8e5b3bf237c2712dc2015f3b0f2138e2555afa",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "dimensions": [
+        177,
+        265
+      ],
+      "format": "JPEG",
+      "repository_path": "production/reference_inputs/v21/costumes_anthony_xbox_portrait.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://media.gdcvault.com/gdc2012/slides/Missing%20Presentations/Francois_Antoine_PushingforLargeScale.pdf",
+      "source_type": "first_party_epic_artist_gdc_presentation",
+      "source_author": "François Antoine, Senior FX Artist, Epic Games",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012.pdf",
+      "sha256": "dc5c1e40f1ff22384a0f535bb79e085a0b6d943affc5c86e0e0f2fdb6c4f7597",
+      "pages": 28,
+      "text_inspected": true,
+      "visually_inspected_pages_zero_based": [
+        2
+      ],
+      "page_render_local_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/raam_gdc2012_page3.png",
+      "page_render_sha256": "072b4471cbee6a31f9de433190a164cf47bec1294b9190dc67bb5dfd45b1830a",
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "result": "Présentation sur les effets de destruction de RAAM’s Shadow. La page 3 réellement rendue est noire, sans personnage. Les métadonnées et le texte ne constituent pas une preuve de tenue ; aucune autre page n’a été inspectée visuellement."
+    }
+  ],
+  "reused_external_reference_files": [
+    {
+      "page_url": "https://www.xboxgazette.com/interview_gears_of_war_cliffyb_en.php",
+      "image_url": "https://www.xboxgazette.com/i/pic_gearsofwar_14.jpg",
+      "source_type": "first_party_developer_interview_promotional_capture_rehosted_by_press",
+      "scope": "Capture de prépublication juin 2006 réinspectée : Baird en pied à gauche, avec arme et ombres ; la date ne prouve toujours pas le modèle final Xbox 360.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/baird_skin_02_0.jpg",
+      "sha256": "fcf96fde67bfb29c0170c83381d8f993cbb24b7dadf989fefd825bd7b04c7b71",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "format": "JPEG",
+      "visually_inspected": true,
+      "visually_reinspected_in_pass": "V21",
+      "visual_reference_used": false,
+      "new_qualifying_visual_evidence": false,
+      "reused_previous_pass_reference": true,
+      "repository_path": "production/reference_inputs/v21/costumes_baird_skin_02_0.jpg",
+      "preserved_native_reference": true,
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    },
+    {
+      "page_url": "https://mediumrare.artstation.com/projects/OyVRz8",
+      "image_url": "https://cdnb.artstation.com/p/assets/images/images/020/730/723/large/aryan-hanbeck-kait3.jpg?1568934636",
+      "source_type": "first_party_art_director_production_turnaround",
+      "scope": "Trois vues officielles en pied de Kait Désert Gears 5, Aryan Hanbeck / The Coalition, 19 septembre 2019 : lunettes rondes, foulard sable, bras nus avec tatouage gauche, bottes sanglées. Image entière inspectée avant l'unique tentative ; autres variantes du même portfolio exclues.",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/costumes/kait_skin_03_0.jpg",
+      "sha256": "d3769b59bd766e946129fc99104fd2562e114a66a097f8e31d8aed9feb17cbe1",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "format": "JPEG",
+      "visually_reinspected_in_pass": "V21",
+      "visual_inspection_date": "2026-12-14",
+      "repository_path": "production/reference_inputs/v19/kait_skin_03_0.jpg",
+      "preserved_native_reference": true,
+      "visual_review_scope_v21": "Planche primaire de production Desert Kait Gears5 à trois vues complètes réellement réinspectée avant l’unique appel V21.",
+      "preservation_method": "existing_native_reference",
+      "local_path_available_at_v21_archive": true
+    }
+  ],
+  "research_file_manifest": {
+    "gow5db_tree_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/gow5db_tree.json",
+    "gow5db_tree_sha256": "7c55bb3cb5033e727673d6e4129d2ecc2240f29bee449766c17b7cc969655b9e",
+    "worthplaying_thumbnail_manifest_path": "/workspace/scratch/75cc2432ca95/references_v21/costumes/worthplaying_thumbs_manifest.json",
+    "worthplaying_thumbnail_manifest_sha256": "ec6c97eb2a0d179188f9ac8d46c8869afb1de7ec3c29cf97c4cadae0acf6c1bf"
+  },
+  "limitations": [
+    "Les résultats de recherche textuels ne sont pas déclarés comme des images inspectées.",
+    "La revue WorthPlaying porte sur24vignettes et5agrandissements identifiés, pas sur toute la galerie.",
+    "Aucun test visuel de sortie, aucune correction de pixels et aucun fichier PNG généré : l’unique appel imagegen a été refusé.",
+    "Les surfaces occultées peuvent rester occultées dans une pose source ; les références examinées ne documentent toutefois pas de figure complète de l’édition exacte pour les autres cibles."
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0",
+  "pass": "V18",
+  "review_date": "2026-12-14",
+  "reviewer": "references_creatures",
+  "scope": "Four existing missing character targets. Research and independent Mina QA only; no source pixel edits, no repository modification, no generation.",
+  "catalog_snapshot": {
+    "file": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/coverage.json",
+    "baseline_commit_reported_by_parent": "1e59a898",
+    "character_ids_checked": [
+      "mina_jinn_g4",
+      "gary_carmine",
+      "jermad",
+      "prescott"
+    ],
+    "all_four_present": true,
+    "note": "Gary and Jermad were absent from the V16 57-character list, but were added to V17. Their V18 issue is missing imagery, not missing catalog identity."
+  },
+  "summary": {
+    "targets_reviewed": 4,
+    "targets_with_complete_inspected_final_body_reference": 1,
+    "ready_target_ids": [
+      "mina_jinn_g4"
+    ],
+    "partial_target_ids": [
+      "gary_carmine",
+      "jermad",
+      "prescott"
+    ],
+    "new_reference_files_inspected": 5,
+    "reused_reference_files_reinspected": 4,
+    "new_identities_proposed": 0,
+    "fidelity_1to1_certified": false,
+    "requested_two_complete_targets_achieved": false,
+    "reason": "Mina complete source reconfirmed plus new close-up. Other new views improve torso/head evidence but do not establish whole legs/feet; accessible final fullbody source not found within this focused pass."
+  },
+  "method": [
+    "Read exact production coverage targets; did not assume absent identity or edition.",
+    "Opened publisher/artist pages and distinguished final model, in-game render, secondary extraction and fan reconstruction.",
+    "Downloaded image bytes unmodified; inspected all nine selected source files with view_image; recorded SHA256, size and dimensions.",
+    "Kept faint alpha residue and hidden RGB distinct in generated Mina QA.",
+    "Stopped on denied/inaccessible sources; did not solve or bypass Anubis, download model archives, install software, or switch editions."
+  ],
+  "candidates": [
+    {
+      "id": "mina_jinn_g4",
+      "proposed_id": null,
+      "name": "Mina Jinn",
+      "source_game": "Gears of War 4",
+      "target_variant": "Final 2016 official COG dress model",
+      "catalog_absent": false,
+      "status": "ready_primary_fullbody_plus_new_closeup",
+      "source_type": "primary_production_final_model",
+      "source_page": "https://www.zbrushcentral.com/t/gears-of-war-4-art-dump/206321",
+      "source_author": "Daniel Bohrer (Ville), The Coalition; Jin credits Daniel Bohrer / Dan Roarty / Michelle Zhang",
+      "source_published_date": "2016-10-20",
+      "source_page_opened": true,
+      "source_page_open_methods": [
+        "web open",
+        "live browser page"
+      ],
+      "primary_production_attribution": "Daniel Bohrer describes body model, textures and materials plus head model, textures and materials; Dan Roarty hair; Michelle Zhang second head pass. Final textured source carries The Coalition and Gears of War 4 logos.",
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+          "file_name": "mina_jinn_g4_fullbody_final.png",
+          "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png",
+          "source_type": "primary_production_final_textured_model",
+          "retrieval_date": "2026-12-14",
+          "sha256": "b7fa00ef8cf357d517efe25503e1b1bc7c48eb4753e542fd88abda0f6b6ac8ba",
+          "bytes": 573440,
+          "dimensions": [
+            1417,
+            1800
+          ],
+          "mode": "P",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Front and back, hair through both pumps; all limbs present",
+          "complete_body_including_feet": true,
+          "reused_reference_from_previous_pass": true,
+          "url": "https://www.zbrushcentral.com/uploads/default/original/3X/f/1/f18542aa1dab8e50994bca627428576b1dae3f97.png"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png",
+          "file_name": "mina_jinn_g4_closeup_final.png",
+          "image_url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png",
+          "source_type": "primary_production_final_textured_model",
+          "retrieval_date": "2026-12-14",
+          "sha256": "188f3d7676f9d382204f4d3c3e23635c15462c393a77c65429b933c158871ada",
+          "bytes": 662089,
+          "dimensions": [
+            1489,
+            1011
+          ],
+          "mode": "P",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Frontal and three-quarter head details; new close-up for V18",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": false,
+          "url": "https://www.zbrushcentral.com/uploads/default/original/3X/e/2/e29b996003cb272f689a9ea721cb5e46a5af96c4.png"
+        }
+      ],
+      "preferred_generation_references": [
+        "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_fullbody_final.png",
+        "/workspace/scratch/75cc2432ca95/references_v18/characters/mina_jinn_g4_closeup_final.png"
+      ],
+      "design_invariants": [
+        "Warm medium-brown complexion, stern adult face, small forehead beauty mark; short swept-back dark hair with nape length and crown volume.",
+        "Black rectangular/slightly trapezoid glasses with light hinge accents; small dark hoop earrings with metal highlights.",
+        "Fitted navy/violet textured knee-length dress, long sleeves, dark cuffs, shaped waist seams.",
+        "Light gray stand collar extending into narrow vertical central bib, tiny dark vertical collar clasp, small rectangular pin on character left chest.",
+        "Bare lower legs, plain black closed-toe pumps with moderate block heels; no weapon or armor."
+      ],
+      "limits": [
+        "Fullbody source is the same complete sheet already available in V16, re-downloaded and re-inspected; it is not claimed as a new fullbody discovery.",
+        "V18 adds the closer final head reference, materially improving glasses, beauty mark, earrings and facial detail.",
+        "No complete side or sole view; small details and generated pose still approximate. No 1:1 certification."
+      ],
+      "recommended_prompt": "Use both supplied final Gears of War 4 Mina Jinn production references. Produce one intact standing Mina in a restrained three-quarter pose, hair to both complete black pumps, with her stern face, forehead beauty mark, glasses and earrings matched to the head close-up. Preserve her navy/violet tailored knee-length long-sleeve dress, dark cuffs, gray stand collar and long central bib, black collar clasp and small left-chest pin. Preserve body proportions and bare lower legs. Empty hands. Do not copy the second back-view figure, logos, text, studio floor or reflection. Genuine transparent RGBA canvas with at least about 8 percent clear space above hair and below heels. Treat this as a reference-based static candidate, not an assertion of pixel-exact fidelity.",
+      "generation_note": "Parent generated and corrected V18 candidate; independent QA selected corrected d155a470. See mina_jinn_visual_qa.json; reviewer generated no images."
+    },
+    {
+      "id": "gary_carmine",
+      "proposed_id": null,
+      "name": "Gary Carmine",
+      "source_game": "Gears of War 4",
+      "target_variant": "Base Gary, 2016 Tenth Anniversary pack / Outsider campaign appearance",
+      "catalog_absent": false,
+      "status": "research_pending_lower_body_and_back",
+      "source_type": "primary_publisher_identity_plus_secondary_partial_model",
+      "source_page": "https://news.xbox.com/en-us/2016/11/04/celebrating-10-years-of-gears/amp/",
+      "source_author": "Liam Ashley / The Coalition, Xbox Wire; secondary wiki uploader not established",
+      "source_published_date": "2016-11-04",
+      "source_page_opened": true,
+      "secondary_source_page": "https://gearsofwar.fandom.com/wiki/Gary_Carmine",
+      "secondary_source_page_opened": true,
+      "secondary_image_page_limitation": "Fandom file-detail UI redirected to homepage with file query, so file-uploader metadata was not available. The visible direct image was inspected in browser, then downloaded by ordinary urllib and inspected locally. Filename carries 2016-11-10; that is not independently verified capture metadata.",
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/gary_g4_official_anniversary.jpg",
+          "file_name": "gary_g4_official_anniversary.jpg",
+          "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/10YOG_Wire_300-small-1.jpg",
+          "source_type": "primary_publisher_marketing",
+          "retrieval_date": "2026-12-14",
+          "sha256": "3feffc38db4fa47060b41fa61989eed13858ce3b93753d840bc8804a2880e149",
+          "bytes": 88499,
+          "dimensions": [
+            300,
+            300
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "300px promotion: head, upper torso and arms; waist hidden by weapon/branding",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": true,
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/10YOG_Wire_300-small-1.jpg"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/gary_carmine_g4_secondary_torso.png",
+          "file_name": "gary_carmine_g4_secondary_torso.png",
+          "image_url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338",
+          "source_type": "secondary_wiki_game_render",
+          "retrieval_date": "2026-12-14",
+          "sha256": "8e9e4fd90b482c2297832127b6698b4caa99abd0f691003e6fd13a8be9b212ef",
+          "bytes": 132914,
+          "dimensions": [
+            701,
+            969
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Head to upper thighs, clear hands and chest straps; no knees, boots or back",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": false,
+          "url": "https://vignette.wikia.nocookie.net/gearsofwar/images/d/db/Screen_Shot_2016-11-10_at_10.26.29_PM.png/revision/latest?cb=20180413030338"
+        }
+      ],
+      "preferred_generation_references": [],
+      "design_invariants": [
+        "Brown-gray fur trapper hat with side flaps; bright blue goggles; pale lower-face skull-print mask.",
+        "Sleeveless worn blue denim-like vest over dark shirt; bare upper arms and fingerless dark gloves.",
+        "Diagonal black strap from character right shoulder to left hip, with three bright cyan panels at the upper chest and metal buckle below.",
+        "Broad dark band on character left upper arm; vest pockets and center opening visible."
+      ],
+      "limits": [
+        "The clear 701x969 render is cropped at upper thighs. Knees, lower legs, boots, soles and whole back remain unverified.",
+        "The current wiki infobox is explicitly Gary Carmine Gears 5; it was excluded as a G4 target reference.",
+        "Wiki text mentions right-bicep tattoo and jacket-back lettering, but those details are not visually resolved in the selected images and must not be invented from prose.",
+        "No complete final G4 model reference was established in this pass; do not generate a purported 1:1 fullbody from the partial torso."
+      ],
+      "recommended_prompt": null,
+      "prompt_block_reason": "Complete lower-body and boot reference still required. Once supplied, preserve the listed head/vest/strap asymmetries and use that exact G4 lower body; do not borrow G5, Black Steel, Zombie, fan COG armor or miniature details."
+    },
+    {
+      "id": "jermad",
+      "proposed_id": null,
+      "name": "Krav Jermad",
+      "source_game": "Gears 5",
+      "target_variant": "Base Krav Jermad, Operation 2, December 2019",
+      "catalog_absent": false,
+      "status": "research_pending_complete_lower_body",
+      "source_type": "primary_publisher_scene_plus_secondary_partial_model",
+      "source_page": "https://news.xbox.com/en-us/2019/12/11/gears-5-operation-2-free-for-all-available-today-for-all-players/",
+      "source_author": "The Coalition / Xbox Wire; secondary wiki render author not established",
+      "source_published_date": "2019-12-11",
+      "source_page_opened": true,
+      "additional_primary_source_page": "https://store.steampowered.com/news/posts/?enddate=1575941893&feed=steam_community_announcements",
+      "secondary_source_page": "https://gearsofwar.fandom.com/wiki/Jermad",
+      "secondary_source_page_opened": true,
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_official_scene.jpg",
+          "file_name": "jermad_g5_official_scene.jpg",
+          "image_url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg",
+          "source_type": "primary_publisher_in_game_promotional_scene",
+          "retrieval_date": "2026-12-14",
+          "sha256": "2ddb8a563771c8ebd9c116830e4fff05df73feae9caaa0496cb349cb1d885373",
+          "bytes": 396890,
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Small approximately 200x330px Jermad figure at left: pose, waist strips, thigh and knee plates; feet partly hidden by ledge and pose",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": true,
+          "url": "https://clan.fastly.steamstatic.com/images/35210771/62c1015fe4b789e89b171ea9729c09064633c45b.jpg"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/jermad_g5_secondary_model.png",
+          "file_name": "jermad_g5_secondary_model.png",
+          "image_url": "https://static.wikia.nocookie.net/gearsofwar/images/2/23/JermadG5.png/revision/latest?cb=20191212183148",
+          "source_type": "secondary_wiki_game_render",
+          "retrieval_date": "2026-12-14",
+          "sha256": "acd0c805a453dd98920ff9bac9a81c636477e3aff23640f06b2e0c4d7838e7a7",
+          "bytes": 142658,
+          "dimensions": [
+            633,
+            943
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "633x943 head-to-upper-thigh three-quarter view: monocle, cloth, shoulder, gauntlet and belt; lower legs absent",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": false,
+          "url": "https://static.wikia.nocookie.net/gearsofwar/images/2/23/JermadG5.png/revision/latest?cb=20191212183148"
+        }
+      ],
+      "preferred_generation_references": [],
+      "design_invariants": [
+        "Heavy dark gray segmented helmet with large circular red monocular lens, exposed lower Locust mouth and gray-scaled skin.",
+        "Weathered brown/taupe scarf and torn layered shoulder cloth, hanging waist/side strips.",
+        "Stacked metal upper-arm plates with three prominent red luminous strips on the visible arm; black arm straps and broad segmented gauntlet.",
+        "Belt with several red luminous cartridges/segments; dark overlapping abdominal plates and small rivets.",
+        "Official scene confirms broad segmented knee/leg armor and hanging front waist strips, but footwear is small, partly hidden and not resolved fully."
+      ],
+      "limits": [
+        "New wiki render improves head, arm, cloth and belt details, but is head-to-thigh cropped and cannot establish the feet.",
+        "Official scene has a small figure, occluding ledge and bent pose; it is not a clean turnaround.",
+        "The promising secondary extracted-model project by ThoracicHen3811 contains three variants. Its public indexed description acknowledges Kónna for missing textures, but the live source returned an Anubis bot-verification challenge and the linked thumbnail returned 404. No complete source image was downloaded/inspected from it and it is not marked generation-ready.",
+        "Do not mix base Krav with Collector's or Chrome Steel variants, comic panels, or reconstructed cosplay armor."
+      ],
+      "secondary_fullbody_lead": {
+        "page": "https://open3dlab.com/project/520cbe8e-b566-4320-9959-d356a082937b/",
+        "author": "ThoracicHen3811",
+        "published_date": "2023-02-12",
+        "page_opened_in_web_index": true,
+        "live_page_verified_as_reference": false,
+        "source_type": "secondary_port_claimed_extracted_game_model",
+        "provenance": "Indexed description says three variants and credits Kónna for missing textures / extraction assistance. This is not a production-artist source.",
+        "image_url": "https://o3dlthumb.b-cdn.net/projectfile/jermad_complete_2_thumb.detail.png",
+        "image_downloaded": false,
+        "image_visually_inspected": false,
+        "access_result": "Image HTTP404; current page Anubis challenge. No bypass or model archive download."
+      },
+      "recommended_prompt": null,
+      "prompt_block_reason": "Need a complete, inspected base-Krav view including both boots and lower cloth. Preserve verified helmet, cloth, red-light distribution and armor anatomy; do not extrapolate undocumented boots from another Locust."
+    },
+    {
+      "id": "prescott",
+      "proposed_id": null,
+      "name": "Chairman Prescott",
+      "source_game": "Gears 5",
+      "target_variant": "Armored Prescott, Operation 6 Drop 2",
+      "catalog_absent": false,
+      "status": "research_pending_legs_and_boots",
+      "source_type": "primary_production_rigging_plus_primary_publisher_store",
+      "source_page": "https://secam_station.artstation.com/projects/q9ydPz",
+      "source_author": "Sebastien Camrrubi, The Coalition; Operation 6 publisher posts signed TC",
+      "source_published_date": "2021-04 (Operation 6 target); artist-page exact publication date not established",
+      "source_page_opened": true,
+      "source_page_open_method": "web source/search metadata; custom live browser URL failed connection, not bypassed",
+      "primary_production_attribution": "Artist explicitly credits his character rigging work at The Coalition, including custom shoulder/neck volume setup, Maya and Unreal dynamics.",
+      "additional_primary_source_pages": [
+        "https://steamcommunity.com/games/1097840/announcements/detail/3092259257862238633",
+        "https://store.steampowered.com/news/posts/?appgroupname=Gears+5&appids=1097840&enddate=1621961507&feed=steam_community_announcements"
+      ],
+      "additional_primary_source_dates": [
+        "2021-04-07",
+        "2021-04-12"
+      ],
+      "reference_files": [
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_artist_rigging.jpg",
+          "file_name": "prescott_g5_artist_rigging.jpg",
+          "image_url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384",
+          "source_type": "primary_production_rigging_showcase",
+          "retrieval_date": "2026-12-14",
+          "sha256": "f777e1f6d3812000ff706af2a9ee349f572de56b794f194f85b23e80f1f24246",
+          "bytes": 406471,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "1920x1080 gameplay-like render, profile head and torso with Longshot; lower legs outside frame",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": true,
+          "url": "https://cdnb.artstation.com/p/assets/images/images/061/040/629/large/sebastien-camrrubi-gears-5-armored-prescott-character-rigging-the-coalition-microsoft-xbox-sebastien-camrrubi-secam-station-2.jpg?1679901384"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_official_reveal.jpg",
+          "file_name": "prescott_g5_official_reveal.jpg",
+          "image_url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg",
+          "source_type": "primary_publisher_reveal",
+          "retrieval_date": "2026-12-14",
+          "sha256": "92f72bc9d3b93e5d5ff6a3ae34318c106bbfe775d33cd5392db718ed451b8b51",
+          "bytes": 67193,
+          "dimensions": [
+            1024,
+            576
+          ],
+          "mode": "RGB",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "1024x576 version of same composition as the artist rigging still; not a new angle",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": false,
+          "url": "https://clan.fastly.steamstatic.com/images/35210771/1a6ca767891d9d189254f337d1b5697ae612ffe3.jpg"
+        },
+        {
+          "path": "/workspace/scratch/75cc2432ca95/references_v18/characters/prescott_g5_official_store.png",
+          "file_name": "prescott_g5_official_store.png",
+          "image_url": "https://clan.fastly.steamstatic.com/images/35210771/3768afa5eb1c59bcb438fef0e82ecdc4355b6d59.png",
+          "source_type": "primary_publisher_store_presentation",
+          "retrieval_date": "2026-12-14",
+          "sha256": "d8ddcaeb3d38a4e52bc91c7705506cb4e9effad879d2bec5a120c48947dfb202",
+          "bytes": 1099050,
+          "dimensions": [
+            1664,
+            524
+          ],
+          "mode": "RGBA",
+          "visually_inspected": true,
+          "inspection_method": "view_image",
+          "view": "Left card shows unobstructed face, front chest and hands; below thighs hidden by title card. Other cards are not Prescott references",
+          "complete_body_including_feet": false,
+          "reused_reference_from_previous_pass": false,
+          "url": "https://clan.fastly.steamstatic.com/images/35210771/3768afa5eb1c59bcb438fef0e82ecdc4355b6d59.png"
+        }
+      ],
+      "preferred_generation_references": [],
+      "design_invariants": [
+        "Middle-aged stern male face, receding short dark hair, short dark pointed goatee; no helmet.",
+        "Narrower neck and shoulders than generic massive COG armor; source artist explicitly identifies custom morphology.",
+        "Dark gray COG cuirass with scuffed pale chest emblem, bronze/brown edge and strap details, blue lights and small round blue collar emblem.",
+        "Rolled gray sleeves exposing forearms, brown wrist wrapping/cuffs, dark fingerless gloves, bulky belt/holster and cloth trousers visible only near hips.",
+        "Artist/reveal image carries a Longshot across torso, while the new store card provides unobstructed frontal chest detail."
+      ],
+      "limits": [
+        "The actual catalog target is Gears 5 Armored Prescott, not a G4 or G3 appearance. This edition correction is explicit; no target substitution.",
+        "New 1024x576 reveal image duplicates the prior 1920x1080 rigging composition and is not an additional angle.",
+        "New 1664x524 official store strip improves face/front chest, but Prescott occupies one approximately 300px-wide card and lower body is hidden by the card caption.",
+        "Lower legs, boots, side and back remain unresolved. No complete faithful fullbody candidate is authorized by these source views alone."
+      ],
+      "recommended_prompt": null,
+      "prompt_block_reason": "Obtain the exact Armored Prescott G5 full-body boots/legs view first. Then preserve the distinctive head, slimmer shoulder/neck volume, rolled sleeves and chest/belt layout. Do not replace missing lower-body design with generic COG armor or G3 Chairman Prescott."
+    }
+  ],
+  "excluded_sources": [
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1842651885",
+      "reason": "Human Fall Flat skin, not the original G4 body model."
+    },
+    {
+      "url": "https://cults3d.com/en/3d-model/game/gary-carmine-gears-4-miniature-stl",
+      "reason": "Uploader explicitly calls this a medium-detail fan miniature; not final game-model reference."
+    },
+    {
+      "url": "https://cults3d.com/en/3d-model/game/jermad-armor-3d-model-gears-of-war",
+      "reason": "Reconstructed printable armor, not verified original final character."
+    },
+    {
+      "url": "https://www.deviantart.com/thoracichen3811/art/Jermad-models-Gears-5-949264504",
+      "reason": "Cloud browser HTTP403 Site Unavailable; source text not accessible, no claims based on an opened page."
+    },
+    {
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1999382219",
+      "reason": "Pack lists Gears3/Judgment characters, not the exact G4 Gary/G5 Jermad targets; no downloads."
+    },
+    {
+      "url": "https://mindwalkstudios.artstation.com/projects/oA1Y0w",
+      "reason": "Follow-up lead checked by references_costumes: maleoutsiderguard01 is a bearded guard with orange bandanna; maleoutsiders shows four generic uncovered male faces. Neither image depicts Gary with trapper hat/blue goggles/skull mask. Not used to complete his body.",
+      "inspection_by": "references_costumes",
+      "manifest": "references_v18/costumes/g4_maleoutsider_leads_downloads.json"
+    }
+  ],
+  "access_limits": [
+    {
+      "source": "Open3DLab",
+      "result": "Indexed text visible; current page returned explicit Anubis bot challenge; linked preview404; no workaround attempted."
+    },
+    {
+      "source": "Gary direct Fandom image",
+      "result": "Browser media download timed out twice. The image itself was visibly loaded and later retrieved via ordinary urllib without a site denial; byte file inspected locally."
+    },
+    {
+      "source": "ArtStation custom Prescott portfolio",
+      "result": "Live browser connection error; public web text and existing artist image retained. No browser-policy bypass."
+    },
+    {
+      "source": "Steam Workshop collection",
+      "result": "Rate-limit page observed on collection1756757395; no further requests to that collection."
+    }
+  ],
+  "qa_report": "/workspace/scratch/75cc2432ca95/references_v18/mina_jinn_visual_qa.json",
+  "repo_edits": false,
+  "source_pixels_modified": false,
+  "images_generated": 0
+}

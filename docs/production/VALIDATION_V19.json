@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-14",
+  "pass": "V19",
+  "baseline_commit": "cdddcd72d6ce2bc0b84dea68a85e112cfbf8cfc5",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "historical_png_bytes_unchanged",
+      "result": "passed",
+      "files": 274
+    },
+    {
+      "check": "all_registered_png_hashes",
+      "result": "passed",
+      "active": 210,
+      "archived": 36
+    },
+    {
+      "check": "inventory_counts_consistent",
+      "result": "passed"
+    },
+    {
+      "check": "fidelity_and_animation_status_not_promoted",
+      "result": "passed"
+    },
+    {
+      "check": "generation_provenance_and_native_bytes",
+      "result": "passed",
+      "journals": 23,
+      "calls": 19,
+      "active_outputs": 14,
+      "archived_outputs": 2,
+      "research_only": 8,
+      "refused_subjects": [
+        "kait_skin_03"
+      ],
+      "scripted_pixel_edits": false
+    },
+    {
+      "check": "unpersisted_outputs_excluded_from_deliverables",
+      "result": "passed",
+      "actual_call_statuses": {
+        "generated": 16,
+        "refused": 1,
+        "generated_output_not_persisted": 2
+      }
+    },
+    {
+      "check": "new_asset_audit_matches_journals",
+      "result": "passed"
+    },
+    {
+      "check": "external_reference_inputs_preserved",
+      "result": "passed",
+      "new_reference_files": 14,
+      "reused_reference_files": 3,
+      "counted_as_generated_assets": false
+    },
+    {
+      "check": "gallery_embedded_inventory_matches",
+      "result": "passed"
+    },
+    {
+      "check": "legacy_inventory_asset_paths_match",
+      "result": "passed"
+    },
+    {
+      "command": "node --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "node --check prototype/app.js",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -m unittest discover -s tests -v",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 35
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/validate_data.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "design_data_cross_references",
+      "result": "passed",
+      "acceptance_scenarios_executed": false
+    },
+    {
+      "command": "node prototype/tests.cjs",
+      "result": "passed",
+      "exit_code": 0,
+      "tests": 17
+    },
+    {
+      "check": "canvas_report_matches_current_sources",
+      "result": "passed",
+      "report": "docs/qa_v19/render-report-v19.json",
+      "execution": "existing_native_canvas_execution_verified_by_source_and_output_hashes"
+    },
+    {
+      "check": "canvas_native_images_and_captures_unchanged",
+      "result": "passed",
+      "images": 47,
+      "captures": 13,
+      "check_groups": 13
+    },
+    {
+      "check": "independent_visual_evidence_current",
+      "result": "passed",
+      "reports": 5,
+      "fidelity_1to1_certified": false
+    },
+    {
+      "check": "offline_bundle_build_report_matches_current_files",
+      "result": "passed",
+      "images": 47,
+      "html_bytes": 58670,
+      "report": "docs/qa_v19/build-report-v19.json"
+    },
+    {
+      "check": "offline_data_scripts_fit_transport",
+      "result": "passed",
+      "scripts": 13,
+      "largest_bytes": 8165046
+    },
+    {
+      "check": "standalone_bytes_and_reconstruction_verified",
+      "result": "passed",
+      "bytes": 84962864
+    },
+    {
+      "check": "combat_engine_unchanged",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python src/build_bible_markdown.py",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "check": "bible_source_hashes",
+      "result": "passed",
+      "inputs": 19,
+      "chapters": 12
+    },
+    {
+      "check": "bible_local_links",
+      "result": "passed",
+      "missing": []
+    }
+  ],
+  "coverage": {
+    "roster_characters": 36,
+    "characters_with_reference": 36,
+    "characters_missing": 0,
+    "production_character_entries": 25,
+    "production_characters_with_reference": 21,
+    "character_catalog_entries": 61,
+    "catalog_characters_with_reference": 57,
+    "catalog_characters_missing": 4,
+    "character_png_files": 66,
+    "costume_catalog_entries": 85,
+    "costumes_with_reference": 73,
+    "costumes_without_explicit_reference": 12,
+    "costume_png_files": 36,
+    "costume_reference_aliases": 2,
+    "reused_character_pngs_for_costumes": 35,
+    "boss_catalog_entries": 34,
+    "bosses_with_reference": 30,
+    "boss_png_files": 30,
+    "stage_catalog_entries": 34,
+    "stages_with_reference": 34,
+    "stage_png_files": 72,
+    "stage_master_png_files": 36,
+    "stage_layer_png_files": 36,
+    "stages_with_six_layer_candidates": 6,
+    "projectile_catalog_entries": 9,
+    "projectiles_with_reference": 6,
+    "projectiles_missing": 3,
+    "projectile_png_files": 6,
+    "additional_reference_groups": 1,
+    "active_png_files": 210,
+    "unique_active_png_sha256": 210,
+    "archived_png_files": 36,
+    "canonical_fidelity_validated": 0,
+    "completed_animation_sets": 0
+  },
+  "artifacts": {
+    "production/coverage.json": "dfdb65bc09d55f1ef3b384689dbea841ff7665b315e8e299070302f63f248dec",
+    "production/asset_manifest.json": "648569631e88e7bc2283afdf9ba4ffd52623c10767b262224e1744a26327df16",
+    "Galerie_Personnages.html": "5ffff7243fbe7182e457879629d79bdcc55ef4642d41009c774b982551e08eff",
+    "prototype/app.js": "4788527712d9d92e803ee56e2b374804075834c003491e06c6ec99476b7b6dd0",
+    "prototype/Gears_Combats_Prototype.html": "e4522d5b76b85853f485fc8dd1857a6ff1f297d6b7d7547919ec635aaa91e733",
+    "docs/production/VISUAL_QA_V19.json": "c077c40da6c03da816931cc89c2aa4f47d9c7e2216d98306c9cffdbfd47e98df",
+    "docs/production/GAPS_AUDIT_V19.json": "a0023917dc4438383f56b6eb8d2a5bb0c0eaa83e1f969d2b2872fb371501614f",
+    "livrables/Gears_of_War_Combats_Bible_v19.md": "ee599c24d562e12f6bf030a096d078fbc48aefd51f408a3bfecd561bc66616f7",
+    "src/consolidate_inventory.py": "e229ecfff08840ea09fc109e1cdc91569823d1f192ddc2da288853f15fec97d4",
+    "src/build_bible_markdown.py": "ee243189443e100cf2d0ef9bddaee35d1554875fedaf2a2d7e81d08e307476ed"
+  },
+  "limitations": [
+    "No 1:1 fidelity certification or completed animation set.",
+    "Cole and Dom are static costume references, not newly playable fighters.",
+    "Kait Desert G5 output refused; no PNG and no retry after this V19 refusal.",
+    "Two returned Tomb outputs were not persisted during ENOSPC and are excluded from retained deliverable counts.",
+    "12 costumes, 4 characters, 4 bosses and 3 projectiles still lack an attributed reference.",
+    "28 of 34 catalog stages still lack a complete separated six-role candidate pack.",
+    "Native Canvas QA completed; HTML/CSS responsive browser UI and physical gamepad not revalidated.",
+    "Forty extension acceptance scenarios documented but not executed."
+  ]
+}

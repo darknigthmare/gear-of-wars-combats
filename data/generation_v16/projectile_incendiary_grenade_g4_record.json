@@ -1,0 +1,144 @@
+{
+  "id": "projectile_incendiary_grenade_g4",
+  "subject_id": "projectile_incendiary_grenade_g4",
+  "name": "Grenade incendiaire",
+  "category": "projectile",
+  "character_id": null,
+  "source_game": "Gears of War 4",
+  "catalog_target_game": "Gears of War 4",
+  "variant": "Gears of War 4 — grenade incendiaire, modèle extérieur isolé",
+  "variant_relation": "target_version_candidate",
+  "purpose": "projectile_static",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "9565a29350d274d0255b5e65638897fbeeb78046",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1",
+  "status": "blocked_generator_refusal",
+  "generation_status": "blocked_generator_refusal",
+  "generation_attempted": true,
+  "generation_attempt_count_this_pass": 1,
+  "engine": "built_in_imagegen",
+  "has_image": false,
+  "asset_path": null,
+  "animation": false,
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "quality_state": "blocked_generator_refusal",
+  "reference_limitations": [
+    "One external view only; underside and rear surfaces partially hidden."
+  ],
+  "previous_attempt": {
+    "record": "data/generation_v15/projectile_incendiary_grenade_g4_record.json",
+    "record_sha256": "1fb1011841d25e98a874fa83d4689eda6637e9dc3a61059d0d368ee78e2bb032",
+    "status": "blocked_generator_refusal"
+  },
+  "source_review": "docs/references/remaining_boss_projectiles_review_v16.json",
+  "notes": [
+    "Un sujet fixe par PNG; aucun ensemble d’animations livré.",
+    "Les refus historiques restent conservés. Une sortie présente ne certifie pas la fidélité 1:1.",
+    "Refus du seul essai initial V16; aucune reformulation ni changement de moteur après ce refus dans cette passe."
+  ],
+  "projectile_id": "projectile_incendiary_grenade_g4",
+  "prompt": "Use case: stylized-concept. Create one detailed static 2D game sprite of the Incendiary Grenade from Gears of War 4 using the attached official Prima guide model render as the authoritative exterior reference. Preserve the squat worn red canister with brown crossed straps, dark metal end rim, silver protective brace, narrower cylindrical neck with small warm-metal slots, short curved braided connector, and weathered brown handle with its chunky metal fittings. Keep the same source three-quarter orientation, with canister at lower left and complete connector and grip at upper right. One complete prop, all extremities visible, generous transparent padding. Detailed realistic weathered game materials and crisp readable edges. True transparent background; remove the white source background and cast shadow. No hand, labels, page graphics, extra props, duplicate views, flames, smoke, redesign or internal cutaway.",
+  "prompt_sha256": "12a0d4be038dc53935744394284e39aa9fb6836a5415fb5c311c35c01870d568",
+  "reference_images": [
+    "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_incendiary_full.jpg"
+  ],
+  "transparent_background_requested": true,
+  "same_prompt_as_previous_record": false,
+  "reference_inputs": [
+    {
+      "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+      "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/37982.jpg",
+      "source_type": "official_licensed_guide_final_model_render",
+      "source_author": "Prima Games / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_incendiary_full.jpg",
+      "sha256": "0f6194be197cd1be9a0b90d0e6db12a0332f10c19116705c3ec1bfcf99abac3e",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1950,
+        729
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "sources": [
+    {
+      "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+      "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/37982.jpg",
+      "source_type": "official_licensed_guide_final_model_render",
+      "source_author": "Prima Games / The Coalition",
+      "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_incendiary_full.jpg",
+      "sha256": "0f6194be197cd1be9a0b90d0e6db12a0332f10c19116705c3ec1bfcf99abac3e",
+      "accessed_date": "2026-12-14",
+      "visual_reference_used": true,
+      "visually_inspected": true,
+      "dimensions": [
+        1950,
+        729
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "generation_steps": [
+    {
+      "kind": "initial",
+      "prompt": "Use case: stylized-concept. Create one detailed static 2D game sprite of the Incendiary Grenade from Gears of War 4 using the attached official Prima guide model render as the authoritative exterior reference. Preserve the squat worn red canister with brown crossed straps, dark metal end rim, silver protective brace, narrower cylindrical neck with small warm-metal slots, short curved braided connector, and weathered brown handle with its chunky metal fittings. Keep the same source three-quarter orientation, with canister at lower left and complete connector and grip at upper right. One complete prop, all extremities visible, generous transparent padding. Detailed realistic weathered game materials and crisp readable edges. True transparent background; remove the white source background and cast shadow. No hand, labels, page graphics, extra props, duplicate views, flames, smoke, redesign or internal cutaway.",
+      "prompt_sha256": "12a0d4be038dc53935744394284e39aa9fb6836a5415fb5c311c35c01870d568",
+      "reference_inputs": [
+        {
+          "page_url": "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+          "image_url": "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/37982.jpg",
+          "source_type": "official_licensed_guide_final_model_render",
+          "source_author": "Prima Games / The Coalition",
+          "local_path": "/workspace/scratch/75cc2432ca95/references_v16/creatures/prima_g4_incendiary_full.jpg",
+          "sha256": "0f6194be197cd1be9a0b90d0e6db12a0332f10c19116705c3ec1bfcf99abac3e",
+          "accessed_date": "2026-12-14",
+          "visual_reference_used": true,
+          "visually_inspected": true,
+          "dimensions": [
+            1950,
+            729
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "result": "refused",
+      "native_output": null,
+      "blocking_error": {
+        "code": "moderation_blocked",
+        "stage": "output",
+        "categories": [
+          "illicit"
+        ],
+        "request_id": "9d479972-042f-4ad0-8bc4-46dd0081dd5b",
+        "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 9d479972-042f-4ad0-8bc4-46dd0081dd5b. safety_violations=[illicit].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"illicit\\\"\\n      ]\\n    }\\n  }\\n}\")"
+      }
+    }
+  ],
+  "blocking_error": {
+    "code": "moderation_blocked",
+    "stage": "output",
+    "categories": [
+      "illicit"
+    ],
+    "request_id": "9d479972-042f-4ad0-8bc4-46dd0081dd5b",
+    "raw_tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 9d479972-042f-4ad0-8bc4-46dd0081dd5b. safety_violations=[illicit].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"illicit\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  "source_urls": [
+    "https://primagames.com/eguides/gears-of-war-4-eguide/multiplayer/multiplayer-arsenal/grenades",
+    "https://primagames.com/eguides/media/files/eguide_assets/gears-of-war-4-eguide/152-233_mp-web-resources/image/37982.jpg"
+  ],
+  "qa": {
+    "reference_review_completed": true,
+    "reference_visually_inspected": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "One external view only; underside and rear surfaces partially hidden."
+    ]
+  }
+}

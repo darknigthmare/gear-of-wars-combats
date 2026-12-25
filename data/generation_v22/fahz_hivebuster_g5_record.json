@@ -1,0 +1,107 @@
+{
+  "id": "fahz_hivebuster_g5",
+  "subject_id": "fahz_hivebuster_g5",
+  "name": "Fahz Chutani — Hivebuster Fahz",
+  "category": "costume",
+  "character_id": "fahz",
+  "costume_id": "fahz_hivebuster_g5",
+  "source_game": "Gears 5 — Operation 6",
+  "variant": "Gears 5 — Operation 6",
+  "variant_relation": "target_version_unconfirmed",
+  "pass_date": "2026-12-14",
+  "baseline_commit": "372fa5934e4c32eed0ed3c8b6701b63834d49297",
+  "user_request": "Continue a fond tout les manquants en fidelite 1:1 (perso manquants,costume,stages)",
+  "purpose": "costume_reference_fullbody",
+  "source_review": "docs/references/costumes_review_v22.json",
+  "status": "reference_research_pending",
+  "has_image": false,
+  "asset_path": null,
+  "generation_attempted": false,
+  "generation_attempt_count_this_pass": 0,
+  "generation_steps": [],
+  "reference_inputs": [],
+  "reference_images": [],
+  "canonical_fidelity_validated": false,
+  "fidelity_1to1_certified": false,
+  "production_ready": false,
+  "animation": false,
+  "previous_attempt": {
+    "record": "data/generation_v21/fahz_hivebuster_g5_record.json",
+    "record_sha256": "0639cdc0e79c0f362d5823672d4c8346d65e0eb8c73c385b3f4a00cadbce5ceb",
+    "status": "reference_research_pending"
+  },
+  "reference_limitations": [
+    "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+    "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+    "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+    "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération.",
+    "V21 : Gears5DB répertorie Fahz standard uniquement. Le portfolio de sa prothèse ne prouve pas les pantalons/chaussures de la variante Hivebuster.",
+    "V22 : Menu exact Hivebuster Fahz, premières secondes de la vidéo du 5 mars2021. Une vue en pied très réduite apporte la silhouette générale ; tuiles 160×90, personnage ~80 pixels de haut, coupe fine du pantalon, équipements et pied gauche non résolus. Aucun appel de génération V22 ; refus historiques V15/V16 conservés."
+  ],
+  "sources": [
+    {
+      "page_url": "https://www.youtube.com/watch?v=53GczcfTpH0",
+      "image_url": "https://i.ytimg.com/sb/53GczcfTpH0/storyboard3_L2/M0.jpg?sqp=-oaymwGhAUg48quKqQOYAYgBAZUBAAAEQpgBMqABPKgBBLIBQBANDBAVHyYtDg4PEhcrLCkPDhAVHyoyKQ8RFBgmPTgtERQeKjFLRzYVHCkuOUdNPyUuNz1HUlFFM0BCQ0xERkO6AUARERUjRENDQxETFi9DQ0NDFRYpQ0NDQ0MjL0NDQ0NDQ0RDQ0NDQ0JCQ0NDQ0NCQkJDQ0NDQkJCQkNDQ0JCQkJCovOX_wMGCM3Tg4IG&sigh=rs$AOn4CLBwzA1mrVHDHl39IINGUbzzm1GUiA",
+      "source_type": "community_capture_public_youtube_storyboard",
+      "scope": "Menu exact Hivebuster Fahz, premières secondes de la vidéo du 5 mars2021. Une vue en pied très réduite apporte la silhouette générale ; tuiles 160×90, personnage ~80 pixels de haut, coupe fine du pantalon, équipements et pied gauche non résolus. Aucun appel de génération V22 ; refus historiques V15/V16 conservés.",
+      "repository_path": "production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_L2_M0.jpg",
+      "local_path": "/workspace/scratch/75cc2432ca95/gear-of-wars-combats/production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_L2_M0.jpg",
+      "sha256": "828e8c0d1f4dd722925802e66907ce21709571c45e7e1fcf388ce01355cf8f4d",
+      "bytes": 79013,
+      "dimensions": [
+        800,
+        450
+      ],
+      "format": "JPEG",
+      "accessed_date": "2026-12-14",
+      "visually_inspected": true,
+      "visual_reference_used": false,
+      "preserved_native_reference": true,
+      "preservation_method": "byte_identical_copy",
+      "source_manifest": "production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_source.json",
+      "video_title": "GEARS 5 Characters Gameplay - HIVEBUSTER FAHZ Character Skin Multiplayer Gameplay!",
+      "video_duration_seconds": 557,
+      "sheet": 0,
+      "first_time_s": 0.0,
+      "tile_dimensions": [
+        160,
+        90
+      ],
+      "sample_interval_ms": 5000,
+      "full_video_downloaded": false,
+      "full_video_viewed": false
+    }
+  ],
+  "research_leads": [],
+  "new_qualifying_visual_evidence": false,
+  "notes": [
+    "Recherche V22 distincte des précédentes passes ; aucune génération pour cette entrée.",
+    "V22 : Menu exact Hivebuster Fahz, premières secondes de la vidéo du 5 mars2021. Une vue en pied très réduite apporte la silhouette générale ; tuiles 160×90, personnage ~80 pixels de haut, coupe fine du pantalon, équipements et pied gauche non résolus. Aucun appel de génération V22 ; refus historiques V15/V16 conservés.",
+    "Aucune relance du refus imagegen V16, requête024a507a-8173-481b-97f1-277acf285456. Une nouvelle preuve de silhouette ne vaut pas autorisation de contourner ce refus."
+  ],
+  "dedicated_research_performed_this_pass": true,
+  "qa": {
+    "reference_review_completed": true,
+    "output_visually_inspected": false,
+    "canonical_fidelity_validated": false,
+    "production_ready": false,
+    "remaining_checks": [
+      "La carte officielle OP6 et la vignette du costume ne montrent pas ses jambes.",
+      "Le modèle standard de KennethDoyle et la prothèseBenDay sont composants/identité, pas preuve du basHivebuster.",
+      "Coupe exacte du pantalon, équipements de hanche, genouillères et chaussure gaucheHivebuster restent non vérifiés.",
+      "La recherche ciblée retrouve le costume nommé dans l’annonce OP6 et la vidéo déjà recensée. Aucune nouvelle image complète du costume exact n’a été obtenue ; pas de substitution du bas du modèle standard ni de génération.",
+      "V21 : Gears5DB répertorie Fahz standard uniquement. Le portfolio de sa prothèse ne prouve pas les pantalons/chaussures de la variante Hivebuster.",
+      "V22 : Menu exact Hivebuster Fahz, premières secondes de la vidéo du 5 mars2021. Une vue en pied très réduite apporte la silhouette générale ; tuiles 160×90, personnage ~80 pixels de haut, coupe fine du pantalon, équipements et pied gauche non résolus. Aucun appel de génération V22 ; refus historiques V15/V16 conservés."
+    ]
+  },
+  "quality_state": "research_pending",
+  "generation_status": "reference_research_pending",
+  "engine": null,
+  "source_urls": [
+    "https://www.youtube.com/watch?v=53GczcfTpH0"
+  ],
+  "reference_evidence_files": [
+    "production/reference_inputs/v22/costumes_fahz_hivebuster_showcase_storyboard_L2_M0.jpg"
+  ],
+  "new_visual_evidence": true
+}
